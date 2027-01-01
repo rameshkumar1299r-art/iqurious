@@ -1,0 +1,28 @@
+# Two entries
+ledger Dr Cash 500, Cr Capital 500; Dr Rent 200, Cr Cash 200
+
+# It balances
+balancesheet Cash 500, Van 300 | Loan 200 | Owner
+
+# Where the money goes
+waterfall Sales 900; Materials -300; Wages -250; Rent -120; Profit
+
+# Two draws
+chance Red 3/5: Red 2/4, Blue 2/4; Blue 2/5: Red 3/4, Blue 1/4
++ Red, Blue
+
+# Three coins
+chance coin 3
++ exactly two heads
+
+# Dinner
+gantt Boil water 0-8; Chop onions 0-5; Cook sauce 5-20; Boil pasta 8-18; Serve 20-22 | minutes
+
+# March
+calendar March 2024: 5 exam; 12-16 holiday; 29 Good Friday
+
+# How big
+sizes Atom; Virus 100 nm; Cell 20 µm; Ant 5 mm; Human 1.7 m; Earth
+
+# Weights
+sizes Mouse 0.02 kg; Human 70 kg; Elephant 5000 kg; Blue whale 150000 kg

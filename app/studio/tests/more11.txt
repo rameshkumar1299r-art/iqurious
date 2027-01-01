@@ -1,0 +1,47 @@
+# Laser
+laser
+
+# Radio
+radio
+
+# Nuclear power
+reactor
+
+# Coal power
+powerstation coal
+
+# Dam
+dam 100
+
+# Steam engine
+steamengine
+
+# Fridge
+fridge
+
+# A virus at work
+phage
+
+# Copying DNA
+pcr
+
+# Pinhole
+camera
+
+# Sundial
+sundial
+
+# Shares
+gini 4 9 14 22 51
+
+# Boiling
+convection
+
+# Under the plates
+mantle
+
+# Sea breeze
+seabreeze
+
+# Averages
+clt

@@ -1,0 +1,419 @@
+field: mathematics
+name: Mathematics
+group: Mathematics and computing
+about: Study patterns and structures, and prove what must be true.
+near: statistics, computer-science, physics, operations-research, machine-learning
+
+## School foundations | fluent algebra and functions before university
+@ algebra-precalculus | Algebra and Functions | Manipulate expressions, solve equations and read graphs confidently.
+topics: equations and inequalities; polynomials; functions and graphs; exponentials and logarithms; trigonometry; sequences and sums
+hours: 150
+* Precalculus | Jay Abramson and others (OpenStax) |  | main |  | https://openstax.org/details/books/precalculus-2e
+* Algebra | I. M. Gelfand, Alexander Shen | 1993 | easier |  | 
+* How to Solve It | George Pólya |  | classic |  | 
+
+@ school-geometry | Euclidean Geometry | Argue rigorously about triangles, circles and constructions.
+topics: congruence; similarity; circle theorems; constructions; area; vectors in the plane
+hours: 70
+* Geometry: Euclid and Beyond | Robin Hartshorne | 2000 | main |  | 
+* The Elements | Euclid, translated by Thomas L. Heath |  | classic |  | 
+* Kiselev's Geometry, Book I: Planimetry | A. P. Kiselev, adapted by Alexander Givental | 2006 | easier |  | 
+
+@ calculus | Calculus | Differentiate, integrate and model change in one variable.
+needs: algebra-precalculus
+topics: limits; derivatives; applications; integrals; fundamental theorem; techniques of integration; series
+hours: 220
+* Calculus: Early Transcendentals | James Stewart |  | main |  | 
+* Calculus | Michael Spivak |  | next | Cambridge Maths Tripos IA Analysis I | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Calculus, Volume 1 | Tom M. Apostol |  | classic | Cambridge Maths Tripos IA Analysis I | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Calculus, Volume 1 | Gilbert Strang, Edwin Herman (OpenStax) |  | free |  | https://openstax.org/details/books/calculus-volume-1
+
+## First year | the language of proof, and the two engines: calculus and linear algebra
+@ proofs | Proofs | Read, write and check mathematical arguments on your own.
+needs: algebra-precalculus
+topics: statements and quantifiers; direct proof; contradiction; induction; sets; functions; relations; countability
+hours: 90
+* How to Prove It | Daniel J. Velleman | 3rd ed., 2019 | main | Cambridge Computer Science Discrete Mathematics | https://www.cl.cam.ac.uk/teaching/2425/DiscMath/
+* Book of Proof | Richard Hammack | 3rd ed., 2018 | free |  | https://richardhammack.github.io/BookOfProof/
+* How to Think Like a Mathematician | Kevin Houston | 2009 | easier | Cambridge Computer Science Discrete Mathematics | https://www.cl.cam.ac.uk/teaching/2425/DiscMath/
+* The Foundations of Mathematics | Ian Stewart, David Tall |  | next | Cambridge Maths Tripos IA Numbers and Sets | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ discrete-mathematics | Discrete Mathematics | Count, reason about finite structures and use modular arithmetic.
+needs: proofs
+topics: counting; binomial coefficients; recurrences; modular arithmetic; graphs; generating functions
+hours: 100
+* Discrete Mathematics | Norman L. Biggs | 2nd ed., 2002 | main | Cambridge Computer Science Discrete Mathematics | https://www.cl.cam.ac.uk/teaching/2425/DiscMath/
+* Mathematics for Computer Science | Eric Lehman, F. Thomson Leighton, Albert R. Meyer |  | free |  | https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/
+* Concrete Mathematics | Ronald L. Graham, Donald E. Knuth, Oren Patashnik | 2nd ed., 1994 | next |  | 
+
+@ linear-algebra | Linear Algebra | Solve linear systems and understand vector spaces, maps and eigenvalues.
+needs: algebra-precalculus
+topics: linear systems; matrices; vector spaces; linear maps; determinants; eigenvalues; orthogonality; singular values
+hours: 180
+* Introduction to Linear Algebra | Gilbert Strang | 5th ed., 2016 | main | MIT 18.06 | https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/syllabus/
+* Linear Algebra Done Right | Sheldon Axler |  | next | Harvard Math 55a | https://people.math.harvard.edu/~ctm/home/text/class/harvard/55a/09/html/syl.html
+* Linear Algebra and Its Applications | Gilbert Strang | 2006 | easier | Cambridge Maths Tripos IA Vectors and Matrices | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Finite-Dimensional Vector Spaces | Paul R. Halmos |  | classic | Cambridge Maths Tripos IB Linear Algebra | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ multivariable-calculus | Multivariable Calculus | Differentiate and integrate over curves, surfaces and volumes.
+needs: calculus, linear-algebra
+topics: partial derivatives; gradients; multiple integrals; Jacobians; line and surface integrals; Green, Stokes, divergence
+hours: 120
+* Vector Calculus | Jerrold E. Marsden, Anthony J. Tromba |  | main | Cambridge Maths Tripos IA Vector Calculus | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Div, Grad, Curl, and All That | H. M. Schey |  | easier | Cambridge Maths Tripos IA Vector Calculus | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Vector Calculus, Linear Algebra, and Differential Forms | John H. Hubbard, Barbara Burke Hubbard |  | next | Harvard Math 55b | https://people.math.harvard.edu/~ctm/home/text/class/harvard/55b/09/html/syl.html
+
+@ differential-equations | Differential Equations | Solve and interpret the basic ordinary differential equations.
+needs: calculus, linear-algebra
+topics: first order equations; second order linear equations; systems; series solutions; Laplace transform; phase portraits
+hours: 110
+* Elementary Differential Equations and Boundary Value Problems | William E. Boyce, Richard C. DiPrima |  | main | Cambridge Maths Tripos IA Differential Equations | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Differential Equations with Applications and Historical Notes | George F. Simmons |  | next | Cambridge Maths Tripos IA Differential Equations | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* An Introduction to Ordinary Differential Equations | James C. Robinson | 2004 | easier | Cambridge Maths Tripos IA Differential Equations | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+## Core undergraduate | rigour: analysis, algebra, topology and the first applied subjects
+@ logic | Mathematical Logic | Use formal proof and know its powers and limits.
+needs: proofs
+topics: propositional logic; first-order logic; soundness; completeness; compactness; incompleteness
+hours: 100
+* A Mathematical Introduction to Logic | Herbert B. Enderton | 2nd ed., 2001 | main |  | 
+* Logic and Structure | Dirk van Dalen |  | next | Cambridge Maths Tripos II Logic and Set Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* forall x | P. D. Magnus, Tim Button and others |  | free |  | https://forallx.openlogicproject.org/
+* Logic for Mathematicians | A. G. Hamilton |  | easier | Cambridge Maths Tripos II Logic and Set Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ set-theory | Set Theory | Work with axioms, ordinals, cardinals and choice.
+needs: logic
+topics: ZF axioms; well-orderings; ordinals; cardinals; axiom of choice; independence
+hours: 100
+* Elements of Set Theory | Herbert B. Enderton | 1977 | main |  | 
+* Naive Set Theory | Paul R. Halmos |  | easier | Harvard Math 55a | https://people.math.harvard.edu/~ctm/home/text/class/harvard/55a/09/html/syl.html
+* Notes on Logic and Set Theory | P. T. Johnstone | 1987 | next | Cambridge Maths Tripos II Logic and Set Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Set Theory: An Introduction to Independence Proofs | Kenneth Kunen | 1980 | classic |  | 
+
+@ real-analysis | Real Analysis | Prove the theorems of calculus from the completeness of the reals.
+needs: calculus, proofs
+topics: real numbers; sequences; series; continuity; differentiability; Riemann integral; uniform convergence
+hours: 160
+* Basic Analysis I | Jiří Lebl |  | main | MIT 18.100A | https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/pages/syllabus/
+* Understanding Analysis | Stephen Abbott | 2nd ed., 2015 | easier |  | 
+* Principles of Mathematical Analysis | Walter Rudin | 3rd ed., 1976 | next | Harvard Math 55b | https://people.math.harvard.edu/~ctm/home/text/class/harvard/55b/09/html/syl.html
+* A First Course in Mathematical Analysis | J. C. Burkill |  | classic | Cambridge Maths Tripos IA Analysis I | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ metric-topology | Metric and Topological Spaces | Use open sets, compactness and connectedness in any space.
+needs: real-analysis
+topics: metric spaces; topological spaces; continuity; compactness; connectedness; completeness; quotients
+hours: 100
+* Topology | James R. Munkres | 2nd ed., 2000 | main | MIT 18.901 | https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/syllabus/
+* Introduction to Metric and Topological Spaces | Wilson A. Sutherland |  | easier | Cambridge Maths Tripos IB Analysis II | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Introduction to Topological Manifolds | John M. Lee |  | next | Cambridge Maths Tripos IB Topological Spaces | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ group-theory | Groups | Recognise symmetry and use the basic structure theorems.
+needs: proofs, linear-algebra
+topics: symmetries; subgroups; homomorphisms; quotients; group actions; Sylow theorems
+hours: 100
+* Algebra | Michael Artin | 2nd ed., 2010 | main | MIT 18.701 | https://ocw.mit.edu/courses/18-701-algebra-i-fall-2010/pages/syllabus/
+* Groups and Symmetry | M. A. Armstrong | 1988 | easier | Cambridge Maths Tripos IA Groups | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Visual Group Theory | Nathan Carter | 2009 | easier | Cambridge Maths Tripos IA Groups | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Abstract Algebra: Theory and Applications | Thomas W. Judson |  | free |  | https://judsonbooks.org/abstract-algebra-theory-and-applications/
+
+@ rings-fields | Rings, Fields and Modules | Factorise in general rings and classify modules over good ones.
+needs: group-theory
+topics: rings and ideals; factorisation; polynomial rings; field extensions; modules; Smith normal form
+hours: 130
+* Abstract Algebra | David S. Dummit, Richard M. Foote | 3rd ed., 2004 | main |  | 
+* Algebra | Michael Artin | 2nd ed., 2010 | easier | MIT 18.702 | https://ocw.mit.edu/courses/18-702-algebra-ii-spring-2011/pages/syllabus/
+* A First Course in Abstract Algebra | John B. Fraleigh |  | easier | Cambridge Maths Tripos IB Groups, Rings and Modules | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Topics in Algebra | I. N. Herstein |  | classic | Cambridge Maths Tripos IB Groups, Rings and Modules | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ number-theory | Elementary Number Theory | Solve congruences and understand primes, residues and forms.
+needs: proofs
+topics: divisibility; congruences; quadratic reciprocity; arithmetic functions; continued fractions; binary quadratic forms
+hours: 90
+* An Introduction to the Theory of Numbers | Ivan Niven, Herbert S. Zuckerman, Hugh L. Montgomery | 5th ed., 1991 | main | MIT 18.781 | https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/pages/syllabus/
+* The Higher Arithmetic | Harold Davenport |  | easier | Cambridge Maths Tripos II Number Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* An Introduction to the Theory of Numbers | G. H. Hardy, E. M. Wright |  | classic | Cambridge Maths Tripos II Number Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* A Computational Introduction to Number Theory and Algebra | Victor Shoup |  | free |  | https://shoup.net/ntb/
+
+@ complex-analysis | Complex Analysis | Use holomorphic functions and contour integrals with proof.
+needs: real-analysis, multivariable-calculus
+topics: holomorphic functions; Cauchy theorem; power series; singularities; residues; conformal maps
+hours: 120
+* Complex Analysis | Lars V. Ahlfors | 3rd ed., 1979 | main | MIT 18.112 | https://ocw.mit.edu/courses/18-112-functions-of-a-complex-variable-fall-2008/pages/syllabus/
+* Introduction to Complex Analysis | H. A. Priestley | 2003 | easier | Cambridge Maths Tripos IB Complex Analysis | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Visual Complex Analysis | Tristan Needham |  | easier | Cambridge Maths Tripos IB Complex Methods | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Complex Analysis | Elias M. Stein, Rami Shakarchi | 2003 | next | Harvard Math 55b | https://people.math.harvard.edu/~ctm/home/text/class/harvard/55b/09/html/syl.html
+
+@ geometry | Geometry | Compare spherical, hyperbolic and surface geometry through curvature.
+needs: multivariable-calculus, group-theory
+topics: isometries; spherical geometry; hyperbolic plane; surfaces; geodesics; Gauss-Bonnet
+hours: 80
+* Curved Spaces | P. M. H. Wilson | 2007 | main | Cambridge Maths Tripos IB Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Hyperbolic Geometry | James W. Anderson |  | next | Cambridge Maths Tripos IB Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Geometry and Topology | Miles Reid, Balázs Szendrői | 2005 | easier | Cambridge Maths Tripos IB Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ numerical-analysis | Numerical Analysis | Compute approximate answers and bound the error.
+needs: real-analysis, linear-algebra, computer-science/programming
+topics: floating point; interpolation; quadrature; linear solvers; least squares; ODE methods; stability
+hours: 120
+* An Introduction to Numerical Analysis | Endre Süli, David F. Mayers | 2003 | main | Cambridge Maths Tripos IB Numerical Analysis | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Numerical Linear Algebra | Lloyd N. Trefethen, David Bau III | 1997 | next |  | 
+* A First Course in the Numerical Analysis of Differential Equations | Arieh Iserles |  | next | Cambridge Maths Tripos II Numerical Analysis | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Matrix Computations | Gene H. Golub, Charles F. Van Loan |  | classic | Cambridge Maths Tripos II Numerical Analysis | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ variational-calculus | Calculus of Variations | Find the functions that make an integral stationary.
+needs: multivariable-calculus, differential-equations
+topics: Euler-Lagrange equations; constraints; Hamilton's principle; Noether's theorem; second variation
+hours: 60
+* Calculus of Variations | I. M. Gelfand, S. V. Fomin |  | main | Cambridge Maths Tripos IB Variational Principles | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Calculus of Variations with Applications to Physics and Engineering | Robert Weinstock |  | easier | Cambridge Maths Tripos IB Variational Principles | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* The Variational Principles of Mechanics | Cornelius Lanczos |  | classic | Cambridge Maths Tripos IB Variational Principles | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ optimisation | Optimisation | Formulate problems and solve linear and convex programmes.
+needs: linear-algebra, multivariable-calculus
+topics: convexity; Lagrange multipliers; linear programming; simplex; duality; network flows
+hours: 100
+* Convex Optimization | Stephen Boyd, Lieven Vandenberghe | 2004 | main | Cambridge Maths Tripos IB Optimisation | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Introduction to Linear Optimization | Dimitris Bertsimas, John N. Tsitsiklis | 1997 | next | Cambridge Maths Tripos IB Optimisation | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Linear and Nonlinear Programming | David G. Luenberger, Yinyu Ye |  | classic |  | 
+* Convex Optimization (authors' free copy) | Stephen Boyd, Lieven Vandenberghe |  | free |  | https://web.stanford.edu/~boyd/cvxbook/
+
+## Advanced undergraduate | measure, structure and specialisation
+@ combinatorics | Combinatorics | Count and bound discrete structures with powerful methods.
+needs: discrete-mathematics
+topics: enumeration; inclusion-exclusion; generating functions; posets; extremal results; probabilistic method
+hours: 100
+* A Walk Through Combinatorics | Miklós Bóna | 3rd ed., 2011 | main | MIT 18.314 | https://ocw.mit.edu/courses/18-314-combinatorial-analysis-fall-2014/pages/syllabus/
+* A Course in Combinatorics | J. H. van Lint, R. M. Wilson | 2nd ed., 2001 | next |  | 
+* Enumerative Combinatorics, Volume 1 | Richard P. Stanley | 2nd ed., 2011 | next |  | 
+
+@ graph-theory | Graph Theory | Prove the central theorems about connectivity, matchings and colouring.
+needs: discrete-mathematics
+topics: trees; connectivity; matchings; planarity; colouring; Ramsey theory; random graphs
+hours: 90
+* Introduction to Graph Theory | Douglas B. West | 2nd ed., 2001 | main | Cambridge Maths Tripos II Graph Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Modern Graph Theory | Béla Bollobás | 1998 | next | Cambridge Maths Tripos II Graph Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Graph Theory | Reinhard Diestel |  | free |  | https://diestel-graph-theory.com/
+
+@ galois-theory | Galois Theory | Decide which equations can be solved by radicals.
+needs: rings-fields
+topics: field extensions; splitting fields; Galois correspondence; solvability; finite fields; constructions
+hours: 80
+* Galois Theory | Ian Stewart |  | main | Cambridge Maths Tripos II Galois Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Galois Theory | Emil Artin |  | classic | Cambridge Maths Tripos II Galois Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Algebra | Serge Lang |  | next | Cambridge Maths Tripos II Galois Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ representation-theory | Representation Theory | Study groups through matrices and character tables.
+needs: group-theory, linear-algebra
+topics: representations; Maschke; Schur's lemma; characters; induction; compact groups
+hours: 90
+* Representations and Characters of Groups | Gordon James, Martin Liebeck | 2nd ed., 2001 | main | Cambridge Maths Tripos II Representation Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Linear Representations of Finite Groups | Jean-Pierre Serre | 1977 | next | Cambridge Maths Tripos II Representation Theory | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Representation Theory: A First Course | William Fulton, Joe Harris | 1991 | next | Harvard Math 55a | https://people.math.harvard.edu/~ctm/home/text/class/harvard/55a/09/html/syl.html
+
+@ measure-theory | Measure and Integration | Integrate with Lebesgue's theory and use its limit theorems.
+needs: real-analysis, metric-topology
+topics: sigma-algebras; measures; Lebesgue integral; convergence theorems; product measures; Lp spaces
+hours: 110
+* Real Analysis | Elias M. Stein, Rami Shakarchi | 2005 | main |  | 
+* Measure Theory | Donald L. Cohn | 2nd ed., 2013 | next |  | 
+* Measure Theory and Probability | Malcolm Adams, Victor Guillemin | 1996 | easier | MIT 18.103 | https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/syllabus/
+* Real and Complex Analysis | Walter Rudin | 3rd ed., 1987 | classic | Cambridge Maths Tripos II Linear Analysis | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ functional-analysis | Functional Analysis | Do linear algebra in infinite dimensions.
+needs: metric-topology, linear-algebra, measure-theory
+topics: Banach spaces; Hahn-Banach; uniform boundedness; Hilbert spaces; compact operators; spectral theorem
+hours: 130
+* Linear Analysis | Béla Bollobás | 2nd ed., 1999 | main | Cambridge Maths Tripos II Linear Analysis | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Introductory Functional Analysis with Applications | Erwin Kreyszig |  | easier |  | 
+* Functional Analysis, Sobolev Spaces and Partial Differential Equations | Haim Brezis | 2011 | next | Cambridge Maths Tripos II Analysis of Functions | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Elements of the Theory of Functions and Functional Analysis | A. N. Kolmogorov, S. V. Fomin |  | classic | Cambridge Maths Tripos II Analysis of Functions | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ harmonic-analysis | Fourier and Harmonic Analysis | Decompose functions into frequencies and control the errors.
+needs: real-analysis, measure-theory
+topics: Fourier series; Fourier transform; Plancherel; distributions; maximal functions; singular integrals
+hours: 110
+* Fourier Analysis: An Introduction | Elias M. Stein, Rami Shakarchi | 2003 | main | MIT 18.103 | https://ocw.mit.edu/courses/18-103-fourier-analysis-fall-2013/pages/syllabus/
+* Fourier Analysis | T. W. Körner | 1988 | easier |  | 
+* An Introduction to Harmonic Analysis | Yitzhak Katznelson | 3rd ed., 2004 | next |  | 
+
+@ differential-geometry | Differential Geometry | Measure the curvature of curves and surfaces.
+needs: multivariable-calculus, real-analysis
+topics: curves; surfaces; first and second fundamental forms; curvature; geodesics; Gauss-Bonnet
+hours: 100
+* Differential Geometry of Curves and Surfaces | Manfredo P. do Carmo | 1976 | main | Cambridge Maths Tripos II Differential Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Elementary Differential Geometry | Andrew Pressley | 2nd ed., 2010 | easier | Cambridge Maths Tripos II Differential Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Differential Geometry: Curves, Surfaces, Manifolds | Wolfgang Kühnel |  | next | MIT 18.950 | https://ocw.mit.edu/courses/18-950-differential-geometry-fall-2008/pages/syllabus/
+* Visual Differential Geometry and Forms | Tristan Needham | 2021 | easier | Cambridge Maths Tripos IB Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ algebraic-topology | Algebraic Topology | Tell spaces apart with fundamental groups and homology.
+needs: metric-topology, group-theory
+topics: homotopy; fundamental group; covering spaces; simplicial complexes; homology; cohomology
+hours: 140
+* Algebraic Topology | Allen Hatcher | 2001 | main | Cambridge Maths Tripos II Algebraic Topology | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Algebraic Topology (author's free copy) | Allen Hatcher |  | free |  | https://pi.math.cornell.edu/~hatcher/AT/ATpage.html
+* Basic Topology | M. A. Armstrong | 1983 | easier | Cambridge Maths Tripos II Algebraic Topology | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Topology and Geometry | Glen E. Bredon | 1993 | next | MIT 18.905 | https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/pages/syllabus/
+
+@ algebraic-geometry | Algebraic Geometry | Connect polynomial equations with the shapes they cut out.
+needs: rings-fields, metric-topology
+topics: affine varieties; Nullstellensatz; projective space; morphisms; curves; Riemann-Roch
+hours: 130
+* Undergraduate Algebraic Geometry | Miles Reid | 1989 | main | Cambridge Maths Tripos II Algebraic Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Complex Algebraic Curves | Frances Kirwan | 1992 | easier | Cambridge Maths Tripos II Algebraic Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Algebraic Geometry | Robin Hartshorne | 1977 | next | Cambridge Maths Tripos II Algebraic Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ pde | Partial Differential Equations | Analyse the heat, wave and Laplace equations and their relatives.
+needs: differential-equations, multivariable-calculus, real-analysis
+topics: first order equations; Laplace equation; heat equation; wave equation; Fourier methods; weak solutions
+hours: 130
+* Partial Differential Equations in Action | Sandro Salsa | 2010 | main | MIT 18.152 | https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2011/pages/syllabus/
+* Partial Differential Equations: An Introduction | Walter A. Strauss | 2nd ed., 2007 | easier |  | 
+* Partial Differential Equations | Lawrence C. Evans | 2nd ed., 2010 | next |  | 
+
+@ dynamical-systems | Dynamical Systems | Predict long-run behaviour, bifurcations and chaos.
+needs: differential-equations, real-analysis
+topics: fixed points; stability; phase plane; limit cycles; bifurcations; maps; chaos
+hours: 100
+* Nonlinear Dynamics and Chaos | Steven H. Strogatz | 2014 | main | MIT 18.385J | https://ocw.mit.edu/courses/18-385j-nonlinear-dynamics-and-chaos-fall-2014/pages/syllabus/
+* Stability, Instability and Chaos | Paul Glendinning | 1994 | next | Cambridge Maths Tripos II Dynamical Systems | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields | John Guckenheimer, Philip Holmes |  | classic | Cambridge Maths Tripos II Dynamical Systems | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ asymptotics | Asymptotic and Perturbation Methods | Get accurate approximations where exact solutions do not exist.
+needs: complex-analysis, differential-equations
+topics: asymptotic series; Laplace's method; stationary phase; steepest descent; WKB; boundary layers
+hours: 70
+* Advanced Mathematical Methods for Scientists and Engineers | Carl M. Bender, Steven A. Orszag |  | main | Cambridge Maths Tripos II Asymptotic Methods | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Perturbation Methods | E. J. Hinch | 1991 | easier | Cambridge Maths Tripos II Asymptotic Methods | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Applied Asymptotic Analysis | Peter D. Miller | 2006 | next | Cambridge Maths Tripos II Asymptotic Methods | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ classical-mechanics | Analytical Mechanics | Describe motion with Lagrangians and Hamiltonians.
+needs: variational-calculus, physics/mechanics
+topics: Lagrangian mechanics; symmetries; rigid bodies; Hamiltonian mechanics; canonical transformations; integrability
+hours: 100
+* Mathematical Methods of Classical Mechanics | V. I. Arnold | 2nd ed., 1989 | main | Cambridge Maths Tripos II Classical Dynamics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Classical Mechanics | Herbert Goldstein, Charles P. Poole, John L. Safko | 3rd ed. | easier | Cambridge Maths Tripos II Classical Dynamics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Mechanics | L. D. Landau, E. M. Lifshitz | 3rd ed. | classic | Cambridge Maths Tripos II Classical Dynamics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ mathematical-physics | Mathematical Physics | Turn physical laws into well-posed mathematics and solve them.
+needs: pde, functional-analysis, classical-mechanics
+topics: Sturm-Liouville theory; Green's functions; special functions; operators; quantum theory; symmetry
+hours: 140
+* Methods of Modern Mathematical Physics, Volume I | Michael Reed, Barry Simon |  | main |  | 
+* Mathematical Methods for Physics and Engineering | K. F. Riley, M. P. Hobson, S. J. Bence |  | easier | Cambridge Maths Tripos IB Methods | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Mathematical Methods for Physicists | George B. Arfken, Hans J. Weber, Frank E. Harris | 7th ed. | easier | Cambridge Maths Tripos IB Methods | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Quantum Theory for Mathematicians | Brian C. Hall | 2013 | next |  | 
+
+## Graduate | the common toolkit of working mathematicians
+@ manifolds | Smooth Manifolds | Do calculus on curved spaces of any dimension.
+needs: metric-topology, differential-geometry
+topics: smooth structures; tangent bundle; vector fields; differential forms; Stokes theorem; de Rham cohomology
+hours: 140
+* Introduction to Smooth Manifolds | John M. Lee | 2nd ed., 2012 | main |  | 
+* Differential Topology | Victor Guillemin, Alan Pollack | 1974 | easier | Cambridge Maths Tripos II Differential Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Differential Forms in Algebraic Topology | Raoul Bott, Loring W. Tu | 1982 | next | MIT 18.965 | https://ocw.mit.edu/courses/18-965-geometry-of-manifolds-fall-2004/pages/syllabus/
+
+@ riemannian-geometry | Riemannian Geometry | Relate curvature to the global shape of a space.
+needs: manifolds
+topics: metrics; connections; geodesics; curvature tensors; Jacobi fields; comparison theorems
+hours: 120
+* Introduction to Riemannian Manifolds | John M. Lee | 2nd ed., 2018 | main |  | 
+* Riemannian Geometry | Manfredo P. do Carmo | 1992 | easier |  | 
+* A Comprehensive Introduction to Differential Geometry | Michael Spivak |  | classic | Cambridge Maths Tripos II Differential Geometry | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ lie-theory | Lie Groups and Lie Algebras | Classify continuous symmetries and their representations.
+needs: manifolds, representation-theory
+topics: matrix groups; exponential map; Lie algebras; root systems; classification; highest weights
+hours: 130
+* Lie Groups, Lie Algebras, and Representations | Brian C. Hall | 2nd ed., 2015 | main |  | 
+* Introduction to Lie Algebras and Representation Theory | James E. Humphreys | 1972 | next |  | 
+* Differential Geometry, Lie Groups, and Symmetric Spaces | Sigurdur Helgason |  | classic | MIT 18.755 | https://ocw.mit.edu/courses/18-755-introduction-to-lie-groups-fall-2004/pages/syllabus/
+
+@ riemann-surfaces | Riemann Surfaces | Understand multivalued functions as geometry on surfaces.
+needs: complex-analysis, metric-topology
+topics: analytic continuation; branched covers; meromorphic functions; uniformisation; elliptic functions; differentials
+hours: 80
+* A Primer on Riemann Surfaces | Alan F. Beardon | 2004 | main | Cambridge Maths Tripos II Riemann Surfaces | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Complex Functions: An Algebraic and Geometric Viewpoint | Gareth A. Jones, David Singerman | 1987 | next | Cambridge Maths Tripos II Riemann Surfaces | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Lectures on Riemann Surfaces | Otto Forster | 1981 | next |  | 
+
+@ algebraic-number-theory | Algebraic Number Theory | Factorise ideals in number fields and compute class groups.
+needs: rings-fields, galois-theory, number-theory
+topics: number fields; rings of integers; ideal factorisation; class group; units; local fields
+hours: 120
+* Number Fields | Daniel A. Marcus |  | main | Cambridge Maths Tripos II Number Fields | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Algebraic Number Theory and Fermat's Last Theorem | Ian Stewart, David Tall |  | easier | Cambridge Maths Tripos II Number Fields | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Algebraic Number Theory | Jürgen Neukirch | 1999 | next |  | 
+
+@ analytic-number-theory | Analytic Number Theory | Use complex analysis to count primes.
+needs: number-theory, complex-analysis
+topics: Dirichlet series; zeta function; prime number theorem; characters; L-functions; sieves
+hours: 110
+* Introduction to Analytic Number Theory | Tom M. Apostol | 1976 | main |  | 
+* Multiplicative Number Theory | Harold Davenport | 3rd ed., 2000 | next |  | 
+* Multiplicative Number Theory I | Hugh L. Montgomery, Robert C. Vaughan | 2006 | next |  | 
+
+@ commutative-homological | Commutative and Homological Algebra | Use localisation, dimension and derived functors.
+needs: rings-fields
+topics: localisation; Noetherian rings; integral extensions; dimension; tensor products; Ext and Tor
+hours: 130
+* Introduction to Commutative Algebra | M. F. Atiyah, I. G. Macdonald | 1969 | main |  | 
+* Commutative Algebra with a View Toward Algebraic Geometry | David Eisenbud | 1995 | next |  | 
+* An Introduction to Homological Algebra | Charles A. Weibel | 1994 | next |  | 
+
+@ category-theory | Category Theory | See common patterns through functors, limits and adjunctions.
+needs: group-theory, metric-topology
+topics: categories; functors; natural transformations; Yoneda; limits; adjunctions; monads
+hours: 90
+* Category Theory in Context | Emily Riehl | 2016 | main |  | 
+* Basic Category Theory | Tom Leinster | 2014 | easier |  | 
+* Categories for the Working Mathematician | Saunders Mac Lane | 2nd ed., 1998 | classic |  | 
+* Category Theory in Context (author's free copy) | Emily Riehl |  | free |  | https://emilyriehl.github.io/files/context.pdf
+
+## Research frontier | specialised theory that leads to open problems
+@ schemes | Schemes and Cohomology | Work in the modern language of algebraic geometry.
+needs: algebraic-geometry, commutative-homological, category-theory
+topics: sheaves; schemes; morphisms; quasi-coherent sheaves; sheaf cohomology; duality
+hours: 220
+* The Rising Sea: Foundations of Algebraic Geometry | Ravi Vakil |  | main |  | https://math.stanford.edu/~vakil/216blog/
+* The Red Book of Varieties and Schemes | David Mumford |  | classic | MIT 18.726 | https://ocw.mit.edu/courses/18-726-algebraic-geometry-spring-2009/pages/syllabus/
+* The Stacks Project | The Stacks Project Authors |  | free |  | https://stacks.math.columbia.edu/
+
+@ advanced-pde-analysis | Advanced Analysis of PDE | Prove existence and regularity for nonlinear equations.
+needs: pde, functional-analysis, harmonic-analysis
+topics: Sobolev spaces; elliptic regularity; evolution equations; dispersive estimates; variational methods
+hours: 180
+* Elliptic Partial Differential Equations of Second Order | David Gilbarg, Neil S. Trudinger |  | main |  | 
+* Nonlinear Dispersive Equations | Terence Tao | 2006 | next |  | 
+* Analysis | Elliott H. Lieb, Michael Loss | 2nd ed., 2001 | easier | Cambridge Maths Tripos II Analysis of Functions | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ operator-algebras | Operator Algebras | Study algebras of operators on Hilbert space.
+needs: functional-analysis
+topics: Banach algebras; C*-algebras; Gelfand theory; von Neumann algebras; K-theory
+hours: 140
+* C*-Algebras and Operator Theory | Gerard J. Murphy | 1990 | main |  | 
+* Functional Analysis | Walter Rudin | 2nd ed., 1991 | easier |  | 
+* Theory of Operator Algebras I | Masamichi Takesaki |  | next |  | 
+
+@ homotopy-theory | Homotopy Theory | Compute higher invariants of spaces.
+needs: algebraic-topology, category-theory
+topics: higher homotopy groups; fibrations; spectral sequences; characteristic classes; spectra
+hours: 180
+* A Concise Course in Algebraic Topology | J. P. May | 1999 | main |  | 
+* Characteristic Classes | John W. Milnor, James D. Stasheff | 1974 | next |  | 
+* Modern Classical Homotopy Theory | Jeffrey Strom | 2011 | next |  | 
+
+@ arithmetic-geometry | Elliptic Curves and Arithmetic Geometry | Study rational solutions with geometry and Galois theory.
+needs: algebraic-number-theory, algebraic-geometry
+topics: elliptic curves; reduction; Mordell-Weil; heights; modular forms; L-functions
+hours: 160
+* The Arithmetic of Elliptic Curves | Joseph H. Silverman | 2nd ed., 2009 | main |  | 
+* Rational Points on Elliptic Curves | Joseph H. Silverman, John Tate |  | easier |  | 
+* A First Course in Modular Forms | Fred Diamond, Jerry Shurman | 2005 | next |  | 
+
+@ additive-combinatorics | Additive and Extremal Combinatorics | Find structure hidden in large sets and graphs.
+needs: combinatorics, graph-theory, harmonic-analysis
+topics: regularity lemma; extremal graphs; sumsets; Roth's theorem; pseudorandomness; polynomial method
+hours: 120
+* Graph Theory and Additive Combinatorics | Yufei Zhao | 2023 | main |  | 
+* Additive Combinatorics | Terence Tao, Van H. Vu | 2006 | next |  | 
+* The Probabilistic Method | Noga Alon, Joel H. Spencer |  | next |  | 

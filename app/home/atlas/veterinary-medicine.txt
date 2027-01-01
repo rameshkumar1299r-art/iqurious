@@ -1,0 +1,151 @@
+field: veterinary-medicine
+name: Veterinary Medicine
+group: Medicine and health
+about: Prevent and treat disease in animals and protect human health.
+near: medicine, biology, agriculture, public-health, pharmacology
+
+## Groundwork | school to pre-veterinary
+
+@ animal-biology | Animal Biology | Explain animal cells, genetics and body plans.
+needs: biology/cell-biology, biology/genetics
+topics: cell biology; inheritance; animal diversity; homeostasis; reproduction; evolution
+hours: 120
+* Campbell Biology | Lisa Urry, Michael Cain, Steven Wasserman and others | 12th ed. | main |  | 
+* Essential Cell Biology | Bruce Alberts and others | 5th ed. | next | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+
+@ handling | Animal Husbandry and Behaviour | Handle animals calmly and recognise normal behaviour.
+topics: species and breeds; housing; welfare; restraint; body language; behaviour problems
+hours: 60
+* Introduction to Animal Science | W. Stephen Damron |  | main |  | 
+* Behavior Problems of the Dog and Cat | Gary Landsberg, Lisa Radosta, Lowell Ackerman | 4th ed., 2024 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+## Preclinical sciences | first and second year
+
+@ anatomy | Veterinary Anatomy | Compare body structure across domestic species.
+needs: animal-biology
+topics: locomotor system; thorax; abdomen; head; limbs; dissection
+hours: 220
+* Dyce, Sack, and Wensing's Textbook of Veterinary Anatomy | Baljit Singh | 5th ed., 2017 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Guide to the Dissection of the Dog | Howard Evans, Alexander de Lahunta | 8th ed., 2017 | problems | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ physiology | Veterinary Physiology | Explain how animal organ systems work.
+needs: animal-biology
+topics: nerve and muscle; circulation; breathing; digestion; kidneys; hormones
+hours: 180
+* Cunningham's Textbook of Veterinary Physiology | Bradley Klein | 6th ed., 2019 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Guyton and Hall Textbook of Medical Physiology | John E. Hall, Michael Hall | 14th ed., 2021 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ immunology | Veterinary Immunology | Explain animal defences and how vaccines work.
+needs: animal-biology
+topics: innate immunity; antibodies; T cells; vaccines; hypersensitivity; immune disease
+hours: 60
+* Veterinary Immunology | Ian Tizard | 10th ed., 2018 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* The Immune System | Peter Parham | 5th ed., 2021 | easier | NC State VET 911 | https://www.lib.ncsu.edu/node/56186
+
+@ microbiology | Veterinary Microbiology | Identify bacteria, fungi and viruses of animals.
+needs: immunology
+topics: bacteriology; virology; mycology; diagnosis; zoonoses; biosecurity
+hours: 110
+* Veterinary Microbiology and Microbial Disease | P. J. Quinn and others | 2nd ed., 2011 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Fenner's Veterinary Virology | N. James MacLachlan, Edward Dubovi | 5th ed., 2017 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ parasitology | Veterinary Parasitology | Diagnose and control parasite infections.
+needs: animal-biology
+topics: protozoa; worms; arthropods; life cycles; diagnosis; resistance
+hours: 70
+* Georgis' Parasitology for Veterinarians | Dwight Bowman | 11th ed., 2021 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Veterinary Microbiology and Microbial Disease | P. J. Quinn and others | 2nd ed., 2011 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+## Disease and treatment | second and third year
+
+@ pathology | Veterinary Pathology | Recognise and explain disease lesions.
+needs: anatomy, physiology, microbiology
+topics: cell injury; inflammation; neoplasia; system pathology; necropsy; clinical pathology
+hours: 160
+* Pathologic Basis of Veterinary Disease | James Zachary | 7th ed., 2022 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Jubb, Kennedy, and Palmer's Pathology of Domestic Animals | M. Grant Maxie | 6th ed., 2016 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Fundamentals of Veterinary Clinical Pathology | Steven Stockham, Michael Scott | 2nd ed., 2008 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ pharmacology | Veterinary Pharmacology | Dose drugs correctly for different species.
+needs: physiology
+topics: kinetics; species differences; antimicrobials; antiparasitics; analgesics; food residues
+hours: 90
+* Small Animal Clinical Pharmacology and Therapeutics | Dawn Boothe | 2nd ed., 2012 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Veterinary Toxicology: Basic and Clinical Principles | Ramesh Gupta | 2nd ed., 2012 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ nutrition | Animal Nutrition | Formulate diets for health and production.
+needs: physiology
+topics: energy; protein; minerals; vitamins; ration formulation; clinical diets
+hours: 70
+* Animal Feeding and Nutrition | Marshall Jurgens, Kristjan Bregendahl | 10th ed., 2007 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Applied Veterinary Clinical Nutrition | Andrea Fascetti, Sean Delaney | 2nd ed., 2023 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Small Animal Clinical Nutrition | Michael Hand and others | 5th ed., 2010 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ epidemiology | Veterinary Epidemiology | Investigate disease in herds and populations.
+needs: animal-biology, statistics/inference
+topics: frequency; causation; sampling; diagnostic tests; outbreaks; control programmes
+hours: 60
+* Veterinary Epidemiology | Michael Thrusfield | 4th ed., 2018 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Epidemiology: An Introduction | Kenneth Rothman | 2nd ed., 2012 | easier | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+## Clinical sciences | third and fourth year
+
+@ diagnostic | Diagnostic Imaging | Read radiographs and ultrasound of animals.
+needs: anatomy
+topics: radiation safety; positioning; thorax; abdomen; skeleton; ultrasound
+hours: 70
+* Textbook of Veterinary Diagnostic Radiology | Donald Thrall | 8th ed., 2024 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Small Animal Diagnostic Ultrasound | John Mattoon, Thomas Nyland | 3rd ed., 2015 | next |  | 
+
+@ anaesthesia | Veterinary Anaesthesia | Keep animal patients safe and pain free.
+needs: pharmacology
+topics: assessment; premedication; induction; monitoring; analgesia; species risks
+hours: 80
+* Veterinary Anesthesia and Analgesia | Kurt Grimm and others | 5th ed., 2015 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Veterinary Anaesthesia | Kathy Clarke, Cynthia Trim, Leslie Hall | 11th ed., 2014 | easier |  | 
+
+@ small-medicine | Small Animal Medicine | Work up and treat dogs and cats.
+needs: pathology, pharmacology
+topics: history; gut disease; heart disease; endocrine disease; kidneys; emergencies
+hours: 250
+* Small Animal Internal Medicine | Richard Nelson, C. Guillermo Couto | 5th ed., 2014 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Blackwell's Five-Minute Veterinary Consult: Canine and Feline | Larry Tilley, Francis Smith | 7th ed., 2021 | easier | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ surgery | Veterinary Surgery | Carry out and support common operations.
+needs: anatomy, anaesthesia
+topics: asepsis; instruments; soft tissue; neutering; orthopaedics; aftercare
+hours: 180
+* Small Animal Surgery | Theresa Fossum | 5th ed., 2019 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Equine Surgery | Jörg Auer, John Stick | 5th ed., 2019 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ large-medicine | Equine and Farm Medicine | Diagnose disease in horses and livestock.
+needs: pathology, pharmacology
+topics: colic; lameness; metabolic disease; infections; herd health; mastitis
+hours: 220
+* Large Animal Internal Medicine | Bradford Smith | 6th ed., 2020 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Equine Internal Medicine | Stephen Reed, Warwick Bayly, Debra Sellon | 4th ed., 2018 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Rebhun's Diseases of Dairy Cattle | Simon Peek, Thomas Divers | 3rd ed., 2018 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ reproduction | Theriogenology | Manage breeding, pregnancy and birth.
+needs: physiology, pathology
+topics: cycles; breeding; pregnancy diagnosis; birth; difficult birth; neonates
+hours: 60
+* Pathways to Pregnancy and Parturition | Phillip Senger | 3rd ed., 2012 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Bovine Reproduction | Richard Hopper | 2nd ed., 2021 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+## Specialist | residency and research
+
+@ exotics | Poultry, Exotic and Zoo | Care for birds, small mammals and wildlife.
+needs: small-medicine
+topics: poultry health; rabbits and ferrets; reptiles; zoo species; conservation medicine; flock disease
+hours: 90
+* Ferrets, Rabbits, and Rodents: Clinical Medicine and Surgery | Katherine Quesenberry and others | 4th ed., 2020 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Diseases of Poultry | David Swayne | 14th ed., 2020 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Fowler's Zoo and Wild Animal Medicine | R. Eric Miller, Murray Fowler | 8th ed., 2015 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ one-health | One Health | Manage diseases shared between animals and people.
+needs: epidemiology, microbiology
+topics: zoonoses; food safety; antimicrobial resistance; surveillance; wildlife; policy
+hours: 40
+* Control of Communicable Diseases Manual | David Heymann |  | main |  | 
+* Veterinary Epidemiology | Michael Thrusfield | 4th ed., 2018 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186

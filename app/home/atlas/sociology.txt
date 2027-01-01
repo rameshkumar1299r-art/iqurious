@@ -1,0 +1,180 @@
+field: sociology
+name: Sociology
+group: Social sciences
+about: See how groups and institutions shape what people do and believe.
+near: anthropology, political-science, social-work, criminology, economics, human-geography
+
+## First steps | seeing society
+@ intro | Introduction to sociology | Link private troubles to public patterns.
+topics: sociological imagination; culture; socialisation; groups; institutions; inequality; social change
+hours: 70
+* Sociology | Anthony Giddens, Philip W. Sutton |  | main |  | 
+* Introduction to Sociology 3e | Tonja R. Conerly, Kathleen Holmes, Asha Lal Tamang | 2021 | free |  | 
+* Invitation to Sociology | Peter L. Berger | 1963 | easier |  | 
+* The Sociological Imagination | C. Wright Mills | 1959 | classic | MIT 11.469 | https://ocw.mit.edu/courses/11-469-urban-sociology-in-theory-and-practice-spring-2016/pages/readings/
+
+## First year | theory and method
+@ classical-theory | Classical theory | Explain what Marx, Weber and Durkheim argued.
+needs: intro
+topics: capitalism and class; division of labour; suicide study; rationalisation; religion; Du Bois and race
+hours: 110
+* Capitalism and Modern Social Theory | Anthony Giddens | 1971 | main |  | 
+* The Protestant Ethic and the Spirit of Capitalism | Max Weber | 1905 | classic | MIT 21A.859J | https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/
+* Suicide | Émile Durkheim | 1897 | classic |  | 
+* The Souls of Black Folk | W. E. B. Du Bois | 1903 | classic | MIT 21A.859J | https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/
+
+@ methods | Social research methods | Choose and carry out a suitable way of finding out.
+needs: intro
+topics: research design; sampling; surveys; interviews; observation; documents; ethics
+hours: 110
+* Social Research Methods | Alan Bryman |  | main | LSE GV344 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV344.htm
+* The Practice of Social Research | Earl Babbie |  | easier | MIT 15.347 | https://ocw.mit.edu/courses/15-347-doctoral-seminar-in-research-methods-i-fall-2004/pages/readings/
+* Research Design | John W. Creswell, J. David Creswell |  | next | LSE PB130 | https://www.lse.ac.uk/resources/calendar/courseGuides/PB/2026_PB130.htm
+
+@ social-statistics | Social statistics | Summarise survey data and test associations.
+needs: methods
+topics: description; tables; sampling error; tests; correlation; regression
+hours: 90
+* Social Statistics for a Diverse Society | Chava Frankfort-Nachmias, Anna Leon-Guerrero |  | main |  | 
+* Discovering Statistics Using IBM SPSS Statistics | Andy Field |  | next |  | 
+* Statistics for the Social Sciences | R. Mark Sirkin |  | easier |  | 
+
+## Second year | the main themes
+@ inequality | Class and stratification | Measure inequality and explain how it persists.
+needs: classical-theory
+topics: class schemes; mobility; income and wealth; status; education and reproduction; poverty
+hours: 90
+* Social Stratification | David B. Grusky |  | main | MIT CMS.360 | https://ocw.mit.edu/courses/cms-360-introduction-to-civic-media-fall-2012/pages/readings/
+* Distinction | Pierre Bourdieu | 1979 | classic | MIT 21A.155 | https://ocw.mit.edu/courses/21a-155-food-culture-politics-fall-2019/pages/readings/
+* Social Mobility and Class Structure in Modern Britain | John H. Goldthorpe |  | next |  | 
+* Evicted | Matthew Desmond | 2016 | easier |  | 
+
+@ race | Race and ethnicity | Explain how racial and ethnic lines are made and kept.
+needs: intro
+topics: social construction; racism; segregation; migration; nationalism; identity
+hours: 80
+* Racial Formation in the United States | Michael Omi, Howard Winant |  | main | MIT 21A.859J | https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/
+* The New Jim Crow | Michelle Alexander | 2010 | easier | LSE GY315 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY315.htm
+* The Philadelphia Negro | W. E. B. Du Bois | 1899 | classic | MIT 21A.218J | https://ocw.mit.edu/courses/21a-218j-identity-and-difference-spring-2010/pages/readings/
+
+@ gender | Gender and sexuality | Analyse how gender orders work and home.
+needs: intro
+topics: sex and gender; socialisation; care and housework; work and pay; sexuality; intersectionality
+hours: 80
+* Gender: In World Perspective | Raewyn Connell, Rebecca Pearse |  | main |  | 
+* The Gendered Society | Michael Kimmel |  | easier |  | 
+* Gender Trouble | Judith Butler | 1990 | next | LSE AN389 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN389.htm
+* The Second Shift | Arlie Russell Hochschild | 1989 | classic |  | 
+
+@ family | Family and life course | Explain changes in families and generations.
+needs: intro
+topics: household forms; marriage; parenting; childhood; ageing; care
+hours: 60
+* The Family: Diversity, Inequality, and Social Change | Philip N. Cohen |  | main |  | 
+* Unequal Childhoods | Annette Lareau | 2003 | next |  | 
+
+@ organisations-work | Work and organisations | Explain how workplaces control and motivate.
+needs: classical-theory
+topics: bureaucracy; labour process; emotional labour; precarity; professions; networks in firms
+hours: 70
+* The Sociology of Work | Keith Grint, Darren Nixon |  | main |  | 
+* The Managed Heart | Arlie Russell Hochschild | 1983 | classic |  | 
+* Manufacturing Consent | Michael Burawoy | 1979 | next | LSE MG475 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG475.htm
+
+@ urban | Urban sociology | Explain how neighbourhoods shape lives.
+needs: intro
+topics: Chicago school; segregation; gentrification; community; global cities; street life
+hours: 70
+* The Urban Sociology Reader | Jan Lin, Christopher Mele |  | main | MIT 11.123 | https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/pages/readings/
+* Great American City | Robert J. Sampson | 2012 | next |  | 
+* Sidewalk | Mitchell Duneier | 1999 | easier |  | 
+* Street Corner Society | William Foote Whyte | 1943 | classic |  | 
+
+@ religion-culture | Culture and religion | Interpret meanings, rituals and tastes.
+needs: classical-theory
+topics: symbols; ritual; secularisation; media; subcultures; cultural capital
+hours: 70
+* Sociology of Religion | Grace Davie |  | main |  | 
+* The Elementary Forms of Religious Life | Émile Durkheim | 1912 | classic |  | 
+* The Interpretation of Cultures | Clifford Geertz | 1973 | next | MIT 21A.859J | https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/
+
+@ political-sociology | Political sociology | Explain states, movements and public power.
+needs: classical-theory
+topics: state formation; elites; civil society; social movements; nationalism; revolution
+hours: 80
+* Power: A Radical View | Steven Lukes |  | main | MIT 21A.245J | https://ocw.mit.edu/courses/21a-245j-power-interpersonal-organizational-and-global-dimensions-fall-2005/pages/readings/
+* The Power Elite | C. Wright Mills | 1956 | classic |  | 
+* Imagined Communities | Benedict Anderson | 1983 | next | MIT 21A.859J | https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/
+* Social Movements: An Introduction | Donatella della Porta, Mario Diani |  | next | LSE DV455 | https://www.lse.ac.uk/resources/calendar/courseGuides/DV/2026_DV455.htm
+
+@ interaction | Self and interaction | Analyse how everyday encounters are managed.
+needs: intro
+topics: symbolic interaction; presentation of self; stigma; labelling; conversation; emotions
+hours: 60
+* The Presentation of Self in Everyday Life | Erving Goffman | 1959 | main |  | 
+* Stigma | Erving Goffman | 1963 | next |  | 
+* Outsiders | Howard S. Becker | 1963 | easier | MIT 15.968 | https://ocw.mit.edu/courses/15-968-the-sociology-of-strategy-spring-2005/pages/readings/
+
+## Advanced | theory and specialisms
+@ contemporary-theory | Contemporary theory | Use modern theories to frame an explanation.
+needs: classical-theory
+topics: functionalism; conflict theory; phenomenology; Bourdieu; Foucault; structuration; feminist and postcolonial theory
+hours: 110
+* Modern Sociological Theory | George Ritzer, Jeffrey Stepnisky |  | main |  | 
+* Discipline and Punish | Michel Foucault | 1975 | classic | MIT 21A.859J | https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/
+* The Constitution of Society | Anthony Giddens | 1984 | next |  | 
+
+@ economic-sociology | Economic sociology | Show how markets rest on social ties.
+needs: classical-theory
+topics: embeddedness; money; markets; networks; finance; consumption
+hours: 70
+* The Sociology of Economic Life | Mark Granovetter, Richard Swedberg |  | main |  | 
+* The Great Transformation | Karl Polanyi | 1944 | classic | LSE GV4B9 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4B9.htm
+* The Social Meaning of Money | Viviana A. Zelizer | 1994 | next |  | 
+
+@ networks | Social networks | Measure and interpret patterns of ties.
+needs: social-statistics
+topics: ties and roles; centrality; weak ties; small worlds; diffusion; network data
+hours: 80
+* Understanding Social Networks | Charles Kadushin | 2012 | main |  | 
+* Social Network Analysis: Methods and Applications | Stanley Wasserman, Katherine Faust | 1994 | next |  | 
+* Networks, Crowds, and Markets | David Easley, Jon Kleinberg | 2010 | free | MIT 14.15 | https://ocw.mit.edu/courses/14-15-networks-spring-2022/pages/readings/
+
+@ global-change | Globalisation and development | Explain social change across the world.
+needs: inequality
+topics: modernisation; world systems; migration; global labour; environment; development critiques
+hours: 80
+* Development and Social Change | Philip McMichael |  | main | LSE GY121 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY121.htm
+* The Modern World-System | Immanuel Wallerstein | 1974 | classic |  | 
+
+@ indian-society | Indian society | Analyse caste, village, tribe and change in India.
+needs: intro
+topics: caste; kinship; village studies; tribes; religion; class and modernity
+hours: 80
+* Social Change in Modern India | M. N. Srinivas | 1966 | main |  | 
+* Homo Hierarchicus | Louis Dumont | 1966 | classic | MIT 15.968 | https://ocw.mit.edu/courses/15-968-the-sociology-of-strategy-spring-2005/pages/readings/
+* Annihilation of Caste | B. R. Ambedkar | 1936 | classic |  | 
+* Caste, Society and Politics in India | Susan Bayly | 1999 | next |  | 
+
+## Research | graduate study
+@ advanced-quant | Advanced quantitative methods | Fit models suited to social data.
+needs: social-statistics
+topics: logistic models; multilevel models; event history; panel data; causal inference; code
+hours: 140
+* Regression Models for Categorical Dependent Variables Using Stata | J. Scott Long, Jeremy Freese |  | main |  | 
+* Counterfactuals and Causal Inference | Stephen L. Morgan, Christopher Winship | 2nd ed., 2015 | next |  | 
+
+@ qualitative-research | Qualitative research | Do fieldwork and analyse it rigorously.
+needs: methods
+topics: ethnography; in-depth interviews; coding; theory from data; reflexivity; writing up
+hours: 120
+* Writing Ethnographic Fieldnotes | Robert M. Emerson, Rachel I. Fretz, Linda L. Shaw |  | main | MIT 11.233 | https://ocw.mit.edu/courses/11-233-research-design-for-policy-analysis-and-planning-fall-2007/pages/readings/
+* Constructing Grounded Theory | Kathy Charmaz |  | next |  | 
+* Learning from Strangers | Robert S. Weiss | 1994 | easier | MIT 11.233 | https://ocw.mit.edu/courses/11-233-research-design-for-policy-analysis-and-planning-fall-2007/pages/readings/
+
+@ research | Sociological research | Complete an original thesis.
+needs: contemporary-theory, advanced-quant, qualitative-research
+topics: puzzle; theory; design; evidence; argument; publication
+hours: 400
+* Tricks of the Trade | Howard S. Becker | 1998 | main | LSE GY247 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY247.htm
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | next | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm

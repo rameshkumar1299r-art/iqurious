@@ -1,0 +1,57 @@
+# Is it still the same ship? | every plank is new
+> Imagine a wooden ship that has sailed for years.
+thought ship of Theseus
+> One plank rots, and a new one takes its place.
++ replace a plank
+> In time every plank has been replaced.
++ replace all
+> And somebody builds the old planks into a second ship.
++ rebuild the old planks
+
+# Shadows on the wall | taken for the world
+> Prisoners sit in a cave and see only shadows.
+thought cave
+> One of them is freed and walks into the light.
++ escape
+
+# Would you pull it? | one life for five
+> A trolley runs towards five people.
+thought trolley
+> You can pull the lever.
++ pull the lever
+
+# Socrates must die | two steps force it
+> All men are mortal, and Socrates is a man, so Socrates is mortal.
+argument All men are mortal; Socrates is a man => Socrates is mortal
+> But are all men really mortal?
++ objection Have we seen every man die?
+> We reason from what has always held.
++ reply No one ever escaped
+
+# What is justice? | Socrates keeps asking
+> Socrates asks Meno what justice is.
+talk athens | Socrates: What is justice? | Meno: Helping friends.
+> Then he asks about enemies.
++ Socrates: And harming enemies?
+
+# A bare state of nature | everyone against everyone
+> Two farmers live by a field with no law.
+stage field: farmer stands near house, man with sword walks to house
+> The man takes the harvest.
++ man: Mine now!
+
+# How much freedom? | three answers
+> Locke wants little rule, Rousseau some, and Hobbes a great deal.
+spectrum Freedom - Order: Locke 25, Rousseau 45, Hobbes 92
+
+# Where does knowledge come from? | two camps
+> The rationalists trust reason, while the empiricists trust the senses.
+compare Rationalists: reason, inborn ideas | Empiricists: senses, experience
+
+# Two ways to be right | the act or its outcome
+> Kant looks at the duty, and Mill looks at the happiness that follows.
+compare Kant: keep your promise, tell the truth | Mill: count the gains, weigh the losses
+
+# Plants and animals | live differently
+> Plants make their own food and stay still, whereas animals eat and move.
+compare Plants: make their own food, stay in place | Animals: eat other things, move around

@@ -1,0 +1,60 @@
+# coupled
+coupled
+# leastaction
+leastaction
+# foucault
+foucault latitude 49
+# interferometer
+interferometer
+# halleffect
+halleffect
+# wheatstone
+wheatstone 100, 200, 150, 250; 10 V
+# bankedcurve
+bankedcurve angle 20; radius 80
+# expansion
+thermalexpansion steel, aluminium, glass; 10 m; 50 degrees
+# gasprocess
+gasprocess
+# nucleardecay
+nucleardecay alpha U-238
+# nucleardecay
+nucleardecay beta C-14
+# nucleardecay
+nucleardecay gamma Tc-99
+# bandgap
+bandgap copper, silicon, diamond
+# entangled
+entangled
+# gametree
+gametree 3 12 8 | 2 4 6 | 14 5 2
+# gametree
+gametree 3 12 8 | 2 4 6 | 14 5 2 prune
+# segmenttree
+segmenttree 5 3 8 6 2 7 4 1; 2 to 6
+# merkletree
+merkletree Ann pays 5, Bob pays 2, Cy pays 9, Di pays 1; change 3
+# roc
+roc
+# unrolled
+unrolled the, cat, sat, on
+# unrolled
+unrolled the, cat, sat, on; lstm
+# evolve
+evolve NATURE
+# mapfilter
+mapfilter 1 2 3 4 5; x*x; > 5
+# philosophers
+philosophers
+# philosophers
+philosophers fixed
+# sharding
+sharding Ann, Bob, Cy, Di, Eve, Fay, Gus, Hal; 3
+# bufferoverflow
+bufferoverflow HELLOWORLDHI; 8
+# bufferoverflow
+bufferoverflow HELLOWORLDHI; 8 safe
+# congestion
+congestion
+# dropout
+dropout 4 6 6 2; 50%

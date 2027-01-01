@@ -1,0 +1,83 @@
+# Why do two slits make stripes?
+
+sketch
+part waves
+colours: heat = (sin(.9 hypot(x, y - 7.5) - 5 t) / (1 + .03 hypot(x, y - 7.5)) + sin(.9 hypot(x, y + 7.5) - 5 t) / (1 + .03 hypot(x, y + 7.5))) in dawn, x 0 to 84, y -32 to 32, steps 120
+part wall dark
+box: -3 -32 3 23
+box: -3 -6 3 12
+box: -3 9 3 23
+part screen
+colours: heat = cos(.45 (hypot(84, y + 7.5) - hypot(84, y - 7.5)))^2 from dark to gold, x 86 to 92, y -32 to 32
+put waves at 0 0
+put wall at 0 0
+put screen at 0 0
+= Two slits: wall
+= Ripples cross and add: waves
+= Crest meets crest: screen 89 0
+
+# How does a sunflower pack its seeds?
+
+sketch
+part seeds
+plot poly: x = 2.6 k^.5 cosd(137.508 k) + (.8 + .035 k^.5) cosd(u), y = 2.6 k^.5 sind(137.508 k) + (.8 + .035 k^.5) sind(u), u 0 to 360, steps 14, k 1 to 220, heat = k / 220 from brown to gold, fade = clamp(40 t - k)
+put seeds at 0 0
+= Each seed turns 137.5 degrees: seeds
+
+# How does a drum skin move?
+
+sketch
+part skin
+surface: z = 9 cosd(150 t) sin(2 pi hypot(x, y) / 60 + .001) / (.4 + hypot(x, y) / 30) x / 30 (1 - (hypot(x, y) / 30)^2), round 30, turn 20 + 6 t
+put skin at 0 0
+= One half up, one half down: skin
+
+# How can two moving waves stand still?
+
+sketch
+part right sky
+plot curve w.9: x = u, y = -26 + 6 sind(6 u - 120 t), u -60 to 60
+part left gold
+plot curve w.9: x = u, y = -8 + 6 sind(6 u + 120 t), u -60 to 60
+part sum coral
+plot curve w1.6: x = u, y = 20 - 12 sind(6 u) cosd(120 t), u -60 to 60
+plot curve coral w.4: x = u, y = 20 - 12 sind(6 u) k, u -60 to 60, k -1 to 1 step .25, fade = .3
+part nodes dark
+plot poly: x = 30 k + 1.4 cosd(u), y = 20 + 1.4 sind(u), k -2 to 2
+put right at 0 0
+put left at 0 0
+put sum at 0 0
+put nodes at 0 0
+= Moving right: right
+= Moving left: left
+= Added: it stands still: sum
+
+# What does a gravitational wave do?
+
+sketch
+part ring
+plot poly: x = 26 (1 + .28 sind(140 t)) cosd(15 k) + 2 cosd(u), y = 26 (1 - .28 sind(140 t)) sind(15 k) + 2 sind(u), u 0 to 360, steps 24, k 0 to 23, heat = .5 + .5 sind(140 t) cosd(30 k) from blue over cream to coral
+part first grey
+circle open dash w.4: 0 0 26
+put first at 0 0
+put ring at 0 0
+= Floating stones: ring
+= Their place at rest: first
+
+# How do three coils spin a field?
+
+sketch
+part coils
+circle open grey w3: 0 0 36
+circle coral: 0 -36 6
+circle gold: 31.2 18 6
+circle green: -31.2 18 6
+part pulls
+plot arrow w1.6: x = 20 cosd(120 k - 90) sind(120 t + 120 k) u, y = 20 sind(120 k - 90) sind(120 t + 120 k) u, u 0 to 1, steps 1, k 0 to 2, heat = k / 2 from coral over gold to green
+part field blue
+plot arrow w2.4: x = 24 u cosd(-120 t), y = 24 u sind(-120 t), u 0 to 1, steps 1
+put coils at 0 0
+put field at 0 0
+put pulls at 0 0
+= Three coils, one after another: coils 0 -36
+= Together: a field that turns: field

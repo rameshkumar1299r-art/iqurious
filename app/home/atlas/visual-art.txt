@@ -1,0 +1,106 @@
+field: visual-art
+name: Visual art
+group: Arts and design
+about: Draw, make and think through materials and images.
+near: art-history, design, architecture, film-studies
+
+## First steps | what a school leaver needs
+@ drawing | Observational drawing | Draw what is in front of you with fair accuracy.
+topics: line; proportion; value; perspective; gesture; sketchbook
+hours: 150
+* Drawing on the Right Side of the Brain | Betty Edwards | | main | |
+* Keys to Drawing | Bert Dodson | 1985 | easier | |
+
+@ colour | Colour | Mix and place colours to do what you intend.
+topics: hue; value; saturation; interaction; pigments
+hours: 70
+* Interaction of Color | Josef Albers | 1963 | main | |
+* Color and Light | James Gurney | 2010 | next | |
+
+## Foundations | first year
+@ composition | Composition and design | Arrange an image so the eye travels as planned.
+needs: drawing
+topics: balance; rhythm; contrast; space; sequence
+hours: 70
+* Design Basics | David A. Lauer, Stephen Pentak | | main | |
+* Understanding Comics | Scott McCloud | 1994 | next | MIT 4.301 | https://ocw.mit.edu/courses/4-301-introduction-to-the-visual-arts-spring-2007/pages/readings/
+
+@ figure | Figure drawing | Draw the human body from life.
+needs: drawing
+topics: structure; anatomy; gesture; foreshortening
+hours: 200
+* Human Anatomy for Artists | Eliot Goldfinger | 1991 | main | |
+* Figure Drawing for All It's Worth | Andrew Loomis | | classic | |
+
+@ painting | Painting | Build a painting in oil or acrylic with control.
+needs: drawing, colour
+topics: supports; underpainting; brushwork; glazing; series
+hours: 250
+* The Artist's Handbook of Materials and Techniques | Ralph Mayer | | main | |
+* Alla Prima | Richard Schmid | | next | |
+
+@ sculpture | Sculpture | Make three-dimensional work safely.
+needs: drawing
+topics: modelling; carving; casting; assemblage; site
+hours: 200
+* Shaping Space | Paul Zelanski, Mary Pat Fisher | | main | |
+* Passages in Modern Sculpture | Rosalind E. Krauss | 1977 | next | |
+
+@ printmaking | Printmaking | Edition prints in relief, intaglio and planographic methods.
+needs: drawing
+topics: relief; etching; screen print; lithography; editioning
+hours: 120
+* The Complete Printmaker | John Ross, Clare Romano, Tim Ross | | main | |
+* Printmaking: A Complete Guide to Materials and Processes | Beth Grabowski, Bill Fick | | next | |
+
+@ photography | Photography | Control exposure and build a coherent series.
+topics: exposure; light; framing; darkroom; digital editing; sequence
+hours: 120
+* Black and White Photography: A Basic Manual | Henry Horenstein | | main | MIT 4.341 | https://ocw.mit.edu/courses/4-341-introduction-to-photography-and-related-media-fall-2007/pages/syllabus/
+* The Reconfigured Eye | William J. Mitchell | 1992 | next | MIT 4.341 | https://ocw.mit.edu/courses/4-341-introduction-to-photography-and-related-media-fall-2007/pages/syllabus/
+
+## Practice and ideas | second year
+@ digital | Digital and media art | Make screen and interactive work.
+needs: composition
+topics: image editing; video; code; installation; networks
+hours: 150
+* The Language of New Media | Lev Manovich | 2001 | main | |
+* Generative Design | Hartmut Bohnacker, Benedikt Groß, Julia Laub, Claudius Lazzeroni | | next | |
+
+@ public-art | Public art and site | Make work that answers a place and its people.
+needs: sculpture
+topics: site; community; monument; commissioning; controversy
+hours: 80
+* Art and the Public Sphere | W. J. T. Mitchell (ed.) | 1992 | main | MIT 4.302 | https://ocw.mit.edu/courses/4-302-bsad-foundations-in-the-visual-arts-fall-2003/pages/readings/
+* One Place after Another | Miwon Kwon | 2002 | next | |
+
+@ criticism | Critique and artists' writing | Talk and write honestly about your own and others' work.
+needs: composition
+topics: description; judgement; statement; context; studio critique
+hours: 60
+* Art & Fear | David Bayles, Ted Orland | 1993 | easier | |
+* Ways of Seeing | John Berger | 1972 | main | MIT 4.602 | https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/readings/
+* Art in Theory 1900-2000 | Charles Harrison, Paul Wood (eds.) | 2003 | next | |
+
+## Advanced | final year and masters
+@ studio | Independent studio practice | Sustain a body of work with a clear question.
+needs: painting, criticism
+topics: research in studio; series; editing; exhibition; documentation
+hours: 500
+* The Studio Reader | Mary Jane Jacob, Michelle Grabner (eds.) | 2010 | main | |
+* Draw It with Your Eyes Closed | Paper Monument (ed.) | 2012 | next | |
+
+@ professional | Professional practice | Show, fund and care for your work.
+needs: studio
+topics: portfolios; grants; galleries; contracts; pricing
+hours: 40
+* Art/Work | Heather Darcy Bhandari, Jonathan Melber | | main | |
+* Seven Days in the Art World | Sarah Thornton | 2008 | easier | |
+
+## Research | practice-based doctorate
+@ research | Practice-based research | Connect making and argument in one project.
+needs: studio
+topics: method; reflection; literature; exposition; examination
+hours: 300
+* Art Practice as Research | Graeme Sullivan | | main | |
+* Artistic Research Methodology | Mika Hannula, Juha Suoranta, Tere Vadén | 2014 | next | |

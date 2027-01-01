@@ -1,0 +1,44 @@
+# arches
+arches
+# orders
+orders
+# exposure
+exposure
+# depthoffield
+depthoffield
+# threepoint
+threepoint
+# rule180
+rule180
+# faceproportions
+faceproportions
+# bodyproportions
+bodyproportions
+# vitruvian man
+vitruvian man
+# tonesphere
+tonesphere
+# guitarchord C; G; Am
+guitarchord C; G; Am
+# guitarchord F
+guitarchord F
+# notevalues
+notevalues
+# gerrymander
+gerrymander
+# votesandseats
+votesandseats
+# forgettingcurve
+forgettingcurve
+# conformity
+conformity
+# panopticon
+panopticon
+# trench
+trench
+# simplemachines
+simplemachines
+# pictogram
+pictogram
+# pictogram Mumbai 45; Delhi 60; Pune 25
+pictogram Mumbai 45; Delhi 60; Pune 25

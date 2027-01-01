@@ -1,0 +1,63 @@
+# How fast is it now? | the question behind calculus
+> A car covers one hundred metres in five seconds.
+> That is twenty metres a second, on average.
+stat 20 m/s | average speed
+> But what does the speedometer say at this very instant?
+
+# Position tells a story | read it from a curve
+> Plot the distance covered against time.
+graph y=x^2 from 0 to 4
+> The steeper the curve, the faster the car.
+- steep means fast
+- flat means still
+
+# Average speed is a slope | between two moments
+> Pick two moments, one second and three seconds.
+graph y=x^2 from 0 to 4
++ secant 1 to 3
+> Join them, and the slope is the average speed.
+= (9-1)/(3-1) = 4 // distance over time
+
+# Now squeeze the gap | let the moments meet
+> Slide the second moment toward the first.
+graph y=x^2 from 0 to 3
++ secant 1 to 2.6
+> The line settles on one direction, the tangent.
++ tangent 1
+> Its slope is the speed at that instant.
+! f'(1) = 2
+
+# Why it settles on two | the algebra agrees
+> Let the gap between the moments be h.
+= ((1+h)^2 - 1)/h
+> Open the bracket, and the ones cancel.
+= (2h + h^2)/h // the ones cancel
+> Divide by h, and two plus h is left.
+= 2 + h // divide by h
+> As h shrinks to nothing, only two remains.
+! 2
+
+# One rule for every power | bring it down
+> The same squeeze works at every point.
+derive x^3 - 3x
+> Each power comes down in front, and drops by one.
+
+# Where the slope is zero | the curve turns
+> At a peak or a valley, the curve is flat for a moment.
+graph y=x^3-3x from -2.3 to 2.3
++ max
++ min
+> So to find the turning points, set the derivative to zero.
+= 3x^2 - 3 = 0
+> That gives x equals plus or minus one.
+! x = ±1
+
+# The same idea in three dimensions | slope with a direction
+> On a hill, the slope depends on which way you walk.
+surface z=2-x^2/2-y^2/3 from -2 to 2
+> The gradient points straight uphill.
++ gradient (1,1)
+
+# What a derivative is | in one line
+> So here is the whole idea.
+"A derivative is the speed of change, right now."

@@ -1,0 +1,16 @@
+# What r looks like | four clouds
+correlations -0.9 0 0.6 0.95
+# Same shopping | two years
+basket 10 pizzas 8 to 10; 20 lattes 3 to 3.5; 2 jackets 60 to 57
+# A nerve cell | listens, then fires
+neuron
+# A page request | hop by hop
+network Laptop -> Router -> Internet -> Server
+# A linked list | each knows the next
+memory 4 -> 8 -> 15 -> 16 -> 23 -> 42
+# A short list | each knows the next
+memory 4 -> 8 -> 15
+# Three clouds | up to a line
+correlations 0.3 0.7 1
+# Two servers | one router
+network Phone -> Router -> Server; Router -> Database

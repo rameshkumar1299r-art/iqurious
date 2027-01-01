@@ -1,0 +1,11 @@
+# Writing by hand
+
+= x^2 + 2xy = \frac{\sqrt{b^2 - 4ac}}{2a}
+= \int_0^\infty e^{-\lambda t} dt = \frac{1}{\lambda}
+= \sum_{k=1}^{n} f(\theta_k) \Delta x \approx \phi(B)
+
+# Solve it
+
+= 3x + 7 = 22
+= 3x = 15 // take 7 away
+! x = 5

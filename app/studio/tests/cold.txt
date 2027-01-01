@@ -1,0 +1,176 @@
+# Why is a rainbow curved at 42 degrees?
+
+sketch
+part drop sky
+circle: 0 0 20
+part rays coral
+plot curve: x = u < 1 ? mix(-46, -20 cosd(asind(k / 20)), u) : u < 2 ? mix(-20 cosd(asind(k / 20)), 20 cosd(asind(k / 20) - 2 asind(k / 20 / 1.333)), u - 1) : u < 3 ? mix(20 cosd(asind(k / 20) - 2 asind(k / 20 / 1.333)), -20 cosd(asind(k / 20) - 4 asind(k / 20 / 1.333)), u - 2) : -20 cosd(asind(k / 20) - 4 asind(k / 20 / 1.333)) + 26 (u - 3) cosd(180 + 2 asind(k / 20) - 4 asind(k / 20 / 1.333)), y = u < 1 ? -k : u < 2 ? mix(-k, 20 sind(asind(k / 20) - 2 asind(k / 20 / 1.333)), u - 1) : u < 3 ? mix(20 sind(asind(k / 20) - 2 asind(k / 20 / 1.333)), -20 sind(asind(k / 20) - 4 asind(k / 20 / 1.333)), u - 2) : -20 sind(asind(k / 20) - 4 asind(k / 20 / 1.333)) + 26 (u - 3) sind(180 + 2 asind(k / 20) - 4 asind(k / 20 / 1.333)), u 0 to clamp(1.2 t, 0, 4), k 2 to 18 step 2, steps 800
+put drop at 0 0
+put rays at 0 0
+= Each ray bends going in: rays
+
+# How does a black hole bend light?
+
+sketch
+part hole ink
+circle: 0 0 5
+part light gold
+motion beam: x' = (x^2 + y^2 > 26) 20 cos(a), y' = (x^2 + y^2 > 26) 20 sin(a), a' = 100 (x sin(a) - y cos(a)) / (x^2 + y^2 + 1)^1.5, start -46 k 0, k -26 to 26 step 4, for 5
+plot curve: x = beam.x(u), y = beam.y(u), u 0 to clamp(t, 0, 4.6)
+put light at 0 0
+put hole at 0 0
+= Close rays bend the most: light
+= Nothing leaves here: hole
+
+# How can circles draw a square wave?
+
+sketch
+part wheels grey
+plot curve w.25: x = -30 + series(k, 1, j - 1, 12 / (2 k - 1) cos((2 k - 1) 2 t)) + 12 / (2 j - 1) cosd(u), y = series(k, 1, j - 1, 12 / (2 k - 1) sin((2 k - 1) 2 t)) + 12 / (2 j - 1) sind(u), j 1 to 5
+part arm blue
+plot curve: x = -30 + series(k, 1, j, 12 / (2 k - 1) cos((2 k - 1) 2 t)), y = series(k, 1, j, 12 / (2 k - 1) sin((2 k - 1) 2 t)), j 0 to 5
+part wave coral
+plot curve: x = u, y = series(k, 1, 5, 12 / (2 k - 1) sin((2 k - 1) (2 t - (u + 8) / 6))), u -8 to 44
+put wheels at 0 0
+put arm at 0 0
+put wave at 0 0
+= Five turning circles: arm
+= One square wave: wave
+
+# How far does a drunk walk go?
+
+sketch
+part path violet
+motion walk: x next = x + 2 normal(gen + 100 k), y next = y + 2 normal(gen + 100 k + .5), start 0 0, for 200, k 1 to 5
+plot curve: x = walk.x(u), y = walk.y(u), u 0 to clamp(30 t, 0, 200), heat = k / 5 in rainbow
+part ring grey
+plot curve: x = 2 sqrt(clamp(60 t, 0, 400)) cosd(u), y = 2 sqrt(clamp(60 t, 0, 400)) sind(u), u 0 to 360
+put path at 0 0
+put ring at 0 0
+= Many small steps: path
+= The usual distance grows like a root: ring
+
+# What shape is x^3 + y^3 = 3xy?
+
+sketch
+part leaf green
+plot curve: x^3 + y^3 = 45 x y, x -40 to 40, y -30 to 30
+put leaf at 0 0
+= One loop, two arms: leaf
+
+# How does a drop make rings?
+
+sketch
+part pond blue
+tilt 40
+cells: u'' = 300 lap(u) - .4 u', start u = -6 exp(-r^2 / 8), x -40 to 40, y -40 to 40, as surface, high 1, in ocean
+put pond at 0 0
+= The ring runs out at one speed: pond
+
+# How do atoms sit in salt?
+
+sketch
+part salt green
+tilt 24
+turn 14 t
+orb green: x = 11 i, y = 11 j, z = 11 k, r 4.4 - 1.6 mod(i + j + k, 2), i -1 to 1, j -1 to 1, k -1 to 1, heat = mod(i + j + k, 2) from green over cream to violet
+put salt at 0 0
+= Big and small atoms take turns: salt
+
+# Why does a cup of tea shine with a heart?
+
+sketch
+part cup grey
+plot curve: x^2 + y^2 = 676, x -30 to 30, y -28 to 28
+part rays gold
+plot curve w.35: x = u < 1 ? mix(-26 cosd(asind(k / 26)), 26 cosd(asind(k / 26)), u) : 26 cosd(asind(k / 26)) - 52 (u - 1) cosd(asind(k / 26)) cosd(2 asind(k / 26)), y = u < 1 ? k : k - 52 (u - 1) cosd(asind(k / 26)) sind(2 asind(k / 26)), u 0 to clamp(t, 0, 2), k -24 to 24 step 1.5
+put cup at 0 0
+put rays at 0 0
+= Bounced rays crowd on one bright curve: rays
+
+# What does a rule repeated forever draw?
+
+sketch
+part web violet
+motion henon: x next = 1 - 1.4 x^2 + y, y next = .3 x, start 0 0, for 6000
+dots w.3: x = 32 henon.x(u), y = -70 henon.y(u), u 20 to 6000, heat = u / 6000 in rainbow
+put web at 0 0
+= Order hidden in chaos: web
+
+# Where are both rules true?
+
+sketch
+part region green
+plot: y > x^2 / 30 - 18, y < 10 + 4 sin(x / 5), x -44 to 44, y -28 to 28
+put region at 0 0
+= Above one curve, below the other: region
+
+# How does a cork ride a wave?
+
+sketch
+part sea
+tilt 38
+turn 20
+cells: u'' = 260 lap(u), hold u = 2 sin(4 t) where x < -34, x -36 to 36, y -26 to 26, as surface, high 5, in ocean
+part cork coral
+circle: 0 0 2
+put sea at 0 0
+put cork at 0 0
+drive cork on sea at 10, 4
+= The wave moves on: sea
+= The cork only bobs: cork
+
+# What does a hyperboloid look like?
+
+sketch
+part h teal
+tilt 20
+turn 12 t
+surface: x = 12 cosh(v) cosd(u), y = 12 cosh(v) sind(u), z = 14 sinh(v), u 0 to 360, v -1.1 to 1.1, in ocean
+put h at 0 0
+= Straight lines hide in it: h
+
+# How does a spring lose energy?
+
+sketch
+part loop violet
+motion s: x'' = -9 x - k x', start 24 0, k .3 to 1.5 step .6, for 12
+plot curve: x = 1.6 s.x(u), y = .5 s.x'(u), u 0 to clamp(1.4 t, 0, 12), heat = k / 1.6 in rainbow
+put loop at 0 0
+= Energy leaks: loop
+
+# How does a galaxy wind up?
+
+sketch
+part stars night
+dots w.5: x = (4 + 36 rand(u)) cos(9 rand(u + 5000) + 30 t / (4 + 36 rand(u))), y = .5 (4 + 36 rand(u)) sin(9 rand(u + 5000) + 30 t / (4 + 36 rand(u))), u 0 to 3000, heat = r / 40 from gold over coral to violet
+put stars at 0 0
+= Inner stars go round first: stars
+
+# What does Earth's field do to the wind?
+
+sketch
+part air blue
+streams: x' = -y - .3 x, y' = x - .3 y, x -40 to 40, y -24 to 24
+put air at 0 0
+= It spirals into the low: air
+
+# How does a wave pass two slits?
+
+sketch
+part tank
+cells: u'' = 500 lap(u), hold u = sin(9 t) where x < -44, wall = abs(x + 14) < .8 && abs(abs(y) - 7) > 1.8, x -46 to 46, y -28 to 28, as surface, high 6, tilt 40, turn 15
+put tank at 0 0
+= Two circles cross: tank
+
+# Where does a complex square send a grid?
+
+sketch
+part before grey
+plot curve w.3: x = 9 k - 42, y = 9 u, u -2 to 2, k 1 to 5
+part after coral
+plot curve w.4: x = 26 + 4 (k^2 - u^2), y = 8 k u, u -2 to 2, k -2 to 2 step .5
+plot curve w.4 blue: x = 26 + 4 (u^2 - k^2), y = 8 k u, u -2 to 2, k -2 to 2 step .5
+put before at 0 0
+put after at 0 0
+= Lines turn into parabolas: after

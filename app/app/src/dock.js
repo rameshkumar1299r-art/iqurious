@@ -1,0 +1,10 @@
+/* The bar under everything that can be heard: AI, back, play, forward, speed */
+import { h, btn, setIcon, pop } from './ui.js'; import { app } from './state.js';
+const fmt = r => (Math.round(r * 100) / 100) + '×', PRE = [1, 1.25, 1.5, 2, 2.5, 3];
+export function dock(o) {
+  const play = btn('play', 'Play', () => o.play(), 'ib.playb', 25), sp = h('button.speed', { type: 'button', 'aria-label': 'Speed', onclick: () => speed() }); let hold = 0, long = false;
+  const step = (ic, label, d) => { const b = btn(ic, label, () => { if (!long) o.step(d); long = false; }, 'ib', 24); b.onpointerdown = () => { long = false; hold = setTimeout(() => { long = true; o.jump(d); }, 480); }; b.onpointerup = b.onpointerleave = () => clearTimeout(hold); return b; };
+  const el = h('div.dock' + (o.step ? '' : '.three'), { role: 'toolbar', 'aria-label': 'Listen' }, btn('ai', 'Ask Claude', () => o.ai(), 'ib.aib', 25), o.step ? step('prev', 'Back a sentence. Hold for a paragraph', -1) : '', play, o.step ? step('fwd', 'Forward a sentence. Hold for a paragraph', 1) : '', sp);
+  function speed() { const M = app.speaker.max(), now = h('b', {}, fmt(o.rate())), s = h('input', { type: 'range', min: .5, max: M, step: .05, value: Math.min(M, o.rate()), 'aria-label': 'Speed' }), P = h('div.pre', {}), put = v => { v = +v; s.value = v; s.style.setProperty('--f', (v - .5) / (M - .5)); now.textContent = fmt(v); for (const b of P.children) b.toggleAttribute('data-on', +b.dataset.v === v); }; P.append(...PRE.filter(v => v <= M).map(v => h('button', { type: 'button', 'data-v': v, onclick: () => { put(v); o.setRate(v); api.rate(v); } }, fmt(v)))); s.oninput = () => put(s.value); s.onchange = () => { o.setRate(+s.value); api.rate(+s.value); }; put(Math.min(M, o.rate())); pop(sp, h('div.speedpop', {}, now, s, P)); }
+  const api = { el, playing(on) { setIcon(play, on ? 'pause' : 'play', 25); play.setAttribute('aria-label', on ? 'Pause' : 'Play'); }, wait(on) { play.classList.toggle('wait', on); }, rate(v) { sp.textContent = fmt(v); } }; api.rate(o.rate()); return api;
+}

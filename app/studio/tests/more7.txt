@@ -1,0 +1,52 @@
+# Cannae
+battle Carthage 50 | Rome 86; Rome: attack the centre; Carthage: surround
+# Seats
+election Labour 412; Conservative 121; Liberal 72; Others 45
+# Growing
+pyramid growing
+# Ageing
+pyramid ageing
+# Mumbai
+climate Mumbai; temp 24 25 27 29 30 29 28 27 28 28 27 25; rain 1 1 0 0 11 540 840 585 340 90 10 2
+# Learning
+ladder Remember; Understand; Apply; Analyse; Create
+# Iceberg
+iceberg What people see: words, actions | What is hidden: beliefs, fears, habits, memories
+# Weighing up
+scales Benefits: cheap 2, fast 1, clean 2 | Costs: noisy 1, large 1
+# To revolution
+dominoes Bad harvest; Dear bread; Hunger; Riots; Revolution
+# A choice
+crossroads Which road?; Safe job: steady pay; Own business: risk and freedom
+# A letter
+letter Dear friend; I have begun a new book and it is going well; The garden is in flower; Yours
+# Perspective
+perspective
+# Lines
+illusion lines
+# Circles
+illusion circles
+# Shades
+illusion shades
+# Cafe wall
+illusion cafe
+# Temple
+temple
+# Castle
+castle keep (last refuge); moat; gatehouse; battlements
+# Cathedral
+cathedral
+# Compound interest
+compound £1000 at 7% for 30 years
+# Confidence
+gauge 72%; 0 to 100
+# Thermometer
+thermometer 37 °C; water freezes 0; body 37; water boils 100
+# Everest
+mountain Base camp 5364 m; Camp 1 6065 m; Camp 3 7162 m; Summit 8849 m
+# Digging down
+strata Topsoil; Roman coins (100 AD); Clay pots (900 BC); Bronze tools (2000 BC); Mammoth bone (12,000 BC)
+# Tides
+tides
+# Rocket
+rocket

@@ -1,0 +1,118 @@
+functional groups,skeletal,skeletal formula :: Aspirin contains a carboxylic acid and an ester attached to a benzene ring.
+oxidation of alcohols :: Ethanol is oxidised first to ethanal and then to ethanoic acid.
+photoelectric effect :: Light above a threshold frequency ejects electrons from a metal surface, however dim it is.
+pendulum :: A mass on a string swings back and forth with a period that depends only on its length.
+bayes :: Given a positive test, the probability of disease depends on how rare the disease is.
+mitosis :: The chromosomes line up at the middle of the cell and are pulled apart into two daughter cells.
+market :: When the price rises, producers offer more while buyers want less, until the two balance.
+stack,call stack :: The last item pushed is the first one popped, so function calls unwind in reverse order.
+eigen :: Some directions are only stretched by the matrix, never turned.
+integration,area,riemann :: Slice the region under the curve into thin rectangles and add up their areas.
+talk :: Socrates asks Meno what virtue is, and Meno answers with a list of examples.
+hashtable :: A key is turned into an array index, and collisions are chained in a list.
+lens :: Parallel rays entering a converging lens meet at the focal point.
+doppler :: The siren sounds higher as the ambulance approaches and lower as it moves away.
+bell :: Heights cluster around the mean, and about 68 percent lie within one standard deviation.
+plates :: Oceanic crust sinks beneath the continent, melting and feeding a line of volcanoes.
+hanoi :: To move n discs, first move n minus one to the spare peg.
+descent :: We step downhill along the negative slope of the loss until it stops falling.
+heart :: Blood returns to the right atrium, passes to the ventricle and is pumped to the lungs.
+epsilon :: As x approaches two the function gets as close as we like to four, though it is never defined there.
+circuit :: Two resistors in parallel share the current, so the total resistance falls.
+game :: Each suspect does better by confessing whatever the other does, yet both end up worse off.
+dijkstra :: The algorithm always visits the nearest unvisited node next.
+orbit,keplers laws :: A planet sweeps out equal areas in equal times as it moves round the Sun.
+logistic :: A population grows quickly while food is plentiful, then levels off as it nears the largest number the land can support.
+money supply,lending,central bank :: Each deposit is partly kept back and the rest lent out again, so a small amount of new cash supports many times as much spending power.
+shift,ad-as model,aggregate demand :: When households suddenly spend less, firms at first sell less, and only later do prices come down until production is normal again.
+taylor rule :: The Fed raises its rate by more than one point whenever inflation goes up by one point.
+is-lm model,shift :: Higher government purchases raise income and push up the interest rate, which crowds out some investment.
+phillips curve :: For a while a country can have fewer people out of work if it accepts faster rising prices.
+diminishing,production function :: Adding one more worker to the same field raises the harvest, but by less than the worker before.
+presentvalue,present value :: A hundred dollars next year is worth less than a hundred dollars today, because today's money could earn interest.
+circularflow,circular flow of income :: Households sell their work to firms and spend their wages on what the firms make.
+quantitymoney,quantity theory of money :: If the amount of cash doubles and nothing else changes, prices double too.
+jobs,unemployment :: Every month some workers lose their positions and others are hired, so even in good times some people are searching.
+bank run :: Worried depositors queue to take out their savings, and the rush itself brings the bank down.
+welfare,deadweight loss,tax :: Because of the levy some trades that would have helped both buyer and seller never happen.
+externality :: The factory does not pay for the smoke its neighbours breathe.
+rank :: After elimination only two rows have pivots, so the matrix has two independent columns.
+nullspace,null space :: All the solutions of Ax equal to zero form a plane through the origin.
+determinant :: This single number tells us how much the matrix stretches area, and it is zero when the matrix has no inverse.
+projection,least squares :: The closest point on the line is found by dropping a perpendicular from b, so the error is at right angles to a.
+least squares,regression,leastsquares :: No line goes through all three points, so we choose the one that makes the squared errors as small as possible.
+gram-schmidt,gramschmidt :: From each new vector we subtract its components along the earlier ones, leaving perpendicular directions.
+eigen,eigenvalues,eigenvector :: Most vectors change direction when multiplied by A, but a few exceptional ones stay on the same line.
+markov,markov chain :: Each year a tenth of the people outside California move in and a fifth of those inside move out, and the totals settle to a steady state.
+svd,singular value decomposition :: Any matrix can be split into a rotation, a stretch along the axes and another rotation.
+gaussian elimination,elimination :: Subtract a multiple of the first equation from the second so that x disappears.
+taylor series,taylor :: Near zero the function can be replaced by a polynomial that matches its value, slope and bend.
+optimisation,optimization,maximum and minimum,maximum :: A farmer has 2400 feet of fencing and wants to enclose the largest rectangular field beside a river.
+related rates,ladder,volume :: Air is pumped into a balloon so its volume increases steadily; how fast is the radius growing?
+polar coordinates,polar :: Each point is described by its distance from the pole and the angle it makes with the axis.
+newton's method,newton :: Start with a guess, follow the tangent line down to the axis, and use the place where it lands as the next guess.
+intermediate value theorem :: A continuous curve that starts below the line and ends above it must cross it somewhere.
+mean value theorem,meanvalue :: Somewhere on the trip the speedometer must have shown exactly the average speed.
+integration by parts,productrule :: The product rule run backwards turns a hard integral into an easier one.
+fundamental theorem of calculus :: Differentiation undoes what integration does, so an area can be found from the values at the two ends.
+geometric series,series :: Add a half, then a quarter, then an eighth; the total never passes one.
+gradient,gradient vector :: The arrow points in the direction of steepest climb and is at right angles to the level curves.
+double integral :: The volume under the surface is found by adding up thin columns over a rectangle.
+divergence,divergence theorem,gauss :: The net flow out through the closed surface equals the total of all the sources inside.
+curl,stokes' theorem,green's theorem :: A tiny paddle wheel placed in the fluid would spin.
+fourier series,fourier :: Even a square wave can be built by adding enough sines of higher and higher frequency.
+bayes,bayes theorem,bayes' theorem :: The test is right 99 percent of the time, yet most people who test positive are healthy because the disease is so rare.
+central limit theorem,clt :: Whatever the original population looks like, averages of large samples pile up in a bell shape.
+standard deviation,variance :: The numbers are typically about three units away from their mean.
+correlation :: Taller people tend to be heavier, though the points do not lie exactly on a line.
+hypothesis test,p value,p-value :: If the coin were fair, a result this extreme would happen only two times in a hundred.
+proof by contradiction :: Suppose the opposite were true; we then reach something impossible.
+proof by induction,induction :: It holds for the first case, and whenever it holds for one number it holds for the next.
+countable,cantor,cantor diagonal,cantor's diagonal argument :: However you list the real numbers, you can build one that differs from every entry in the list.
+equivalence relation :: Being the same age is reflexive, symmetric and transitive, so it splits people into groups.
+pigeonhole,pigeonhole principle :: With thirteen people in a room, two must share a birth month.
+binary search :: Look at the middle page, decide which half holds the word, and throw the other half away.
+recursion :: The function calls itself on a smaller problem until it reaches a case it can answer at once.
+hash table,hashtable :: The key is turned into a number that says at once which slot to look in.
+stack :: The last plate put on the pile is the first one taken off.
+queue :: Jobs are served in the order they arrived.
+merge sort,mergesort :: Split the list in two, sort each half, then join them by always taking the smaller front item.
+deadlock :: Each process holds what the other needs, so neither can ever go on.
+cache :: Recently used data is kept close to the processor because main memory is slow.
+virtual memory,paging,Virtual memory paging :: Every program believes it has the whole address space, while the system maps its pages to real frames.
+tcp handshake,tcp,tcphandshake :: Before any data is sent the two computers exchange three short messages to agree to talk.
+public key cryptography,rsa :: Anyone may lock the message with the open key, but only the owner can unlock it.
+neural network,neuralnet,neural :: Each layer multiplies its inputs by weights, adds them and passes the result on.
+gradient descent,descent :: Take a small step downhill, measure the slope again, and repeat until the error stops falling.
+overfitting :: The model remembers the training examples perfectly but does badly on new ones.
+turing machine,turing :: A head moves along an endless tape, reading and writing one symbol at a time.
+free fall,projectile,gravity,freefall :: Without air a hammer and a feather dropped together reach the ground at the same moment.
+newton's third law,thirdlaw :: When you push on the wall, the wall pushes back on you just as hard.
+conservation of momentum,collision,momentum :: Two skaters push apart; the lighter one moves off faster, and the total stays zero.
+conservation of energy,pendulum,energy :: At the top of its swing it stops for an instant; at the bottom it moves fastest.
+friction,frictioncurve :: The block does not slide until the slope is steep enough to overcome its grip.
+torque,lever :: It is easier to open a door by pushing far from the hinge.
+circular motion,centripetal force,circularmotion :: The stone on a string is always being pulled toward the middle, or it would fly off straight.
+doppler,doppler effect :: The siren sounds higher as the ambulance comes near and lower once it has passed.
+refraction,snell's law :: A straw in a glass of water looks bent because light slows down when it enters the water.
+interference,double slit,young's double slit :: Light through two narrow openings makes bright and dark bands on the screen.
+photoelectric effect,photoelectric :: Dim blue light knocks electrons out of the metal at once, while bright red light never does.
+half life,radioactive decay,decay :: After every 5,730 years only half of the carbon-14 is left.
+second law of thermodynamics,entropy :: Milk stirred into coffee never separates again by itself.
+carnot,heat engine,engine :: No machine can turn all the heat it takes in into work; some must go to the cold side.
+ideal gas,ideal gas law,gas :: Squeeze the air into half the space at the same temperature and its pressure doubles.
+buoyancy,archimedes,archimedes principle,float :: A ship floats because the water it pushes aside weighs as much as the ship.
+faraday,electromagnetic induction,faraday's law,generator,induction :: Moving a magnet through a coil of wire makes a current flow.
+time dilation,relativity,lightclock :: A clock on a fast rocket ticks more slowly than one left at home.
+uncertainty principle,heisenberg :: The more exactly we know where the electron is, the less we can say about how fast it moves.
+natural selection,evolution :: The darker moths were eaten less often on sooty trees, so after some years most moths were dark.
+osmosis,membrane :: Water passes through the membrane toward the saltier side until both sides are balanced.
+photosynthesis,leaf :: Leaves use sunlight to turn water and carbon dioxide into sugar and give off oxygen.
+dna replication,dna :: The two strands unzip and each serves as a pattern for a new partner.
+translation,protein synthesis,ribosome,protein :: Three letters at a time are read and the matching amino acid is added to the growing chain.
+action potential,neuron,actionpotential :: Sodium rushes in, the voltage jumps, and the pulse travels down the fibre.
+catalyst,activation energy,reaction energy :: The enzyme lowers the hill the molecules must climb, so the reaction runs faster but gives the same products.
+le chatelier's principle,equilibrium :: Add more of one substance and the reaction moves to use some of it up.
+ionic bond,ionic :: Sodium hands over its outer electron to chlorine, and the opposite charges hold them together.
+plate tectonics,subduction,plates :: The ocean floor slides under the continent, melting as it sinks and feeding a line of volcanoes.
+greenhouse effect,greenhouse :: Sunlight passes through the air easily but the heat going back is trapped by carbon dioxide.

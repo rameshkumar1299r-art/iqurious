@@ -1,0 +1,26 @@
+# A ball in air
+dragshot speed 40 angle 45
+
+# A wide swing
+bigswing 120
+
+# Shaking faster
+resonancecurve 0.1
+
+# Two views of a crash
+comframe 3 kg at 2; 1 kg at -2
+
+# Up to a higher orbit
+transfer 6771 42164
+
+# Crests and group
+wavegroup water
+
+# Spreading speeds
+speeds 300
+
+# Heat into work
+pistoncycle 600 300
+
+# Mixing
+mixentropy 1 1

@@ -1,0 +1,118 @@
+field: mechanical-engineering
+name: Mechanical Engineering
+group: Engineering
+about: Design machines that carry loads, move and convert energy.
+near: physics, aerospace-engineering, civil-engineering, robotics, materials-science
+
+## School foundations | forces, energy and drawing
+@ making | Drawing and Making | Sketch, model and build a simple mechanism.
+topics: sketching; dimensions; CAD basics; workshop safety; simple machines
+hours: 50
+* The New Way Things Work | David Macaulay |  | easier |  | 
+* Manual of Engineering Drawing | Colin H. Simmons, Dennis E. Maguire |  | main |  | 
+
+## First year | statics, materials and programming
+@ statics | Statics | Find the forces in structures at rest.
+needs: physics/mechanics, mathematics/calculus
+topics: free-body diagrams; equilibrium; trusses; frames; friction; centroids
+hours: 100
+* Engineering Mechanics: Statics | J. L. Meriam, L. G. Kraige |  | main |  | 
+* Vector Mechanics for Engineers: Statics | Ferdinand P. Beer, E. Russell Johnston Jr. |  | easier |  | 
+
+@ solid-mechanics | Mechanics of Materials | Predict stress, strain and deflection in parts.
+needs: statics
+topics: stress and strain; axial loading; torsion; beam bending; buckling; combined loads
+hours: 130
+* An Introduction to the Mechanics of Solids | Stephen H. Crandall, Norman C. Dahl, Thomas J. Lardner | 2nd ed., 1979 | main | MIT 2.001 | https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/syllabus/
+* Mechanics of Materials | James M. Gere, Barry J. Goodno |  | easier |  | 
+* Mechanical Behavior of Materials | Norman E. Dowling | 2nd ed. | next | MIT 2.002 | https://ocw.mit.edu/courses/2-002-mechanics-and-materials-ii-spring-2004/pages/syllabus/
+
+## Core undergraduate | dynamics, thermofluids and design
+@ dynamics | Engineering Dynamics | Model the motion of particles and rigid bodies.
+needs: statics, mathematics/differential-equations
+topics: kinematics; Newton-Euler; energy methods; Lagrange equations; vibration
+hours: 120
+* Engineering Mechanics: Dynamics | Russell C. Hibbeler | 12th ed., 2009 | main | MIT 2.003SC | https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/pages/syllabus/
+* Fundamentals of Applied Dynamics | James H. Williams Jr. | 1995 | next | MIT 2.003SC | https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/pages/syllabus/
+
+@ thermodynamics | Engineering Thermodynamics | Analyse engines, pumps and refrigeration cycles.
+needs: physics/thermodynamics, mathematics/multivariable-calculus
+topics: first law; second law; entropy; power cycles; refrigeration; mixtures
+hours: 120
+* Fundamentals of Engineering Thermodynamics | Michael J. Moran, Howard N. Shapiro |  | main |  | 
+* Thermodynamics: An Engineering Approach | Yunus A. Çengel, Michael A. Boles |  | easier |  | 
+
+@ fluid-mechanics | Fluid Mechanics | Predict pressures, flows and drag.
+needs: mathematics/multivariable-calculus, physics/mechanics
+topics: hydrostatics; conservation laws; Bernoulli; dimensional analysis; pipe flow; boundary layers
+hours: 130
+* Fluid Mechanics | Frank M. White | 7th ed., 2010 | main | MIT 2.06 | https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/syllabus/
+* Elementary Fluid Dynamics | D. J. Acheson | 1990 | next | Cambridge Maths Tripos II Fluid Dynamics II | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ heat-transfer | Heat Transfer | Calculate conduction, convection and radiation.
+needs: thermodynamics, fluid-mechanics
+topics: conduction; fins; transient heating; convection; radiation; heat exchangers
+hours: 100
+* A Heat Transfer Textbook | John H. Lienhard IV, John H. Lienhard V | 3rd ed., 2008 | main | MIT 2.51 | https://ocw.mit.edu/courses/2-51-intermediate-heat-and-mass-transfer-fall-2008/pages/syllabus/
+* A Heat Transfer Textbook (authors' free copy) | John H. Lienhard IV, John H. Lienhard V |  | free |  | https://ahtt.mit.edu/
+* Fundamentals of Heat and Mass Transfer | Frank P. Incropera, David P. DeWitt |  | easier |  | 
+
+@ machine-design | Machine Design | Choose and size shafts, bearings, gears and joints.
+needs: solid-mechanics, making
+topics: failure theories; fatigue; shafts; bearings; gears; fasteners; springs
+hours: 130
+* Mechanical Engineering Design | Joseph E. Shigley, Charles R. Mischke, Richard G. Budynas | 2003 | main | MIT 2.72 | https://ocw.mit.edu/courses/2-72-elements-of-mechanical-design-spring-2009/pages/syllabus/
+* Design of Machinery | Robert L. Norton |  | next | MIT 2.72 | https://ocw.mit.edu/courses/2-72-elements-of-mechanical-design-spring-2009/pages/syllabus/
+
+@ control | Dynamics and Control | Model a machine and close a feedback loop.
+needs: dynamics
+topics: system modelling; transfer functions; time response; root locus; frequency response; PID
+hours: 110
+* Control Systems Engineering | Norman S. Nise | 5th ed., 2007 | main | MIT 2.004 | https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/syllabus/
+* Modern Control Systems | Richard C. Dorf, Robert H. Bishop |  | easier | MIT 2.004 | https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/syllabus/
+* System Dynamics: An Introduction | Derek Rowell, David N. Wormley | 1996 | next | MIT 2.004 | https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/syllabus/
+
+@ manufacturing | Manufacturing Processes | Pick a process and understand its cost and limits.
+needs: making, solid-mechanics
+topics: casting; forming; machining; joining; additive manufacturing; quality
+hours: 90
+* Manufacturing Engineering and Technology | Serope Kalpakjian, Steven R. Schmid |  | main |  | 
+* Materials and Design | Michael F. Ashby, Kara Johnson |  | easier |  | 
+
+## Advanced undergraduate | computation and specialisation
+@ finite-element | Finite Element Method | Simulate stress and heat and judge the result.
+needs: solid-mechanics, mathematics/linear-algebra
+topics: weak form; elements; assembly; convergence; modelling errors
+hours: 100
+* Finite Element Procedures | Klaus-Jürgen Bathe | 2nd ed., 2014 | main | MIT 2.092 | https://ocw.mit.edu/courses/2-092-finite-element-analysis-of-solids-and-fluids-i-fall-2009/pages/syllabus/
+* The Finite Element Method: Linear Static and Dynamic Finite Element Analysis | Thomas J. R. Hughes |  | next |  | 
+
+@ cfd | Computational Fluid Dynamics | Solve flows numerically and check accuracy.
+needs: fluid-mechanics, mathematics/numerical-analysis
+topics: discretisation; finite volume; stability; turbulence models; verification
+hours: 110
+* Computational Methods for Fluid Dynamics | Joel H. Ferziger, Milovan Perić | 3rd ed., 2013 | main | MIT 2.29 | https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/pages/syllabus/
+* Numerical Methods for Engineers | Steven C. Chapra, Raymond P. Canale | 7th ed., 2014 | easier | MIT 2.29 | https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/pages/syllabus/
+
+@ vibrations | Mechanical Vibrations | Predict resonance and reduce vibration.
+needs: dynamics, mathematics/linear-algebra
+topics: single degree of freedom; damping; modes; continuous systems; isolation
+hours: 80
+* Engineering Vibration | Daniel J. Inman |  | main |  | 
+* Mechanical Vibrations | Singiresu S. Rao |  | easier |  | 
+* Fundamentals of Vibrations | Leonard Meirovitch | 2001 | next |  | 
+
+## Graduate and research | continuum theory and advanced flows
+@ continuum-mechanics | Continuum Mechanics | State the general laws of deforming matter.
+needs: solid-mechanics, fluid-mechanics
+topics: tensors; kinematics; balance laws; constitutive models; elasticity
+hours: 130
+* An Introduction to Continuum Mechanics | Morton E. Gurtin | 1981 | main | MIT 16.225 | https://ocw.mit.edu/courses/16-225-computational-mechanics-of-materials-fall-2003/pages/syllabus/
+* Introduction to the Mechanics of a Continuous Medium | Lawrence E. Malvern | 1969 | classic | MIT 16.225 | https://ocw.mit.edu/courses/16-225-computational-mechanics-of-materials-fall-2003/pages/syllabus/
+
+@ turbulence | Turbulence | Describe and model turbulent flow.
+needs: fluid-mechanics, continuum-mechanics
+topics: statistics of turbulence; energy cascade; shear flows; modelling; simulation
+hours: 110
+* Turbulent Flows | Stephen B. Pope | 2000 | main |  | 
+* A First Course in Turbulence | Henk Tennekes, John L. Lumley | 1972 | classic |  | 

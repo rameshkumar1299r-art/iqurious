@@ -1,0 +1,67 @@
+# Area under x²
+area x^2; 0 to 2
+# Slope of x²
+tangent x^2; at 1
+# A limit with a hole
+limit sin(x)/x; at 0
+# Slope field
+slopefield x - y; from 0, 2; from -2, -1
+# Multiply complex numbers
+argand 2+i; 1+2i
+# Roots of one
+argand roots of unity 5
+# Ellipse
+ellipse 0.6
+# All conics
+conic
+# Rose
+polar 2 cos(3t)
+# Cardioid
+cardioid
+# Clock sum
+mod 7: 5 + 4
+# Times table
+mod 48: ×2
+# Koch
+fractal koch
+# Sierpinski
+sierpinski
+# Tree
+fractal tree
+# Mandelbrot
+mandelbrot
+# Golden spiral
+golden 1 1 2 3 5 8 13 21
+# Bayes
+bayes 1% ill; 90% found; 9% false alarm
+# Box plots
+boxplot A: 2 4 5 7 8 9 21; B: 3 4 4 5 6 7 9
+# Heat map
+heatmap cols Mon, Tue, Wed; Morning 3 5 8; Evening 9 4 2
+# Confidence
+confidence 95%
+# Galton
+galton 10 rows
+# Best line
+regression 1 2; 2 3; 3 5; 4 4; 5 7
+# Downhill
+descent x^2; start 3; rate 0.2
+# Clusters
+kmeans 3
+# Attention
+attention The animal was tired so it slept; it -> animal 0.7, tired 0.2
+# Binary
+binary 77
+# Binary sum
+binary 5 + 3
+# Hash table
+hashtable 7: cat, dog, owl, fox, bee
+# Maze
+maze 27 x 13
+# Cipher
+cipher HELLO; shift 3
+# Blockchain
+blockchain Ann pays Bo 5; Bo pays Cy 2; Cy pays Di 1
++ change 2: Bo pays Cy 900
+# Convolution
+convolution 1 2 5 9 9 4 1; 1 1 1

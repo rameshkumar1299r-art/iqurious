@@ -1,0 +1,79 @@
+# Knn 5
+> We look at this one.
+knn 5
+
+# Widestroad
+> We look at this one.
+widestroad
+
+# Overfit
+> We look at this one.
+overfit
+
+# Confusionmatrix 40 10 5 45
+> We look at this one.
+confusionmatrix 40 10 5 45
+
+# Mainaxes
+> We look at this one.
+mainaxes
+
+# Targets
+> We look at this one.
+targets
+
+# Forestvote apple, pear; 7 trees
+> We look at this one.
+forestvote apple, pear; 7 trees
+
+# Learnbytrial
+> We look at this one.
+learnbytrial
+
+# Beziercurve
+> We look at this one.
+beziercurve
+
+# Raytrace
+> We look at this one.
+raytrace
+
+# Roundrobin A 5; B 3; C 4; slice 2
+> We look at this one.
+roundrobin A 5; B 3; C 4; slice 2
+
+# Racecondition
+> We look at this one.
+racecondition
+
+# Racecondition lock
+> We look at this one.
+racecondition lock
+
+# Raidarray 5
+> We look at this one.
+raidarray 5
+
+# Subnet 192.168.1.130/26
+> We look at this one.
+subnet 192.168.1.130/26
+
+# Garbagecollection
+> We look at this one.
+garbagecollection
+
+# Classobject Dog: name, age, bark(); Rex, 3; Bella, 5
+> We look at this one.
+classobject Dog: name, age, bark(); Rex, 3; Bella, 5
+
+# Polymorphism
+> We look at this one.
+polymorphism
+
+# Erdiagram
+> We look at this one.
+erdiagram
+
+# Normalforms
+> We look at this one.
+normalforms

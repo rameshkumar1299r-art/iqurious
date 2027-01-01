@@ -1,0 +1,140 @@
+# What is light made of?
+
+sketch
+tilt 20
+turn 30 + 6 sin(.3 t)
+part way grey
+plot arrow w1: x = -34 + 72 u, y = 0, z = 0, u 0 to 1
+part electric coral
+strand: x = u, y = 0, z = 12 sin(.3 u - 2 t), u -32 to 32, r .6
+plot arrow w.8: x = 4 k, y = 0, z = 12 u sin(1.2 k - 2 t), u 0 to 1, k -8 to 8
+part magnetic blue
+strand: x = u, y = 12 sin(.3 u - 2 t), z = 0, u -32 to 32, r .6
+plot arrow w.8: x = 4 k, y = 12 u sin(1.2 k - 2 t), z = 0, u 0 to 1, k -8 to 8
+put way at 0 0
+put electric at 0 0
+put magnetic at 0 0
+= An electric wave: electric
+= A magnetic wave, square to it: magnetic
+
+# Why does a spinning top not fall?
+
+sketch
+let p = 40 t
+let lean = 24
+tilt 18
+part floor grey
+surface: x = 20 v cosd(u), y = 20 v sind(u), z = 0, u 0 to 360, v 0 to 1, plain
+part top gold
+strand: x = u sind(lean) cosd(p), y = u sind(lean) sind(p), z = u cosd(lean), u 0 to 30, r = 11 exp(-((u - 17) / 6)^2) + 1.4 smooth(0, 4, u)
+part axis coral
+plot arrow w1.6: x = 40 u sind(lean) cosd(p), y = 40 u sind(lean) sind(p), z = 40 u cosd(lean), u 0 to 1
+put floor at 0 0
+put top at 0 0
+put axis at 0 0
+= Its axis circles instead of dropping: axis
+
+# How does a magnet push a moving charge?
+
+sketch
+let a = 60 t
+tilt 28
+turn 30
+part field sky
+plot arrow w1: x = 14 i, y = 14 j, z = -14 + 34 u, u 0 to 1, i -1 to 1, j -1 to 1
+part path grey
+strand: x = 18 cosd(u), y = 18 sind(u), z = 0, u 0 to 360, r .4
+part charge gold
+orb: x = 18 cosd(a), y = 18 sind(a), z = 0, r 2.6
+part speed blue
+plot arrow w1.6: x = 18 cosd(a) - 13 u sind(a), y = 18 sind(a) + 13 u cosd(a), z = 0, u 0 to 1
+part force coral
+plot arrow w1.6: x = (18 - 12 u) cosd(a), y = (18 - 12 u) sind(a), z = 0, u 0 to 1
+put field at 0 0
+put path at 0 0
+put charge at 0 0
+put speed at 0 0
+put force at 0 0
+= It moves this way: speed
+= The push is always sideways: force
+
+# How are atoms packed in diamond?
+
+sketch
+tilt 16
+turn 20 + 12 t
+part atoms blue
+orb: x = 12 (i - 1), y = 12 (j - 1), z = 12 (k - 1), r 2.4 (mod(i + j + k, 2) == 0), i 0 to 2, j 0 to 2, k 0 to 2
+part inner coral
+orb: x = 12 [-.5, .5, -.5, .5][k], y = 12 [-.5, .5, .5, -.5][k], z = 12 [-.5, -.5, .5, .5][k], r 2.4, k 0 to 3
+put atoms at 0 0
+put inner at 0 0
+= Corners and faces: atoms
+= Four more inside: inner
+
+# How does a robot arm reach a point?
+
+sketch
+let px = 26 + 9 cos(t)
+let py = -6 + 14 sin(t)
+let d = sqrt(px^2 + py^2)
+let b = acosd((d^2 - 800) / 800)
+let a = atan2(py, px) 180 / pi - atan2(20 sind(b), 20 + 20 cosd(b)) 180 / pi
+part path grey
+plot line w.5 dashed: x = 26 + 9 cos(u), y = -6 + 14 sin(u), u 0 to 6.283
+part upper blue
+plot line w3: x = 20 u cosd(a), y = 20 u sind(a), u 0 to 1
+part lower sky
+plot line w3: x = 20 cosd(a) + 20 u cosd(a + b), y = 20 sind(a) + 20 u sind(a + b), u 0 to 1
+part joints ink
+plot dots r1.8: x = [0, 20 cosd(a), px][k], y = [0, 20 sind(a), py][k], k 0 to 2
+put path at 0 0
+put upper at 0 0
+put lower at 0 0
+put joints at 0 0
+= Two angles set the hand: joints
+
+# How does gradient descent find the bottom?
+
+sketch
+motion walk: x next = x - .06 (2 x + 6 cos(.5 y)), y next = y - .06 (3 y), start 24 -16, for 60
+tilt 40
+turn 24
+part bowl
+surface: z = .022 (x^2 + 1.5 y^2) - 6, x -28 to 28, y -22 to 22, in viridis, contours 9
+part path coral
+strand: x = walk.x(u), y = walk.y(u), z = .022 (walk.x(u)^2 + 1.5 walk.y(u)^2) - 5.4, u 0 to min(40, 5 t), r .5
+part ball gold
+orb: x = walk.x(min(40, 5 t)), y = walk.y(min(40, 5 t)), z = .022 (walk.x(min(40, 5 t))^2 + 1.5 walk.y(min(40, 5 t))^2) - 4.4, r 1.6
+put bowl at 0 0
+put path at 0 0
+put ball at 0 0
+= Always step downhill: path
+
+# What does the Fourier transform see?
+
+sketch
+let f = 3 - 2 (1 - ease(min(1, t / 5)))
+part wound blue
+plot curve w.9: x = 16 (1 + .9 cos(3 u)) cos(f u) , y = 16 (1 + .9 cos(3 u)) sin(f u), u 0 to 12.566, steps 700
+part centre coral
+plot dots r1.8: x = 16 integral(s, 0, 12.566, (1 + .9 cos(3 s)) cos(f s)) / 12.566, y = 16 integral(s, 0, 12.566, (1 + .9 cos(3 s)) sin(f s)) / 12.566, k 0 to 0
+put wound at 0 0
+put centre at 0 0
+= Wind the signal round: wound
+= At its own pitch the centre leaps: centre
+
+# How does stress bend a beam?
+
+sketch
+let q = .5 + .5 sin(t)
+part beam
+strand: x = u, y = 0, z = -12 q (u / 40)^2 (3 - u / 40) / 2, u 0 to 40, r 5, square, heat = (1 - x / 40) (z + 12 q (x / 40)^2 (3 - x / 40) / 2) q, from blue over cream to coral
+part load coral
+plot arrow w2: x = 40, y = 0, z = 18 - 12 q - 13 u, u 0 to 1
+tilt 18
+turn 24
+put beam at 0 0
+put load at 0 0
+= Stretched on top, squeezed below: beam
+= The load: load

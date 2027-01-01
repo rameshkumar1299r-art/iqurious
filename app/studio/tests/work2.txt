@@ -1,0 +1,32 @@
+# gascycle otto
+gascycle otto 8
+# diesel cycle
+diesel cycle
+# brayton cycle
+brayton cycle
+# shiftregister 1011
+shiftregister 1011
+# amplifier
+amplifier
+# amplifier 10
+amplifier 10
+# transmissionline 50
+transmissionline 50 into 150
+# transmissionline 50
+transmissionline 50 into 50
+# circleoffifths G
+circleoffifths G
+# drumgrid
+drumgrid
+# thirds
+thirds
+# nested Real
+nested Real numbers; Rationals; Integers; Naturals
+# nested
+nested
+# oddsratio
+oddsratio
+# synapse
+synapse
+# vowelchart
+vowelchart

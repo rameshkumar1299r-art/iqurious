@@ -1,0 +1,108 @@
+field: film-studies
+name: Film studies
+group: Arts and design
+about: See how films are built, and what they do to viewers.
+near: theatre, english-literature, cultural-studies, visual-art, music
+
+## First steps | what a school leaver needs
+@ looking | Watching closely | Describe shots, cuts and sound precisely.
+topics: shot; framing; editing; sound; mise-en-scène; narrative
+hours: 50
+* Film Art: An Introduction | David Bordwell, Kristin Thompson | | main | |
+* Looking at Movies | Dave Monahan, Richard Barsam | | easier | |
+
+@ writing | Writing about film | Turn viewing notes into an argued essay.
+needs: looking
+topics: description; thesis; evidence; sources
+hours: 30
+* A Short Guide to Writing about Film | Timothy Corrigan | | main | |
+* The Film Experience | Timothy Corrigan, Patricia White | | next | |
+
+## History | first and second year
+@ history | Film history | Trace cinema from its invention to streaming.
+needs: looking
+topics: silent era; studio system; new waves; global cinema; digital
+hours: 120
+* A History of Narrative Film | David A. Cook | 4th ed., 2003 | main | MIT 21L.011 | https://ocw.mit.edu/courses/21l-011-the-film-experience-fall-2013/pages/syllabus/
+* Film History: An Introduction | Kristin Thompson, David Bordwell | | next | |
+
+@ hollywood | Classical Hollywood | Explain the studio style and industry.
+needs: history
+topics: continuity; stars; genre; censorship; vertical integration
+hours: 80
+* The Classical Hollywood Cinema | David Bordwell, Janet Staiger, Kristin Thompson | 1985 | main | |
+* Film Genre Reader | Barry Keith Grant (ed.) | | next | |
+
+@ world | World cinemas | Study national and transnational cinemas.
+needs: history
+topics: Europe; East Asia; Africa; Latin America; festivals
+hours: 90
+* The Oxford History of World Cinema | Geoffrey Nowell-Smith (ed.) | 1996 | main | |
+* African Cinema: Politics and Culture | Manthia Diawara | 1992 | next | |
+
+@ indian | Indian cinemas | Explain popular and art cinema across India.
+needs: history
+topics: studios; melodrama; songs; regional industries; parallel cinema
+hours: 70
+* Indian Film | Erik Barnouw, S. Krishnaswamy | 2nd ed., 1980 | classic | |
+* Ideology of the Hindi Film | M. Madhava Prasad | 1998 | main | |
+
+@ documentary | Documentary | Judge claims to truth in non-fiction film.
+needs: looking
+topics: actuality; voice; observation; ethics; propaganda
+hours: 70
+* Documentary: A History of the Non-Fiction Film | Erik Barnouw | 2nd ed., 1993 | main | MIT 21A.550J | https://ocw.mit.edu/courses/21a-550j-dv-lab-documenting-science-through-video-and-new-media-fall-2012/pages/syllabus/
+* Introduction to Documentary | Bill Nichols | | next | |
+
+## Theory | second and third year
+@ theory | Film theory | Weigh classic and recent accounts of cinema.
+needs: history
+topics: realism; montage; semiotics; spectatorship; feminism
+hours: 110
+* Film Theory and Criticism | Leo Braudy, Marshall Cohen (eds.) | | main | |
+* What Is Cinema? | André Bazin | | classic | |
+* Film Form: Essays in Film Theory | Sergei Eisenstein | | classic | |
+
+@ television | Television and streaming | Analyse serial stories and their industries.
+needs: writing
+topics: seriality; broadcasting; platforms; audiences
+hours: 60
+* Complex TV | Jason Mittell | 2015 | main | |
+* Television: Technology and Cultural Form | Raymond Williams | 1974 | classic | |
+
+## Making | practical strand
+@ production | Film production | Plan, shoot and edit a short film.
+needs: looking
+topics: script; camera; lighting; sound recording; editing
+hours: 200
+* The Filmmaker's Handbook | Steven Ascher, Edward Pincus | | main | MIT 21A.550J | https://ocw.mit.edu/courses/21a-550j-dv-lab-documenting-science-through-video-and-new-media-fall-2012/pages/syllabus/
+* In the Blink of an Eye | Walter Murch | 2nd ed., 2001 | next | |
+
+@ screenwriting | Screenwriting | Write a short screenplay with clear action.
+needs: looking
+topics: structure; character; scene; dialogue; format
+hours: 100
+* Story | Robert McKee | 1997 | next | |
+* The Screenwriter's Workbook | Syd Field | | main | |
+
+@ sound | Film sound | Explain how voice, noise and music shape the image.
+needs: looking
+topics: dialogue; effects; score; synchrony; off-screen sound
+hours: 50
+* Audio-Vision: Sound on Screen | Michel Chion | | main | |
+* Unheard Melodies: Narrative Film Music | Claudia Gorbman | 1987 | next | |
+
+@ animation | Animation | Create convincing movement frame by frame.
+needs: looking
+topics: timing; spacing; walk cycles; acting; storyboards
+hours: 200
+* The Animator's Survival Kit | Richard Williams | 2001 | main | |
+* The Illusion of Life: Disney Animation | Frank Thomas, Ollie Johnston | 1981 | classic | |
+
+## Research | masters and doctoral start
+@ research | Film research | Use archives and theory to make an original argument.
+needs: theory
+topics: archives; industry study; reception; method; writing
+hours: 300
+* Film History: Theory and Practice | Robert C. Allen, Douglas Gomery | 1985 | main | |
+* The New Film History | James Chapman, Mark Glancy, Sue Harper (eds.) | 2007 | next | |

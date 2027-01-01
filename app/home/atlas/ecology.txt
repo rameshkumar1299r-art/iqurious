@@ -1,0 +1,139 @@
+field: ecology
+name: Ecology
+group: Natural sciences
+about: Understand how living things interact with each other and their surroundings.
+near: biology, earth-science, climate-science, agriculture, statistics
+
+## Groundwork | school to first year
+
+@ intro-ecology | Introductory Ecology | Explain how organisms, populations and ecosystems fit together.
+topics: levels of organisation; adaptation; biomes; energy flow; nutrient cycles; human impact
+hours: 80
+* Ecology: Concepts and Applications | Manuel Molles, Anna Sher | 9th ed. | main | Boston University BI 303 | https://www.bu.edu/bump/files/2023/03/Helmberger-BI-303-Syllabus-2023-v1.3.pdf
+* Ecology and Field Biology | Robert Leo Smith, Thomas Smith | 6th ed., 2001 | easier | MIT 1.018J | https://ocw.mit.edu/courses/1-018j-ecology-i-the-earth-system-fall-2009/pages/syllabus/
+* Ecology: From Individuals to Ecosystems | Michael Begon, Colin Townsend, John Harper |  | next |  | 
+
+@ natural-history | Natural History | Observe, identify and record organisms in the field.
+topics: field notes; identification keys; plant groups; animal groups; habitats; sampling ethics
+hours: 60
+* Ecology and Field Biology | Robert Leo Smith, Thomas Smith | 6th ed., 2001 | main | MIT 1.018J | https://ocw.mit.edu/courses/1-018j-ecology-i-the-earth-system-fall-2009/pages/syllabus/
+* Ecological Census Techniques | William Sutherland |  | next |  | 
+
+## Foundations | first and second year
+
+@ organisms | Organisms and Environment | Relate physiology and behaviour to environmental conditions.
+needs: intro-ecology
+topics: temperature; water; light; nutrients; life histories; tolerance limits
+hours: 70
+* Ecology: From Individuals to Ecosystems | Michael Begon, Colin Townsend, John Harper |  | main |  | 
+* Plant Physiological Ecology | Hans Lambers, Rafael Oliveira |  | next |  | 
+
+@ populations | Population Ecology | Model how populations grow, shrink and are regulated.
+needs: intro-ecology, mathematics/calculus
+topics: life tables; exponential growth; logistic growth; age structure; competition; predation
+hours: 90
+* A Primer of Ecology | Nicholas Gotelli |  | main | Vermont BIOL 264 | https://www.uvm.edu/~ngotelli/Bio%20264/Course%20Description%202015.pdf
+* The Ecological Detective | Ray Hilborn, Marc Mangel | 1997 | next |  | 
+* Mathematical Biology | J. D. Murray | 3rd ed. | next |  | 
+
+@ ecology-stats | Ecological Statistics | Design studies and analyse ecological data honestly.
+needs: intro-ecology, statistics/inference
+topics: study design; sampling; distributions; regression; ordination; model selection
+hours: 100
+* A Primer of Ecological Statistics | Nicholas Gotelli, Aaron Ellison |  | main |  | 
+* The Analysis of Biological Data | Michael Whitlock, Dolph Schluter |  | easier |  | 
+* Mixed Effects Models and Extensions in Ecology with R | Alain Zuur and others | 2009 | next |  | 
+* Ecological Models and Data in R | Benjamin Bolker | 2008 | next |  | 
+
+## Core ecology | second and third year
+
+@ communities | Community Ecology | Explain which species live together and why.
+needs: populations
+topics: diversity; niches; food webs; succession; coexistence; disturbance
+hours: 90
+* Community Ecology | Gary Mittelbach, Brian McGill |  | main |  | 
+* Ecology: From Individuals to Ecosystems | Michael Begon, Colin Townsend, John Harper |  | easier |  | 
+
+@ ecosystems | Ecosystem Ecology | Trace energy, carbon and nutrients through ecosystems.
+needs: organisms
+topics: primary production; decomposition; carbon cycle; nitrogen cycle; water balance; feedbacks
+hours: 90
+* Principles of Terrestrial Ecosystem Ecology | F. Stuart Chapin, Pamela Matson, Peter Vitousek | 2nd ed., 2011 | main |  | 
+* Ecology: Concepts and Applications | Manuel Molles, Anna Sher | 9th ed. | easier | Boston University BI 303 | https://www.bu.edu/bump/files/2023/03/Helmberger-BI-303-Syllabus-2023-v1.3.pdf
+
+@ behaviour | Behavioural Ecology | Explain behaviour as a product of natural selection.
+needs: organisms
+topics: foraging; mating systems; cooperation; signalling; parental care; game theory
+hours: 80
+* An Introduction to Behavioural Ecology | Nicholas Davies, John Krebs, Stuart West |  | main | Yale EEB 122 | https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122
+* Animal Behavior | Dustin Rubenstein, John Alcock |  | easier |  | 
+
+@ aquatic | Freshwater Ecology | Read the workings of lakes and rivers.
+needs: ecosystems
+topics: physical limnology; oxygen; nutrients; plankton; streams; eutrophication
+hours: 70
+* Freshwater Ecology | Walter Dodds, Matt Whiles |  | main |  | 
+* Limnology: Lake and River Ecosystems | Robert Wetzel | 3rd ed., 2001 | next |  | 
+
+@ marine | Marine Ecology | Explain life from coastlines to the deep sea.
+needs: ecosystems
+topics: ocean zones; plankton; productivity; reefs; deep sea; fisheries
+hours: 80
+* Biological Oceanography: An Introduction | Carol Lalli, Timothy Parsons |  | easier |  | 
+* Marine Biology: An Ecological Approach | James Nybakken, Mark Bertness |  | main |  | 
+
+## Advanced | third and fourth year
+
+@ biogeography | Biogeography | Explain where species occur across the planet.
+needs: communities
+topics: distributions; dispersal; speciation; island biogeography; historical change; range models
+hours: 70
+* Biogeography | Mark Lomolino, Brett Riddle, Robert Whittaker |  | main |  | 
+* Evolution | Douglas Futuyma, Mark Kirkpatrick | 4th ed. | next |  | 
+
+@ landscape | Landscape Ecology | Analyse how spatial pattern shapes ecological processes.
+needs: communities, ecosystems
+topics: scale; patches; connectivity; metapopulations; disturbance; spatial analysis
+hours: 60
+* Landscape Ecology in Theory and Practice | Monica Turner, Robert Gardner |  | main |  | 
+* Geographic Information Science and Systems | Paul Longley, Michael Goodchild, David Maguire, David Rhind |  | next |  | 
+
+@ microbial-eco | Microbial Ecology | Describe what microbes do in natural environments.
+needs: ecosystems, biology/cell-biology
+topics: microbial diversity; metabolism; biogeochemistry; symbiosis; sequencing surveys; bioremediation
+hours: 80
+* Microbial Ecology: Fundamentals and Applications | Ronald Atlas, Richard Bartha |  | main |  | 
+* Brock Biology of Microorganisms | Michael Madigan, John Martinko and others |  | next | MIT 20.106J | https://ocw.mit.edu/courses/20-106j-systems-microbiology-fall-2006/pages/syllabus/
+
+@ conservation | Conservation Biology | Plan actions that reduce the loss of species.
+needs: communities, biology/genetics
+topics: biodiversity value; threats; small populations; reserves; restoration; policy
+hours: 80
+* A Primer of Conservation Biology | Richard Primack |  | main |  | 
+* Fundamentals of Conservation Biology | Malcolm Hunter, James Gibbs |  | easier |  | 
+* Principles of Conservation Biology | Martha Groom, Gary Meffe, Ronald Carroll |  | next |  | 
+
+@ ecotoxicology | Ecotoxicology | Assess how pollutants move through and harm ecosystems.
+needs: ecosystems, chemistry/general-chemistry
+topics: pollutant types; bioaccumulation; dose response; biomarkers; risk assessment; recovery
+hours: 70
+* Fundamentals of Ecotoxicology | Michael Newman |  | main |  | 
+* Environmental Chemistry | Stanley Manahan |  | easier |  | 
+
+## Research | toward original work
+
+@ modelling | Ecological Modelling | Build and test mathematical models of ecological systems.
+needs: populations, mathematics/differential-equations
+topics: difference equations; differential equations; stability; stochasticity; spatial models; fitting
+hours: 110
+* A Biologist's Guide to Mathematical Modeling in Ecology and Evolution | Sarah Otto, Troy Day | 2007 | main |  | 
+* Mathematical Models in Biology | Leah Edelstein-Keshet |  | easier |  | 
+* Evolutionary Dynamics | Martin Nowak | 2006 | next | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+
+@ wildlife | Wildlife Population Analysis | Estimate abundance and survival to guide management.
+needs: populations, ecology-stats
+topics: surveys; mark recapture; telemetry; viability analysis; harvest; decisions
+hours: 80
+* Conservation of Wildlife Populations | L. Scott Mills |  | main |  | 
+* Ecological Census Techniques | William Sutherland |  | problems |  | 
+* A Manual for Wildlife Radio Tagging | Robert Kenward |  | next |  | 

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IQurious lecture</title>
+<style>
+@font-face { font-family: Geist; src: url(fonts/Geist-latin.woff2) format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'Geist Mono'; src: url(fonts/GeistMono-latin.woff2) format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'Instrument Serif'; src: url(fonts/InstrumentSerif-Italic-latin.woff2) format('woff2'); font-style: italic; }
+:root { --paper: #fff; --ink: #1D1D1F; --mute: #6E6E73; --line: #D2D2D7; --hair: rgba(0,0,0,.08); --soft: #F5F5F7; --blue: #3D6FF2; --out: cubic-bezier(.16,1,.3,1); color-scheme: light; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 Geist, -apple-system, 'Segoe UI', sans-serif; -webkit-font-smoothing: antialiased; }
+button { font: inherit; color: inherit; }
+.nav { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 1px solid var(--hair); }
+.nav-in { max-width: 1320px; margin: 0 auto; height: 52px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.wm { display: inline-flex; align-items: baseline; font-weight: 600; font-size: 21px; letter-spacing: -.045em; line-height: 1; white-space: nowrap; }
+.wm .q { height: 1.2em; width: .86em; margin: 0 -.025em 0 .004em; align-self: baseline; transform: translateY(.2em); }
+.ttl { color: var(--mute); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ttl b { color: var(--ink); font-weight: 600; }
+.clock { font: 500 13px/1 'Geist Mono', monospace; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 22px 20px 72px; display: grid; gap: 16px; }
+.stage { position: relative; width: 100%; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px var(--hair); }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cover { position: absolute; inset: 0; border: 0; background: transparent; cursor: pointer; }
+.cover span { position: absolute; left: 22px; bottom: 22px; display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 18px 0 7px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 500; }
+.cover i { width: 32px; height: 32px; border-radius: 50%; background: #fff; display: grid; place-items: center; }
+.cover svg { width: 12px; height: 12px; margin-left: 2px; fill: var(--ink); }
+.bar { display: grid; grid-template-columns: auto auto 1fr auto auto auto; align-items: center; gap: 14px; }
+.btn { appearance: none; border: 1px solid var(--line); background: #fff; border-radius: 999px; height: 34px; padding: 0 14px; cursor: pointer; font-weight: 500; font-size: 13px; }
+.btn:hover { border-color: var(--ink); }
+.btn.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.play { width: 34px; padding: 0; display: grid; place-items: center; }
+.play svg { width: 12px; height: 12px; fill: currentColor; }
+.time { font: 500 13px/1 'Geist Mono', monospace; color: var(--mute); font-variant-numeric: tabular-nums; min-width: 96px; }
+.scrub { position: relative; height: 34px; cursor: pointer; touch-action: none; }
+.scrub .rail { position: absolute; left: 0; right: 0; top: 16px; height: 2px; background: var(--soft); }
+.scrub .fill { position: absolute; left: 0; top: 16px; height: 2px; background: var(--ink); width: 0; }
+.scrub .tick { position: absolute; top: 12px; width: 1px; height: 10px; background: var(--line); }
+.scrub .tick.sec { height: 14px; top: 10px; background: var(--mute); }
+.scrub .tip { position: absolute; bottom: 30px; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: 12px; padding: 4px 8px; border-radius: 6px; white-space: nowrap; pointer-events: none; display: none; }
+.cap { margin: 0; min-height: 2.9em; color: var(--mute); font-size: 17px; max-width: 980px; }
+.cap b { color: var(--ink); font-weight: 500; }
+.note { margin: 0; color: #B26A00; font-size: 13px; }
+.note:empty { display: none; }
+.head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 18px 0 12px; border-bottom: 1px solid var(--ink); }
+.head h2 { margin: 0; font-size: 15px; font-weight: 600; }
+.head p { margin: 0; color: var(--mute); font-size: 13px; }
+ol { list-style: none; margin: 0; padding: 0; columns: 2 420px; column-gap: 40px; }
+li { break-inside: avoid; }
+.row { width: 100%; appearance: none; background: none; border: 0; border-bottom: 1px solid var(--hair); cursor: pointer; text-align: left; display: grid; grid-template-columns: 12px 30px 50px 46px minmax(0,1fr) auto; gap: 10px; align-items: baseline; padding: 11px 2px; }
+.row .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--line); align-self: center; }
+.row .n, .row .t, .row .s { font: 400 12px/1.4 'Geist Mono', monospace; color: var(--mute); font-variant-numeric: tabular-nums; }
+.row .ti { font-size: 15px; font-weight: 500; letter-spacing: -.01em; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row .st { font-size: 11px; color: #B26A00; }
+.row.on .dot { background: var(--blue); }
+.row.on .t, .row.on .n { color: var(--ink); }
+.row:hover .dot { background: var(--ink); }
+kbd { font: 500 11px 'Geist Mono', monospace; border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
+.keys { color: var(--mute); font-size: 13px; }
+</style>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+  <span class="wm" aria-label="IQurious"><span>I</span><svg class="q" viewBox="0 0 84 120" aria-hidden="true"><ellipse cx="42" cy="63.9" rx="29.6" ry="30.4" fill="none" stroke="currentColor" stroke-width="14.6"/><line x1="47" y1="70" x2="82" y2="108" stroke="currentColor" stroke-width="14.6"/></svg><span>urious</span></span>
+  <span class="ttl"><b>Chapter 5</b> · Trigonometric Functions: Unit Circle Approach</span>
+  <span class="clock" id="clock">0:00 / 0:00</span>
+</div></header>
+<main class="wrap">
+  <div class="stage" id="stage">
+    <canvas id="cv" width="1920" height="1080"></canvas>
+    <button class="cover" id="cover" aria-label="Play"><span><i><svg viewBox="0 0 24 24"><path d="M6 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L7.5 3.64A1 1 0 0 0 6 4.5z"/></svg></i>Play lecture</span></button>
+  </div>
+  <div class="bar">
+    <button class="btn play" id="pp" aria-label="Play or pause"><svg viewBox="0 0 24 24" id="ppi"><path d="M6 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L7.5 3.64A1 1 0 0 0 6 4.5z"/></svg></button>
+    <span class="time" id="time">0:00</span>
+    <div class="scrub" id="scrub"><div class="rail"></div><div class="fill" id="fill"></div><div class="tip" id="tip"></div></div>
+    <button class="btn" id="speed">1×</button>
+    <button class="btn" id="loop" title="Loop this block">Loop block</button>
+    <button class="btn" id="reload" title="Reload the current block (R)">Reload</button>
+  </div>
+  <p class="cap" id="cap"></p>
+  <p class="note" id="note"></p>
+  <div class="head"><h2>Blocks</h2><p class="keys"><kbd>Space</kbd> play · <kbd>←</kbd><kbd>→</kbd> 5 s · <kbd>[</kbd><kbd>]</kbd> block · <kbd>R</kbd> reload</p></div>
+  <ol id="list"></ol>
+</main>
+<script type="module">
+import { Lecture, sigOf, hashStr } from './lib/runner.js';
+const $ = id => document.getElementById(id);
+const cv = $('cv'), g = cv.getContext('2d');
+const fmt = t => { const s = Math.max(0, Math.floor(t + 1e-6)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+const lec = new Lecture('./', (new URLSearchParams(location.search).get('ch') || 'demo-ch1') + '/');
+await lec.load();
+
+let playing = false, clock0 = 0, wall0 = 0, rate = 1, loopBlock = false, cur = 0;
+const audio = new Audio(); audio.preload = 'auto'; audio.preservesPitch = true;
+let useAudio = false;
+async function syncAudio() {
+  useAudio = false;
+  try {
+    const r = await fetch('gen/lecture.json', { cache: 'no-store' });
+    if (r.ok) {
+      const j = await r.json();
+      const sig = hashStr(lec.blocks.map(b => b.id + ':' + b.frames + ':' + sigOf(b.mod, lec.cfg)).join('|'));
+      if (j.sig === sig) { audio.src = 'gen/' + j.file + '?v=' + j.sig; useAudio = true; }
+    }
+  } catch (e) { }
+  const stale = lec.blocks.filter(b => b.stale).map(b => b.id);
+  $('note').textContent = stale.length ? `Voice not built yet for ${stale.length} block(s) (${stale.slice(0, 4).join(', ')}${stale.length > 4 ? '…' : ''}): those play silent on estimated timings.` : (useAudio ? '' : 'Voice track missing: run node tools/voice.mjs.');
+}
+await syncAudio();
+
+function now() {
+  if (!playing) return clock0;
+  if (useAudio) return audio.currentTime;
+  return clock0 + (performance.now() - wall0) / 1000 * rate;
+}
+function seek(t) {
+  t = Math.max(0, Math.min(lec.dur - 1e-3, t));
+  clock0 = t; wall0 = performance.now();
+  if (useAudio) audio.currentTime = t;
+  draw(true);
+}
+async function play() {
+  if (playing) return; playing = true; $('cover').hidden = true;
+  wall0 = performance.now();
+  if (useAudio) { audio.currentTime = clock0; audio.playbackRate = rate; try { await audio.play(); } catch (e) { useAudio = false; } }
+  $('ppi').innerHTML = '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>';
+  loop();
+}
+function pause() { if (!playing) return; clock0 = now(); playing = false; if (useAudio) audio.pause(); blockAudio.pause(); $('ppi').innerHTML = '<path d="M6 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L7.5 3.64A1 1 0 0 0 6 4.5z"/>'; }
+
+// the block list and the scrubber ticks
+const rows = [];
+function buildList() {
+  $('list').innerHTML = ''; rows.length = 0;
+  document.querySelectorAll('.scrub .tick').forEach(e => e.remove());
+  lec.blocks.forEach((b, i) => {
+    const li = document.createElement('li'), btn = document.createElement('button');
+    btn.className = 'row';
+    btn.innerHTML = `<span class="dot"></span><span class="n">${String(i).padStart(2, '0')}</span><span class="t">${fmt(b.start)}</span><span class="s">${b.mod.sec || ''}</span><span class="ti"></span><span class="st">${b.stale ? 'voice?' : ''}</span>`;
+    btn.querySelector('.ti').textContent = b.mod.name || b.mod.title || b.id;
+    btn.onclick = () => seek(b.start + .001);
+    li.appendChild(btn); $('list').appendChild(li); rows.push(btn);
+    const tk = document.createElement('div'); tk.className = 'tick' + (i && b.mod.sec !== lec.blocks[i - 1].mod.sec ? ' sec' : '');
+    tk.style.left = (b.start / lec.dur * 100) + '%'; $('scrub').appendChild(tk);
+  });
+}
+buildList();
+
+// without a full voice track, each voiced block plays its own audio, kept in step with the clock
+const blockAudio = new Audio(); blockAudio.preservesPitch = true; let blockSrc = '';
+function syncBlockAudio(i, t) {
+  if (useAudio) return;
+  const b = lec.blocks[i];
+  if (!playing || !b.audio || b.stale) { if (!blockAudio.paused) blockAudio.pause(); return; }
+  const src = 'gen/' + b.audio;
+  if (blockSrc !== src) { blockSrc = src; blockAudio.src = src + '?v=' + (b.tl.dur || 0); blockAudio.currentTime = t; }
+  blockAudio.playbackRate = rate;
+  if (blockAudio.paused) { blockAudio.currentTime = t; blockAudio.play().catch(() => {}); }
+  else if (Math.abs(blockAudio.currentTime - t) > .25) blockAudio.currentTime = t;
+}
+function draw(force) {
+  const T = now();
+  if (playing && T >= lec.dur) { pause(); clock0 = lec.dur - 1e-3; }
+  let [i, t] = lec.at(T);
+  if (loopBlock && playing && i !== cur) { seek(lec.blocks[cur].start + .001); [i, t] = lec.at(now()); }
+  cur = i;
+  syncBlockAudio(i, t);
+  lec.frame(g, i, t);
+  $('clock').textContent = fmt(T) + ' / ' + fmt(lec.dur);
+  $('time').textContent = fmt(T);
+  $('fill').style.width = (T / lec.dur * 100) + '%';
+  const b = lec.blocks[i], k = b.tl.lineAt(t);
+  const cap = k >= 0 && t < b.tl.lines[k].t1 + .6 ? b.tl.lines[k].text : '';
+  if ($('cap').dataset.v !== cap) { $('cap').dataset.v = cap; $('cap').textContent = cap; }
+  rows.forEach((r, j) => r.classList.toggle('on', j === i));
+}
+function loop() { draw(); if (playing) requestAnimationFrame(loop); }
+
+$('cover').onclick = play;
+$('pp').onclick = () => (playing ? pause() : play());
+$('speed').onclick = () => { const order = [1, 1.25, 1.5, 2, .5, .75]; rate = order[(order.indexOf(rate) + 1) % order.length]; const t = now(); clock0 = t; wall0 = performance.now(); audio.playbackRate = rate; $('speed').textContent = rate + '×'; };
+$('loop').onclick = () => { loopBlock = !loopBlock; $('loop').classList.toggle('on', loopBlock); };
+async function reload() { const t = now(); const was = playing; pause(); await lec.reloadBlock(cur); await syncAudio(); buildList(); seek(Math.min(t, lec.dur - .01)); if (was) play(); }
+$('reload').onclick = reload;
+const scrub = $('scrub');
+const posT = e => { const r = scrub.getBoundingClientRect(); return Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * lec.dur; };
+let dragging = false;
+scrub.addEventListener('pointerdown', e => { dragging = true; scrub.setPointerCapture(e.pointerId); seek(posT(e)); });
+scrub.addEventListener('pointermove', e => { const t = posT(e); const [i] = lec.at(t); const tip = $('tip'); tip.style.display = 'block'; tip.style.left = (t / lec.dur * 100) + '%'; tip.textContent = fmt(t) + '  ' + (lec.blocks[i].mod.name || lec.blocks[i].mod.title); if (dragging) seek(t); });
+scrub.addEventListener('pointerleave', () => { $('tip').style.display = 'none'; });
+scrub.addEventListener('pointerup', () => { dragging = false; });
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') return;
+  if (e.key === ' ') { e.preventDefault(); playing ? pause() : play(); }
+  else if (e.key === 'ArrowRight') seek(now() + 5);
+  else if (e.key === 'ArrowLeft') seek(now() - 5);
+  else if (e.key === ']') seek(lec.blocks[Math.min(lec.blocks.length - 1, cur + 1)].start + .001);
+  else if (e.key === '[') { const b = lec.blocks[cur]; seek(now() - b.start > 1.5 ? b.start + .001 : lec.blocks[Math.max(0, cur - 1)].start + .001); }
+  else if (e.key === 'r' || e.key === 'R') reload();
+});
+// live reload: the dev server tells us when a block or the voice changes
+try {
+  const es = new EventSource('/__events');
+  es.onmessage = async ev => {
+    const f = ev.data;
+    if (f.startsWith('blocks/')) { const id = f.slice(7).replace(/\.js$/, ''); const i = lec.blocks.findIndex(b => b.id === id); if (i >= 0) { const t = now(); const was = playing; pause(); await lec.reloadBlock(i); await syncAudio(); buildList(); seek(Math.min(t, lec.dur - .01)); if (was) play(); } }
+    else if (f.startsWith('gen/')) { const t = now(); const was = playing; pause(); await lec.reloadBlock(cur); await syncAudio(); buildList(); seek(t); if (was) play(); }
+    else if (f.startsWith('lib/') || f === 'lecture.js') location.reload();
+  };
+} catch (e) { }
+// hooks for the renderer and for checks
+window.__lec = lec; window.__seek = seek; window.__frame = (i, t) => lec.frame(g, i, t);
+const q = new URLSearchParams(location.search);
+if (q.has('t')) seek(parseFloat(q.get('t'))); else if (q.has('b')) { const b = lec.blocks.find(x => x.id.startsWith(q.get('b'))); seek(b ? b.start + parseFloat(q.get('at') || '0.001') : 0); } else draw(true);
+</script>
+</body>
+</html>

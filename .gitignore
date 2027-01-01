@@ -1,0 +1,15 @@
+node_modules/
+.env
+# made by the tools
+lectures/build/
+app/app/dist/
+app/studio/out/
+# books belong to their authors: never put a textbook here
+*.pdf
+!app/app/intro/book.pdf
+!app/studio/tests/page-sample.pdf
+# films are large; only the app's own intro is kept
+*.mp4
+!app/film/out/intro.mp4
+*.wav
+*.bak*

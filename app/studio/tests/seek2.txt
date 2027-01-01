@@ -1,0 +1,36 @@
+photosynthesis :: Leaves take in sunlight, water and carbon dioxide, and give out oxygen while storing sugar.
+osmosis,diffusion :: Water moves through the membrane towards the side with more dissolved salt.
+newton's third law :: When you push on the wall, the wall pushes back on you just as hard.
+tides,tide :: The sea rises and falls twice a day because the Moon pulls the near side harder than the far side.
+eclipse,solar eclipse,moon :: The Moon passes exactly between us and the Sun, and its shadow races across the ground.
+hash table,hashtable,hash :: The key is turned into a number that says which bucket to look in, so lookup takes constant time.
+linked list,linkedlist :: Each node stores a value and the address of the next node.
+recursion :: The function calls itself on a smaller problem until it reaches the base case.
+inflation,basket,quantitymoney :: When the amount of money grows faster than output, the general level of prices rises.
+comparative advantage :: Each country should make what it gives up least to produce, and trade for the rest.
+elasticity,price elasticity of demand :: A small rise in price makes buyers cut their purchases sharply when substitutes are close.
+plate tectonics,subduction,plates :: One slab of crust slides beneath another and melts, feeding a chain of volcanoes.
+water cycle :: Water evaporates from the ocean, forms clouds, falls as rain and runs back to the sea.
+doppler effect,doppler :: The siren sounds higher as the ambulance approaches and lower once it has passed.
+refraction,snell's law,snell :: A ray of light bends towards the normal as it enters glass, where it travels more slowly.
+standing wave,standing waves :: Fixed at both ends, the string can only vibrate in whole numbers of half wavelengths.
+transistor :: A small current into the base controls a much larger current through the collector.
+fourier series,fourier :: A square wave can be built by adding sines of higher and higher frequency.
+taylor series,taylor :: Near zero the function is copied ever more closely by a polynomial whose derivatives match.
+central limit theorem,clt :: The averages of many samples pile up in a bell shape whatever the population looks like.
+pythagoras,pythagorean theorem :: The squares on the two short sides together fill the square on the long side.
+prime numbers,sieve :: Cross out the multiples of two, then of three, then of five; what is left has no divisors.
+gradient descent :: Take a step downhill on the loss surface, look at the slope again, and repeat.
+trolley problem :: Would you pull the lever, killing one person to save five?
+allegory of the cave,cave,plato's cave :: The prisoners see only shadows on the wall and take them for the real world.
+neuron,action potential,actionpotential :: Once the threshold is passed, sodium rushes in and the spike runs down the axon.
+titration :: Base is added drop by drop until the indicator changes colour and the acid is used up.
+covalent bond :: The two atoms share a pair of electrons, so both have a full outer shell.
+le chatelier's principle,equilibrium :: Raise the pressure and the reaction shifts to the side with fewer gas molecules.
+classical conditioning :: After many meals announced by a bell, the dog drools at the bell alone.
+prisoner's dilemma :: Each suspect does better by confessing, whatever the other does, yet both would be better off silent.
+separation of powers,pillars :: One body makes the laws, another carries them out, and a third judges by them.
+sonata form,sonata :: Two themes are stated in different keys, developed, and then return in the home key.
+one-point perspective,perspective :: All the lines of the street meet at a single point on the horizon.
+cell division,mitosis :: One cell copies its DNA and splits into two identical cells.
+carnot cycle,heat engine,engine :: No machine working between a hot and a cold body can turn all the heat into work.

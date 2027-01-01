@@ -1,0 +1,1 @@
+pdf.js 4.10.38 (Apache 2.0). One change in pdf.worker.min.mjs: control codes (tab, line feed...) used by symbol fonts are no longer treated as spaces, so the symbols behind them are kept.

@@ -1,0 +1,5 @@
+// node tests/names.mjs book.pdf out.json from to step   unknown symbol names, with one place where each is printed
+import fs from 'node:fs'; import { openPdf } from '../core/pdf.mjs'; const [,, f, out, a, b, st] = process.argv, d = await openPdf(f), N = {};
+for (let n = +a; n <= Math.min(+b, d.numPages); n += +(st || 1)) { const p = await d.getPage(n); await p.getOperatorList(); const vp = p.getViewport({ scale: 1 }), t = await p.getTextContent();
+  for (const i of t.items) { let F; try { F = p.commonObjs.get(i.fontName); } catch { continue; } const D = F.differences || [], cs = [...i.str]; cs.forEach((c, k) => { const nm = D[c.charCodeAt(0)]; if (!nm || c.charCodeAt(0) > 31 && !/^H\d|^HS/.test(nm)) return; const key = nm + '|' + F.name.replace(/^[A-Z]{6}\+/, ''); (N[key] ??= { n: 0, at: [] }).n++; if (N[key].at.length < 2) N[key].at.push([n, i.transform[4] + i.width * k / cs.length, vp.height - i.transform[5], i.width / cs.length, Math.hypot(i.transform[2], i.transform[3])]); }); } p.cleanup(); }
+fs.writeFileSync(out, JSON.stringify(N)); process.exit(0);

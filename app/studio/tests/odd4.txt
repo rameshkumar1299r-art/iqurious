@@ -1,0 +1,226 @@
+# How a gecko holds on with nothing sticky
+
+sketch
+knob a 15 to 60 at 22 then 58 "Pull angle"
+part wall stone
+box: 0 0 130 10 0
+part pad skin
+blob: 0 -10, 30 -13, 70 -13, 104 -10, 112 -3, 104 2, 0 2, -6 -4
+line w.6 brown x8 13,0: 4 1.6, 8 -9
+joint root: 30 1
+part hair brown
+curve w1.6 taper.5: 0 0, -4 11, -13 20, -24 26
+joint tip: -24 26
+part pull coral
+arrow w1.6: 0 0, 22 0
+part tip bark
+tube w.7: 0 0, -5 4
+tube w.7: 0 0, -2.6 5
+tube w.7: 0 0, .4 5
+blob: -8 3.6, -3 3.6, -3 5, -8 5
+blob: -4.6 4.6, -.6 4.6, -.6 6, -4.6 6
+blob: -1 4.6, 3 4.6, 3 6, -1 6
+let off = ease((a - 30) / 5)
+put wall at 0 40
+put pad at 8 6
+row hair x6 from 38 7 to 104 7
+row tip x6 from 14 33.6 to 80 33.6
+drive pad y = -6 off
+drive hair y = -6 off
+drive tip y = -6 off
+drive tip turn = -45 off
+put pull at 116 2
+drive pull turn = -a
+drive pull y = -6 off
+= Toe pad: pad 60 -6
+= Tiny hairs: hair3 -10 18
+= Flat tips touch: tip3
+= Wall: wall 100 5
+
+# A claw that shoots a bubble
+
+sketch
+part hand coral
+blob: -56 -6, -44 -14, -22 -17, 0 -14, 6 -8, 14 -2, 32 0, 46 3, 50 7, 44 11, 24 13, 0 15, -24 14, -46 9, -57 2
+blob coral dark: 2 -5, 8 -2, 13 0, 12 4, 5 5, 0 2
+line coral dark w.5: -40 -4, -30 -6
+line coral dark w.5: -38 4, -24 5
+joint pivot: -6 -8
+part finger coral dark
+blob: -5 -4, 4 -8, 20 -10, 38 -8, 50 -2, 53 3, 48 3, 36 0, 24 0, 21 7, 14 8, 11 1, 2 4, -4 3
+circle coral light: 0 -1 2.4
+joint pivot: 0 -1
+part arm coral
+blob: 8 -6, 0 -8, -16 -5, -24 0, -16 6, 0 8, 8 6
+part jet water light
+blob clear: 0 -3, 12 -2, 24 -4, 26 0, 24 4, 12 2, 0 3
+part bubble sky
+ball: 0 0 6
+part flash gold
+star: 0 0 9 12
+let u = t % 5
+let snap = ease((u - 2) / .08) * (1 - ease((u - 4) / .8))
+let fly = clamp((u - 2.05) / .7, 0, 1)
+let boom = clamp((u - 2.75) / .3, 0, 1)
+put arm at -60 0
+put hand at 0 0
+put jet at 52 2
+put bubble at 60 2
+put flash at 92 2
+join finger.pivot to hand.pivot
+drive finger turn = -48 + 48 snap
+drive jet show = .8 (fly > 0) (1 - boom)
+drive jet wide = .2 + fly
+drive bubble x = 32 fly
+drive bubble size = .3 + fly - 1.2 boom
+drive bubble show = (fly > 0) * (boom < .9)
+drive flash size = .2 + boom
+drive flash show = (boom > 0) * (1 - ease((u - 3) / .35))
+= Fast finger: finger 34 -5
+= Plunger: finger 16 4
+= Socket: hand 7 1
+= Bubble: bubble
+
+# Mixing an explosion inside a beetle
+
+sketch
+part shell navy
+blob: -52 -4, -40 -20, -14 -26, 16 -22, 38 -12, 46 0, 38 10, 10 16, -22 16, -46 10
+curve navy light w.8: 40 -9, 14 -18, -14 -21, -38 -17
+part store leaf light
+blob: -34 -4, -28 -13, -12 -15, 0 -9, 0 -1, -12 5, -28 4
+part room gold
+blob: 0 -7, 8 -11, 18 -9, 22 -1, 18 6, 8 7, 0 3
+part valve navy dark
+tube w1.8: 0 0, 0 9
+part pipe steel
+blob: 0 -3, 8 -2.2, 18 -2.6, 24 -4, 24 4, 18 2.6, 8 2.2, 0 3
+part drip leaf
+circle: 0 0 1.6
+part spray coral
+circle: 0 0 1.5
+part heat red
+glow: 0 0 9
+circle #FFD27A: 0 0 2.6
+part mid orange
+blob: 0 -10, 12 -12, 18 -4, 18 6, 10 12, 0 10
+part face orange dark
+blob: 0 -8, 10 -8, 16 -2, 14 5, 4 8, -2 6
+circle black: 8.6 -3 2
+curve w1: 13 -5, 20 -14, 30 -14
+curve w1: 14 -3, 24 -8, 32 -5
+part leg orange dark
+tube w2.2: 0 0, 7 11, 4 23, 9 24
+let p = t % 1
+let bang = pulse(p, .45, .2)
+put leg at 28 9
+put mid at 42 0
+copy leg as legb
+put legb at 6 13
+copy leg as legc flip
+put legc at -22 13
+put face at 58 0
+put shell at 0 0
+put pipe at -26 0
+turn pipe 180
+put store at 26 -2
+put room at -28 0
+put valve at -7 -9
+row drip x3 from 0 -4 to 0 -4
+put heat at -17 -1
+row spray x14 from -52 0 to -52 0
+drive valve turn = 60 (p > .7)
+drive drip x = -14 * clamp((p - .7) / .3 - .15 i, 0, 1)
+drive drip show = (p > .7)
+drive heat size = .3 + bang
+drive heat show = .2 + .8 bang
+drive spray x = -34 * mod(t * 3 + i / 14, 1)
+drive spray y = 13 * sin(i * 2.4) * mod(t * 3 + i / 14, 1)
+drive spray show = (p > .4) * (p < .72) * (1 - mod(t * 3 + i / 14, 1))
+= Chemical store: store -20 -6
+= Valve: valve
+= Hot chamber: room 16 -6
+= Boiling spray: spray6
+
+# Why the pipe bangs when the tap shuts
+
+sketch
+part pipe steel
+box: 0 -10 126 3 0
+box: 0 7 126 3 0
+part water water light
+box flat: 0 -7 118 14 0
+part tank steel
+box: -30 -40 30 50 1.5
+hole box: -27 -41 24 48 0
+hole box: -5 -7 6 14 0
+part pool water
+box flat: -27 -32 24 39 0
+box flat: -3 -7 3 14 0
+part crush blue dark
+box flat: -118 -7 118 14 0
+part gate brass
+box: -2 -7 4 14 .6
+box: -1 -24 2 17 0
+box: -8 -27 16 3 1.2
+part drop white
+circle: 0 0 1.1
+let u = t % 6
+let shut = ease((u - 1.4) / .15) * (1 - ease((u - 5.4) / .4))
+let w = clamp((u - 1.55) / 1.6, 0, 1)
+let back = clamp((u - 3.15) / 1.6, 0, 1)
+let gone = u < 1.5 ? 20 u : 30
+put pool at 0 0
+put tank at 0 0
+put water at 0 0
+put crush at 118 0
+row drop x18 from 0 0 to 0 0
+put pipe at 0 0
+put gate at 118 0
+drive gate y = -13 + 13 shut
+drive crush wide = max(.004, w - back)
+drive crush show = .75 * (w > 0) * (back < 1)
+drive drop x = mod(gone + i * 6.6, 118)
+drive drop y = 4.6 sin(i * 2.4)
+= Tank: pool -14 -10
+= Tap: gate 0 -20
+= Squeezed water: crush -30 0
+= Moving water: water 30 0
+
+# Pliers that lock themselves
+
+sketch
+part body steel
+blob: 44 -9, 40 -13, 22 -19, 2 -16, -14 -11, -40 -10, -74 -9, -78 -4, -74 -1, -40 -2, -12 -2, 2 2, 8 -1, 12 -7, 26 -8, 40 -7
+line steel dark w.5: -70 -5.4, -20 -6.6
+joint jaw: 4 -4
+joint anchor: -56 -5
+joint screw: -78 -5
+part jaw steel dark
+blob: -5 -4, 4 -6, 16 -3, 26 1, 38 0, 40 4, 28 10, 10 13, -2 14, -8 9
+box steel: 25 -.4 13 2.2 .4
+circle steel light: 0 0 2.6
+circle steel light: 0 10 2
+joint pivot: 0 0
+joint pin: 0 10
+part grip steel
+blob: 6 -4, 8 0, 4 4, -20 9, -50 15, -70 16, -73 12, -68 9, -46 6, -18 0, 0 -5
+circle steel light: 0 0 2
+joint pin: 0 0
+joint elbow: -28 4
+part knob brass
+box: -10 -4 10 8 1
+line brass dark w.5 x4 2,0: -8 -3, -8 3
+let s = ease((t % 5 - 1) / 1.2) * (1 - ease((t % 5 - 4) / .8))
+put knob at -78 -5
+put body at 0 0
+join jaw.pivot to body.jaw
+join grip.pin to jaw.pin
+drive jaw turn = 24 - 24 s
+drive grip turn = -38 + 38 s
+link tube steel dark w3 from body.anchor to grip.elbow as lockbar
+= Fixed jaw: body 24 -13
+= Moving jaw: jaw 20 6
+= Setting screw: knob -5 0
+= Locking bar: lockbar
+= Handle: grip -60 12

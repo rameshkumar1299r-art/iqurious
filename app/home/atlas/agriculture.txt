@@ -1,0 +1,142 @@
+field: agriculture
+name: Agriculture
+group: Natural sciences
+about: Grow food and fibre productively while caring for soil and water.
+near: biology, ecology, nutrition, veterinary-medicine, economics
+
+## Groundwork | school to first year
+
+@ intro-ag | Introduction to Agriculture | Describe major farming systems and their challenges.
+topics: crops; livestock; soils; climate; food systems; sustainability
+hours: 60
+* Agroecology: The Ecology of Sustainable Food Systems | Stephen Gliessman |  | main |  | 
+* Introduction to Animal Science | W. Stephen Damron |  | next |  | 
+
+@ plant-science | Crop Plant Science | Explain how crop plants grow and yield.
+needs: biology/cell-biology
+topics: plant structure; photosynthesis; water relations; growth stages; flowering; propagation
+hours: 100
+* Campbell Biology | Lisa Urry, Michael Cain, Steven Wasserman and others | 12th ed. | easier |  | 
+* Hartmann and Kester's Plant Propagation | Hudson Hartmann, Dale Kester, Fred Davies, Robert Geneve |  | next |  | 
+* Crop Ecology: Productivity and Management in Agricultural Systems | David Connor, Robert Loomis, Kenneth Cassman | 2nd ed., 2011 | main |  | 
+
+## Foundations | second year
+
+@ soils | Soil Science | Judge a soil's properties and health.
+needs: intro-ag, chemistry/general-chemistry
+topics: formation; texture; water; soil life; organic matter; classification
+hours: 90
+* The Nature and Properties of Soils | Ray Weil, Nyle Brady | 15th ed., 2016 | main | Penn State SOILS 101 | https://agsci.psu.edu/faculty-staff/academic-digital-education/syllabi/soils-101
+* Soil and Water Conservation | Frederick Troeh, J. Arthur Hobbs, Roy Donahue | 4th ed., 2004 | next | Iowa State course | https://canvas.iastate.edu/courses/86416/assignments/syllabus
+
+@ fertility | Soil Fertility and Nutrition | Plan nutrient supply without waste or pollution.
+needs: soils, plant-science
+topics: essential nutrients; uptake; soil testing; fertilisers; manures; nutrient losses
+hours: 70
+* Marschner's Mineral Nutrition of Higher Plants | Petra Marschner | 3rd ed., 2011 | main | Iowa State course | https://canvas.iastate.edu/courses/86416/assignments/syllabus
+* Growth and Mineral Nutrition of Field Crops | N. K. Fageria, V. C. Baligar, Charles Jones |  | easier |  | 
+* The Nature and Properties of Soils | Ray Weil, Nyle Brady | 15th ed., 2016 | easier | Penn State SOILS 101 | https://agsci.psu.edu/faculty-staff/academic-digital-education/syllabi/soils-101
+
+@ crop-production | Crop Production | Plan a season for major field crops.
+needs: plant-science
+topics: cereals; legumes; oil crops; sowing; rotations; harvest
+hours: 80
+* Principles of Field Crop Production | John Martin, Richard Waldren, David Stamp |  | main |  | 
+* Crop Ecology: Productivity and Management in Agricultural Systems | David Connor, Robert Loomis, Kenneth Cassman | 2nd ed., 2011 | next |  | 
+
+@ animal-production | Animal Production | Manage livestock for welfare and output.
+needs: intro-ag
+topics: breeds; feeding; reproduction; housing; health; products
+hours: 70
+* Introduction to Animal Science | W. Stephen Damron |  | main |  | 
+* Basic Animal Nutrition and Feeding | W. G. Pond, D. C. Church, K. R. Pond, P. A. Schoknecht |  | next |  | 
+
+@ ag-econ | Agricultural Economics | Analyse farm decisions and food markets.
+needs: economics/microeconomics
+topics: supply and demand; production choices; markets; risk; finance; policy
+hours: 70
+* Introduction to Agricultural Economics | John Penson, Oral Capps, C. Parr Rosson, Richard Woodward |  | main |  | 
+* Economics of Agricultural Development | George Norton, Jeffrey Alwang, William Masters |  | next |  | 
+
+## Production science | third year
+
+@ pathology | Plant Pathology | Diagnose crop diseases and manage them.
+needs: plant-science
+topics: disease cycles; fungi; bacteria; viruses; nematodes; resistance
+hours: 70
+* Plant Pathology | George Agrios | 5th ed., 2005 | main | Florida PLP 3002 | https://plantpath.ifas.ufl.edu/misc/media/syllabi/PLP3002-fall-2025.pdf
+* Essential Plant Pathology | Gail Schumann, Cleora D'Arcy | 2nd ed., 2009 | easier |  | 
+
+@ entomology | Agricultural Entomology | Identify pests and use integrated control.
+needs: plant-science
+topics: insect structure; life cycles; identification; monitoring; thresholds; biological control
+hours: 60
+* Entomology and Pest Management | Larry Pedigo, Marlin Rice |  | main |  | 
+* The Insects: An Outline of Entomology | P. J. Gullan, P. S. Cranston |  | next |  | 
+
+@ weeds | Weed Science | Control weeds while slowing herbicide resistance.
+needs: crop-production
+topics: weed biology; competition; cultural control; herbicides; resistance; integrated plans
+hours: 50
+* Fundamentals of Weed Science | Robert Zimdahl | 4th ed., 2013 | main | Rutgers 776:306 | https://plantbiology.rutgers.edu/sites/default/files/2024-03/11.776.306-WEED-SCI-MGMT-2021.pdf
+* Principles of Field Crop Production | John Martin, Richard Waldren, David Stamp |  | easier |  | 
+
+@ water | Irrigation and Water Management | Schedule water to match crop need.
+needs: soils, mathematics/calculus
+topics: water budgets; evapotranspiration; irrigation methods; drainage; salinity; conservation
+hours: 70
+* Principles of Farm Irrigation System Design | Larry James | 1988 | main |  | 
+* Soil and Water Conservation | Frederick Troeh, J. Arthur Hobbs, Roy Donahue | 4th ed., 2004 | next | Iowa State course | https://canvas.iastate.edu/courses/86416/assignments/syllabus
+
+@ farm-management | Farm Management | Budget and plan a viable farm business.
+needs: ag-econ
+topics: records; budgets; investment; labour; land; risk
+hours: 60
+* Farm Management | Ronald Kay, William Edwards, Patricia Duffy |  | main |  | 
+* Introduction to Agricultural Economics | John Penson, Oral Capps, C. Parr Rosson, Richard Woodward |  | easier |  | 
+
+## Improvement and technology | fourth year
+
+@ breeding | Plant Breeding | Develop better crop varieties.
+needs: plant-science, biology/genetics
+topics: variation; selection; hybrids; backcrossing; molecular markers; variety release
+hours: 80
+* Breeding Field Crops | David Sleper, John Poehlman | 5th ed., 2006 | main | Rutgers 776:406 | https://plantbiology.rutgers.edu/sites/default/files/2024-03/11.776.406-PLANT-BREEDING-2020.pdf
+* Principles of Plant Genetics and Breeding | George Acquaah |  | next |  | 
+
+@ animal-breeding | Animal Breeding | Select animals for lasting genetic gain.
+needs: animal-production, biology/genetics
+topics: heritability; breeding values; selection; crossbreeding; inbreeding; genomics
+hours: 60
+* Understanding Animal Breeding | Richard Bourdon |  | main |  | 
+* Introduction to Quantitative Genetics | Douglas Falconer, Trudy Mackay | 4th ed., 1996 | next |  | 
+
+@ machinery | Agricultural Engineering | Understand the machines that work the land.
+needs: physics/mechanics
+topics: tractors; hydraulics; tillage; seeding; spraying; harvesting
+hours: 70
+* Engineering Principles of Agricultural Machines | Ajit Srivastava, Carroll Goering, Roger Rohrbach |  | main |  | 
+* Principles of Farm Irrigation System Design | Larry James | 1988 | next |  | 
+
+@ postharvest | Postharvest and Food Processing | Keep produce safe and fresh after harvest.
+needs: crop-production
+topics: ripening; respiration; cooling; storage; processing; food safety
+hours: 60
+* Postharvest: An Introduction to the Physiology and Handling of Fruit and Vegetables | R. B. H. Wills, J. B. Golding |  | main |  | 
+* Food Processing Technology: Principles and Practice | P. J. Fellows |  | next |  | 
+
+## Research | graduate
+
+@ agroecology | Agroecology and Sustainability | Redesign farming to protect long term resources.
+needs: soils, crop-production, ecology/ecosystems
+topics: agroecosystems; diversity; soil health; emissions; resilience; food justice
+hours: 70
+* Agroecology: The Ecology of Sustainable Food Systems | Stephen Gliessman |  | main |  | 
+* Crop Ecology: Productivity and Management in Agricultural Systems | David Connor, Robert Loomis, Kenneth Cassman | 2nd ed., 2011 | easier |  | 
+
+@ experiments | Agricultural Experiments | Design and analyse field trials properly.
+needs: statistics/inference, crop-production
+topics: randomisation; blocking; factorials; split plots; mixed models; reporting
+hours: 80
+* Statistical Methods in Agriculture and Experimental Biology | Roger Mead, Robert Curnow, Anne Hasted |  | main |  | 
+* A Primer of Ecological Statistics | Nicholas Gotelli, Aaron Ellison |  | easier |  | 

@@ -1,0 +1,83 @@
+# What is justice? | a question that will not sit still
+> Socrates stops Meno in the street.
+talk athens | Socrates: What is justice? | Meno: Helping your friends and harming your enemies.
+> Socrates is not satisfied.
++ Socrates: Can a just man harm anyone at all?
+
+# The hunt | life before farming
+> A hunter chases a deer through the forest.
+stage forest: hunter with bow chases deer, old man sits on rock
+> The deer falls.
++ deer falls
++ hunter: We eat tonight!
+
+# A king and a beggar
+stage palace: king sits on throne, soldier with spear stands, beggar kneels
+
+# On the farm
+stage farm: farmer walks, two cows, dog, sheep, woman with basket
+
+# Kant | the man of duty
+person Immanuel Kant | 1724-1804 | duty comes before happiness; reason alone sets the moral law; act only as you would have everyone act
+
+# Certainty
+quote I think, therefore I am | Descartes
+
+# Hamlet's family
+cast Hamlet (prince), Claudius (king), Gertrude (queen), Ophelia | Hamlet -> Claudius: hates | Claudius -> Gertrude: married | Hamlet -> Ophelia: loved
+
+# A valid argument
+> All men are mortal.
+argument All men are mortal; Socrates is a man => Socrates is mortal
+> Someone objects.
++ objection How do we know all men are mortal?
++ reply We infer it from every case so far
+
+# How much state?
+spectrum Freedom - Order: Locke 20, Rousseau 45, Hobbes 92
+
+# Prisoner's dilemma
+game Ann, Bob: silent, betray: -1 -1, -10 0; 0 -10, -5 -5
+
+# The trolley
+> Five people are on the track.
+thought trolley
+> You can pull the lever.
++ pull the lever
+
+# Ship of Theseus
+thought ship of Theseus
+
+# Plato's cave
+> Prisoners see only shadows.
+thought cave
+> One escapes to the sun.
++ escape
+
+# Achilles
+thought zeno
+
+# Brain in a vat
+thought brain in a vat
+
+# Chinese room
+thought chinese room
+
+# Veil of ignorance
+> You choose the rules without knowing who you are.
+thought veil of ignorance
+
+# The cat
+> The box is closed.
+thought schrodinger cat
+> Open it.
++ open
+
+# The Columbian exchange
+things wheat, horse, potato, corn, disease (virus), gold
+
+# Quick check
+ask Which falls faster in a vacuum? | both the same * | the heavy one | the light one | it depends on shape // no air, no difference
+
+# Wonder
+photo Great Wall of China | built over two thousand years

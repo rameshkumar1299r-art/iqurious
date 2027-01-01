@@ -1,0 +1,122 @@
+# Steam pushes, a wheel turns
+
+sketch
+part wheel iron spin60
+circle open w3: 0 0 24
+circle steel: 0 0 4
+tube w2 x6 @0,0: 0 -3, 0 -23
+circle gold: 0 -14 2.4
+joint axle: 0 0
+joint pin: 0 -14
+part cylinder steel
+box clear: 0 -10 46 20 2
+box: -3 -11 4 22 1
+box: 45 -11 4 22 1
+joint bore: 20 0
+part piston copper
+box: -3 -9 6 18 1
+tube steel w3: 0 0, 40 0
+circle iron: 40 0 2.6
+joint head: 0 0
+joint pin: 40 0
+put wheel at 100 0
+put piston at 0 0
+put cylinder at 0 0
+rod con steel w3.4 from wheel.pin to piston.pin slides x
+ground stone
+= Piston: piston.head
+= Connecting rod: con
+= Crank pin: wheel.pin
+= Flywheel: wheel 24 0
+
+# Two gears trade speed for force
+
+sketch
+part big blue spin20
+gear: 0 0 26 32
+circle white x5 @0,0: 0 -14 4.4
+part small coral
+gear: 0 0 12 16
+part tiny gold
+gear: 0 0 8 10
+put big at 0 0
+mesh small with big right
+mesh tiny with small angle -50
+= Driver, 32 teeth: big 14 14
+= 16 teeth, twice as fast: small 7 0
+= 10 teeth: tiny 5 0
+
+# How a person walks
+
+sketch
+part body blue
+blob: -5 -20, 0 -23, 6 -20, 7 -6, 6 6, -5 6, -6 -6
+joint neck: 1 -21
+joint hip: 0 3
+joint shoulder: 1 -17
+part head skin
+ellipse: 0 0 6 7.4
+blob hair: -6 1, -6.4 -6, 0 -9, 6 -6.4, 5 -3.6, -2 -4, -4 1
+blob: 5 -1, 7.4 1.4, 5 2.4
+tube w4: -1 5, -1 9
+joint neck: -1 9
+part foot leather
+blob: -3 -3, 3 -3, 5 0, 10 2, 10 4, -3 4
+joint ankle: 0 -2
+part hand skin
+circle: 0 0 2.6
+copy foot as foot2
+copy hand as hand2
+put body at 0 0
+join head.neck to body.neck behind
+put foot at 0 41
+put foot2 at 0 41
+put hand at 2 12
+put hand2 at 2 12
+move foot walk 26 6
+move foot2 walk 26 6 phase .5
+move hand walk 22 0 phase .5
+move hand2 walk 22 0
+limb leg navy w7 from body.hip to foot.ankle bend right
+limb leg2 navy dark w7 from body.hip to foot2.ankle bend right behind
+limb arm blue light w5 from body.shoulder to hand.centre bend left
+limb arm2 blue dark w5 from body.shoulder to hand2.centre bend left behind
+ground stone
+= Knee: leg.knee
+= Hip: body.hip
+
+# The oil pump nods
+
+sketch
+part post iron
+poly: -11 44, -2 0, 2 0, 11 44, 8 44, 0 6, -8 44
+joint pivot: 0 1
+part beam gold
+box: -34 -3 66 6 1
+blob: 30 -8, 38 -10, 42 0, 38 10, 30 8
+joint pivot: 0 0
+joint tail: -31 0
+joint nose: 41 0
+part crank red spin50
+poly: -3 -3, 3 -3, 5 14, -5 14
+circle steel: 0 0 2.4
+joint axle: 0 0
+joint pin: 0 12
+part motor grey
+box: -8 -6 22 24 2
+joint shaft: 0 0
+part wellhead stone
+box: -5 0 10 8 1
+joint top: 0 0
+put post at 0 0
+join beam.pivot to post.pivot
+move beam sway9
+put motor at -31 26
+join crank.axle to motor.shaft
+put wellhead at 41 40
+link rope steel w1.4 from beam.nose to wellhead.top
+link rod steel w2.4 from crank.pin to beam.tail
+ground sand
+= Walking beam: beam 10 0
+= Crank: crank 0 7
+= Well: wellhead

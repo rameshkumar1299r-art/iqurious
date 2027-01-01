@@ -1,0 +1,159 @@
+# Insertion sort 5 2 4 1
+> We look at this one.
+insertion sort 5 2 4 1
+
+# Selection sort 5 2 4 1
+> We look at this one.
+selection sort 5 2 4 1
+
+# Linear search 7 in 3 9 7 1
+> We look at this one.
+linear search 7 in 3 9 7 1
+
+# Queue enqueue 1 2 3
+> We look at this one.
+queue enqueue 1 2 3
+
+# Binary search tree insert 5 3 8
+> We look at this one.
+binary search tree insert 5 3 8
+
+# Avl rotation
+> We look at this one.
+avl rotation
+
+# Red black tree
+> We look at this one.
+red black tree
+
+# Trie of cat car dog
+> We look at this one.
+trie of cat car dog
+
+# Minimum spanning tree
+> We look at this one.
+minimum spanning tree
+
+# Topological sort
+> We look at this one.
+topological sort
+
+# Knapsack problem
+> We look at this one.
+knapsack problem
+
+# Dynamic programming fibonacci
+> We look at this one.
+dynamic programming fibonacci
+
+# Towers of hanoi 3
+> We look at this one.
+towers of hanoi 3
+
+# Convert 25 to binary
+> We look at this one.
+convert 25 to binary
+
+# Hex ff
+> We look at this one.
+hex ff
+
+# Two's complement of 5
+> We look at this one.
+two's complement of 5
+
+# Floating point number
+> We look at this one.
+floating point number
+
+# Xor gate
+> We look at this one.
+xor gate
+
+# Full adder
+> We look at this one.
+full adder
+
+# Flip flop
+> We look at this one.
+flip flop
+
+# Multiplexer
+> We look at this one.
+multiplexer
+
+# Karnaugh map
+> We look at this one.
+karnaugh map
+
+# Virtual memory paging
+> We look at this one.
+virtual memory paging
+
+# Process scheduling round robin
+> We look at this one.
+process scheduling round robin
+
+# Deadlock
+> We look at this one.
+deadlock
+
+# Stack overflow call stack
+> We look at this one.
+stack overflow call stack
+
+# Osi model
+> We look at this one.
+osi model
+
+# Dns lookup
+> We look at this one.
+dns lookup
+
+# Public key encryption
+> We look at this one.
+public key encryption
+
+# Er diagram
+> We look at this one.
+er diagram
+
+# Normalisation
+> We look at this one.
+normalisation
+
+# Finite automaton for even number of 0s
+> We look at this one.
+finite automaton for even number of 0s
+
+# Gradient descent
+> We look at this one.
+gradient descent
+
+# K means clustering
+> We look at this one.
+k means clustering
+
+# Confusion matrix
+> We look at this one.
+confusion matrix
+
+# Transformer attention
+> We look at this one.
+transformer attention
+
+# Convolution
+> We look at this one.
+convolution
+
+# Git branches
+> We look at this one.
+git branches
+
+# Object with class dog
+> We look at this one.
+object with class dog
+
+# Array 4 8 15 16
+> We look at this one.
+array 4 8 15 16

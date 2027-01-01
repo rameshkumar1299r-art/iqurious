@@ -1,0 +1,44 @@
+# Orbitals
+orbitalshapes s p d
+# d orbitals
+orbitalshapes d
+# sp3
+hybrid sp3
+# sp2
+hybrid sp2
+# sp
+hybrid sp
+# Iron
+econfig Fe
+# Chromium
+econfig Cr
+# Face centred
+crystalcell fcc
+# Sodium chloride
+crystalcell NaCl
+# Hexagonal
+crystalcell hcp
+# Diamond
+crystalcell diamond
+# Weak acid
+titration ethanoic
+# Phosphoric
+titration phosphoric
+# Squeeze
+equilibrium squeeze
+# Ethanol
+nmr ethanol
+# SN2
+mechanism sn2
+# SN1
+mechanism sn1
+# E2
+mechanism e2
+# E1
+mechanism e1
+# Addition
+mechanism addition
+# Nitration
+mechanism aromatic
+# Ester
+mechanism esterification

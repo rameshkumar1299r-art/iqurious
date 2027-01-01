@@ -1,0 +1,68 @@
+# Convex mirror | always smaller
+> The image is upright and small.
+mirror convex f 10 object 20
+
+# A queue | first in, first out
+> The first to arrive leaves first.
+queue 4 7 1
++ push 9
++ pop
+
+# A stack | last in, first out
+> The last one placed is taken first.
+stack 4 7 1
++ push 9
++ pop
+
+# An array | numbered boxes
+> Every box has a number.
+array 5 3 8 1 9
+
+# Linked list | each points to the next
+> Every node knows only the next one.
+linkedlist 3 7 12
+
+# Water changes state | pressure and heat
+> Pressure decides when water boils.
+phase water
+
+# Weights in balance | torque
+> A small weight far out balances a big one.
+lever 20 at 1, 10 at 2
+
+# Projection | the nearest point
+> The error stands at a right angle.
+projection b=(2,3) on a=(4,1)
+
+# A hill in contours | steepest way up
+> The gradient points straight uphill.
+contour x^2 + y^2
+
+# Kinds of star | colour and light
+> Most stars lie on the main sequence.
+hr
+
+# Above the line | a region
+> Every point above the line counts.
+region y > x
+
+# Energy of a swing | height into speed
+> Height turns into speed and back.
+energy pendulum
+
+# A skate ramp | never higher than the start
+> The ball climbs only as high as it began.
+energyswap ramp
+
+# A spring | stretch into speed
+> Stretch turns into speed.
+energyswap spring
++ friction
+
+# A falling ball | height into speed
+> The lower it gets the faster it moves.
+energyswap falling ball
+
+# A reaction | over the hill
+> Molecules need a push to react.
+energy reactants 50; peak 120; products 20

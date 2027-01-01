@@ -1,0 +1,72 @@
+# How a flood builds | one push at a time
+> Heavy rain fills the river, the river rises, and the flood takes the homes.
+flow Heavy rain -> River rises -> Flood (homes lost)
+
+# Water goes round | and never runs out
+> Evaporation lifts water, clouds form, rain falls, and rivers carry it back.
+cycle Evaporation -> Clouds -> Rain -> Rivers
+
+# Energy has many faces
+> Energy can be kinetic, potential, or heat.
+tree Energy: Kinetic (of motion); Potential (of position); Heat (of tiny motion)
+
+# Plants and animals | live differently
+> Plants make their own food and stay still, whereas animals eat and move.
+compare Plants: make their own food, stay in place, breathe out oxygen | Animals: eat other things, move around, breathe out carbon dioxide
+
+# Four years | that broke Europe
+> War begins in 1914, the US enters in 1917, and the armistice comes in 1918.
+timeline 1914 War begins; 1916 The Somme; 1917 US enters; 1918 Armistice
+
+# Who emits the most
+> China leads, then the United States, India and Russia.
+bars China 31%; United States 14%; India 8%; Russia 5%
+
+# One in ten
+> About ten percent of people are left-handed.
+dots 10 of 100 are left-handed
+
+# Is it worth it?
+> The cost is time and money, but the benefit is speed, safety and comfort.
+scale Cost: time, money | Benefit: speed, safety, comfort
+
+# Everything eats something
+> Grass feeds rabbits and mice. Foxes and owls hunt them.
+web Grass -> Rabbit; Grass -> Mouse; Rabbit -> Fox; Mouse -> Fox; Mouse -> Owl; Grass -> Grasshopper; Grasshopper -> Mouse
+
+# Inside the Earth
+> Under the crust lies the mantle, then the outer core and the inner core.
+layers onion: Crust (thin, cold rock); Mantle (slow, hot rock); Outer core (liquid iron); Inner core (solid iron)
+
+# Needs come in order
+> Food first, then safety, then love, then esteem.
+layers pyramid: Self; Esteem; Love; Safety; Food
+
+# Melting points
+> Iron melts far above gold.
+table Metal, Melts at, Used for; Iron, 1538 °C, steel; Gold, 1064 °C, jewellery; Lead, 327 °C, batteries
+
+# Population took off
+> It doubled, and then doubled again.
+trend 1900 1.6; 1950 2.5; 1975 4.1; 2000 6.1; 2020 7.8 | billions of people
+
+# Demand rises | and so does the price
+> Supply meets demand at the equilibrium.
+market Coffee
+> When demand goes up, the price climbs.
++ demand up
+
+# A number to remember
+stat 8,000,000,000 | people alive today
+
+# An orbit | drawn by hand
+> The planet circles the sun.
+sketch circle 50 50 14 gold "Sun"; circle 85 50 5 blue "Planet"; curve 85 50 78 20 50 12 22 20 15 50 grey dash; arrow 85 40 85 22 green "speed"
+
+# Freedom | in one line
+"Freedom is what you do with what's been done to you."
+
+# What is inflation?
+def Inflation: a general rise in prices over time
+- money buys less
+- wages often lag behind

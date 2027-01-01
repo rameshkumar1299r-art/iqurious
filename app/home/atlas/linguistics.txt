@@ -1,0 +1,171 @@
+field: linguistics
+name: Linguistics
+group: Humanities
+about: Find the hidden rules behind what people say and understand.
+near: philosophy, psychology, english-literature, computer-science, south-asian-studies
+
+## First steps | what a school leaver needs
+@ introduction | Introduction to linguistics | Describe any sentence's sounds, words, structure and meaning.
+topics: what language is; sounds; word building; sentence structure; meaning; variation; acquisition
+hours: 110
+* Contemporary Linguistics: An Introduction | William O'Grady, John Archibald and others | 6th ed., 2009 | main | MIT 24.900 | https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/syllabus/
+* The Atoms of Language | Mark C. Baker | 2002 | easier | MIT 24.900 | https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-fall-2012/pages/syllabus/
+* The Language Instinct | Steven Pinker | 1994 | easier | |
+* Essentials of Linguistics | Catherine Anderson and others | 2nd ed. | next | |
+
+## Core analysis | first year
+@ phonetics | Phonetics | Transcribe and produce the sounds of the world's languages.
+needs: introduction
+topics: the vocal tract; the IPA; consonants; vowels; stress and tone; acoustic basics
+hours: 90
+* A Course in Phonetics | Peter Ladefoged, Keith Johnson | 7th ed., 2014 | main | MIT 24.961 | https://ocw.mit.edu/courses/24-961-introduction-to-phonology-fall-2014/pages/syllabus/
+* Vowels and Consonants | Peter Ladefoged | 2000 | easier | MIT 24.915 | https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/pages/readings/
+* Handbook of the International Phonetic Association | International Phonetic Association | 1999 | next | |
+
+@ phonology | Phonology | Find the sound system of a language and write its rules.
+needs: phonetics
+topics: phonemes; features; rules and ordering; syllables; stress; tone; Optimality Theory
+hours: 120
+* Introductory Phonology | Bruce Hayes | 2009 | main | |
+* Phonology in Generative Grammar | Michael Kenstowicz | 1994 | next | MIT 24.961 | https://ocw.mit.edu/courses/24-961-introduction-to-phonology-fall-2014/pages/syllabus/
+* The Sound Pattern of English | Noam Chomsky, Morris Halle | 1968 | classic | |
+
+@ morphology | Morphology | Break words into parts and explain how they combine.
+needs: introduction
+topics: morphemes; inflection; derivation; compounding; productivity; morphology and syntax
+hours: 80
+* What is Morphology? | Mark Aronoff, Kirsten Fudeman | | main | |
+* Understanding Morphology | Martin Haspelmath, Andrea D. Sims | 2nd ed., 2010 | next | |
+
+@ syntax | Syntax | Argue for a sentence structure from the evidence.
+needs: introduction
+topics: constituency; phrase structure; argument structure; movement; binding; cross-language variation
+hours: 130
+* Syntax: A Generative Introduction | Andrew Carnie | | main | MIT 24.904 | https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/syllabus/
+* Syntactic Structures | Noam Chomsky | 1957 | classic | |
+* Core Syntax: A Minimalist Approach | David Adger | 2003 | next | |
+
+@ semantics | Semantics | Compute a sentence's meaning from its parts.
+needs: introduction, philosophy/logic
+topics: truth conditions; sets and functions; compositionality; quantifiers; binding; tense and modality
+hours: 120
+* What is Meaning? Fundamentals of Formal Semantics | Paul Portner | 2005 | main | MIT 24.903 | https://ocw.mit.edu/courses/24-903-language-and-its-structure-iii-semantics-and-pragmatics-spring-2005/pages/syllabus/
+* Semantics in Generative Grammar | Irene Heim, Angelika Kratzer | 1998 | next | MIT 24.973 | https://ocw.mit.edu/courses/24-973-advanced-semantics-spring-2009/pages/readings/
+* Mathematical Methods in Linguistics | Barbara H. Partee, Alice ter Meulen, Robert E. Wall | 1990 | next | |
+
+@ pragmatics | Pragmatics | Explain what speakers mean beyond what they say.
+needs: semantics
+topics: implicature; speech acts; presupposition; deixis; context; politeness
+hours: 80
+* Pragmatics | Stephen C. Levinson | 1983 | main | |
+* Studies in the Way of Words | Paul Grice | 1989 | classic | |
+* Logic, Language and Meaning, Volume 1 | L. T. F. Gamut | 1991 | next | MIT 24.954 | https://ocw.mit.edu/courses/24-954-pragmatics-in-linguistic-theory-spring-2010/pages/syllabus/
+
+## Language in people and time | second year
+@ historical | Historical linguistics | Reconstruct earlier forms and trace how languages change.
+needs: phonology, morphology
+topics: sound change; analogy; comparative method; reconstruction; language families; contact
+hours: 110
+* Historical Linguistics: An Introduction | Lyle Campbell | 3rd ed., 2013 | main | MIT 24.914 | https://ocw.mit.edu/courses/24-914-language-variation-and-change-spring-2019/pages/readings/
+* Principles of Linguistic Change: Internal Factors | William Labov | 1994 | next | MIT 24.914 | https://ocw.mit.edu/courses/24-914-language-variation-and-change-spring-2019/pages/readings/
+* Trask's Historical Linguistics | R. L. Trask, Robert McColl Millar | | easier | |
+
+@ sociolinguistics | Sociolinguistics | Show how speech varies with people and settings.
+needs: introduction
+topics: variables; class and age; gender; style; attitudes; language planning
+hours: 90
+* Sociolinguistics: An Introduction to Language and Society | Peter Trudgill | 4th ed., 2000 | main | |
+* Sociolinguistic Patterns | William Labov | 1972 | classic | MIT 24.901 | https://ocw.mit.edu/courses/24-901-language-and-its-structure-i-phonology-fall-2010/pages/readings/
+* English with an Accent | Rosina Lippi-Green | | next | MIT 24.908 | https://ocw.mit.edu/courses/24-908-creole-languages-and-caribbean-identities-spring-2017/pages/readings/
+
+@ acquisition | Language acquisition | Explain how children learn what they were never taught.
+needs: syntax, phonology
+topics: first sounds; first words; early grammar; poverty of the stimulus; second language; disorders
+hours: 100
+* Language Acquisition: The Growth of Grammar | Maria Teresa Guasti | 2nd ed., 2017 | main | MIT 24.904 | https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/syllabus/
+* How Children Learn the Meanings of Words | Paul Bloom | 2000 | next | MIT 24.904 | https://ocw.mit.edu/courses/24-904-language-acquisition-spring-2022/pages/syllabus/
+* First Language Acquisition | Eve V. Clark | | next | |
+
+@ typology | Language typology | Compare languages and test claims about universals.
+needs: morphology, syntax
+topics: word order; alignment; case; universals; sampling; areal patterns
+hours: 90
+* Language Universals and Linguistic Typology | Bernard Comrie | 2nd ed., 1989 | main | |
+* Describing Morphosyntax | Thomas E. Payne | 1997 | next | |
+* The World Atlas of Language Structures Online | Matthew S. Dryer, Martin Haspelmath (eds.) | | free | | https://wals.info/
+
+@ bilingualism | Bilingualism and contact | Explain how two languages live in one mind and community.
+needs: introduction
+topics: bilingual children; code switching; pidgins and creoles; shift and death; education policy
+hours: 70
+* The Bilingualism Reader | Li Wei (ed.) | 2nd ed., 2007 | main | MIT 24.906J | https://ocw.mit.edu/courses/24-906j-linguistic-studies-of-bilingualism-fall-2012/pages/syllabus/
+* West Indians and their Language | Peter A. Roberts | 2007 | next | MIT 24.908 | https://ocw.mit.edu/courses/24-908-creole-languages-and-caribbean-identities-spring-2017/pages/readings/
+
+@ psycholinguistics | Psycholinguistics | Test how the mind produces and understands language in real time.
+needs: syntax, psychology/introduction
+topics: word recognition; sentence parsing; production; memory; brain and aphasia; experiments
+hours: 100
+* The Psychology of Language | Trevor A. Harley | | main | |
+* Psycholinguistics: Introduction and Applications | Lise Menn, Nina Dronkers | | easier | |
+
+## Methods and tools | third year
+@ fieldwork | Field linguistics | Describe an undocumented language with its speakers.
+needs: phonology, syntax
+topics: ethics and consent; elicitation; recording; transcription; glossing; grammar writing; archiving
+hours: 110
+* Linguistic Fieldwork: A Practical Guide | Claire Bowern | 2nd ed., 2015 | main | |
+* Describing Morphosyntax | Thomas E. Payne | 1997 | next | |
+
+@ quantitative | Quantitative linguistics | Design a study of language data and analyse it in R.
+needs: introduction, statistics/inference
+topics: corpora; experiment design; regression; mixed models; visualising data; reproducibility
+hours: 120
+* Analyzing Linguistic Data | R. H. Baayen | 2008 | main | |
+* Statistics for Linguists: An Introduction Using R | Bodo Winter | 2019 | easier | |
+
+@ computational | Computational linguistics | Build programs that parse and interpret text.
+needs: syntax, quantitative
+topics: tokenisation; n-grams; classification; parsing; word vectors; neural language models
+hours: 140
+* Speech and Language Processing | Daniel Jurafsky, James H. Martin | 3rd ed. draft | main | |
+* Natural Language Processing with Python | Steven Bird, Ewan Klein, Edward Loper | 2009 | easier | |
+* Speech and Language Processing (online draft) | Daniel Jurafsky, James H. Martin | | free | | https://web.stanford.edu/~jurafsky/slp3/
+
+## Advanced | final year and masters
+@ adv-phonetics | Acoustic phonetics | Read spectrograms and model how sounds are made and heard.
+needs: phonetics
+topics: waves; source and filter; vowel formants; consonant acoustics; perception; measurement
+hours: 100
+* Acoustic and Auditory Phonetics | Keith Johnson | 3rd ed., 2011 | main | MIT 24.915 | https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/pages/readings/
+* Acoustic Phonetics | Kenneth N. Stevens | 1999 | next | MIT 24.915 | https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/pages/readings/
+* Elements of Acoustic Phonetics | Peter Ladefoged | 2nd ed., 1995 | easier | MIT 24.915 | https://ocw.mit.edu/courses/24-915-linguistic-phonetics-fall-2015/pages/readings/
+
+@ adv-phonology | Phonological theory | Compare theories of sound patterns on hard data.
+needs: phonology
+topics: constraints; ranking; faithfulness; opacity; prosody; typology
+hours: 120
+* Doing Optimality Theory | John J. McCarthy | 2008 | main | MIT 24.961 | https://ocw.mit.edu/courses/24-961-introduction-to-phonology-fall-2014/pages/syllabus/
+* A Thematic Guide to Optimality Theory | John J. McCarthy | 2001 | next | MIT 24.961 | https://ocw.mit.edu/courses/24-961-introduction-to-phonology-fall-2014/pages/syllabus/
+
+@ adv-syntax | Syntactic theory | Read current syntax papers and test their claims.
+needs: syntax
+topics: phrase structure theory; Case; locality; phases; antisymmetry; alternative frameworks
+hours: 140
+* Minimalist Syntax: Exploring the Structure of English | Andrew Radford | 2004 | main | |
+* The Antisymmetry of Syntax | Richard S. Kayne | 1994 | next | |
+* Unaccusativity | Beth Levin, Malka Rappaport Hovav | 1995 | next | |
+
+@ adv-semantics | Advanced semantics | Analyse modality, tense and attitudes formally.
+needs: semantics
+topics: possible worlds; intensions; modals; conditionals; aspect; attitude reports
+hours: 110
+* Intensional Semantics | Kai von Fintel, Irene Heim | | main | |
+* Modality | Paul Portner | 2009 | next | MIT 24.973 | https://ocw.mit.edu/courses/24-973-advanced-semantics-spring-2009/pages/readings/
+
+## Research | doctoral start
+@ research | Linguistic research | Frame a question, gather evidence and publish.
+needs: phonology, syntax, semantics
+topics: argumentation; literature; data ethics; experiment or fieldwork; writing; conferences
+hours: 250
+* Research Methods in Linguistics | Robert J. Podesva, Devyani Sharma (eds.) | 2013 | main | |
+* The Cambridge Handbook of Linguistic Anthropology | N. J. Enfield, Paul Kockelman, Jack Sidnell (eds.) | 2014 | next | |

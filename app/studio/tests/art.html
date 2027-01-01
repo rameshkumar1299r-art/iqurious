@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>Art</title><style>body{margin:0;background:#fff}canvas{display:block}#log{font:13px monospace;white-space:pre-wrap}</style><canvas id="c"></canvas><div id="log"></div>
+<script type="module">
+import { person, bust, look, POSE } from '../people.js';
+const q = new URLSearchParams(location.search), set = q.get('set') || 'poses', c = document.getElementById('c'), g = c.getContext('2d'), log = s => { document.getElementById('log').textContent += s + '\n'; };
+addEventListener('error', e => log('ERR ' + e.message + ' ' + e.lineno)); const lab = (s, x, y) => { g.fillStyle = '#666'; g.font = '15px sans-serif'; g.textAlign = 'center'; g.fillText(s, x, y); };
+const grid = (L, cw, ch, cols, f) => { c.width = cw * cols; c.height = Math.ceil(L.length / cols) * ch; g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); L.forEach((z, i) => { const x = (i % cols + .5) * cw, y = (Math.floor(i / cols) + 1) * ch - 26; f(z, x, y, i); lab(typeof z === 'string' ? z : z[0], x, y + 20); }); };
+try {
+  if (set === 'poses') grid(Object.keys(POSE), 160, 230, 11, (z, x, y, i) => person(g, x, y, 1.7, ['Socrates', 'Alice', 'doctor', 'Bob', 'queen', 'worker', 'child', 'old man', 'Maria', 'Kant'][i % 10], { pose: z, t: 1.3 }));
+  if (set === 'who') grid((q.get('n') || 'Socrates,Plato,Aristotle,Descartes,Kant,Hume,Newton,Marx,Darwin,Nietzsche,Freud,Einstein,Marie Curie,Turing,Gandhi,Lincoln,Napoleon,Cleopatra,Shakespeare,Buddha,Confucius,Aquinas,Hamlet,Simone de Beauvoir,Martin Luther King,Rosa Parks,king,queen,soldier,knight,priest,monk,nun,farmer,worker,doctor,judge,police,thief,prisoner,teacher,professor,student,graduate,merchant,banker,artist,sailor,hunter,beggar,god,ghost,child,girl,old man,old woman,baby,Ann,Bob,Priya,Tom,Sara,John,Lucy').split(','), 170, 200, 11, (z, x, y, i) => bust(g, x, y - 82, 78, z, { t: i, mood: ['calm', 'happy', 'sad', 'angry', 'surprised'][i % 5] }));
+  if (set === 'props') { const A = await import('../things.js'); const N = q.get('n') ? q.get('n').split(',') : Object.keys(A.THINGS); grid(N, 130, 150, 14, (z, x, y) => A.icon(g, z, x, y - 52, 92)); }
+  if (set === 'places') { const A = await import('../things.js'); grid(Object.keys(A.PLACES), 470, 300, 4, (z, x, y) => { A.place(g, z, { x: x - 220, y: y - 262, w: 440, h: 262 }, 1.2, 1); person(g, x, y - 30, 1.2, 'Tom', { t: 1 }); }); }
+} catch (e) { log(e.stack); } document.title = 'done';
+</script>

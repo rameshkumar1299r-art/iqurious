@@ -1,0 +1,122 @@
+# A thrown ball | two motions at once
+> The ball keeps its sideways speed, but its upward speed changes all the time.
+projectile speed 20 angle 50
++ components
+
+# A pendulum | keeps time
+> Each swing takes the same time.
+pendulum length 1 angle 25
+
+# A stretched spring | pulls back
+spring k 20 mass 1
++ force
+
+# On a ramp | gravity splits in two
+incline 30 friction 0.2 mass 2
++ weight
++ normal
++ friction
++ components
+
+# Forces add up
+forces Box: weight 20 down; normal 20 up; push 15 right; friction 5 left
++ net
+
+# Opposite charges | reach for each other
+field + at (-2,0); - at (2,0)
+
+# A magnet
+field magnet
+
+# A travelling wave
+wave length 2 height 1
++ wavelength
++ amplitude
++ speed
+
+# Sound squeezes the air
+wave sound
+
+# Two ripples meet
+interference spacing 3
++ dark lines
+
+# Planets speed up near the Sun
+orbit stretch 0.55
++ equal areas
+
+# The inner planets
+orbit Sun: Mercury, Venus, Earth, Mars
+
+# A lens makes an image
+lens focus 10 object 25
+
+# Light bends
+refraction angle 50 from 1 to 1.5
+
+# One loop, one current
+circuit 12 V; 4 ohm; 8 ohm
+
+# Two paths | more current
+circuit 12 V; 4 ohm; 8 ohm parallel
+
+# Squeeze a gas | and it pushes back
+gas 60
++ heat
++ compress
+
+# Three states
+states solid, liquid, gas
+
+# Momentum is kept
+collision 2 kg at 3; 1 kg at -1
+
+# Water and methane
+molecule H2O, CH4, CO2
+
+# Balance it
+balance CH4 + O2 -> CO2 + H2O
+
+# Sodium has one to lose
+atom sodium
+
+# Where is the electron?
+orbital 1s, 2p, 3d
+
+# The hill before the fall
+energy reactants 50; peak 120; products 20
++ catalyst
+
+# Salt is a cube
+lattice NaCl
+
+# Acids and bases
+ph Lemon 2; Coffee 5; Water 7; Soap 10; Bleach 13
+
+# The double helix
+dna ATGCCGTAAGCT
++ unzip
+
+# How a neuron talks
+neuron
++ signal
+
+# Inside a cell
+cell nucleus, mitochondria, ribosomes, golgi, membrane
+
+# An outbreak | rises and burns out
+epidemic spread 2.5 days 160
++ vaccinate 40
+
+# Bubble sort
+sort 5 2 8 1 9 3 bubble
+
+# Halve it, halve it again
+search 23 in 2 5 8 12 16 23 38 56 72
+
+# A small network
+neural Pixels 4; Edges 6; Shapes 5; Answer 2
+
+# A tree you can search
+bintree 8 3 10 1 6 14 4 7 13
++ find 7

@@ -1,0 +1,24 @@
+# Sodium pump
+sodiumpump
+# ATP synthase
+atpsynthase
+# Electron transport chain
+echain
+# Lac operon
+operon
+# No lactose
+operon off
+# CRISPR
+crispr
+# Endocytosis
+endocytosis
+# Exocytosis
+exocytosis
+# Mirror twins
+chiral H, OH, CH3, COOH
+# Light through a liquid
+beerlambert 0.5
+# d6
+crystalfield d6
+# d3
+crystalfield d3

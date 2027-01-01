@@ -1,0 +1,110 @@
+# What does the field of a magnet look like?
+
+sketch
+part field blue
+streams: x' = (x - 12) / ((x - 12)^2 + y^2)^1.5 - (x + 12) / ((x + 12)^2 + y^2)^1.5, y' = y / ((x - 12)^2 + y^2)^1.5 - y / ((x + 12)^2 + y^2)^1.5, x -46 to 46, y -27 to 27, free 12 0 3, free -12 0 3, 22 from 12 0, 22 from -12 0
+part north coral
+ball: 0 0 3.6
+part south blue
+ball: 0 0 3.6
+put field at 0 0
+put north at 12 0
+put south at -12 0
+= The lines leave one pole: north
+= They return to the other: south
+
+# Why does a pendulum swing back, or go right round?
+
+sketch
+part map violet
+streams: x' = y, y' = -40 sin(x / 9), x -56 to 56, y -28 to 28, gap 3.2, heat = speed from blue over violet to coral
+put map at 0 0
+= Rings are swings, waves are full turns: map
+
+# How does a tree know where to branch?
+
+sketch
+part tree
+pattern w3: start X, X = F[+X][-X], turn 24 + 2 sin(1.4 t), times 10, shrink .78, vary 45, from brown over olive to green, tips leaf .9, size 56
+put tree at 0 0
+= One rule, used ten times: tree
+
+# How can a line have no end but fit on a page?
+
+sketch
+part flake blue
+pattern w.7: start F--F--F, F = F+F--F+F, turn 60, times min(4, floor(t / 1.6)), size 56
+put flake at 0 0
+= Every edge grows four smaller edges: flake
+
+# How does a plant grow by one rule?
+
+sketch
+part fern leaf
+pattern w1: start X, X = F+[[X]-X]-F[-FX]+X, F = FF, turn 22.5, times 5, shrink .97, thin .8, lean 18, from olive to green, size 58
+put fern at 0 0
+= The same small step, over and over: fern
+
+# What is hidden in z squared plus c?
+
+sketch
+part set
+colours: heat = mandelbrot(x / 22 - .7, y / 22), x -40 to 40, y -26 to 26, in night, steps 240
+put set at 0 0
+= A simple rule, an endless edge: set
+
+# How do sine waves add up to a corner?
+
+sketch
+knob n 1 to 15 at 1 then 15 "Waves"
+part axis grey
+plot curve w.5: x = u, y = 0, u -48 to 48
+part square grey
+plot curve w.6: x = u, y = -14 sign(sin(u / 8)), u -48 to 48
+part sum coral
+plot curve w1.3: x = u, y = -17.8 series(k, 1, n, sin((2 k - 1) u / 8) / (2 k - 1)), u -48 to 48, steps 600
+put axis at 0 0
+put square at 0 0
+put sum at 0 0
+= More waves, sharper corners: sum
+
+# What makes a coastline rough?
+
+sketch
+part land
+surface: z = 11 (noise(x / 16, y / 16) + .5 noise(x / 8, y / 8, 3) + .25 noise(x / 4, y / 4, 7)), x -34 to 34, y -34 to 34, in land, steps 80, contours 9, plain, turn 20 + 4 t
+put land at 0 0
+= Big bumps carry smaller bumps: land
+
+# Why do lungs hold so much air?
+
+sketch
+part lung
+pattern w4: start F[+X][-X], X = F[+X][-X], turn 34, times 9, shrink .78, vary 16, lean 180, from blue over violet to coral, tips coral .7, size 56
+put lung at 0 0
+= Two, four, eight: five hundred tiny ends: lung
+
+# How do two charges push each other away?
+
+sketch
+knob gap 8 to 30 at 26 then 10 "Distance"
+part field gold
+streams: x' = (x - gap / 2) / ((x - gap / 2)^2 + y^2)^1.5 + (x + gap / 2) / ((x + gap / 2)^2 + y^2)^1.5, y' = y / ((x - gap / 2)^2 + y^2)^1.5 + y / ((x + gap / 2)^2 + y^2)^1.5, x -46 to 46, y -27 to 27
+part one coral
+ball: 0 0 2.6
+part two coral
+ball: 0 0 2.6
+put field at 0 0
+put one at 0 0
+put two at 0 0
+drive one.x = gap / 2
+drive two.x = -gap / 2
+= The lines bend away from each other: field
+
+# How does a dragon curve fold?
+
+sketch
+part dragon violet
+pattern w.7: start FX, X = X+YF+, Y = -FX-Y, turn 90, times 10, from blue over violet to coral, size 58
+put dragon at 0 0
+= Fold a strip ten times, then open it: dragon

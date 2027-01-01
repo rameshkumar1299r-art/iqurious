@@ -1,0 +1,46 @@
+# Slope is a speed | rise over run
+> Walk along the curve and the ground tilts.
+graph y=x^2 from -2 to 3
++ tangent 1
+~ coral and gold, on rings, rises
+= f'(1) = 2 // rise over run
+- steeper means faster
+
+# Forces add | as arrows
+> Two pushes make one.
+forces weight 3 down; push 5 right
+~ teal, on a disc
+= F = m a
+
+# Blood goes round twice | one pump, two loops
+> The heart is two pumps side by side.
+plate heart
+~ left, huge
+- right side feeds the lungs
+- left side feeds the body
+
+# Water | two hydrogens, one oxygen
+> A bent molecule.
+molecule H2O
+~ on waves, unfolds
+
+# Searching by halves | throw half away each time
+> Each look removes half.
+flow Look in the middle -> Too big? go left -> Too small? go right -> Found
+~ plum and mustard, on squares
+
+# One sentence
+> This is the whole idea.
+"The slope is the speed."
+
+# Growth
+> It doubles.
+bars 1, 2, 4, 8, 16
+~ on hills, grows
+- each step doubles
+
+# The sphere
+> A solid ball.
+plate Sphere
+~ emerald, on contours
+= V = 4/3 pi r^3

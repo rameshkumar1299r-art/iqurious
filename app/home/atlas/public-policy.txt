@@ -1,0 +1,139 @@
+field: public-policy
+name: Public Policy
+group: Law and government
+about: Design, choose and judge government action on public problems.
+near: economics, political-science, law, management, development-studies
+
+## Foundations | what policy is
+@ intro | Introduction to policy | Explain how a problem becomes a government programme.
+topics: public problems; agenda setting; policy cycle; actors; instruments; implementation
+hours: 60
+* Understanding Public Policy | Paul Cairney |  | main | LSE GV263 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV263.htm
+* Understanding Public Policy | Thomas R. Dye |  | easier |  | 
+
+@ institutions | Government institutions | Know who decides, spends and delivers.
+topics: legislature; executive; courts; bureaucracy; local government; budgets
+hours: 60
+* How to Run a Government | Michael Barber | 2015 | easier |  | 
+* Public Administration and Public Affairs | Nicholas Henry |  | main |  | 
+* Bureaucracy | James Q. Wilson | 1989 | next | MIT 11.235 | https://ocw.mit.edu/courses/11-235-analyzing-projects-and-organizations-fall-2009/pages/readings/
+
+## Toolkit | the core of a policy degree
+@ microecon | Economics for policy | Use market reasoning on policy problems.
+needs: intro, economics/microeconomics
+topics: efficiency; market failure; incidence; externalities; public goods; equity
+hours: 90
+* Microeconomics for Public Decisions | Anke S. Kessler |  | free |  | 
+* Public Finance and Public Policy | Jonathan Gruber |  | main | LSE EC325 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC325.htm
+* Economics of the Public Sector | Joseph E. Stiglitz, Jay K. Rosengard |  | next | LSE GY447 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY447.htm
+
+@ analysis | Policy analysis | Compare options and recommend one.
+needs: intro
+topics: problem definition; criteria; alternatives; trade-offs; memos; stakeholder views
+hours: 90
+* A Practical Guide for Policy Analysis | Eugene Bardach, Eric M. Patashnik |  | main | LSE GV343 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV343.htm
+* Policy Analysis: Concepts and Practice | David L. Weimer, Aidan R. Vining |  | next | LSE GV4E9 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4E9.htm
+* Policy Paradox | Deborah Stone |  | next | MIT 11.800 | https://ocw.mit.edu/courses/11-800-doctoral-research-seminar-knowledge-in-the-public-arena-spring-2007/pages/readings/
+
+@ statistics | Data for policy | Read and produce evidence from data.
+needs: intro
+topics: description; sampling; inference; regression; visualisation; survey data
+hours: 110
+* Statistics for Public Policy | Jeremy G. Weber | 2024 | main |  | 
+* OpenIntro Statistics | David Diez, Mine Çetinkaya-Rundel, Christopher Barr | 4th ed., 2019 | free |  | 
+
+@ process | The policy process | Use theories of why policies change.
+needs: intro
+topics: multiple streams; punctuated equilibrium; advocacy coalitions; learning; diffusion
+hours: 70
+* Theories of the Policy Process | Christopher M. Weible, Paul A. Sabatier |  | main | LSE GV477 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV477.htm
+* Agendas, Alternatives, and Public Policies | John W. Kingdon |  | classic | MIT 11.002J | https://ocw.mit.edu/courses/11-002j-making-public-policy-fall-2014/pages/readings/
+* Agendas and Instability in American Politics | Frank R. Baumgartner, Bryan D. Jones |  | next | MIT 11.800 | https://ocw.mit.edu/courses/11-800-doctoral-research-seminar-knowledge-in-the-public-arena-spring-2007/pages/readings/
+
+@ cost-benefit | Cost-benefit analysis | Value a project's gains and losses in money.
+needs: microecon
+topics: willingness to pay; discounting; shadow prices; value of a life; risk; distribution
+hours: 80
+* Cost-Benefit Analysis: Concepts and Practice | Anthony E. Boardman, David H. Greenberg, Aidan R. Vining, David L. Weimer |  | main | LSE GY455 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY455.htm
+* The Green Book | HM Treasury |  | free |  | 
+
+@ evaluation | Programme evaluation | Find out whether a programme worked.
+needs: statistics
+topics: theory of change; randomised trials; matching; difference-in-differences; discontinuity; costs
+hours: 100
+* Impact Evaluation in Practice | Paul J. Gertler, Sebastian Martinez, Patrick Premand, Laura B. Rawlings, Christel M. J. Vermeersch | 2nd ed., 2016 | free | LSE HP426 | https://www.lse.ac.uk/resources/calendar/courseGuides/HP/2026_HP426.htm
+* Mastering 'Metrics | Joshua D. Angrist, Jörn-Steffen Pischke | 2015 | main | LSE EC1C1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1C1.htm
+* Evaluation: A Systematic Approach | Peter H. Rossi, Mark W. Lipsey, Gary T. Henry |  | next |  | 
+
+@ management | Public management | Lead organisations that deliver services.
+needs: institutions
+topics: public value; performance; contracting; networks; leadership; digital government
+hours: 70
+* Creating Public Value | Mark H. Moore | 1995 | main | MIT 11.958 | https://ocw.mit.edu/courses/11-958-getting-things-implemented-strategy-people-performance-and-leadership-january-iap-2009/pages/readings/
+* Implementation | Jeffrey L. Pressman, Aaron Wildavsky |  | classic |  | 
+* Street-Level Bureaucracy | Michael Lipsky | 1980 | classic | MIT 17.588 | https://ocw.mit.edu/courses/17-588-field-seminar-in-comparative-politics-spring-2024/pages/readings/
+
+@ ethics | Ethics of policy | Defend the values behind a choice.
+needs: analysis, philosophy/ethics
+topics: welfare; rights; justice; paternalism; liberty; public reason
+hours: 60
+* Ethics and Public Policy | Jonathan Wolff |  | main |  | 
+* Justice | Michael J. Sandel | 2009 | easier |  | 
+
+## Policy areas | apply the tools
+@ social-policy | Social policy | Assess welfare, pensions and family support.
+needs: microecon
+topics: welfare state; social insurance; pensions; poverty programmes; housing; care
+hours: 80
+* Economics of the Welfare State | Nicholas Barr |  | main |  | 
+* The Three Worlds of Welfare Capitalism | Gøsta Esping-Andersen | 1990 | next |  | 
+
+@ health-education | Health and education policy | Compare ways of paying for and delivering services.
+needs: analysis
+topics: financing; access; quality; incentives; workforce; inequality
+hours: 80
+* Getting Health Reform Right | Marc J. Roberts, William Hsiao, Peter Berman, Michael R. Reich | 2004 | main |  | 
+* The Race between Education and Technology | Claudia Goldin, Lawrence F. Katz | 2008 | next | LSE EH426A | https://www.lse.ac.uk/resources/calendar/courseGuides/EH/2026_EH426A.htm
+
+@ environment | Environmental and climate policy | Choose tools against pollution and warming.
+needs: cost-benefit
+topics: taxes; permits; standards; subsidies; adaptation; international deals
+hours: 70
+* Markets and the Environment | Nathaniel O. Keohane, Sheila M. Olmstead |  | main | LSE GY222 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY222.htm
+* The Climate Casino | William Nordhaus | 2013 | easier |  | 
+
+@ regulation | Regulation | Design and supervise rules for markets and risks.
+needs: microecon
+topics: reasons to regulate; command and incentives; responsive regulation; agencies; capture; risk
+hours: 70
+* Understanding Regulation | Robert Baldwin, Martin Cave, Martin Lodge |  | main | LSE GV488 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV488.htm
+* Responsive Regulation | Ian Ayres, John Braithwaite | 1992 | next | LSE LL434E | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL434E.htm
+
+@ behavioural-policy | Behavioural policy | Test low-cost changes that help people choose.
+needs: evaluation
+topics: biases; defaults; reminders; framing; trials; limits and ethics
+hours: 50
+* Nudge | Richard H. Thaler, Cass R. Sunstein | 2008 | main | LSE GV4H6 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4H6.htm
+* Inside the Nudge Unit | David Halpern | 2015 | easier | LSE HP428 | https://www.lse.ac.uk/resources/calendar/courseGuides/HP/2026_HP428.htm
+
+@ indian-policy | Policy in India | Analyse how Indian programmes are made and delivered.
+needs: analysis
+topics: Union and state roles; budgets; welfare delivery; state capacity; digital public systems; reform
+hours: 70
+* In Service of the Republic | Vijay Kelkar, Ajay Shah | 2019 | main |  | 
+* Public Policy in India | Rajesh Chakrabarti, Kaushiki Sanyal |  | next |  | 
+
+## Research | advanced study
+@ advanced-methods | Advanced policy methods | Combine causal, simulation and qualitative evidence.
+needs: evaluation, cost-benefit
+topics: causal designs; microsimulation; evidence synthesis; qualitative inquiry; forecasting
+hours: 140
+* Mostly Harmless Econometrics | Joshua D. Angrist, Jörn-Steffen Pischke | 2009 | main | LSE EC333 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC333.htm
+* Evidence-Based Policy | Nancy Cartwright, Jeremy Hardie | 2012 | next | LSE GV4F4 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4F4.htm
+
+@ research | Policy research | Produce research that decision makers can use.
+needs: advanced-methods, process
+topics: question; design; data; ethics; synthesis; communication
+hours: 300
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Thinking in Time | Richard E. Neustadt, Ernest R. May | 1986 | next |  | 

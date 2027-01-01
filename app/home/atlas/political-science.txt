@@ -1,0 +1,151 @@
+field: political-science
+name: Political Science
+group: Law and government
+about: Understand who holds power, how they get it and how they use it.
+near: international-relations, public-policy, law, economics, sociology, history
+
+## First steps | the vocabulary of politics
+@ intro | Introduction to politics | Use the basic ideas of state, power and democracy.
+topics: power; state; regimes; ideologies; institutions; participation; policy
+hours: 70
+* Politics | Andrew Heywood |  | main |  | 
+* Essentials of Comparative Politics | Patrick H. O'Neil |  | next |  | 
+* Politics: A Very Short Introduction | Kenneth Minogue | 1995 | easier |  | 
+
+@ methods | Political methods | Design a study that could prove you wrong.
+needs: intro
+topics: questions and theories; concepts and measurement; case selection; comparison; causation; surveys and fieldwork
+hours: 90
+* The Fundamentals of Political Science Research | Paul M. Kellstedt, Guy D. Whitten |  | main | LSE GV249 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV249.htm
+* Designing Social Inquiry | Gary King, Robert O. Keohane, Sidney Verba | 1994 | next | LSE GV249 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV249.htm
+* Case Studies and Theory Development in the Social Sciences | Alexander L. George, Andrew Bennett | 2005 | next | LSE IR485 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR485.htm
+
+## First year | the main branches
+@ comparative | Comparative politics | Compare how countries are governed and why they differ.
+needs: intro
+topics: state building; democracy; authoritarianism; executives and legislatures; electoral systems; parties; political economy
+hours: 120
+* Principles of Comparative Politics | William Roberts Clark, Matt Golder, Sona Nadenichek Golder |  | main |  | 
+* Comparative Government and Politics | John McCormick, Rod Hague, Martin Harrop |  | easier |  | 
+* Patterns of Democracy | Arend Lijphart | 2nd ed., 2012 | next | LSE GV264 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV264.htm
+
+@ theory | Political theory | Argue about justice, liberty and authority from the great texts.
+needs: intro
+topics: Plato and Aristotle; Machiavelli; Hobbes; Locke; Rousseau; Mill; Marx
+hours: 130
+* Political Thinkers | David Boucher, Paul Kelly |  | main | LSE GV100 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV100.htm
+* The Republic | Plato |  | classic | MIT 15.270 | https://ocw.mit.edu/courses/15-270-ethical-practice-leading-through-professionalism-social-responsibility-and-system-design-spring-2016/pages/readings/
+* Leviathan | Thomas Hobbes | 1651 | classic | LSE GV100 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV100.htm
+* On Liberty | John Stuart Mill | 1859 | classic | LSE GV100 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV100.htm
+
+@ american | American politics | Explain how the United States is governed.
+needs: intro
+topics: constitution; federalism; Congress; presidency; courts; parties; elections; public opinion
+hours: 90
+* American Government: Power and Purpose | Theodore J. Lowi, Benjamin Ginsberg, Kenneth A. Shepsle, Stephen Ansolabehere |  | main |  | 
+* The Logic of American Politics | Samuel Kernell, Gary C. Jacobson, Thad Kousser |  | next |  | 
+* Democracy in America | Alexis de Tocqueville | 1835 | classic | MIT 17.588 | https://ocw.mit.edu/courses/17-588-field-seminar-in-comparative-politics-spring-2024/pages/readings/
+
+@ indian-politics | Indian politics | Explain how India's democracy works.
+needs: intro
+topics: constitution; Parliament; federalism; parties and elections; caste; religion; political economy
+hours: 90
+* The Oxford Companion to Politics in India | Niraja Gopal Jayal, Pratap Bhanu Mehta | 2010 | main | LSE GV338 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV338.htm
+* India After Gandhi | Ramachandra Guha | 2007 | easier | LSE AN350 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN350.htm
+* The Idea of India | Sunil Khilnani | 1997 | next | LSE AN350 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN350.htm
+
+@ ir-intro | International politics | Explain war, cooperation and order between states.
+needs: intro
+topics: realism; liberalism; constructivism; security; institutions; trade; global issues
+hours: 90
+* World Politics: Interests, Interactions, Institutions | Jeffry A. Frieden, David A. Lake, Kenneth A. Schultz |  | main | MIT 17.41 | https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/readings/
+* The Globalization of World Politics | John Baylis, Steve Smith, Patricia Owens |  | easier | MIT 17.914 | https://ocw.mit.edu/courses/17-914-international-politics-in-the-new-century-via-simulation-interactive-gaming-and-edutainment-january-iap-2005/pages/readings/
+
+## Intermediate | tools and themes
+@ statistics | Quantitative political analysis | Test political claims with data.
+needs: methods
+topics: description; sampling; tests; regression; interpretation; experiments; software
+hours: 120
+* Quantitative Social Science: An Introduction | Kosuke Imai | 2017 | main |  | 
+* Real Stats | Michael A. Bailey |  | easier |  | 
+* Data Analysis Using Regression and Multilevel/Hierarchical Models | Andrew Gelman, Jennifer Hill | 2007 | next |  | 
+
+@ formal-theory | Formal political theory | Model strategic political choices.
+needs: methods
+topics: rational choice; social choice; spatial voting; games; collective action; bargaining; agenda control
+hours: 110
+* Analyzing Politics | Kenneth A. Shepsle |  | main | LSE GV225 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV225.htm
+* Political Game Theory | Nolan McCarty, Adam Meirowitz | 2007 | next | MIT 17.810 | https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/readings/
+* The Logic of Collective Action | Mancur Olson | 1965 | classic | MIT 17.20 | https://ocw.mit.edu/courses/17-20-introduction-to-the-american-political-process-fall-2020/pages/readings/
+
+@ elections | Elections and parties | Explain how votes become power.
+needs: comparative
+topics: electoral systems; turnout; voting behaviour; party systems; campaigns; representation
+hours: 80
+* Comparing Democracies | Lawrence LeDuc, Richard G. Niemi, Pippa Norris |  | main |  | 
+* An Economic Theory of Democracy | Anthony Downs | 1957 | classic | LSE GV4N4 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4N4.htm
+* Making Votes Count | Gary W. Cox | 1997 | next | LSE GV454 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV454.htm
+
+@ political-economy | Political economy | Explain how markets and states shape each other.
+needs: comparative, economics/macroeconomics
+topics: property and growth; varieties of capitalism; welfare states; globalisation; money and trade politics
+hours: 90
+* Varieties of Capitalism | Peter A. Hall, David Soskice | 2001 | main | MIT 17.100J | https://ocw.mit.edu/courses/17-100j-political-economy-i-spring-2016/pages/readings/
+* The Three Worlds of Welfare Capitalism | Gøsta Esping-Andersen | 1990 | next |  | 
+* Why Nations Fail | Daron Acemoglu, James A. Robinson | 2012 | easier | LSE EC241 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC241.htm
+
+@ institutions | States and institutions | Explain why states and rules take their forms.
+needs: comparative
+topics: state formation; bureaucracy; institutional change; path dependence; revolutions
+hours: 90
+* States and Social Revolutions | Theda Skocpol | 1979 | main | LSE GV248 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV248.htm
+* Seeing Like a State | James C. Scott | 1998 | next | LSE GV340 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV340.htm
+* The Origins of Political Order | Francis Fukuyama | 2011 | easier | MIT 17.50 | https://ocw.mit.edu/courses/17-50-introduction-to-comparative-politics-fall-2022/pages/readings/
+* Institutions, Institutional Change and Economic Performance | Douglass C. North | 1990 | next | MIT 17.100J | https://ocw.mit.edu/courses/17-100j-political-economy-i-spring-2016/pages/readings/
+
+@ democratisation | Democracy and dictatorship | Explain why regimes change or survive.
+needs: comparative
+topics: waves of democracy; transitions; authoritarian rule; breakdown; backsliding
+hours: 80
+* How Democracies Die | Steven Levitsky, Daniel Ziblatt | 2018 | easier | LSE GV245 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV245.htm
+* Democracy and Its Critics | Robert A. Dahl | 1989 | classic | MIT 17.50 | https://ocw.mit.edu/courses/17-50-introduction-to-comparative-politics-fall-2022/pages/readings/
+* Democratization | Christian W. Haerpfer, Patrick Bernhagen, Christian Welzel, Ronald F. Inglehart |  | main |  | 
+* Problems of Democratic Transition and Consolidation | Juan J. Linz, Alfred Stepan | 1996 | next | LSE GV4E1 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4E1.htm
+
+@ contemporary-theory | Contemporary political theory | Defend a view on justice today.
+needs: theory
+topics: liberalism; libertarianism; communitarianism; republicanism; feminism; multiculturalism; global justice
+hours: 110
+* Contemporary Political Philosophy | Will Kymlicka | 2nd ed., 2001 | main |  | 
+* A Theory of Justice | John Rawls | 1971 | next | LSE GV262 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV262.htm
+* Anarchy, State, and Utopia | Robert Nozick | 1974 | next | LSE GV262 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV262.htm
+
+@ conflict | Conflict and violence | Explain civil wars, protest and terrorism.
+needs: comparative, ir-intro
+topics: causes of civil war; insurgency; ethnic conflict; social movements; repression; peace settlements
+hours: 80
+* The Logic of Violence in Civil War | Stathis N. Kalyvas | 2006 | main | LSE GV4A8 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4A8.htm
+* Power in Movement | Sidney Tarrow |  | next | MIT 17.509 | https://ocw.mit.edu/courses/17-509-social-movements-in-comparative-perspective-spring-2005/pages/readings/
+* Ethnic Groups in Conflict | Donald L. Horowitz | 1985 | classic | LSE GV4K7 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4K7.htm
+
+## Research | graduate study
+@ causal-methods | Causal methods | Identify political causes with modern designs.
+needs: statistics
+topics: potential outcomes; experiments; instruments; discontinuities; difference-in-differences; sensitivity
+hours: 130
+* Mostly Harmless Econometrics | Joshua D. Angrist, Jörn-Steffen Pischke | 2009 | main | LSE EC333 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC333.htm
+* Field Experiments: Design, Analysis, and Interpretation | Alan S. Gerber, Donald P. Green | 2012 | next | LSE GV249 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV249.htm
+
+@ qualitative | Qualitative methods | Gather and weigh interview and archive evidence.
+needs: methods
+topics: process tracing; interviews; ethnography; archives; comparative history; set methods
+hours: 100
+* Process Tracing | Andrew Bennett, Jeffrey T. Checkel | 2015 | main | MIT 11.233 | https://ocw.mit.edu/courses/11-233-research-design-for-policy-analysis-and-planning-fall-2007/pages/readings/
+* Rethinking Social Inquiry | Henry E. Brady, David Collier | 2nd ed., 2010 | next | LSE GV4N1 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4N1.htm
+
+@ research | Political science research | Produce and defend an original study.
+needs: causal-methods, qualitative, formal-theory
+topics: literature review; puzzle; research design; data; writing; peer review
+hours: 350
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Guide to Methods for Students of Political Science | Stephen Van Evera | 1997 | next | MIT 17.428 | https://ocw.mit.edu/courses/17-428-american-foreign-policy-theory-and-method-fall-2004/pages/readings/

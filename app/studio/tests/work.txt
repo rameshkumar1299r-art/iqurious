@@ -1,0 +1,36 @@
+# Quadrants
+quadrants
+# Quadrants
+quadrants Lions: big, loud | Mice: tiny | Whales: huge, quiet | Birds: light; across noisy, quiet; up big, small
+# Bcg
+bcg
+# Controlchart
+controlchart
+# Pareto
+pareto
+# Fishbone
+fishbone
+# Kanban
+kanban
+# Eoq
+eoq
+# Doseresponse
+doseresponse
+# Druglevel
+druglevel
+# Kaplanmeier
+kaplanmeier
+# Forestplot
+forestplot
+# Screening
+screening
+# Hypnogram
+hypnogram
+# Synapse
+synapse
+# Vowelchart
+vowelchart
+# Sonnet
+sonnet
+# Limerick
+limerick

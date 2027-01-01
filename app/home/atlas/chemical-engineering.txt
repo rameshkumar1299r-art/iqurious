@@ -1,0 +1,116 @@
+field: chemical-engineering
+name: Chemical Engineering
+group: Engineering
+about: Turn raw materials into useful products safely, at large scale.
+near: chemistry, materials-science, biomedical-engineering, mechanical-engineering
+
+## School foundations | chemistry and balances
+@ process-thinking | Balances and Processes | Track mass and energy through a process.
+needs: chemistry/general-chemistry
+topics: units; process flow diagrams; mass balances; energy balances; recycle
+hours: 90
+* Elementary Principles of Chemical Processes | Richard M. Felder, Ronald W. Rousseau, Lisa G. Bullard | 4th ed. | main |  | 
+* Basic Principles and Calculations in Chemical Engineering | David M. Himmelblau, James B. Riggs |  | easier |  | 
+
+## First year | physical chemistry and programming
+@ physical-chemistry | Physical Chemistry | Use thermodynamics, kinetics and molecular ideas.
+needs: chemistry/general-chemistry, mathematics/calculus
+topics: gases; thermodynamic laws; chemical equilibrium; phase equilibrium; rate laws; molecular basics
+hours: 120
+* Physical Chemistry | Peter Atkins, Julio de Paula |  | main |  | 
+* Physical Chemistry | Thomas Engel, Philip Reid |  | easier | MIT 3.012 | https://ocw.mit.edu/courses/3-012-fundamentals-of-materials-science-fall-2005/pages/syllabus/
+
+@ numerical-methods | Numerical Methods for Engineers | Solve engineering equations on a computer.
+needs: mathematics/differential-equations, mathematics/linear-algebra, computer-science/programming
+topics: linear and nonlinear systems; differential equations; optimisation; boundary value problems; parameter fitting
+hours: 100
+* Numerical Methods for Chemical Engineering: Applications in MATLAB | Kenneth J. Beers | 2006 | main | MIT 10.34 | https://ocw.mit.edu/courses/10-34-numerical-methods-applied-to-chemical-engineering-fall-2015/pages/syllabus/
+* Numerical Methods for Engineers | Steven C. Chapra, Raymond P. Canale |  | easier | MIT 2.29 | https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/pages/syllabus/
+
+## Core undergraduate | thermodynamics, transport and reaction
+@ thermodynamics | Chemical Engineering Thermodynamics | Predict equilibria of real mixtures.
+needs: process-thinking, physical-chemistry, mathematics/multivariable-calculus
+topics: laws; properties of fluids; fugacity; activity; phase equilibria; reaction equilibria
+hours: 130
+* Introduction to Chemical Engineering Thermodynamics | J. M. Smith, H. C. Van Ness, M. M. Abbott |  | main |  | 
+* Molecular Thermodynamics of Fluid-Phase Equilibria | John M. Prausnitz, Rüdiger N. Lichtenthaler, Edmundo Gomes de Azevedo | 3rd ed., 1999 | next |  | 
+
+@ fluid-mechanics | Fluid Mechanics | Design piping and predict flow.
+needs: process-thinking, mathematics/multivariable-calculus
+topics: statics; balances; laminar and turbulent flow; pipes and pumps; packed beds
+hours: 100
+* Fluid Mechanics for Chemical Engineers | James O. Wilkes |  | main |  | 
+* Fluid Mechanics | Frank M. White |  | easier | MIT 2.06 | https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/syllabus/
+
+@ heat-mass-transfer | Heat and Mass Transfer | Calculate rates of heat and species transport.
+needs: fluid-mechanics, mathematics/differential-equations
+topics: conduction; convection; diffusion; transfer coefficients; exchangers; analogies
+hours: 120
+* Fundamentals of Heat and Mass Transfer | Frank P. Incropera, David P. DeWitt | 5th ed., 2001 | main | MIT 10.302 | https://ocw.mit.edu/courses/10-302-transport-processes-fall-2004/pages/syllabus/
+* Diffusion: Mass Transfer in Fluid Systems | E. L. Cussler | 2nd ed., 1997 | next | MIT 10.302 | https://ocw.mit.edu/courses/10-302-transport-processes-fall-2004/pages/syllabus/
+
+@ reaction-engineering | Reaction Engineering | Size and operate chemical reactors.
+needs: thermodynamics, heat-mass-transfer
+topics: rate laws; ideal reactors; multiple reactions; heat effects; catalysis; diffusion limits
+hours: 130
+* Elements of Chemical Reaction Engineering | H. Scott Fogler | 4th ed., 2006 | main | MIT 10.37 | https://ocw.mit.edu/courses/10-37-chemical-and-biological-reaction-engineering-spring-2007/pages/syllabus/
+* Chemical Reaction Engineering | Octave Levenspiel | 3rd ed., 1999 | easier | MIT 10.37 | https://ocw.mit.edu/courses/10-37-chemical-and-biological-reaction-engineering-spring-2007/pages/syllabus/
+* Chemical Engineering Kinetics | J. M. Smith | 3rd ed., 1981 | classic | MIT 10.37 | https://ocw.mit.edu/courses/10-37-chemical-and-biological-reaction-engineering-spring-2007/pages/syllabus/
+
+@ separations | Separation Processes | Design distillation, absorption and membranes.
+needs: thermodynamics, heat-mass-transfer
+topics: distillation; absorption; extraction; adsorption; membranes; crystallisation
+hours: 120
+* Separation Process Principles | J. D. Seader, Ernest J. Henley, D. Keith Roper |  | main |  | 
+* Unit Operations of Chemical Engineering | Warren L. McCabe, Julian C. Smith, Peter Harriott |  | easier |  | 
+
+## Advanced undergraduate | control, design and safety
+@ process-control | Process Dynamics and Control | Keep a plant at its set points.
+needs: reaction-engineering, mathematics/differential-equations
+topics: dynamic models; Laplace transforms; feedback; tuning; stability; advanced strategies
+hours: 100
+* Process Control | Thomas E. Marlin | 2nd ed., 2000 | main | MIT 10.450 | https://ocw.mit.edu/courses/10-450-process-dynamics-operations-and-control-spring-2006/pages/syllabus/
+* Process Dynamics and Control | Dale E. Seborg, Thomas F. Edgar, Duncan A. Mellichamp |  | easier |  | 
+
+@ process-design | Process and Plant Design | Design a whole process and cost it.
+needs: separations, reaction-engineering
+topics: flowsheets; heat integration; equipment sizing; economics; optimisation
+hours: 140
+* Chemical Engineering Design | Gavin Towler, Ray Sinnott |  | main |  | 
+* Analysis, Synthesis, and Design of Chemical Processes | Richard Turton and others |  | next |  | 
+
+@ process-safety | Process Safety | Find hazards before they cause harm.
+needs: process-thinking
+topics: toxicity; fire and explosion; relief systems; hazard studies; risk; case histories
+hours: 60
+* Chemical Process Safety: Fundamentals with Applications | Daniel A. Crowl, Joseph F. Louvar |  | main |  | 
+* What Went Wrong? | Trevor Kletz |  | classic |  | 
+
+@ biochemical-engineering | Biochemical Engineering | Design processes that use cells and enzymes.
+needs: reaction-engineering, biology/cell-biology
+topics: enzyme kinetics; cell growth; bioreactors; sterilisation; downstream processing
+hours: 90
+* Bioprocess Engineering Principles | Pauline M. Doran | 2nd ed., 2013 | main |  | 
+* Bioprocess Engineering: Basic Concepts | Michael L. Shuler, Fikret Kargı |  | next |  | 
+
+## Graduate and research | transport theory, polymers and electrochemistry
+@ transport-phenomena | Transport Phenomena | Solve coupled momentum, heat and mass problems.
+needs: heat-mass-transfer, mathematics/pde
+topics: shell balances; equations of change; boundary layers; scaling; multicomponent transport
+hours: 140
+* Transport Phenomena | R. Byron Bird, Warren E. Stewart, Edwin N. Lightfoot | 2nd ed., 2001 | main | MIT 10.302 | https://ocw.mit.edu/courses/10-302-transport-processes-fall-2004/pages/syllabus/
+* Analysis of Transport Phenomena | William M. Deen | 2nd ed., 2012 | next |  | 
+
+@ polymers | Polymer Science and Engineering | Make polymers with chosen properties.
+needs: reaction-engineering, chemistry/organic-chemistry
+topics: step and chain growth; molecular weight; copolymers; reactors; structure and properties
+hours: 100
+* Principles of Polymerization | George Odian | 4th ed., 2004 | main | MIT 10.569 | https://ocw.mit.edu/courses/10-569-synthesis-of-polymers-fall-2006/pages/syllabus/
+* Introduction to Polymers | Robert J. Young, Peter A. Lovell | 2nd ed. | easier | MIT 3.063 | https://ocw.mit.edu/courses/3-063-polymer-physics-spring-2007/pages/syllabus/
+
+@ electrochemical | Electrochemical Engineering | Analyse batteries, fuel cells and electrolysers.
+needs: thermodynamics, heat-mass-transfer
+topics: electrode kinetics; potentials; porous electrodes; transport; devices
+hours: 90
+* Electrochemical Systems | John Newman, Karen E. Thomas-Alyea | 3rd ed., 2004 | main | MIT 10.626 | https://ocw.mit.edu/courses/10-626-electrochemical-energy-systems-spring-2014/pages/syllabus/
+* Electrochemical Methods: Fundamentals and Applications | Allen J. Bard, Larry R. Faulkner |  | next | MIT 10.626 | https://ocw.mit.edu/courses/10-626-electrochemical-energy-systems-spring-2014/pages/syllabus/

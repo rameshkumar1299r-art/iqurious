@@ -1,0 +1,78 @@
+# A tune
+music C4 C4 G4 G4 A4 A4 G4:h
+
+# A scale
+music D major scale
+
+# A chord
+music A minor chord; C F A; r; Bb2
+
+# Sentence parts
+sentence The old fox (subject) | jumped (verb) | over the stone wall (place)
+
+# Word parts
+word tele (far) + phone (sound) = telephone
+
+# Word history
+word portare (Latin, to carry) -> porter (Old French) -> porter
+
+# Three branches
+pillars Legislature (makes laws) | Executive (carries them out) | Courts (judge disputes) ; top The State
+
+# In court
+court judge (keeps order); prosecution; defence; jury (decides the facts); witness
+
+# Spanish opening
+chess 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Bxc6 dxc6 5. O-O
+
+# An ending
+chess white Kg6 Qh7; black Kh8
+
+# Passing move
+pitch 4-3-3; pass 8 -> 11 -> 9 -> goal
+
+# Two teams
+football 4-4-2 vs 4-2-3-1
+
+# Field places
+cricket slip; cover; mid on; square leg; fine leg; bowler; wicketkeeper
+
+# Basketball
+basketball pass 1 -> 2 -> 4 -> basket
+
+# Tennis
+tennis
+
+# Budget
+pie Rent 40% | Food 25% | Travel 10%
+
+# Clock
+clock 3:45
++ 4:15
+
+# Cross
+punnett Bb x Bb ; brown = B ; blue = b
+
+# Opposites
+colourwheel complementary blue
+
+# Plot
+storyarc beginning: a poor clerk | rising: he borrows money | climax: the theft is found | ending: he confesses
+
+# Metre
+verse: the SUN | was SLOW | to CLIMB | the HILL
+
+# Lever
+lever load 300 at 1; effort 100 at 3
+
+# Gears
+gears 12 : 36
+
+# Suspension
+bridge suspension
+
+# Arch
+bridge arch
+
+# Truss
+truss

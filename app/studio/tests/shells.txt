@@ -1,0 +1,7 @@
+# Volume by shells
+
+shells x(2-x); 0 to 2
+
+# A wider bowl
+
+shells 4 - x^2; 0 to 2

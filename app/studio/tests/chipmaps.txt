@@ -1,0 +1,55 @@
+# Two ripples
+sketch
+part a
+colours: heat = sin(.9 hypot(x + 9, y) - 4 t) + sin(.9 hypot(x - 9, y) - 4 t), x -30 to 30, y -19 to 19
+put a at 0 0
+= Two ripples cross: a
+
+# Julia
+sketch
+part a
+colours: heat = julia(x / 16, y / 16, -.4 + .05 sin(t / 2), .6), x -28 to 28, y -18 to 18, in dawn
+put a at 0 0
+= The set breathes: a
+
+# Orbital
+sketch
+part a
+colours: heat = (r / 5)^4 exp(-r / 4) * cosd(2 a)^2, round 26, in night, contours 7
+put a at 0 0
+= Four clouds: a
+
+# Noise
+sketch
+part a
+colours: heat = .5 + .5 noise(x / 7, y / 7, t / 3) + .2 noise(x / 3, y / 3, 9), x -30 to 30, y -19 to 19, in land, contours 9
+put a at 0 0
+= Hills: a
+
+# Drum
+sketch
+part a
+colours: heat = bessel(2, 8.417 r / 24) cosd(2 a) cos(3 t), round 24, contours 8
+put a at 0 0
+= Drum: a
+
+# Cells
+sketch
+part a
+colours: heat = rand(floor(x / 4), floor(y / 4)), x -30 to 30, y -19 to 19, in science
+put a at 0 0
+= Chance: a
+
+# Potential
+sketch
+part a
+colours: heat = 1 / hypot(x - 10, y) - 1 / hypot(x + 10, y), x -30 to 30, y -19 to 19, contours 12
+put a at 0 0
+= Two charges: a
+
+# Fourier heat
+sketch
+part a
+colours: heat = series(k, 1, 25, sind(3 (2 k - 1) (x + 30)) / (2 k - 1) * exp(-(2 k - 1)^2 (y + 19) / 200)), x -30 to 30, y -19 to 19, in heat
+put a at 0 0
+= A square edge melts: a

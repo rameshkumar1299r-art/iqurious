@@ -1,0 +1,113 @@
+# Why does an ice skater spin faster with arms pulled in?
+
+sketch
+knob r 14 to 42 at 42 then 16 "Arm reach"
+let w = sum(60000 / (200 + r^2))
+part arms
+plot line dark w2.4: x = r cosd(w) u, y = .34 r sind(w) u, u -1 to 1, steps 1
+part left coral
+ball: 0 0 4
+part right coral
+ball: 0 0 4
+drive left x = r cosd(w)
+drive left y = .34 r sind(w)
+drive right x = -r cosd(w)
+drive right y = -.34 r sind(w)
+part track
+plot curve grey dash w.6: x = r cosd(u), y = .34 r sind(u), u 0 to 360
+part post steel
+tube w3: 0 0, 0 34
+ball: 0 0 5
+put track at 0 0
+put post at 0 0
+put arms at 0 0
+put left at 0 0
+put right at 0 0
+= Far out: it turns slowly: left
+= Close in: it turns fast: right
+
+# How does a wave carry energy but not water?
+
+sketch
+part sea blue
+plot poly light: x = u < 1 ? -70 + 140 u : u < 2 ? 70 : -70, y = u < 1 ? -7 sind(4 (-70 + 140 u) - 110 t) : 34, u 0 to 2.02, steps 200
+part cork coral
+ball: 0 0 4
+drive cork x = 7 cosd(-110 t)
+drive cork y = -7 sind(-110 t)
+part loop
+plot curve dark dash w.6: x = 7 cosd(u), y = 7 sind(u), u 0 to 360
+put sea at 0 0
+put loop at 0 0
+put cork at 0 0
+= Cork only circles: cork
+= The shape travels: sea 40 20
+
+# How does a lens bring light to one point?
+
+sketch
+part lens sky
+plot poly light: x = u < 180 ? 8 cosd(u - 90) - 0 : -8 cosd(u - 270), y = u < 180 ? 34 sind(u - 90) : -34 sind(u - 270), u 0 to 360
+part rays
+plot arrow gold w1: x = -80 + 150 min(1, t / 3) u, y = -80 + 150 min(1, t / 3) u < 0 ? -24 : -24 + .4 (-80 + 150 min(1, t / 3) u), u 0 to 1
+plot arrow gold w1: x = -80 + 150 min(1, t / 3) u, y = -80 + 150 min(1, t / 3) u < 0 ? -12 : -12 + .2 (-80 + 150 min(1, t / 3) u), u 0 to 1
+plot arrow gold w1: x = -80 + 150 min(1, t / 3) u, y = 0, u 0 to 1
+plot arrow gold w1: x = -80 + 150 min(1, t / 3) u, y = -80 + 150 min(1, t / 3) u < 0 ? 12 : 12 - .2 (-80 + 150 min(1, t / 3) u), u 0 to 1
+plot arrow gold w1: x = -80 + 150 min(1, t / 3) u, y = -80 + 150 min(1, t / 3) u < 0 ? 24 : 24 - .4 (-80 + 150 min(1, t / 3) u), u 0 to 1
+part focus coral
+ball: 0 0 2.4
+put lens at 0 0
+put rays at 0 0
+put focus at 60 0
+= Lens: lens
+= Focus: focus
+
+# Why can a charged particle not cross a magnetic field?
+
+sketch
+part field
+plot arrow grey w.6: x = -70 + 140 u, y = -20, u 0 to 1, steps 1
+plot arrow grey w.6: x = -70 + 140 u, y = 0, u 0 to 1, steps 1
+plot arrow grey w.6: x = -70 + 140 u, y = 20, u 0 to 1, steps 1
+part path
+plot curve coral w1.2: x = -60 + u / 14 + 12 sind(u + 60), y = 14 sind(u), u 0 to 180 min(t, 8.4)
+part ion blue
+ball: 0 0 3.4
+drive ion x = -60 + 180 min(t, 8.4) / 14 + 12 sind(180 min(t, 8.4) + 60)
+drive ion y = 14 sind(180 min(t, 8.4))
+put field at 0 0
+put path at 0 0
+put ion at 0 0
+= Magnetic field: field
+= It winds around the lines: path
+
+# How does DNA copy itself?
+
+sketch
+let z = 60 - 14 t
+part one blue
+plot tube w2.4: x = u, y = 12 sind(5 u) - 14 / (1 + exp((z - u) / 5)), u -70 to 70, steps 200
+part two coral
+plot tube w2.4: x = u, y = -12 sind(5 u) + 14 / (1 + exp((z - u) / 5)), u -70 to 70, steps 200
+put one at 0 0
+put two at 0 0
+= Old strand: one
+= Its partner: two
+
+# What does a black hole do to light passing by?
+
+sketch
+part hole black
+circle flat: 0 0 13
+part ring gold
+glow: 0 0 24
+part rays
+plot curve gold w1: x = -80 + 160 u, y = -44 + 7 ln(1 + exp((-80 + 160 u) / 7)) .22, u 0 to min(1, t / 4)
+plot curve gold w1: x = -80 + 160 u, y = -32 + 7 ln(1 + exp((-80 + 160 u) / 7)) .34, u 0 to min(1, t / 4)
+plot curve gold w1: x = -80 + 160 u, y = 44 - 7 ln(1 + exp((-80 + 160 u) / 7)) .22, u 0 to min(1, t / 4)
+plot curve gold w1: x = -80 + 160 u, y = 32 - 7 ln(1 + exp((-80 + 160 u) / 7)) .34, u 0 to min(1, t / 4)
+put ring at 0 0
+put hole at 0 0
+put rays at 0 0
+= Black hole: hole
+= Light bends toward it: rays 30 -30

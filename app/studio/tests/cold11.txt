@@ -1,0 +1,129 @@
+# What does an eigenvector do?
+
+sketch
+let s = ease((t - 2) / 3)
+let a(p, q) = p + s (p + q) / 2
+let b(p, q) = q + s (p + q) / 2
+part grid grey
+plot curve w.6: x = 6 a(k, u), y = -6 b(k, u), u -3 to 3, k -3 to 3
+plot curve w.6: x = 6 a(u, k), y = -6 b(u, k), u -3 to 3, k -3 to 3
+part other blue
+plot arrow blue w1.6: x = 6 a(2 u, 0), y = -6 b(2 u, 0), u 0 to 1
+part own coral
+plot arrow coral w2.4: x = 6 a(1.5 u, 1.5 u), y = -6 b(1.5 u, 1.5 u), u 0 to 1
+put grid at 0 0
+put other at 0 0
+put own at 0 0
+= Most arrows are turned: other
+= This one only grows: own
+
+# How does an array of small aerials steer a beam?
+
+sketch
+let d = 30 sin(t / 2)
+part wave
+colours: heat = series(k, 0, 7, cos(1.6 hypot(x - 3 (k - 3.5), y - 24) - 1.6 * 3 k sind(d) - 6 t) / sqrt(1 + hypot(x - 3 (k - 3.5), y - 24))), x -44 to 44, y -26 to 24, in dawn
+part aerials ink
+plot poly ink: x = 3 (k - 3.5) + .7 cosd(u), y = 24 + .7 sind(u), u 0 to 360, k 0 to 7
+put wave at 0 0
+put aerials at 0 0
+= Eight small sources: aerials
+= A late start on one side tips the beam: wave
+
+# How do two sheets of Polaroid stop light?
+
+sketch
+let q = 90 ease((t - 3) / 3)
+tilt 16
+turn 32
+part first grey
+block: x = -12, y = 0, z = 0, size .8 by 18 by 18
+part second steel
+block: x = 12, y = 0, z = 0, size .8 by 18 by 18
+part light gold
+strand: x = u - 34, y = 0, z = 5 sind(40 u), u 0 to 21, r .6
+strand: x = u - 11, y = 0, z = 5 sind(40 u), u 0 to 22, r .6
+strand: x = u + 13, y = 5 cosd(q) sind(40 u) sind(q), z = 5 cosd(q) sind(40 u) cosd(q), u 0 to 21, r .6
+part slits ink
+strand: x = -12.6, y = 3 k, z = 16 u - 8, u 0 to 1, r .22, k -2 to 2
+strand: x = 11.4, y = 3 k cosd(q) + (16 u - 8) sind(q), z = (16 u - 8) cosd(q) - 3 k sind(q), u 0 to 1, r .22, k -2 to 2
+put first at 0 0
+put second at 0 0
+put light at 0 0
+put slits at 0 0
+= One direction gets through: first
+= Turned square, nothing is left: second
+
+# Why does a siren drop as it passes?
+
+sketch
+part rings blue
+plot curve blue w.9: x = 7 (t - k) sind(u) + 4 k - 20, y = 7 (t - k) cosd(u), u 0 to 360, k 0 to floor(t), fade = clamp(1.3 - (t - k) / 5, 0, 1)
+part car coral
+ball: 0 0 2.2
+drive car x = 4 t
+put rings at 0 0
+put car at -20 0
+= Rings bunch up in front: rings
+
+# Why do small swirls add up to one big one?
+
+sketch
+let g = ease((t - 3) / 2)
+part cells blue
+plot arrow blue w1.1: x = 9 i + 3 cosd(u), y = 9 j + 3 sind(u), u 20 to 340, i -2 to 2, j -1 to 1, fade = 1 - .75 g
+part edge coral
+plot curve coral w2.2: x = [-22.5, 22.5, 22.5, -22.5, -22.5][4 u g], y = [13.5, 13.5, -13.5, -13.5, 13.5][4 u g], u 0 to 1
+put cells at 0 0
+put edge at 0 0
+= Neighbours cancel where they touch: cells
+= Only the rim is left: edge
+
+# How does a crystal slip?
+
+sketch
+let c = 30 ease(t / 6) - 15
+let s(x) = 2.5 + 5 atan((x - c) / 3) / 3.14159
+part top blue
+orb blue: x = 5 i - 20 - s(5 i - 20), y = 5 j - 5, z = 5 k + 2.5, r 1.7, i 0 to 8, j 0 to 2, k 0 to 1
+part low steel
+orb steel: x = 5 i - 20, y = 5 j - 5, z = -5 k - 2.5, r 1.7, i 0 to 8, j 0 to 2, k 0 to 1
+tilt 12
+turn 18
+put top at 0 0
+put low at 0 0
+= Not all at once: top
+= One fault runs along the plane: low
+
+# How does a parabola gather light?
+
+sketch
+part mirror steel
+plot curve steel w2.4: x = u^2 / 48 - 22, y = u, u -26 to 26
+part rays gold
+plot curve gold w1: x = [30, 12.25 k^2 / 48 - 22, -10][u], y = [3.5 k, 3.5 k, 0][u], u 0 to clamp(t / 1.5, 0, 2), k -7 to 7
+part focus coral
+ball: 0 0 1.3
+put mirror at 0 0
+put rays at 0 0
+put focus at -10 0
+= Parallel rays come in: rays
+= All meet at one point: focus
+
+# How does a rotation in four dimensions look?
+
+sketch
+let c(k, n) = 2 (floor(k / n) % 2) - 1
+let w = 40 t
+let X(p, s) = p cosd(w) - s sind(w)
+let S(p, s) = p sind(w) + s cosd(w)
+let f(p, s) = 26 / (3 - S(p, s))
+tilt 18
+turn 24
+part ribs violet
+strand: x = f(2 u - 1, c(k, 1)) X(2 u - 1, c(k, 1)), y = f(2 u - 1, c(k, 1)) c(k, 2), z = f(2 u - 1, c(k, 1)) c(k, 4), u 0 to 1, r .5, k 0 to 7
+strand: x = f(c(k, 1), 2 u - 1) X(c(k, 1), 2 u - 1), y = f(c(k, 1), 2 u - 1) c(k, 2), z = f(c(k, 1), 2 u - 1) c(k, 4), u 0 to 1, r .5, k 0 to 7
+strand: x = f(c(k, 1), c(k, 2)) X(c(k, 1), c(k, 2)), y = f(c(k, 1), c(k, 2)) (2 u - 1), z = f(c(k, 1), c(k, 2)) c(k, 4), u 0 to 1, r .5, k 0 to 7
+strand: x = f(c(k, 1), c(k, 2)) X(c(k, 1), c(k, 2)), y = f(c(k, 1), c(k, 2)) c(k, 4), z = f(c(k, 1), c(k, 2)) (2 u - 1), u 0 to 1, r .5, k 0 to 7
+put ribs at 0 0
+= Inside becomes outside: ribs

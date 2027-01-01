@@ -1,0 +1,130 @@
+field: pharmacology
+name: Pharmacology
+group: Medicine and health
+about: Understand how drugs act, what the body does to them, and safety.
+near: medicine, biochemistry, chemistry, neuroscience, biology
+
+## Groundwork | school to first year
+
+@ intro-pharm | Introductory Pharmacology | Name the main ways drugs act and why doses matter.
+needs: biology/cell-biology
+topics: drug targets; dose response; routes; elimination; side effects; drug discovery
+hours: 60
+* Rang and Dale's Pharmacology | James Ritter, Rod Flower, Graeme Henderson and others | 9th ed., 2019 | easier | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+* A Pharmacology Primer | Terry Kenakin |  | main |  | 
+
+@ physiology | Physiology for Pharmacology | Explain the body systems that drugs change.
+needs: biology/cell-biology
+topics: membranes; nerves; heart; kidney; liver; endocrine control
+hours: 100
+* Physiology | Linda Costanzo | 8th ed., 2026 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Guyton and Hall Textbook of Medical Physiology | John E. Hall, Michael Hall | 14th ed., 2021 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+## Core principles | second year
+
+@ pharmacodynamics | Pharmacodynamics | Quantify how drugs bind receptors and produce effects.
+needs: intro-pharm, chemistry/general-chemistry
+topics: binding; agonists; antagonists; signalling; efficacy; tolerance
+hours: 80
+* Principles of Pharmacology: The Pathophysiologic Basis of Drug Therapy | David Golan and others |  | main | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+* Rang and Dale's Pharmacology | James Ritter, Rod Flower, Graeme Henderson and others | 9th ed., 2019 | easier | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+* A Pharmacology Primer | Terry Kenakin |  | next |  | 
+
+@ pharmacokinetics | Pharmacokinetics | Predict drug levels over time and set doses.
+needs: intro-pharm, mathematics/calculus
+topics: absorption; distribution; metabolism; excretion; compartment models; dosing regimens
+hours: 90
+* Clinical Pharmacokinetics and Pharmacodynamics | Malcolm Rowland, Thomas Tozer |  | main |  | 
+* Applied Biopharmaceutics and Pharmacokinetics | Leon Shargel, Andrew Yu |  | easier |  | 
+
+@ med-chem | Medicinal Chemistry | Relate a molecule's structure to its activity.
+needs: chemistry/organic-chemistry, pharmacodynamics
+topics: lead discovery; structure activity; enzymes; receptors; prodrugs; metabolism
+hours: 90
+* The Organic Chemistry of Drug Design and Drug Action | Richard Silverman, Mark Holladay |  | main |  | 
+* An Introduction to Medicinal Chemistry | Graham Patrick |  | easier |  | 
+
+## Systems pharmacology | third year
+
+@ autonomic | Autonomic and Cardiovascular Drugs | Choose and explain drugs for heart and vessels.
+needs: pharmacodynamics, physiology
+topics: cholinergic drugs; adrenergic drugs; hypertension; heart failure; arrhythmia; clotting
+hours: 80
+* Principles of Pharmacology: The Pathophysiologic Basis of Drug Therapy | David Golan and others |  | main | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+* Basic and Clinical Pharmacology | Bertram Katzung, Todd Vanderah |  | problems |  | 
+* Goodman and Gilman's The Pharmacological Basis of Therapeutics | Laurence Brunton and others |  | next | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+
+@ neuropharm | Neuropharmacology | Explain drugs that act on the brain.
+needs: pharmacodynamics, physiology
+topics: neurotransmitters; anaesthetics; analgesics; antidepressants; antiepileptics; addiction
+hours: 90
+* The Biochemical Basis of Neuropharmacology | Jack Cooper, Floyd Bloom, Robert Roth | 8th ed., 2002 | main | MIT 9.15 | https://ocw.mit.edu/courses/9-15-biochemistry-and-pharmacology-of-synaptic-transmission-fall-2007/pages/syllabus/
+* Psychopharmacology: Drugs, the Brain, and Behavior | Jerrold Meyer, Linda Quenzer |  | easier |  | 
+* Molecular Neuropharmacology | Eric Nestler, Steven Hyman, David Holtzman, Robert Malenka |  | next |  | 
+
+@ chemotherapy | Antimicrobial and Cancer Drugs | Match drugs to microbes and tumours, managing resistance.
+needs: pharmacodynamics, biology/genetics
+topics: antibacterials; antivirals; antifungals; resistance; cytotoxics; targeted therapy
+hours: 80
+* Principles of Pharmacology: The Pathophysiologic Basis of Drug Therapy | David Golan and others |  | main | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+* Goodman and Gilman's The Pharmacological Basis of Therapeutics | Laurence Brunton and others |  | next | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+
+@ endocrine-immune | Endocrine and Immune Drugs | Explain drugs acting on hormones and defences.
+needs: pharmacodynamics, physiology
+topics: diabetes; thyroid; steroids; reproduction; anti inflammatories; immunosuppressants
+hours: 70
+* Principles of Pharmacology: The Pathophysiologic Basis of Drug Therapy | David Golan and others |  | main | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+* Basic and Clinical Pharmacology | Bertram Katzung, Todd Vanderah |  | next |  | 
+
+@ toxicology | Toxicology | Judge how chemicals harm and how to manage poisoning.
+needs: pharmacokinetics
+topics: dose response; mechanisms; organ toxicity; carcinogens; antidotes; risk assessment
+hours: 80
+* Casarett and Doull's Toxicology: The Basic Science of Poisons | Curtis Klaassen |  | main |  | 
+* Goodman and Gilman's The Pharmacological Basis of Therapeutics | Laurence Brunton and others |  | next | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+
+## Applied and clinical | fourth year
+
+@ pharmaceutics | Pharmaceutics | Design dosage forms that deliver drugs reliably.
+needs: pharmacokinetics, chemistry/physical-thermo
+topics: solubility; stability; tablets; injections; novel delivery; bioavailability
+hours: 90
+* Aulton's Pharmaceutics | Kevin Taylor, Michael Aulton |  | main |  | 
+* Applied Biopharmaceutics and Pharmacokinetics | Leon Shargel, Andrew Yu |  | next |  | 
+
+@ therapeutics | Clinical Therapeutics | Build safe drug plans for common conditions.
+needs: autonomic, chemotherapy, endocrine-immune
+topics: prescribing; interactions; special populations; chronic disease; monitoring; deprescribing
+hours: 150
+* DiPiro's Pharmacotherapy: A Pathophysiologic Approach | Joseph DiPiro and others |  | main |  | 
+* Basic and Clinical Pharmacology | Bertram Katzung, Todd Vanderah |  | easier |  | 
+
+@ pharmacogenetics | Pharmacogenomics | Use genetic variation to guide drug choice.
+needs: pharmacokinetics, biology/genetics
+topics: metabolising enzymes; transporters; targets; hypersensitivity; testing; ethics
+hours: 40
+* Goodman and Gilman's The Pharmacological Basis of Therapeutics | Laurence Brunton and others |  | main | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+* Basic and Clinical Pharmacology | Bertram Katzung, Todd Vanderah |  | easier |  | 
+
+## Research | graduate
+
+@ clinical-trials | Drug Development and Trials | Design studies that test safety and benefit.
+needs: pharmacokinetics, statistics/inference
+topics: preclinical work; phases; randomisation; endpoints; sample size; regulation
+hours: 70
+* Fundamentals of Clinical Trials | Lawrence Friedman, Curt Furberg, David DeMets |  | main |  | 
+* Rang and Dale's Pharmacology | James Ritter, Rod Flower, Graeme Henderson and others | 9th ed., 2019 | easier | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+
+@ pharmacoepi | Pharmacoepidemiology | Measure drug effects in real populations.
+needs: clinical-trials, public-health/epidemiology
+topics: databases; cohorts; confounding; signal detection; adherence; policy
+hours: 60
+* Pharmacoepidemiology | Brian Strom, Stephen Kimmel, Sean Hennessy |  | main |  | 
+* Causal Inference: What If | Miguel Hernán, James Robins | 2020 | next |  | https://miguelhernan.org/whatifbook
+
+@ quant-pharm | Quantitative Pharmacology | Model exposure and response to guide development.
+needs: pharmacokinetics, mathematics/differential-equations
+topics: nonlinear kinetics; population models; PKPD; physiological models; simulation; dose selection
+hours: 80
+* Clinical Pharmacokinetics and Pharmacodynamics | Malcolm Rowland, Thomas Tozer |  | main |  | 
+* Mathematical Biology | J. D. Murray | 3rd ed. | next |  | 

@@ -1,0 +1,269 @@
+field: statistics
+name: Statistics
+group: Mathematics and computing
+about: Learn from data when chance is in the way.
+near: mathematics, machine-learning, economics, computer-science, operations-research
+
+## School foundations | numeracy and first contact with data
+@ data-literacy | Data and Chance | Read charts, summarise data and reason about simple chances.
+topics: graphs and tables; averages and spread; correlation; simple probability; sampling bias; misleading statistics
+hours: 50
+* OpenIntro Statistics | David Diez, Mine Çetinkaya-Rundel, Christopher Barr | 4th ed., 2019 | free |  | https://www.openintro.org/book/os/
+* Statistics | David Freedman, Robert Pisani, Roger Purves | 4th ed., 2007 | main |  | 
+* The Art of Statistics | David Spiegelhalter | 2019 | easier |  | 
+
+@ statistical-computing | Data Analysis with R | Load, clean, plot and simulate data with code.
+needs: data-literacy
+topics: R basics; data frames; visualisation; data wrangling; simulation; reproducible reports
+hours: 70
+* R for Data Science | Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund | 2nd ed., 2023 | main |  | 
+* R by Example | Jim Albert, Maria Rizzo | 2012 | easier | Cambridge Maths Tripos II Statistical Modelling | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* R for Data Science (online edition) | Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund | 2nd ed. | free |  | https://r4ds.hadley.nz/
+
+## First year | probability and the logic of inference
+@ probability | Probability | Reason exactly about chance with random variables.
+needs: mathematics/calculus
+topics: sample spaces; conditioning; Bayes theorem; random variables; expectation; joint distributions; limit theorems
+hours: 120
+* Introduction to Probability | Dimitri P. Bertsekas, John N. Tsitsiklis | 2nd ed., 2008 | main | MIT 6.041SC | https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/syllabus/
+* Introduction to Probability | Joseph K. Blitzstein, Jessica Hwang | 2nd ed., 2019 | easier |  | 
+* Probability: An Introduction | Geoffrey Grimmett, Dominic Welsh | 2nd ed., 2014 | easier | Cambridge Maths Tripos IA Probability | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* A First Course in Probability | Sheldon Ross |  | problems | Cambridge Maths Tripos IA Probability | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* An Introduction to Probability Theory and Its Applications, Vol. I | William Feller | 3rd ed., 1968 | classic | Cambridge Maths Tripos IA Probability | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ inference | Statistical Inference | Estimate, test and state uncertainty from a sample.
+needs: probability, data-literacy
+topics: sampling distributions; point estimation; maximum likelihood; confidence intervals; hypothesis tests; Bayesian updating
+hours: 120
+* Mathematical Statistics and Data Analysis | John A. Rice | 3rd ed., 2007 | main | MIT 18.443 | https://ocw.mit.edu/courses/18-443-statistics-for-applications-spring-2015/pages/syllabus/
+* Probability and Statistics | Morris H. DeGroot, Mark J. Schervish |  | easier | Cambridge Maths Tripos IB Statistics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* All of Statistics | Larry Wasserman | 2004 | next |  | 
+* A Modern Introduction to Probability and Statistics | F. M. Dekking, C. Kraaikamp, H. P. Lopuhaä, L. E. Meester | 2005 | easier | Cambridge Computer Science Data Science | https://www.cl.cam.ac.uk/teaching/2425/DataSci/
+
+@ exploratory-data | Exploratory Data Analysis | Find structure and problems in raw data before modelling.
+needs: statistical-computing
+topics: distributions; transformations; robust summaries; multivariate plots; missing values; outliers
+hours: 50
+* Exploratory Data Analysis | John W. Tukey | 1977 | classic |  | 
+* Fundamentals of Data Visualization | Claus O. Wilke | 2019 | main |  | 
+* The Visual Display of Quantitative Information | Edward R. Tufte | 2nd ed., 2001 | easier |  | 
+
+## Core undergraduate | models, design and the main tools
+@ regression | Regression and Linear Models | Fit, check and interpret linear models.
+needs: inference, mathematics/linear-algebra
+topics: least squares; inference for coefficients; analysis of variance; diagnostics; model selection; regularisation
+hours: 120
+* Statistical Models: Theory and Practice | David A. Freedman | 2009 | main | Cambridge Maths Tripos II Statistical Modelling | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Introduction to Linear Regression Analysis | Douglas C. Montgomery, Elizabeth A. Peck, G. Geoffrey Vining |  | easier |  | 
+* Linear Models with R | Julian J. Faraway |  | easier |  | 
+* Foundations of Linear and Generalized Linear Models | Alan Agresti | 2015 | next | Cambridge Maths Tripos II Statistical Modelling | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ math-statistics | Mathematical Statistics | Prove why estimators and tests work, and when they are best.
+needs: inference, mathematics/real-analysis
+topics: sufficiency; exponential families; Cramér-Rao bound; Neyman-Pearson; likelihood ratio tests; decision theory
+hours: 130
+* Statistical Inference | George Casella, Roger L. Berger | 2nd ed., 2001 | main | Cambridge Maths Tripos II Principles of Statistics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Mathematical Statistics: Basic Ideas and Selected Topics | Peter J. Bickel, Kjell A. Doksum | 2nd ed. | next | MIT 18.655 | https://ocw.mit.edu/courses/18-655-mathematical-statistics-spring-2016/pages/syllabus/
+* Theory of Point Estimation | E. L. Lehmann, George Casella | 2nd ed., 1998 | next | Cambridge Maths Tripos II Principles of Statistics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Testing Statistical Hypotheses | E. L. Lehmann, Joseph P. Romano | 3rd ed. | next | MIT 18.655 | https://ocw.mit.edu/courses/18-655-mathematical-statistics-spring-2016/pages/syllabus/
+
+@ stochastic-processes | Stochastic Processes | Model random systems that change over time.
+needs: probability, mathematics/linear-algebra
+topics: Markov chains; stationary distributions; Poisson processes; continuous-time chains; branching processes; queues
+hours: 100
+* Markov Chains | J. R. Norris | 1997 | main | Cambridge Maths Tripos IB Markov Chains | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* An Introduction to Stochastic Modeling | Mark Pinsky, Samuel Karlin | 4th ed. | easier | Berkeley Stat 150 | https://www.stat.berkeley.edu/~aldous/150/
+* Probability and Random Processes | Geoffrey Grimmett, David Stirzaker |  | next | Cambridge Maths Tripos II Applied Probability | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Poisson Processes | J. F. C. Kingman | 1992 | next | Cambridge Maths Tripos II Applied Probability | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ experimental-design | Design of Experiments | Plan studies that answer causal questions efficiently.
+needs: regression
+topics: randomisation; blocking; factorial designs; fractional factorials; response surfaces; power and sample size
+hours: 80
+* Design and Analysis of Experiments | Douglas C. Montgomery |  | main |  | 
+* Statistics for Experimenters | George E. P. Box, J. Stuart Hunter, William G. Hunter | 2nd ed., 2005 | easier |  | 
+* The Design of Experiments | Ronald A. Fisher | 1935 | classic |  | 
+
+@ survey-sampling | Survey Sampling | Design surveys and estimate population totals honestly.
+needs: inference
+topics: simple random sampling; stratification; clustering; ratio estimators; weighting; nonresponse
+hours: 60
+* Sampling: Design and Analysis | Sharon L. Lohr |  | main |  | 
+* Sampling Techniques | William G. Cochran | 3rd ed., 1977 | classic |  | 
+* Model Assisted Survey Sampling | Carl-Erik Särndal, Bengt Swensson, Jan Wretman | 1992 | next |  | 
+
+@ categorical-data | Categorical Data Analysis | Analyse counts, proportions and contingency tables.
+needs: regression
+topics: contingency tables; odds ratios; logistic regression; multinomial models; log-linear models; matched data
+hours: 70
+* Categorical Data Analysis | Alan Agresti | 3rd ed., 2013 | main |  | 
+* An Introduction to Categorical Data Analysis | Alan Agresti |  | easier |  | 
+* Applied Logistic Regression | David W. Hosmer, Stanley Lemeshow, Rodney X. Sturdivant | 3rd ed., 2013 | next |  | 
+
+## Advanced undergraduate | richer models for richer data
+@ glm | Generalised Linear Models | Model binary, count and skewed responses.
+needs: regression
+topics: exponential families; link functions; iterative least squares; deviance; logistic and Poisson models; overdispersion
+hours: 80
+* An Introduction to Generalized Linear Models | Annette J. Dobson |  | main | Cambridge Maths Tripos II Statistical Modelling | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Generalized Linear Models | P. McCullagh, J. A. Nelder | 2nd ed., 1989 | classic |  | 
+* Statistical Models | A. C. Davison | 2008 | next | Cambridge Maths Tripos II Statistical Modelling | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ mixed-models | Multilevel and Longitudinal Models | Handle grouped and repeated measurements.
+needs: regression
+topics: random effects; hierarchical structure; variance components; growth curves; generalised estimating equations
+hours: 70
+* Data Analysis Using Regression and Multilevel/Hierarchical Models | Andrew Gelman, Jennifer Hill | 2007 | main |  | 
+* Applied Longitudinal Analysis | Garrett M. Fitzmaurice, Nan M. Laird, James H. Ware | 2nd ed., 2011 | next |  | 
+* Mixed-Effects Models in S and S-PLUS | José C. Pinheiro, Douglas M. Bates | 2000 | classic |  | 
+
+@ bayesian | Bayesian Statistics | Combine priors with data and check the resulting model.
+needs: inference, statistical-computing
+topics: priors; posteriors; conjugacy; hierarchical models; Markov chain Monte Carlo; model checking
+hours: 110
+* Bayesian Data Analysis | Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, Donald B. Rubin | 3rd ed., 2013 | main |  | 
+* Statistical Rethinking | Richard McElreath | 2nd ed., 2020 | easier |  | 
+* A First Course in Bayesian Statistical Methods | Peter D. Hoff | 2009 | easier |  | 
+* Statistical Decision Theory and Bayesian Analysis | James O. Berger | 2nd ed. | classic | MIT 18.655 | https://ocw.mit.edu/courses/18-655-mathematical-statistics-spring-2016/pages/syllabus/
+
+@ time-series | Time Series | Model and forecast data that depend on their own past.
+needs: regression, stochastic-processes
+topics: stationarity; autocorrelation; ARMA and ARIMA; spectral analysis; state space models; volatility
+hours: 100
+* Time Series Analysis | James D. Hamilton | 1994 | main | MIT 14.384 | https://ocw.mit.edu/courses/14-384-time-series-analysis-fall-2013/pages/syllabus/
+* Time Series Analysis and Its Applications | Robert H. Shumway, David S. Stoffer |  | easier |  | 
+* Forecasting: Principles and Practice | Rob J. Hyndman, George Athanasopoulos | 3rd ed. | free |  | https://otexts.com/fpp3/
+
+@ multivariate | Multivariate Analysis | Analyse many correlated variables together.
+needs: math-statistics, mathematics/linear-algebra
+topics: multivariate normal; Wishart distribution; principal components; factor analysis; discrimination; clustering
+hours: 90
+* An Introduction to Multivariate Statistical Analysis | T. W. Anderson | 3rd ed., 2003 | main | Cambridge Maths Tripos II Principles of Statistics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Applied Multivariate Statistical Analysis | Richard A. Johnson, Dean W. Wichern |  | easier |  | 
+* Multivariate Analysis | K. V. Mardia, J. T. Kent, J. M. Bibby | 1979 | classic |  | 
+
+@ nonparametric | Nonparametric Statistics | Draw conclusions without fixing a distribution's shape.
+needs: math-statistics
+topics: rank tests; permutation tests; bootstrap; density estimation; kernel smoothing; splines
+hours: 80
+* All of Nonparametric Statistics | Larry Wasserman | 2006 | main |  | 
+* Introduction to the Theory of Nonparametric Statistics | Ronald H. Randles, Douglas A. Wolfe | 1991 | classic | MIT 18.465 | https://ocw.mit.edu/courses/18-465-topics-in-statistics-nonparametrics-and-robustness-spring-2005/pages/syllabus/
+* Introduction to Nonparametric Estimation | Alexandre B. Tsybakov | 2009 | next |  | 
+
+@ computational-statistics | Computational Statistics | Simulate, resample and optimise when formulas fail.
+needs: inference, statistical-computing
+topics: random number generation; Monte Carlo; importance sampling; bootstrap; EM algorithm; MCMC
+hours: 90
+* Computational Statistics | Geof H. Givens, Jennifer A. Hoeting | 2nd ed., 2013 | main |  | 
+* Monte Carlo Statistical Methods | Christian P. Robert, George Casella | 2nd ed., 2004 | next |  | 
+* An Introduction to the Bootstrap | Bradley Efron, Robert J. Tibshirani | 1993 | classic |  | 
+* Monte Carlo Theory, Methods and Examples | Art B. Owen |  | free |  | https://artowen.su.domains/mc/
+
+@ statistical-learning | Statistical Learning | Predict with flexible models and measure the error honestly.
+needs: regression
+topics: bias and variance; cross-validation; regularisation; classification; trees and boosting; support vector machines
+hours: 110
+* An Introduction to Statistical Learning | Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani | 2023 | main | Cambridge Maths Tripos II Statistical Modelling | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* The Elements of Statistical Learning | Trevor Hastie, Robert Tibshirani, Jerome Friedman | 2nd ed. | next | Cambridge Maths Tripos II Mathematics of Machine Learning | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* An Introduction to Statistical Learning (authors' free copy) | Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani |  | free |  | https://www.statlearning.com/
+
+@ survival | Survival Analysis | Analyse times to events with censoring.
+needs: inference, regression
+topics: censoring; Kaplan-Meier; hazard functions; log-rank test; Cox model; competing risks
+hours: 70
+* Survival Analysis: Techniques for Censored and Truncated Data | John P. Klein, Melvin L. Moeschberger | 2nd ed., 2003 | main |  | 
+* Survival Analysis: A Self-Learning Text | David G. Kleinbaum, Mitchel Klein | 3rd ed., 2012 | easier |  | 
+* The Statistical Analysis of Failure Time Data | John D. Kalbfleisch, Ross L. Prentice | 2nd ed., 2002 | next |  | 
+
+@ causal-inference | Causal Inference | Say what data can and cannot tell about cause.
+needs: regression, experimental-design
+topics: potential outcomes; confounding; matching and weighting; instrumental variables; difference in differences; causal graphs
+hours: 100
+* Causal Inference for Statistics, Social, and Biomedical Sciences | Guido W. Imbens, Donald B. Rubin | 2015 | main |  | 
+* Causal Inference: What If | Miguel A. Hernán, James M. Robins | 2020 | free |  | https://miguelhernan.org/whatifbook
+* Mostly Harmless Econometrics | Joshua D. Angrist, Jörn-Steffen Pischke | 2009 | easier |  | 
+* Causality | Judea Pearl | 2nd ed., 2009 | next |  | 
+
+## Graduate | measure, limits and specialised methods
+@ measure-probability | Measure-Theoretic Probability | Put probability on rigorous foundations.
+needs: probability, mathematics/measure-theory
+topics: sigma-algebras; expectation as integral; independence; modes of convergence; characteristic functions; martingales
+hours: 150
+* Probability: Theory and Examples | Rick Durrett | 4th ed., 2010 | main | MIT 18.175 | https://ocw.mit.edu/courses/18-175-theory-of-probability-spring-2014/pages/syllabus/
+* Probability with Martingales | David Williams | 1991 | easier | Cambridge Maths Tripos II Probability and Measure | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Probability and Measure | Patrick Billingsley | 3rd ed., 1995 | next | Cambridge Maths Tripos II Probability and Measure | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Probability: Theory and Examples (author's free copy) | Rick Durrett |  | free |  | https://services.math.duke.edu/~rtd/PTE/pte.html
+
+@ asymptotics | Asymptotic Statistics | Approximate the behaviour of procedures in large samples.
+needs: math-statistics, measure-probability
+topics: stochastic convergence; delta method; M-estimators; contiguity; local asymptotic normality; empirical processes
+hours: 140
+* Asymptotic Statistics | A. W. van der Vaart | 1998 | main | Cambridge Maths Tripos II Principles of Statistics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Elements of Large-Sample Theory | E. L. Lehmann | 1999 | easier |  | 
+* Weak Convergence and Empirical Processes | A. W. van der Vaart, Jon A. Wellner | 1996 | next |  | 
+
+@ high-dimensional | High-Dimensional Statistics | Get guarantees when variables outnumber observations.
+needs: math-statistics, statistical-learning
+topics: concentration inequalities; sparsity; lasso theory; covariance estimation; random matrices; minimax bounds
+hours: 130
+* High-Dimensional Statistics: A Non-Asymptotic Viewpoint | Martin J. Wainwright | 2019 | main | Cambridge Maths Tripos II Mathematics of Machine Learning | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Introduction to High-Dimensional Statistics | Christophe Giraud | 2015 | easier | Cambridge Maths Tripos II Mathematics of Machine Learning | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* High-Dimensional Probability | Roman Vershynin | 2018 | free |  | https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-book.html
+* Statistics for High-Dimensional Data | Peter Bühlmann, Sara van de Geer | 2011 | next |  | 
+
+@ stochastic-calculus | Brownian Motion and Stochastic Calculus | Calculate with continuous random paths.
+needs: measure-probability, stochastic-processes
+topics: Brownian motion; martingales; Itô integral; Itô formula; stochastic differential equations; Girsanov
+hours: 130
+* Stochastic Differential Equations | Bernt Øksendal | 6th ed., 2003 | main |  | 
+* Brownian Motion and Stochastic Calculus | Ioannis Karatzas, Steven E. Shreve | 2nd ed. | next |  | 
+* Financial Calculus | Martin Baxter, Andrew Rennie | 1996 | easier | Cambridge Maths Tripos II Stochastic Financial Models | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ spatial | Spatial Statistics | Model data that are linked by location.
+needs: regression, stochastic-processes
+topics: variograms; kriging; Gaussian processes; areal models; point patterns; spatio-temporal data
+hours: 80
+* Statistics for Spatial Data | Noel A. C. Cressie | revised ed., 1993 | main |  | 
+* Hierarchical Modeling and Analysis for Spatial Data | Sudipto Banerjee, Bradley P. Carlin, Alan E. Gelfand | 2nd ed., 2014 | next |  | 
+* Spatial Point Patterns: Methodology and Applications with R | Adrian Baddeley, Ege Rubak, Rolf Turner | 2015 | next |  | 
+
+@ biostatistics | Biostatistics and Clinical Trials | Design and analyse studies in medicine and public health.
+needs: experimental-design, survival, categorical-data
+topics: trial phases; randomisation; interim analyses; diagnostic tests; epidemiological designs; meta-analysis
+hours: 90
+* Fundamentals of Biostatistics | Bernard Rosner |  | easier |  | 
+* Fundamentals of Clinical Trials | Lawrence M. Friedman, Curt D. Furberg, David L. DeMets |  | main |  | 
+* Modern Epidemiology | Kenneth J. Rothman, Sander Greenland, Timothy L. Lash | 3rd ed., 2008 | next |  | 
+
+@ econometrics | Econometrics | Estimate economic relationships from observational data.
+needs: regression
+topics: endogeneity; instrumental variables; panel data; limited dependent variables; policy evaluation
+hours: 110
+* Introductory Econometrics: A Modern Approach | Jeffrey M. Wooldridge | 3rd ed., 2006 | main | MIT 14.32 | https://ocw.mit.edu/courses/14-32-econometrics-spring-2007/pages/syllabus/
+* A Course in Econometrics | Arthur S. Goldberger | 1991 | next | MIT 14.32 | https://ocw.mit.edu/courses/14-32-econometrics-spring-2007/pages/syllabus/
+* Econometric Analysis of Cross Section and Panel Data | Jeffrey M. Wooldridge | 2nd ed., 2010 | next |  | 
+
+## Research frontier | theory and methods still being worked out
+@ statistical-learning-theory | Statistical Learning Theory | Prove how much data a learner needs.
+needs: statistical-learning, high-dimensional
+topics: PAC learning; VC dimension; Rademacher complexity; stability; minimax rates
+hours: 120
+* Understanding Machine Learning: From Theory to Algorithms | Shai Shalev-Shwartz, Shai Ben-David | 2014 | main | Cambridge Maths Tripos II Mathematics of Machine Learning | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* A Probabilistic Theory of Pattern Recognition | Luc Devroye, László Györfi, Gábor Lugosi | 1996 | classic | Cambridge Maths Tripos II Mathematics of Machine Learning | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* The Nature of Statistical Learning Theory | Vladimir N. Vapnik | 2nd ed., 2000 | classic |  | 
+
+@ semiparametrics | Semiparametric and Efficient Estimation | Estimate a target well despite unknown nuisance functions.
+needs: asymptotics, causal-inference
+topics: influence functions; efficiency bounds; double robustness; targeted learning; debiased estimators
+hours: 100
+* Semiparametric Theory and Missing Data | Anastasios A. Tsiatis | 2006 | main |  | 
+* Targeted Learning | Mark J. van der Laan, Sherri Rose | 2011 | next |  | 
+* Efficient and Adaptive Estimation for Semiparametric Models | Peter J. Bickel, Chris A. J. Klaassen, Ya'acov Ritov, Jon A. Wellner | 1993 | classic |  | 
+
+@ large-scale-inference | Large-Scale Inference | Test thousands of hypotheses without being fooled.
+needs: math-statistics, computational-statistics
+topics: multiple testing; false discovery rate; empirical Bayes; selective inference; conformal prediction
+hours: 70
+* Large-Scale Inference | Bradley Efron | 2010 | main |  | 
+* Computer Age Statistical Inference | Bradley Efron, Trevor Hastie | 2016 | easier |  | 
+* Algorithmic Learning in a Random World | Vladimir Vovk, Alexander Gammerman, Glenn Shafer | 2005 | next |  | 

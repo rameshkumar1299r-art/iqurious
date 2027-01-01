@@ -1,0 +1,111 @@
+field: robotics
+name: Robotics
+group: Engineering
+about: Build machines that sense, decide and act in the physical world.
+near: mechanical-engineering, electrical-engineering, computer-science, machine-learning
+
+## School foundations | build something that moves
+@ first-robots | First Robots | Wire sensors and motors and program a simple robot.
+needs: computer-science/programming
+topics: microcontrollers; motors; sensors; simple feedback; safety
+hours: 60
+* Getting Started with Arduino | Massimo Banzi, Michael Shiloh |  | main |  | 
+* Robot Programming: A Practical Guide to Behavior-Based Robotics | Joseph L. Jones | 2003 | next |  | 
+
+## First year | mechanics, electronics and software
+@ robot-electronics | Electronics for Robots | Power and interface sensors and actuators.
+needs: first-robots, physics/electromagnetism
+topics: circuits; motor drivers; encoders; analogue sensing; power
+hours: 80
+* Practical Electronics for Inventors | Paul Scherz, Simon Monk | 4th ed., 2016 | main |  | 
+* The Art of Electronics | Paul Horowitz, Winfield Hill | 3rd ed., 2015 | next | Cambridge Computer Science Digital Electronics | https://www.cl.cam.ac.uk/teaching/2425/DigElec/
+
+@ robot-software | Robot Software | Structure a robot program as communicating parts.
+needs: computer-science/programming
+topics: processes and messages; coordinate frames; logging; simulation; real time
+hours: 60
+* Programming Robots with ROS | Morgan Quigley, Brian Gerkey, William D. Smart | 2015 | main |  | 
+* A Gentle Introduction to ROS | Jason M. O'Kane | 2013 | free |  | https://jokane.net/agitr/
+
+## Core undergraduate | motion, control and perception
+@ kinematics | Robot Kinematics | Compute where a robot's parts are and how they move.
+needs: mathematics/linear-algebra, physics/mechanics
+topics: rotations; rigid-body motions; forward and inverse kinematics; Jacobians
+hours: 90
+* Modern Robotics: Mechanics, Planning, and Control | Kevin M. Lynch, Frank C. Park | 2017 | main |  | http://modernrobotics.org
+* Robotics: Modelling, Planning and Control | Bruno Siciliano, Lorenzo Sciavicco, Luigi Villani, Giuseppe Oriolo | 2009 | next |  | 
+* Robot Analysis and Control | H. Asada, J.-J. E. Slotine | 1986 | classic | MIT 2.12 | https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/pages/syllabus/
+
+@ robot-dynamics | Robot Dynamics | Relate torques to motion.
+needs: kinematics, mathematics/differential-equations
+topics: Lagrange equations; Newton-Euler; inertia; contact; simulation
+hours: 90
+* Robot Modeling and Control | Mark W. Spong, Seth Hutchinson, M. Vidyasagar |  | main |  | 
+* Rigid Body Dynamics Algorithms | Roy Featherstone | 2008 | next |  | 
+
+@ control | Control | Make a system follow commands despite disturbance.
+needs: mathematics/differential-equations, mathematics/linear-algebra
+topics: feedback; stability; PID; state space; observers
+hours: 110
+* Feedback Control of Dynamic Systems | Gene F. Franklin, J. David Powell, Abbas Emami-Naeini | 6th ed., 2009 | main | MIT 16.06 | https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/syllabus/
+* Feedback Systems | Karl Johan Åström, Richard M. Murray |  | free |  | https://fbswiki.org/
+
+@ robot-vision | Robot Vision | Recover geometry and objects from cameras.
+needs: kinematics, statistics/probability
+topics: cameras; calibration; features; stereo; visual odometry
+hours: 100
+* Robotics, Vision and Control | Peter Corke |  | main |  | 
+* Computer Vision: Algorithms and Applications | Richard Szeliski | 2nd ed., 2022 | free |  | https://szeliski.org/Book/
+* Multiple View Geometry in Computer Vision | Richard Hartley, Andrew Zisserman | 2nd ed., 2004 | next |  | 
+
+## Advanced undergraduate | autonomy
+@ estimation-slam | Localisation and Mapping | Estimate pose and map from noisy sensors.
+needs: kinematics, statistics/probability
+topics: Bayes filter; Kalman filters; particle filters; occupancy maps; graph optimisation
+hours: 120
+* Probabilistic Robotics | Sebastian Thrun, Wolfram Burgard, Dieter Fox | 2005 | main |  | 
+* State Estimation for Robotics | Timothy D. Barfoot | 2017 | next |  | 
+
+@ motion-planning | Motion Planning | Find collision-free paths and trajectories.
+needs: kinematics, computer-science/algorithms
+topics: configuration space; graph search; sampling planners; trajectory optimisation
+hours: 90
+* Planning Algorithms | Steven M. LaValle | 2006 | main | MIT 16.410 | https://ocw.mit.edu/courses/16-410-principles-of-autonomy-and-decision-making-fall-2010/pages/syllabus/
+* Planning Algorithms (author's free copy) | Steven M. LaValle |  | free |  | http://lavalle.pl/planning/
+
+@ robot-ai | Decision Making for Robots | Choose actions under uncertainty.
+needs: motion-planning, estimation-slam
+topics: search; task planning; decision processes; partial observability
+hours: 90
+* Artificial Intelligence: A Modern Approach | Stuart Russell, Peter Norvig | 3rd ed., 2009 | main | MIT 16.410 | https://ocw.mit.edu/courses/16-410-principles-of-autonomy-and-decision-making-fall-2010/pages/syllabus/
+* Algorithms for Decision Making | Mykel J. Kochenderfer, Tim A. Wheeler, Kyle H. Wray | 2022 | next |  | 
+
+@ human-robot | Human-Robot Interaction and Safety | Design robots that work safely near people.
+needs: first-robots
+topics: interaction design; user studies; physical safety; ethics
+hours: 50
+* Human-Robot Interaction: An Introduction | Christoph Bartneck, Tony Belpaeme, Friederike Eyssel, Takayuki Kanda, Merel Keijsers, Selma Šabanović | 2020 | main |  | 
+* Designing Sociable Robots | Cynthia Breazeal | 2002 | classic |  | 
+
+## Graduate and research | advanced control and learning
+@ nonlinear-control | Nonlinear and Underactuated Control | Control robots that cannot be forced to do anything.
+needs: control, robot-dynamics
+topics: Lyapunov stability; feedback linearisation; optimal control; trajectory optimisation; walking
+hours: 120
+* Underactuated Robotics | Russ Tedrake |  | main | MIT 6.832 | https://ocw.mit.edu/courses/6-832-underactuated-robotics-spring-2009/pages/syllabus/
+* Applied Nonlinear Control | Jean-Jacques E. Slotine, Weiping Li | 1991 | classic |  | 
+* Underactuated Robotics (author's online notes) | Russ Tedrake |  | free |  | https://underactuated.mit.edu/
+
+@ manipulation | Manipulation | Grasp and move objects through contact.
+needs: robot-dynamics, motion-planning
+topics: contact models; grasping; force control; task planning; learning
+hours: 100
+* A Mathematical Introduction to Robotic Manipulation | Richard M. Murray, Zexiang Li, S. Shankar Sastry | 1994 | main |  | 
+* Mechanics of Robotic Manipulation | Matthew T. Mason | 2001 | next |  | 
+
+@ robot-learning | Robot Learning | Learn skills from data and reward.
+needs: machine-learning/reinforcement-learning, control
+topics: imitation; reinforcement; model learning; simulation to reality; safety
+hours: 100
+* Reinforcement Learning: An Introduction | Richard S. Sutton, Andrew G. Barto | 2nd ed., 2018 | main |  | http://incompleteideas.net/book/the-book-2nd.html
+* Dynamic Programming and Optimal Control | Dimitri P. Bertsekas |  | next | MIT 6.231 | https://ocw.mit.edu/courses/6-231-dynamic-programming-and-stochastic-control-fall-2015/pages/syllabus/

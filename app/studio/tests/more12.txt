@@ -1,0 +1,45 @@
+# Notes on a string
+standingwave 4
+
+# Wind power
+windturbine 9
+
+# Solar cell
+solarcell
+
+# A nerve fires
+actionpotential
+
+# Blood sugar
+bloodsugar
+
+# Thermostat
+thermostat
+
+# Cave
+cave
+
+# Dune
+dune
+
+# Tornado
+tornado
+
+# Trebuchet
+trebuchet
+
+# Best mix
+indifference 60 price 6 4 Cinema; Books
+
+# Growth
+solow saving 30 wear 10
+
+# Shared sea
+commons
+
+# Comet
+comet
+
+# Northern lights
+aurora
+

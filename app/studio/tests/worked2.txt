@@ -1,0 +1,54 @@
+# Binary addition
+1011 + 0110 in binary
+
+# Remainders
+17 mod 5
+
+# Fast powers
+3^13 mod 7
+
+# Factorials
+5!
+
+# Choosing
+10 choose 3
+
+# Logs
+log2(1024)
+
+# Surds
+sqrt(50)
+
+# A prime
+is 97 prime
+
+# Adding up
+sum 1 to 100
+
+# Dot product
+dot product (1,2,3) (4,5,6)
+
+# Cross product
+cross product (1,2,3) (4,5,6)
+
+# Angle
+angle between (1, 0) and (1, 1)
+
+# Boolean
+simplify A and B or A and not B or B and C
+
+# A line
+line through (1, 2) and (3, 8)
+
+# Circle
+area of a circle radius 5 cm
+
+# Gravity
+use F = G m1 m2 / r^2 with G = 6.67e-11, m1 = 5.97e24 kg, m2 = 70 kg, r = 6370 km
+
+# Refraction
+use n1 sin(a) = n2 sin(b) with n1 = 1, n2 = 1.5, a = 30 degrees, find b
+
+# Pythagoras
+hypotenuse 5 12
+

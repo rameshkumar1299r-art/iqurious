@@ -1,0 +1,119 @@
+field: aerospace-engineering
+name: Aerospace Engineering
+group: Engineering
+about: Design aircraft and spacecraft that fly, stay stable and survive.
+near: mechanical-engineering, physics, electrical-engineering, materials-science, robotics
+
+## School foundations | how things fly
+@ flight-basics | Introduction to Flight | Explain lift, drag, thrust and orbits.
+needs: physics/mechanics
+topics: atmosphere; lift and drag; engines; aircraft parts; rockets and orbits; history
+hours: 60
+* Introduction to Flight | John D. Anderson Jr. | 5th ed., 2004 | main | MIT 16.100 | https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/pages/readings/
+* Stick and Rudder | Wolfgang Langewiesche | 1944 | classic |  | 
+
+## First year | mechanics and fluids
+@ dynamics | Dynamics | Model particles and rigid bodies in three dimensions.
+needs: physics/mechanics, mathematics/differential-equations
+topics: kinematics; rotating frames; momentum; energy; rigid bodies; Lagrange equations
+hours: 110
+* Engineering Mechanics: Dynamics | J. L. Meriam, L. G. Kraige |  | main |  | 
+* Fundamentals of Applied Dynamics | James H. Williams Jr. | 1995 | next | MIT 2.003SC | https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/pages/syllabus/
+
+@ thermofluids | Thermodynamics and Fluids | Apply balances to gases and flows.
+needs: physics/thermodynamics, mathematics/multivariable-calculus
+topics: first and second laws; cycles; continuity; momentum; Bernoulli; viscosity
+hours: 130
+* Fluid Mechanics | Frank M. White |  | main | MIT 2.06 | https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/syllabus/
+* Fundamentals of Engineering Thermodynamics | Michael J. Moran, Howard N. Shapiro |  | easier |  | 
+
+## Core undergraduate | aerodynamics, structures and control
+@ aerodynamics | Aerodynamics | Predict lift and drag of wings.
+needs: thermofluids
+topics: potential flow; thin airfoils; finite wings; boundary layers; panel methods
+hours: 130
+* Fundamentals of Aerodynamics | John D. Anderson Jr. | 3rd ed., 2001 | main | MIT 16.100 | https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/pages/readings/
+* Foundations of Aerodynamics | Arnold M. Kuethe, Chuen-Yen Chow | 5th ed., 1997 | next | MIT 16.100 | https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/pages/readings/
+* Aerodynamics for Engineers | John J. Bertin | 4th ed., 2001 | easier | MIT 16.100 | https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/pages/readings/
+
+@ compressible-flow | Compressible Flow | Analyse shocks, nozzles and supersonic wings.
+needs: aerodynamics
+topics: isentropic flow; normal and oblique shocks; expansions; nozzles; characteristics
+hours: 90
+* Modern Compressible Flow | John D. Anderson Jr. |  | main |  | 
+* Elements of Gas Dynamics | H. W. Liepmann, A. Roshko | 1957 | classic |  | 
+
+@ aircraft-structures | Aircraft Structures | Analyse thin light structures.
+needs: dynamics, mathematics/linear-algebra
+topics: elasticity; thin-walled beams; shear flow; buckling; fatigue
+hours: 120
+* Aircraft Structures for Engineering Students | T. H. G. Megson |  | main | MIT 16.20 | https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/pages/readings/
+* Theory of Elasticity | S. P. Timoshenko, J. N. Goodier |  | next | MIT 16.20 | https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/pages/readings/
+* Theory and Analysis of Flight Structures | Robert M. Rivello | 1969 | classic | MIT 16.20 | https://ocw.mit.edu/courses/16-20-structural-mechanics-fall-2002/pages/readings/
+
+@ control | Automatic Control | Design feedback loops with margins.
+needs: dynamics
+topics: transfer functions; root locus; frequency response; state space; compensation
+hours: 110
+* Feedback Control of Dynamic Systems | Gene F. Franklin, J. David Powell, Abbas Emami-Naeini | 6th ed., 2009 | main | MIT 16.06 | https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/syllabus/
+* Feedback Systems | Karl Johan Åström, Richard M. Murray |  | free |  | https://fbswiki.org/
+
+@ propulsion | Propulsion | Analyse jet engines and rockets.
+needs: thermofluids, compressible-flow
+topics: cycle analysis; inlets and nozzles; compressors and turbines; combustion; rocket performance
+hours: 120
+* Aircraft Engines and Gas Turbines | Jack L. Kerrebrock | 2nd ed., 1992 | main | MIT 16.50 | https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/syllabus/
+* Rocket Propulsion Elements | George P. Sutton, Oscar Biblarz | 7th ed., 2000 | next | MIT 16.50 | https://ocw.mit.edu/courses/16-50-introduction-to-propulsion-systems-spring-2012/pages/syllabus/
+
+## Advanced undergraduate | flight, orbits and design
+@ flight-mechanics | Flight Dynamics and Stability | Predict how an aircraft responds and stays stable.
+needs: aerodynamics, control
+topics: equations of motion; static stability; dynamic modes; handling; autopilots
+hours: 100
+* Dynamics of Flight: Stability and Control | Bernard Etkin, Lloyd Duff Reid | 3rd ed., 1995 | main | MIT 16.333 | https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/pages/syllabus/
+* Flight Stability and Automatic Control | Robert C. Nelson | 2nd ed., 1997 | easier | MIT 16.333 | https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/pages/syllabus/
+* Flight Dynamics Principles | Michael V. Cook |  | next | MIT 16.333 | https://ocw.mit.edu/courses/16-333-aircraft-stability-and-control-fall-2004/pages/syllabus/
+
+@ astrodynamics | Orbital Mechanics | Plan orbits and transfers.
+needs: dynamics
+topics: two-body problem; orbital elements; manoeuvres; perturbations; interplanetary paths
+hours: 100
+* Fundamentals of Astrodynamics | Roger R. Bate, Donald D. Mueller, Jerry E. White | 1971 | easier |  | 
+* Orbital Mechanics for Engineering Students | Howard D. Curtis |  | main |  | 
+* An Introduction to the Mathematics and Methods of Astrodynamics | Richard H. Battin | revised ed., 1999 | next | MIT 16.346 | https://ocw.mit.edu/courses/16-346-astrodynamics-fall-2008/pages/syllabus/
+
+@ spacecraft-design | Spacecraft Systems | Size the subsystems of a satellite.
+needs: astrodynamics, control
+topics: mission design; power; thermal; communications; attitude; reliability
+hours: 100
+* Space Mission Engineering: The New SMAD | James R. Wertz, David F. Everett, Jeffery J. Puschell | 2011 | main |  | 
+* Spacecraft Systems Engineering | Peter Fortescue, Graham Swinerd, John Stark | 4th ed., 2011 | next |  | 
+
+@ aircraft-design | Aircraft Design | Carry a design from requirements to layout.
+needs: aerodynamics, aircraft-structures, propulsion
+topics: requirements; sizing; configuration; performance; weights; trade studies
+hours: 120
+* Aircraft Design: A Conceptual Approach | Daniel P. Raymer |  | main |  | 
+* Introduction to Flight | John D. Anderson Jr. |  | easier | MIT 16.100 | https://ocw.mit.edu/courses/16-100-aerodynamics-fall-2005/pages/readings/
+
+## Graduate and research | computation, estimation and aeroelasticity
+@ computational-aerodynamics | Computational Aerodynamics | Simulate flows and validate them.
+needs: compressible-flow, mathematics/numerical-analysis
+topics: finite volume; upwinding; grids; turbulence models; validation
+hours: 120
+* Riemann Solvers and Numerical Methods for Fluid Dynamics | Eleuterio F. Toro | 3rd ed., 2009 | main |  | 
+* Computational Methods for Fluid Dynamics | Joel H. Ferziger, Milovan Perić | 3rd ed., 2013 | easier | MIT 2.29 | https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/pages/syllabus/
+
+@ aeroelasticity | Aeroelasticity | Predict flutter and divergence.
+needs: aircraft-structures, aerodynamics
+topics: divergence; control reversal; flutter; unsteady aerodynamics; testing
+hours: 90
+* Introduction to Structural Dynamics and Aeroelasticity | Dewey H. Hodges, G. Alvin Pierce | 2nd ed., 2011 | main |  | 
+* Aeroelasticity | Raymond L. Bisplinghoff, Holt Ashley, Robert L. Halfman | 1955 | classic |  | 
+
+@ navigation | Guidance, Navigation and Estimation | Fuse sensors to know position and steer.
+needs: control, statistics/probability
+topics: inertial sensors; satellite navigation; Kalman filtering; guidance laws
+hours: 100
+* Optimal State Estimation | Dan Simon | 2006 | main |  | 
+* Introduction to Random Signals and Applied Kalman Filtering | Robert Grover Brown, Patrick Y. C. Hwang | 1992 | easier | MIT 16.322 | https://ocw.mit.edu/courses/16-322-stochastic-estimation-and-control-fall-2004/pages/syllabus/

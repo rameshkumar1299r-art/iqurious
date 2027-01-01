@@ -1,0 +1,11 @@
+# Gates
+gates (A and B) or not C
+
+# Half adder
+gates A xor B
+
+# Three in
+gates (A and B) or (C and not D) or (A xor D)
+
+# Own rule
+recursion f(n) = f(n-1) + 2; f(0) = 1; f(3)

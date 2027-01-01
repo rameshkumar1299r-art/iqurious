@@ -1,0 +1,2 @@
+import fs from 'fs'; import '../scenes.js'; import '../plates.js'; import {parse} from '../lang.js';
+for (const f of process.argv.slice(2)) for (const b of parse(fs.readFileSync(new URL('./', import.meta.url).pathname.slice(1).replace(/%20/g,' ')+f+'.txt','utf8')).boards) for (const e of b.els) console.log((b.title||'').padEnd(36), e.scene?'':'** NONE', e.k, '|', e.raw, (e.beats||[]).map(z=>'+'+z.raw).join(' '), e.demo?'(demo)':'');

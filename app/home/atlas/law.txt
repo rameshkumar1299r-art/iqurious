@@ -1,0 +1,254 @@
+field: law
+name: Law
+group: Law and government
+about: Learn the rules societies enforce and how to argue about them.
+near: political-science, international-relations, public-policy, criminology, philosophy
+
+## Before law | how legal thinking works
+@ legal-method | Legal method | Read cases and statutes and argue from them.
+topics: sources of law; precedent; statutory interpretation; court hierarchy; legal research; legal writing
+hours: 80
+* Learning the Law | Glanville Williams |  | main |  | 
+* Learning Legal Rules | James A. Holland, Julian S. Webb |  | next |  | 
+* Thinking Like a Lawyer | Frederick Schauer | 2009 | easier |  | 
+
+@ legal-systems | Legal systems | Compare how common law and civil law work.
+topics: common law; civil law codes; religious and customary law; juries; legal professions; access to justice
+hours: 60
+* The Civil Law Tradition | John Henry Merryman, Rogelio Pérez-Perdomo |  | main |  | 
+* What About Law? | Catherine Barnard, Janet O'Sullivan, Graham Virgo |  | easier |  | 
+* Comparative Law | Konrad Zweigert, Hein Kötz | 3rd ed., 1998 | classic |  | 
+
+@ legal-history | Legal history | Trace where common law institutions came from.
+needs: legal-method
+topics: royal courts; writs; equity; property in land; contract and tort origins; reception abroad
+hours: 70
+* An Introduction to English Legal History | J. H. Baker | 5th ed., 2019 | main |  | 
+* The Common Law | Oliver Wendell Holmes Jr. | 1881 | classic |  | 
+
+## Core common law | the first law year
+@ contract | Contract law | Decide when promises bind and what breach costs.
+needs: legal-method
+topics: offer and acceptance; consideration; intention; terms; misrepresentation; duress; discharge; remedies
+hours: 150
+* Contract Law: Text, Cases, and Materials | Ewan McKendrick |  | main | LSE LL451E | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL451E.htm
+* Anson's Law of Contract | Jack Beatson, Andrew Burrows, John Cartwright |  | next |  | 
+* Cheshire, Fifoot, and Furmston's Law of Contract | Michael Furmston |  | classic |  | 
+
+@ tort | Tort law | Decide who pays for civil wrongs.
+needs: legal-method
+topics: negligence; duty of care; causation; occupiers' liability; nuisance; defamation; vicarious liability; damages
+hours: 150
+* Tort Law | Kirsty Horsey, Erika Rackley |  | main |  | 
+* Winfield and Jolowicz on Tort | James Goudkamp, Donal Nolan |  | next |  | 
+* Markesinis and Deakin's Tort Law | Simon Deakin, Zoe Adams |  | next |  | 
+
+@ criminal-law | Criminal law | Apply the elements of offences and defences.
+needs: legal-method
+topics: actus reus and mens rea; causation; homicide; offences against the person; property offences; attempts and complicity; defences
+hours: 150
+* Smith, Hogan, and Ormerod's Criminal Law | David Ormerod, Karl Laird |  | main |  | 
+* Simester and Sullivan's Criminal Law | A. P. Simester, J. R. Spencer, F. Stark, G. R. Sullivan, G. J. Virgo |  | next |  | 
+* Textbook of Criminal Law | Glanville Williams |  | classic |  | 
+
+@ constitutional | Constitutional law | Explain how public power is divided and limited.
+needs: legal-method
+topics: constitutions; separation of powers; legislative supremacy; executive power; federalism; rights protection; judicial review
+hours: 140
+* Constitutional and Administrative Law | A. W. Bradley, K. D. Ewing, C. J. S. Knight |  | main |  | 
+* Constitutional Law: Principles and Policies | Erwin Chemerinsky |  | next |  | 
+* Introduction to the Study of the Law of the Constitution | A. V. Dicey | 1885 | classic |  | 
+
+@ property | Land and property law | Work out who holds which rights in land and things.
+needs: legal-method
+topics: estates and interests; registration; co-ownership; leases; easements; covenants; mortgages
+hours: 150
+* Land Law | Elizabeth Cooke |  | main |  | 
+* Elements of Land Law | Kevin Gray, Susan Francis Gray |  | next |  | 
+* Property Law | Jesse Dukeminier, James E. Krier, Gregory S. Alexander, Michael H. Schill |  | next |  | 
+
+@ equity-trusts | Equity and trusts | Use trusts and equitable remedies.
+needs: property, contract
+topics: history of equity; express trusts; resulting and constructive trusts; charities; fiduciary duties; tracing; remedies
+hours: 120
+* Hayton and Mitchell: Text, Cases and Materials on the Law of Trusts and Equitable Remedies | Charles Mitchell |  | main |  | 
+* Snell's Equity | John McGhee |  | next |  | 
+* Equity and Trusts | Alastair Hudson |  | easier |  | 
+
+@ administrative | Administrative law | Challenge unlawful government decisions.
+needs: constitutional
+topics: grounds of review; procedural fairness; reasonableness; delegated legislation; tribunals; remedies; ombudsmen
+hours: 110
+* Administrative Law | H. W. R. Wade, C. F. Forsyth |  | main |  | 
+* Administrative Law | Timothy Endicott |  | easier |  | 
+* Law and Administration | Carol Harlow, Richard Rawlings |  | next | LSE LL214 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL214.htm
+
+## Further core | the professional spread
+@ civil-procedure | Civil procedure | Run a civil dispute from claim to judgment.
+needs: contract, tort
+topics: jurisdiction; pleadings; disclosure; interim remedies; trial; appeals; settlement and arbitration
+hours: 100
+* Zuckerman on Civil Procedure | Adrian Zuckerman |  | main |  | 
+* Civil Procedure | Stephen C. Yeazell, Joanna C. Schwartz |  | next |  | 
+
+@ evidence | Evidence | Decide what may be proved and how.
+needs: criminal-law
+topics: burden and standard; relevance; witnesses; hearsay; character; confessions; expert evidence; privilege
+hours: 100
+* Cross and Tapper on Evidence | Colin Tapper |  | main |  | 
+* The Modern Law of Evidence | Adrian Keane, Paul McKeown |  | easier |  | 
+
+@ company | Company law | Explain how companies are formed, run and wound up.
+needs: contract, equity-trusts
+topics: separate personality; constitution; directors' duties; shareholders; capital; takeovers; insolvency
+hours: 120
+* Gower's Principles of Modern Company Law | Paul L. Davies, Sarah Worthington, Christopher Hare |  | main |  | 
+* Company Law | Alan Dignam, John Lowry |  | easier |  | 
+* The Anatomy of Corporate Law | Reinier Kraakman, John Armour, Paul Davies and others | 3rd ed., 2017 | next | LSE LL418E | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL418E.htm
+
+@ family | Family law | Resolve disputes about partners and children.
+needs: legal-method
+topics: marriage and partnership; divorce; financial remedies; parenthood; children's welfare; domestic abuse
+hours: 90
+* Family Law | Jonathan Herring |  | main |  | 
+* Hayes and Williams' Family Law | Stephen Gilmore, Lisa Glennon |  | next |  | 
+
+@ employment | Employment law | Apply rights at work.
+needs: contract
+topics: employment status; contract terms; dismissal; discrimination; collective bargaining; strikes
+hours: 90
+* Labour Law | Simon Deakin, Gillian S. Morris |  | main | LSE LL257 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL257.htm
+* Labour Law | Hugh Collins, K. D. Ewing, Aileen McColgan |  | next | LSE LL257 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL257.htm
+* Employment Law | Gwyneth Pitt |  | easier |  | 
+
+@ tax | Tax law | Read and apply tax legislation.
+needs: property, company
+topics: income; capital gains; corporate tax; value added tax; avoidance rules; international tax
+hours: 100
+* Revenue Law: Principles and Practice | Natalie Lee |  | main |  | 
+* Tiley's Revenue Law | Glen Loutzenhiser |  | next |  | 
+
+@ ip | Intellectual property | Protect inventions, works and brands.
+needs: property
+topics: copyright; patents; trade marks; designs; confidential information; enforcement
+hours: 100
+* Intellectual Property Law | Lionel Bently, Brad Sherman, Dev Gangjee, Phillip Johnson |  | main | LSE LL435E | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL435E.htm
+* Holyoak and Torremans Intellectual Property Law | Paul Torremans |  | easier |  | 
+* Intellectual Property | William Cornish, David Llewelyn, Tanya Aplin |  | next |  | 
+
+@ competition | Competition law | Spot cartels and abuse of market power.
+needs: company, economics/microeconomics
+topics: market definition; cartels; vertical restraints; abuse of dominance; merger control; enforcement
+hours: 90
+* Competition Law | Richard Whish, David Bailey |  | main | LSE LL310 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL310.htm
+* EU Competition Law | Alison Jones, Brenda Sufrin, Niamh Dunne |  | next | LSE LL300 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL300.htm
+
+@ commercial | Commercial law | Handle sales, agency, payment and security.
+needs: contract, property
+topics: sale of goods; transfer of risk; agency; carriage; financing; secured transactions
+hours: 100
+* Goode and McKendrick on Commercial Law | Ewan McKendrick |  | main | LSE LL213 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL213.htm
+* Commercial Law | Eric Baskind, Greg Osborne, Lee Roach |  | easier |  | 
+
+@ environmental | Environmental law | Use law to prevent and repair environmental harm.
+needs: administrative
+topics: principles; pollution control; impact assessment; habitats; climate law; liability; public participation
+hours: 80
+* Environmental Law | Stuart Bell, Donald McGillivray, Ole W. Pedersen, Emma Lees, Elen Stokes |  | main | LSE LL250 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL250.htm
+* Principles of International Environmental Law | Philippe Sands, Jacqueline Peel |  | next | LSE LL402E | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL402E.htm
+
+## International and regional | law across borders
+@ public-international | Public international law | Explain the law between states.
+needs: constitutional
+topics: sources; treaties; statehood; jurisdiction; immunities; state responsibility; use of force; dispute settlement
+hours: 130
+* International Law | Malcolm N. Shaw |  | main | LSE LL279 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL279.htm
+* Brownlie's Principles of Public International Law | James Crawford |  | next |  | 
+* International Law | Malcolm D. Evans |  | easier | LSE LL279 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL279.htm
+
+@ human-rights | Human rights law | Argue rights before national and international bodies.
+needs: public-international
+topics: universal declaration; covenants; regional courts; proportionality; torture; expression; privacy; equality
+hours: 100
+* International Human Rights Law | Daniel Moeckli, Sangeeta Shah, Sandesh Sivakumaran |  | main |  | 
+* International Human Rights | Philip Alston, Ryan Goodman | 2013 | next |  | 
+
+@ eu-law | European Union law | Apply EU rules on markets and institutions.
+needs: constitutional
+topics: institutions; supremacy and direct effect; preliminary references; free movement; citizenship; fundamental rights
+hours: 110
+* EU Law: Text, Cases, and Materials | Paul Craig, Gráinne de Búrca |  | main | LSE LL436E | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL436E.htm
+* The Substantive Law of the EU | Catherine Barnard |  | next |  | 
+
+@ humanitarian-crim | International criminal law | Apply the law of war and atrocity crimes.
+needs: public-international, criminal-law
+topics: genocide; crimes against humanity; war crimes; aggression; individual liability; tribunals
+hours: 80
+* Cassese's International Criminal Law | Antonio Cassese, Paola Gaeta and others |  | main |  | 
+* An Introduction to International Criminal Law and Procedure | Robert Cryer, Darryl Robinson, Sergey Vasiliev |  | next | LSE LL4AS | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL4AS.htm
+
+@ conflict-of-laws | Private international law | Choose the court and law for cross-border disputes.
+needs: contract, tort
+topics: jurisdiction; choice of law; contracts and torts abroad; foreign judgments; family matters
+hours: 90
+* Cheshire, North and Fawcett: Private International Law | Paul Torremans and others |  | main |  | 
+* Dicey, Morris and Collins on the Conflict of Laws | Lawrence Collins and others |  | next |  | 
+
+@ trade-law | International trade law | Apply the rules of the World Trade Organization.
+needs: public-international, economics/international-trade
+topics: non-discrimination; tariffs; trade remedies; health and safety measures; services; dispute settlement
+hours: 90
+* The Law and Policy of the World Trade Organization | Peter Van den Bossche, Werner Zdouc |  | main | LSE LL412E | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL412E.htm
+* The World Trade Organization: Law, Practice, and Policy | Mitsuo Matsushita, Thomas J. Schoenbaum, Petros C. Mavroidis, Michael Hahn |  | next |  | 
+
+## Law in India | the Indian system
+@ india-constitution | Indian constitutional law | Apply the Constitution of India and its leading cases.
+needs: constitutional
+topics: fundamental rights; directive principles; federal relations; Parliament and executive; judiciary; amendment and basic structure; emergencies
+hours: 150
+* Constitutional Law of India | H. M. Seervai |  | classic |  | 
+* Introduction to the Constitution of India | Durga Das Basu |  | easier |  | 
+* Indian Constitutional Law | M. P. Jain |  | main |  | 
+* The Indian Constitution: Cornerstone of a Nation | Granville Austin | 1966 | next |  | 
+
+@ india-criminal | Indian criminal law | Work with India's penal, procedure and evidence codes.
+needs: criminal-law, evidence
+topics: Bharatiya Nyaya Sanhita; Bharatiya Nagarik Suraksha Sanhita; Bharatiya Sakshya Adhiniyam; the replaced colonial codes; arrest and bail; trial stages
+hours: 140
+* PSA Pillai's Criminal Law | K. I. Vibhute |  | main |  | 
+* R. V. Kelkar's Criminal Procedure | K. N. Chandrasekharan Pillai |  | next |  | 
+* The Law of Evidence | Ratanlal Ranchhoddas, Dhirajlal Keshavlal Thakore |  | classic |  | 
+
+@ india-private | Indian private law | Apply Indian contract, property and family statutes.
+needs: contract, property, family
+topics: Indian Contract Act; Specific Relief Act; Transfer of Property Act; Hindu family law; Muslim law; succession
+hours: 140
+* Contract and Specific Relief | Avtar Singh |  | main |  | 
+* Pollock and Mulla: The Indian Contract and Specific Relief Acts | Frederick Pollock, Dinshah Fardunji Mulla |  | next |  | 
+* Family Law Lectures: Family Law I | Poonam Pradhan Saxena |  | next |  | 
+* Mulla: The Transfer of Property Act | Dinshah Fardunji Mulla |  | classic |  | 
+
+## Theory and research | why law binds and how to study it
+@ jurisprudence | Jurisprudence | Argue what law is and when to obey it.
+needs: constitutional, philosophy/ethics
+topics: natural law; positivism; interpretivism; realism; rights; justice; critical theories
+hours: 110
+* The Concept of Law | H. L. A. Hart | 3rd ed., 2012 | main | MIT 24.235J | https://ocw.mit.edu/courses/24-235j-philosophy-of-law-spring-2012/pages/readings/
+* Law's Empire | Ronald Dworkin | 1986 | next |  | 
+* Natural Law and Natural Rights | John Finnis | 2nd ed., 2011 | next |  | 
+* Philosophy of Law: A Very Short Introduction | Raymond Wacks |  | easier |  | 
+
+@ law-society | Law and society | Study how law works in practice.
+needs: legal-systems
+topics: law in action; disputing; policing and courts; legal consciousness; law and economics; regulation
+hours: 80
+* Law and Society | Steven Vago, Steven E. Barkan |  | main |  | 
+* Economic Analysis of Law | Richard A. Posner |  | next |  | 
+* Law's Order | David D. Friedman | 2000 | easier |  | 
+
+@ legal-research | Legal research | Frame and defend an original legal argument.
+needs: jurisprudence
+topics: doctrinal method; comparative method; empirical legal study; literature; argument structure; publication
+hours: 300
+* Research Methods for Law | Mike McConville, Wing Hong Chui |  | main |  | 
+* Researching and Writing in Law | Terry Hutchinson |  | next |  | 

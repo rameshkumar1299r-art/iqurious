@@ -1,0 +1,52 @@
+# Mitosis
+mitosis
+# Osmosis
+osmosis 6 | 24
+# Diffusion
+diffusion 30 | 3
+# Reading a gene
+protein ATG GCT TGG AAA TAA
+# The Tudors
+pedigree Henry VII + Elizabeth of York -> Henry VIII, Margaret; Henry VIII + Catherine -> Mary I; Henry VIII + Anne Boleyn -> Elizabeth I
+# Ice floats
+float ice in water
+# Iron sinks
+float iron in water
+# Four ropes
+pulley 4 ropes; load 200
+# One wheel
+pulley 1 rope; load 100
+# Three ropes
+pulley 3 ropes; load 300
+# Hydraulic press
+hydraulic 1 : 10; push 50
+# Carbon dating
+halflife 5730 years
+# Chain reaction
+fission
+# Fusion
+fusion
+# Strong acid
+titration strong acid
+# Weak acid
+titration weak acid
+# Kinds of star
+stars Sun; Sirius; Betelgeuse; Sirius B; Rigel
+# The Sun's life
+hr life of the sun
+# Time slows
+lightclock 0.6
+# Black hole
+blackhole
+# Doppler
+doppler 0.5
+# Sonic boom
+doppler 1.5
+# Concave mirror
+mirror concave; f 2; object 5
+# Convex mirror
+mirror convex; f 2; object 5
+# Water's phases
+phasediagram water
+# Dry ice
+phasediagram carbon dioxide

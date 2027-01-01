@@ -1,0 +1,128 @@
+# How does a block pile stay up?
+
+sketch
+tilt 16
+turn 26
+part pile gold
+box: x = 14 (1 - 1 / k), y = 0, z = 34 - 5 k, size 26 12 4.4, k 1 to 7
+part floor grey
+box: x = 6, y = 0, z = -4.4, size 52 26 1.4
+put pile at 0 0
+put floor at 0 0
+= Each hangs over a little more: pile
+
+# What is inside a carbon tube?
+
+sketch
+let R = 11
+let a = 4.4
+let g(i, j) = 20 (2 i + j) + 12 t
+tilt 14
+turn 28
+part bonds grey
+strand: x = a (1.5 j + .5 + u) - 20, y = R sind(g(i, j) + 20), z = R cosd(g(i, j) + 20), u 0 to 1, r .55, i 0 to 8, j 0 to 5
+strand: x = a (1.5 j + .5 u) - 20, y = R sind(g(i, j) + 20 u), z = R cosd(g(i, j) + 20 u), u 0 to 1, r .55, i 0 to 8, j 0 to 5
+strand: x = a (1.5 j + .5 u) - 20, y = R sind(g(i, j) - 20 u), z = R cosd(g(i, j) - 20 u), u 0 to 1, r .55, i 0 to 8, j 0 to 5
+part atoms blue
+ball: x = 1.5 a j - 20, y = R sind(g(i, j)), z = R cosd(g(i, j)), r 1.2, i 0 to 8, j 0 to 5
+ball: x = a (1.5 j + .5) - 20, y = R sind(g(i, j) + 20), z = R cosd(g(i, j) + 20), r 1.2, i 0 to 8, j 0 to 5
+put bonds at 0 0
+put atoms at 0 0
+= One sheet, rolled up: atoms
+
+# How is a bar chart of two causes read?
+
+sketch
+let h(a, b) = 3 + 2.2 a + 1.6 b + .7 a b
+tilt 26
+turn 32 + 4 sin(.4 t)
+part bars
+box: x = 9 i, y = 9 j, z = h(i, j) ease(t / 2) / 2, wide = 6, deep = 6, tall = h(i, j) ease(t / 2), i 0 to 4, j 0 to 3, heat = h(i, j) / 26, in viridis
+put bars at 0 0
+= Both together do more: bars
+
+# How does a screw turn into a push?
+
+sketch
+let a = 90 t
+tilt 14
+turn 24
+part shaft grey
+cylinder: x = u, y = 0, z = 0, u -30 to 22, r 4
+strand: x = u / 90 - 30, y = 4.4 cosd(u + a), z = 4.4 sind(u + a), u 0 to 3600, r 1
+part head steel
+strand: x = u, y = 0, z = 0, u 22 to 28, r 9, sides 6
+part nut gold
+strand: x = u - 22 + mod(a / 90, 12), y = 0, z = 0, u 0 to 7, r 9.5, sides 6
+put shaft at 0 0
+put head at 0 0
+put nut at 0 0
+= One turn, one step: nut
+
+# How does a rocket lift itself?
+
+sketch
+let h = 6 ease(t / 4)
+tilt 8
+turn 20
+part body white
+strand: x = 0, y = 0, z = u + h, u 0 to 44, r = 6 min(1, sqrt((44 - u) / 16))
+part fins coral
+box: x = 7.5 cosd(120 k), y = 7.5 sind(120 k), z = 4 + h, wide = 7, deep = .8, tall = 9, spin = 120 k, k 0 to 2
+part flame gold
+cone: x = 0, y = 0, z = h - u, u 0 to 16 + 3 sin(20 t), r 4.4
+part push blue
+plot arrow w2: x = 18, y = 0, z = h + 6 + 24 u, u 0 to 1
+part gas coral
+plot arrow w2: x = 18, y = 0, z = h - 2 - 16 u, u 0 to 1
+put flame at 0 0
+put body at 0 0
+put fins at 0 0
+put push at 0 0
+put gas at 0 0
+= Gas goes down: gas
+= Rocket goes up: push
+
+# How does a bone carry weight?
+
+sketch
+let w(u) = 4 + 5 ((u - 25) / 25)^4
+tilt 12
+turn 20
+part bone cream
+strand: x = u - 25, y = 0, z = 1.5 sin(u / 8), u 0 to 50, r = w(u)
+put bone at 0 0
+= Wide at the joints, slim between: bone
+
+# How does an array live in memory?
+
+sketch
+let p = floor(mod(1.2 t, 8))
+tilt 22
+turn 18
+part cells sky
+box: x = 8 k - 28, y = 0, z = 0, size 7 7 5, k 0 to 7
+part here coral
+box: x = 8 p - 28, y = 0, z = 0, size 7.4 7.4 5.4
+part pointer coral
+plot arrow w1.6: x = 8 p - 28, y = 0, z = 18 - 14 u, u 0 to 1
+put cells at 0 0
+put here at 0 0
+put pointer at 0 0
+= Side by side, one address apart: cells
+= The pointer jumps straight there: pointer
+
+# Why is a cone a third of a cylinder?
+
+sketch
+let s = ease(mod(t / 5, 1) 1.3)
+tilt 16
+turn 20
+part cone coral
+cone: x = -16, y = 0, z = u, u 0 to 26, r 10
+part can blue
+cylinder: x = 16, y = 0, z = u, u 0 to .3 + 25.7 s, r 10
+put cone at 0 0
+put can at 0 0
+= Three of these: cone
+= fill one of these: can

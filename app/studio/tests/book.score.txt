@@ -1,0 +1,10 @@
+# 1 Force changes motion | not speed itself
+1 forces Cart: push 5 right; friction 2 left
+2 + net
+4 = F = ma // force is mass times acceleration
+5 - no force, no change
+# 6 Slope | how steep, right here
+6 graph y=x^2 from -2 to 3
+8 + tangent 1
+9 = f'(x) = 2x
+[9] ! f'(1) = 2

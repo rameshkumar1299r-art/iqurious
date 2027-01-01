@@ -1,0 +1,106 @@
+field: design
+name: Design
+group: Arts and design
+about: Shape objects, images and services around the people who use them.
+near: visual-art, architecture, psychology, computer-science, mechanical-engineering
+
+## First steps | what a school leaver needs
+@ introduction | Thinking like a designer | Spot bad design and say why.
+topics: affordance; feedback; constraints; users; iteration
+hours: 30
+* The Design of Everyday Things | Don Norman | revised ed., 2013 | main | MIT CMS.608 | https://ocw.mit.edu/courses/cms-608-game-design-spring-2014/pages/readings/
+* Design: A Very Short Introduction | John Heskett | | easier | |
+
+@ sketching | Design drawing | Explain ideas quickly on paper.
+topics: line; perspective; form; annotation; storyboards
+hours: 100
+* Sketching: Drawing Techniques for Product Designers | Koos Eissen, Roselien Steur | 2007 | main | |
+* Sketching User Experiences | Bill Buxton | 2007 | next | |
+
+## Foundations | first year
+@ visual | Visual principles | Compose with hierarchy, grid, colour and contrast.
+needs: sketching
+topics: hierarchy; grid; colour; gestalt; contrast
+hours: 80
+* Universal Principles of Design | William Lidwell, Kritina Holden, Jill Butler | | main | |
+* Grid Systems in Graphic Design | Josef Müller-Brockmann | | classic | |
+
+@ typography | Typography | Set readable and expressive type.
+needs: visual
+topics: anatomy; spacing; hierarchy; layout; screen type
+hours: 80
+* Thinking with Type | Ellen Lupton | | main | |
+* The Elements of Typographic Style | Robert Bringhurst | | next | |
+
+@ research | Design research | Learn what people need by watching and asking.
+needs: introduction
+topics: interviews; observation; synthesis; personas; ethics
+hours: 70
+* Universal Methods of Design | Bella Martin, Bruce Hanington | 2012 | main | |
+* Interviewing Users | Steve Portigal | 2013 | next | |
+
+@ history | Design history | Link objects to industry, craft and society.
+needs: introduction
+topics: craft; industry; modernism; consumption; global design
+hours: 60
+* History of Modern Design | David Raizman | | next | |
+* The Craft Reader | Glenn Adamson (ed.) | 2010 | main | MIT 21A.501J | https://ocw.mit.edu/courses/21a-501j-art-craft-science-spring-2013/pages/readings/
+
+## Practice | second and third year
+@ graphic | Graphic design | Solve a communication problem across formats.
+needs: typography
+topics: identity; posters; editorial; information design
+hours: 200
+* Graphic Design: The New Basics | Ellen Lupton, Jennifer Cole Phillips | | main | |
+* Meggs' History of Graphic Design | Philip B. Meggs, Alston W. Purvis | | next | |
+
+@ interaction | Interaction design | Design and test screens and flows that people can use.
+needs: research, visual
+topics: flows; prototyping; usability; accessibility; mobile
+hours: 180
+* Interaction Design: Beyond Human-Computer Interaction | Helen Sharp, Jennifer Preece, Yvonne Rogers | | main | |
+* About Face | Alan Cooper, Robert Reimann, David Cronin, Christopher Noessel | 4th ed., 2014 | next | |
+
+@ industrial | Product design | Take a product from need to prototype.
+needs: research, sketching
+topics: concepts; ergonomics; prototyping; manufacture; cost
+hours: 200
+* Product Design and Development | Karl T. Ulrich, Steven D. Eppinger | | main | MIT 15.783J | https://ocw.mit.edu/courses/15-783j-product-design-and-development-spring-2006/pages/readings/
+* Design for the Real World | Victor Papanek | 1971 | classic | |
+
+@ materials | Materials and making | Choose materials and processes wisely.
+needs: industrial
+topics: polymers; metals; wood; forming; joining
+hours: 90
+* Materials and Design | Michael F. Ashby, Kara Johnson | | main | |
+* Manufacturing Processes for Design Professionals | Rob Thompson | 2007 | next | |
+
+@ service | Services and systems | Design across many touchpoints and actors.
+needs: research
+topics: journeys; blueprints; systems; co-design
+hours: 70
+* This Is Service Design Doing | Marc Stickdorn, Markus Hormess, Adam Lawrence, Jakob Schneider | 2018 | main | |
+* Thinking in Systems | Donella H. Meadows | 2008 | next | |
+
+@ sustainability | Design and consequences | Weigh ecological and social effects of what you make.
+needs: introduction
+topics: life cycle; repair; inclusion; labour; ethics
+hours: 60
+* Cradle to Cradle | William McDonough, Michael Braungart | 2002 | main | |
+* More Work for Mother | Ruth Schwartz Cowan | 1983 | next | MIT 21A.500J | https://ocw.mit.edu/courses/21a-500j-technology-and-culture-spring-2014/pages/readings/
+
+@ games | Game design | Build, test and balance a playable game.
+needs: introduction
+topics: rules; goals; feedback; paper prototypes; playtesting; balance
+hours: 120
+* Challenges for Game Designers | Brenda Brathwaite, Ian Schreiber | 2008 | main | MIT CMS.608 | https://ocw.mit.edu/courses/cms-608-game-design-spring-2014/pages/readings/
+* Rules of Play: Game Design Fundamentals | Katie Salen, Eric Zimmerman | 2003 | next | MIT CMS.608 | https://ocw.mit.edu/courses/cms-608-game-design-spring-2014/pages/readings/
+
+## Research | masters and doctoral start
+@ theory | Design theory and research | Frame a research question through making.
+needs: research, history
+topics: design knowledge; wicked problems; practice research; writing
+hours: 300
+* The Reflective Practitioner | Donald A. Schön | 1983 | classic | |
+* Designerly Ways of Knowing | Nigel Cross | 2006 | main | |
+* The Sciences of the Artificial | Herbert A. Simon | 3rd ed., 1996 | next | |

@@ -1,0 +1,44 @@
+# Two equations
+solve x + y = 5; x - y = 1
+# With a multiplier
+solve 2x + 3y = 12; 4x - y = 10
+# Parallel
+solve x + y = 2; 2x + 2y = 9
+# Same line
+solve x + y = 2; 2x + 2y = 4
+# Circle and line
+solve x^2 + y^2 = 25; y = x + 1
+# One equation, two unknowns
+solve 2x + y = 4
+# A curve of answers
+solve x^2 + y^2 = 25
+# A plane of answers
+solve x + 2y + 3z = 6
+# Three equations
+solve x + y + z = 6; 2x - y + z = 3; x + 2y - z = 2
+# Letters
+solve a x + b = 0
+# The quadratic formula
+solve a x^2 + b x + c = 0
+# Rearranging
+solve T = 2 pi sqrt(L/g) for g
+# Motion
+solve s = u t + 1/2 a t^2 for t
+# Growth
+solve A = P(1+r)^t for t
+# Angles
+solve sin(x) = 0.5
+# One angle
+solve cos(x) = 1
+# Powers
+solve 2^x = 8
+# Logs
+solve ln(x) = 2
+# A cubic
+solve x^3 - 6x^2 + 11x - 6 = 0
+# A fraction
+solve 5/(x - 1) = 2
+# Distance
+solve |x - 2| = 5
+# Roots
+solve sqrt(x + 1) = 3

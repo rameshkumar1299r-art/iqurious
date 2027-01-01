@@ -1,0 +1,121 @@
+field: civil-engineering
+name: Civil Engineering
+group: Engineering
+about: Plan, build and look after the structures a society stands on.
+near: mechanical-engineering, architecture, materials-science, geology
+
+## School foundations | how structures stand
+@ structures-intro | How Structures Stand | Explain why bridges and buildings stay up.
+topics: loads; tension and compression; arches; beams; famous failures
+hours: 30
+* Structures: Or Why Things Don't Fall Down | J. E. Gordon |  | main |  | 
+* Why Buildings Stand Up | Mario Salvadori |  | easier |  | 
+
+## First year | statics and materials
+@ mechanics-structures | Mechanics for Structures | Analyse forces and deformations in simple structures.
+needs: physics/mechanics, mathematics/calculus
+topics: equilibrium; trusses; stress and strain; bending; torsion; buckling
+hours: 140
+* Engineering Mechanics for Structures | Louis L. Bucciarelli | 2002 | main | MIT 1.050 | https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/syllabus/
+* An Introduction to the Mechanics of Solids | Stephen H. Crandall, Norman C. Dahl, Thomas J. Lardner |  | next | MIT 1.050 | https://ocw.mit.edu/courses/1-050-solid-mechanics-fall-2004/pages/syllabus/
+
+@ construction-materials | Construction Materials | Choose concrete, steel and timber for a job.
+needs: chemistry/general-chemistry
+topics: cement and concrete; aggregates; steel; timber; asphalt; durability
+hours: 70
+* Concrete: Microstructure, Properties, and Materials | P. Kumar Mehta, Paulo J. M. Monteiro | 4th ed., 2014 | main |  | 
+* Properties of Concrete | A. M. Neville | 5th ed., 2011 | next |  | 
+
+@ surveying | Surveying and Geomatics | Measure land and set out works accurately.
+needs: mathematics/algebra-precalculus
+topics: levelling; angles and distances; coordinates; satellite positioning; mapping; errors
+hours: 60
+* Surveying | W. Schofield, M. Breach | 6th ed., 2007 | main |  | 
+* Elementary Surveying: An Introduction to Geomatics | Charles D. Ghilani, Paul R. Wolf |  | easier |  | 
+
+## Core undergraduate | structures, ground and water
+@ structural-analysis | Structural Analysis | Find forces and deflections in frames.
+needs: mechanics-structures, mathematics/linear-algebra
+topics: determinacy; influence lines; force method; stiffness method; frames; approximate checks
+hours: 120
+* Structural Analysis | Russell C. Hibbeler |  | main |  | 
+* Matrix Analysis of Structures | Aslam Kassimali |  | next |  | 
+
+@ soil-mechanics | Soil Mechanics | Predict how ground drains, settles and fails.
+needs: mechanics-structures
+topics: soil classification; effective stress; seepage; consolidation; shear strength; slopes
+hours: 120
+* Craig's Soil Mechanics | J. A. Knappett, R. F. Craig | 8th ed., 2012 | main |  | 
+* Principles of Geotechnical Engineering | Braja M. Das, Khaled Sobhan |  | easier |  | 
+
+@ fluid-mechanics | Fluid Mechanics | Analyse water at rest and in pipes.
+needs: physics/mechanics, mathematics/multivariable-calculus
+topics: hydrostatics; continuity; Bernoulli; momentum; pipe flow; dimensional analysis
+hours: 110
+* Fundamentals of Fluid Mechanics | Bruce R. Munson, Donald F. Young, Theodore H. Okiishi |  | easier |  | 
+* Fluid Mechanics | Frank M. White |  | main | MIT 2.06 | https://ocw.mit.edu/courses/2-06-fluid-dynamics-spring-2013/pages/syllabus/
+
+@ concrete-design | Reinforced Concrete Design | Design beams, slabs and columns safely.
+needs: structural-analysis, construction-materials
+topics: limit states; flexure; shear; columns; slabs; serviceability
+hours: 120
+* Design of Concrete Structures | Arthur H. Nilson, David Darwin, Charles W. Dolan | 13th ed., 2004 | main | MIT 1.054 | https://ocw.mit.edu/courses/1-054-mechanics-and-design-of-concrete-structures-spring-2004/pages/syllabus/
+* Reinforced Concrete: Mechanics and Design | James K. Wight, James G. MacGregor |  | easier |  | 
+
+@ steel-design | Steel Design | Design members and connections in steel.
+needs: structural-analysis
+topics: tension members; columns; beams; connections; stability
+hours: 90
+* Steel Structures: Design and Behavior | Charles G. Salmon, John E. Johnson, Faris A. Malhas | 5th ed., 2009 | main |  | 
+* Structural Steel Design | Jack C. McCormac, Stephen F. Csernak |  | easier |  | 
+
+## Advanced undergraduate | systems that serve cities
+@ foundation-engineering | Foundation Engineering | Design footings, piles and retaining walls.
+needs: soil-mechanics, concrete-design
+topics: site investigation; shallow foundations; piles; retaining walls; settlement
+hours: 90
+* Principles of Foundation Engineering | Braja M. Das |  | main |  | 
+* Foundation Analysis and Design | Joseph E. Bowles | 5th ed. | next |  | 
+
+@ hydraulics-hydrology | Hydrology and Hydraulics | Estimate floods and design channels.
+needs: fluid-mechanics, statistics/probability
+topics: rainfall and runoff; groundwater; open channels; culverts; flood frequency
+hours: 110
+* Applied Hydrology | Ven Te Chow, David R. Maidment, Larry W. Mays | 1988 | main |  | 
+* Open-Channel Hydraulics | Ven Te Chow | 1959 | classic |  | 
+
+@ environmental-engineering | Water and Environmental Engineering | Supply clean water and treat waste.
+needs: fluid-mechanics, chemistry/general-chemistry
+topics: water quality; mass balances; drinking water treatment; wastewater; solid waste; air pollution
+hours: 100
+* Unit Operations and Processes in Environmental Engineering | Tom D. Reynolds, Paul A. Richards | 2nd ed., 1996 | main | MIT 1.85 | https://ocw.mit.edu/courses/1-85-water-and-wastewater-treatment-engineering-spring-2006/pages/syllabus/
+* Introduction to Environmental Engineering | Mackenzie L. Davis, David A. Cornwell |  | easier |  | 
+
+@ transportation | Transportation Engineering | Forecast travel and design roads and transit.
+needs: statistics/probability
+topics: demand modelling; traffic flow; road geometry; pavements; public transport
+hours: 80
+* Traffic and Highway Engineering | Nicholas J. Garber, Lester A. Hoel |  | main |  | 
+* Urban Transportation Networks | Yosef Sheffi | 1985 | next |  | 
+
+@ construction-management | Construction Management | Plan cost, time and safety on a project.
+needs: structures-intro
+topics: scheduling; critical path; estimating; contracts; risk; site safety
+hours: 60
+* Project Management for Construction | Chris Hendrickson, Tung Au |  | main |  | 
+* Construction Planning, Equipment, and Methods | Robert L. Peurifoy, Clifford J. Schexnayder, Aviad Shapira |  | next |  | 
+
+## Graduate and research | dynamics, earthquakes and advanced ground behaviour
+@ structural-dynamics | Structural Dynamics and Earthquakes | Predict and control how structures shake.
+needs: structural-analysis, mathematics/differential-equations
+topics: single and multiple degrees of freedom; modal analysis; response spectra; damping; motion control
+hours: 110
+* Dynamics of Structures | Anil K. Chopra |  | main |  | 
+* Introduction to Structural Motion Control | Jerome J. Connor | 2002 | next | MIT 1.571 | https://ocw.mit.edu/courses/1-571-structural-analysis-and-control-spring-2004/pages/syllabus/
+
+@ critical-state | Advanced Geomechanics | Model the full stress-strain behaviour of soils.
+needs: soil-mechanics, mathematics/differential-equations
+topics: stress paths; critical state; plasticity; constitutive models; numerical analysis
+hours: 100
+* Soil Behaviour and Critical State Soil Mechanics | David Muir Wood | 1990 | main |  | 
+* Fundamentals of Soil Behavior | James K. Mitchell, Kenichi Soga | 3rd ed., 2005 | next |  | 

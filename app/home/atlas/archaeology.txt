@@ -1,0 +1,109 @@
+field: archaeology
+name: Archaeology
+group: Humanities
+about: Reconstruct past lives from what people left in the ground.
+near: history, classics, art-history, anthropology, south-asian-studies
+
+## First steps | what a school leaver needs
+@ introduction | Introduction to archaeology | Say how archaeologists know what they claim.
+topics: sites; survey; excavation; dating; interpretation; heritage
+hours: 70
+* Archaeology: Theories, Methods and Practice | Colin Renfrew, Paul Bahn | | main | MIT 3.986 | https://ocw.mit.edu/courses/3-986-the-human-past-introduction-to-archaeology-fall-2006/pages/readings/
+* Archaeology: A Very Short Introduction | Paul Bahn | | easier | |
+* Frauds, Myths, and Mysteries | Kenneth L. Feder | | next | MIT 3.986 | https://ocw.mit.edu/courses/3-986-the-human-past-introduction-to-archaeology-fall-2006/pages/readings/
+
+@ human-origins | Human origins | Trace the fossil and tool record of our ancestors.
+topics: primates; hominins; stone tools; Homo sapiens; dispersal; variation
+hours: 90
+* Humankind Emerging | Bernard G. Campbell, James D. Loy, Kathryn Cruz-Uribe | 9th ed., 2005 | main | MIT 3.987 | https://ocw.mit.edu/courses/3-987-human-origins-and-evolution-spring-2006/pages/readings/
+* The Human Career | Richard G. Klein | 3rd ed., 2009 | next | |
+
+## Methods | first year
+@ fieldwork | Survey and excavation | Plan, dig and record a site without losing evidence.
+needs: introduction
+topics: survey; stratigraphy; context records; drawing; sampling; safety
+hours: 130
+* Techniques of Archaeological Excavation | Philip Barker | | main | |
+* Principles of Archaeological Stratigraphy | Edward C. Harris | 2nd ed., 1989 | classic | |
+
+@ dating | Dating the past | Choose a dating method and read its errors.
+needs: introduction, statistics/inference
+topics: typology; tree rings; radiocarbon; calibration; luminescence; Bayesian modelling
+hours: 70
+* Radiocarbon Dating | R. E. Taylor, Ofer Bar-Yosef | 2nd ed., 2014 | main | |
+* Science-Based Dating in Archaeology | M. J. Aitken | 1990 | next | |
+
+@ science | Archaeological science | Draw evidence from bones, seeds, residues and materials.
+needs: fieldwork
+topics: zooarchaeology; plant remains; human bone; isotopes; ancient DNA; materials
+hours: 120
+* Environmental Archaeology: Principles and Practice | Dena F. Dincauze | 2000 | main | |
+* Zooarchaeology | Elizabeth J. Reitz, Elizabeth S. Wing | | next | |
+* Human Osteology | Tim D. White, Michael T. Black, Pieter A. Folkens | 3rd ed., 2011 | next | |
+
+@ material | Artefact studies | Read how objects were made, used and thrown away.
+needs: fieldwork
+topics: ceramics; stone; metals; typology; use wear; exchange
+hours: 90
+* Pottery Analysis: A Sourcebook | Prudence M. Rice | | main | |
+* Lithics: Macroscopic Approaches to Analysis | William Andrefsky Jr. | | next | |
+
+## Periods and regions | second year
+@ prehistory | World prehistory | Compare how societies farmed, settled and grew complex.
+needs: human-origins
+topics: foragers; farming; villages; states; regional sequences
+hours: 100
+* The Human Past | Chris Scarre (ed.) | | main | |
+* After the Ice | Steven Mithen | 2003 | easier | |
+
+@ near-east | Near East and Mesoamerica | Compare two independent paths to cities and states.
+needs: introduction
+topics: irrigation; temples; writing; Olmec; Maya; collapse
+hours: 100
+* Ancient Civilizations: The Near East and Mesoamerica | C. C. Lamberg-Karlovsky, Jeremy A. Sabloff | 2nd ed. | main | MIT 3.986 | https://ocw.mit.edu/courses/3-986-the-human-past-introduction-to-archaeology-fall-2006/pages/readings/
+* The Archaeology of Mesopotamia | Roger Matthews | 2003 | next | |
+
+@ egypt | Egyptian archaeology | Link monuments, settlements and texts along the Nile.
+needs: introduction
+topics: predynastic; pyramids; towns; temples; burial; trade
+hours: 90
+* An Introduction to the Archaeology of Ancient Egypt | Kathryn A. Bard | | main | |
+* Ancient Egypt: Anatomy of a Civilization | Barry J. Kemp | | next | |
+
+@ south-asia | South Asian archaeology | Explain the record from the first farmers to early historic cities.
+needs: introduction
+topics: Mehrgarh; Indus cities; decline; megaliths; early historic cities; monuments
+hours: 100
+* The Ancient Indus: Urbanism, Economy, and Society | Rita P. Wright | 2010 | main | |
+* A History of Ancient and Early Medieval India | Upinder Singh | 2008 | next | |
+
+@ classical | Classical archaeology | Use material remains to question the Greek and Roman texts.
+needs: introduction
+topics: cities; sanctuaries; burial; countryside; economy; art
+hours: 100
+* Classical Archaeology | Susan E. Alcock, Robin Osborne (eds.) | | main | |
+* In Small Things Forgotten | James Deetz | | easier | |
+
+## Theory and heritage | third year
+@ theory | Archaeological theory | Judge the arguments behind interpretations.
+needs: material, prehistory
+topics: culture history; processual; post-processual; agency; materiality; ethics of inference
+hours: 90
+* A History of Archaeological Thought | Bruce G. Trigger | 2nd ed., 2006 | main | |
+* Reading the Past | Ian Hodder, Scott Hutson | 3rd ed., 2003 | next | |
+* Archaeological Theory: An Introduction | Matthew Johnson | | easier | |
+
+@ heritage | Heritage and ethics | Weigh claims over sites, objects and human remains.
+needs: introduction
+topics: law; looting; repatriation; museums; communities; conservation
+hours: 60
+* Loot, Legitimacy and Ownership | Colin Renfrew | 2000 | main | |
+* Uses of Heritage | Laurajane Smith | 2006 | next | |
+
+## Research | masters and doctoral start
+@ research | Research design | Turn a question into a sampling and analysis plan.
+needs: theory, dating
+topics: questions; sampling; data management; permits; publication
+hours: 250
+* Archaeology by Design | Stephen L. Black, Kevin Jolly | | main | |
+* Quantifying Archaeology | Stephen Shennan | 2nd ed., 1997 | next | |

@@ -1,0 +1,1 @@
+A push changes how a thing moves. The bigger the push, the bigger the change. Mass resists that change. So force equals mass times acceleration. With no push at all, nothing changes. A curve can be steep or flat. Its steepness at one point is the slope of the tangent. At one, the slope of x squared is two. That is what a derivative measures.

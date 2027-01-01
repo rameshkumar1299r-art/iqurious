@@ -1,0 +1,139 @@
+field: education
+name: Education
+group: Social sciences
+about: Understand how people learn and how teaching and schools help.
+near: psychology, sociology, public-policy, social-work
+
+## Foundations | ideas behind teaching
+@ intro | Introduction to education | Name the aims and main debates of schooling.
+topics: aims; schooling history; systems; the teacher's role; equity
+hours: 60
+* Experience and Education | John Dewey | 1938 | classic |  | 
+* Pedagogy of the Oppressed | Paulo Freire | 1968 | classic | LSE GV4L4 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4L4.htm
+* Why Don't Students Like School? | Daniel T. Willingham |  | main |  | 
+
+@ learning-science | How people learn | Use memory and attention research in study and teaching.
+topics: memory; prior knowledge; practice; transfer; motivation; feedback
+hours: 70
+* How People Learn II | National Academies of Sciences, Engineering, and Medicine | 2018 | free |  | 
+* Make It Stick | Peter C. Brown, Henry L. Roediger III, Mark A. McDaniel | 2014 | main |  | 
+* How Learning Works | Marsha C. Lovett, Michael W. Bridges, Michele DiPietro, Susan A. Ambrose, Marie K. Norman |  | next |  | 
+
+## Teacher preparation | the classroom core
+@ development | Child development | Match teaching to how children grow.
+needs: intro
+topics: cognition; language; social and emotional growth; Piaget; Vygotsky; adolescence
+hours: 90
+* Child Development | Laura E. Berk |  | main |  | 
+* Mind in Society | L. S. Vygotsky | 1978 | classic |  | 
+
+@ psychology | Educational psychology | Apply learning theory to lessons.
+needs: learning-science
+topics: behaviourism; cognitive theories; constructivism; motivation; individual differences; assessment links
+hours: 100
+* Educational Psychology | Anita Woolfolk |  | main | FSU EDF 4210 | https://global.fsu.edu/sites/g/files/upcbnu531/files/SAP/Current%20Majors/Curriculum%20Instruction/EDF4210.pdf
+* Educational Psychology: Developing Learners | Jeanne Ellis Ormrod |  | easier |  | 
+
+@ curriculum | Curriculum design | Plan courses backwards from goals.
+needs: intro
+topics: objectives; sequencing; knowledge and skills; standards; review
+hours: 80
+* Understanding by Design | Grant Wiggins, Jay McTighe |  | main | MIT 11.127J | https://ocw.mit.edu/courses/11-127j-computer-games-and-simulations-for-education-and-exploration-spring-2015/pages/readings/
+* Basic Principles of Curriculum and Instruction | Ralph W. Tyler | 1949 | classic |  | 
+
+@ pedagogy | Teaching methods | Explain, question and practise effectively.
+needs: psychology
+topics: explicit instruction; questioning; discussion; group work; scaffolding; practice
+hours: 100
+* Teach Like a Champion | Doug Lemov |  | easier | MIT 11.129 | https://ocw.mit.edu/courses/11-129-educational-theory-and-practice-i-fall-2011/pages/readings/
+* Visible Learning | John Hattie | 2009 | next |  | 
+* The Skillful Teacher | Jon Saphier, Mary Ann Haley-Speca, Robert Gower |  | main | MIT 11.129 | https://ocw.mit.edu/courses/11-129-educational-theory-and-practice-i-fall-2011/pages/readings/
+
+@ assessment | Assessment | Check learning and use the results.
+needs: curriculum
+topics: formative and summative; validity; reliability; test items; rubrics; feedback
+hours: 70
+* Classroom Assessment | James H. McMillan |  | main |  | 
+* Embedded Formative Assessment | Dylan Wiliam |  | next |  | 
+
+@ classroom | Classroom management | Build a calm and fair room.
+needs: intro
+topics: routines; relationships; expectations; behaviour; parents
+hours: 50
+* Classroom Management That Works | Robert J. Marzano, Jana S. Marzano, Debra Pickering | 2003 | main |  | 
+* The First Days of School | Harry K. Wong, Rosemary T. Wong |  | easier |  | 
+
+@ inclusion | Inclusive education | Teach learners with varied needs.
+needs: development
+topics: disability; learning difficulties; universal design; language diversity; support plans
+hours: 60
+* Exceptional Learners | Daniel P. Hallahan, James M. Kauffman, Paige C. Pullen |  | main |  | 
+* Universal Design for Learning: Theory and Practice | Anne Meyer, David H. Rose, David Gordon | 2014 | next | MIT CMS.594 | https://ocw.mit.edu/courses/cms-594-education-technology-studio-spring-2019/pages/readings/
+
+@ subject-teaching | Subject teaching | Turn subject knowledge into teachable ideas.
+needs: pedagogy
+topics: pedagogical content knowledge; misconceptions; literacy; numeracy; examples
+hours: 100
+* Knowing and Teaching Elementary Mathematics | Liping Ma | 1999 | main |  | 
+* The Reading Mind | Daniel T. Willingham | 2017 | next |  | 
+* How to Solve It | George Pólya | 1945 | classic |  | 
+
+@ technology | Educational technology | Choose tools that help learning.
+needs: learning-science
+topics: multimedia principles; online courses; tutoring systems; accessibility; evaluation
+hours: 60
+* e-Learning and the Science of Instruction | Ruth Colvin Clark, Richard E. Mayer |  | main |  | 
+* Failure to Disrupt | Justin Reich | 2020 | next | MIT CMS.595 | https://ocw.mit.edu/courses/cms-595-learning-media-and-technology-spring-2024/pages/readings/
+
+## Society and systems | schools in the world
+@ sociology-education | Sociology of education | Explain who succeeds at school and why.
+needs: intro
+topics: inequality; cultural capital; hidden curriculum; tracking; family and class
+hours: 70
+* Schooling in Capitalist America | Samuel Bowles, Herbert Gintis | 1976 | classic |  | 
+* Education and Society | Thurston Domina and others | 2019 | main |  | 
+* Unequal Childhoods | Annette Lareau | 2003 | next |  | 
+
+@ philosophy-education | Philosophy of education | Argue about what schools are for.
+needs: intro
+topics: liberal education; autonomy; citizenship; indoctrination; knowledge
+hours: 60
+* The Philosophy of Education: An Introduction | Richard Bailey |  | main |  | 
+* Democracy and Education | John Dewey | 1916 | classic |  | 
+* Emile | Jean-Jacques Rousseau | 1762 | classic | MIT 21G.312 | https://ocw.mit.edu/courses/21g-312-basic-themes-in-french-literature-and-culture-spring-2011/pages/readings/
+
+@ policy-leadership | Policy and leadership | Run and improve schools and systems.
+needs: sociology-education
+topics: school leadership; accountability; funding; teacher development; reform
+hours: 80
+* Leading in a Culture of Change | Michael Fullan |  | main |  | 
+* Tinkering toward Utopia | David Tyack, Larry Cuban | 1995 | next | MIT 11.124 | https://ocw.mit.edu/courses/11-124-introduction-to-education-looking-forward-and-looking-back-on-education-fall-2011/pages/syllabus/
+
+@ indian-education | Education in India | Understand India's schools, policies and challenges.
+needs: intro
+topics: colonial legacy; constitutional right to education; National Education Policy 2020; access and learning; languages
+hours: 50
+* Political Agenda of Education | Krishna Kumar |  | main |  | 
+* The Beautiful Tree | Dharampal | 1983 | next |  | 
+
+## Research | evidence about education
+@ methods | Education research methods | Judge and run studies in schools.
+needs: psychology
+topics: design; sampling; measurement; experiments; interviews; ethics
+hours: 100
+* Research Methods in Education | Louis Cohen, Lawrence Manion, Keith Morrison |  | main |  | 
+* Educational Research | John W. Creswell, Timothy C. Guetterman |  | easier |  | 
+
+@ measurement | Educational measurement | Build and analyse tests properly.
+needs: assessment, statistics/inference
+topics: classical test theory; item response; factor analysis; equating; fairness
+hours: 110
+* Introduction to Classical and Modern Test Theory | Linda Crocker, James Algina |  | main |  | 
+* The Theory and Practice of Item Response Theory | R. J. de Ayala |  | next |  | 
+
+@ research | Education research | Produce an original study that improves practice.
+needs: methods
+topics: problem; literature; design; analysis; writing; sharing
+hours: 300
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Qualitative Research and Case Study Applications in Education | Sharan B. Merriam |  | next |  | 

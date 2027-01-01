@@ -1,0 +1,40 @@
+# Lab bench | instruments on a table
+stage lab: scientist holding voltmeter, burette, crucible
+
+# Fair day
+stage field: man, woman, hot air balloon
+
+# Tools
+things pendulum, dice, goggles, abacus, gyroscope, anemometer
+
+# More tools
+things voltmeter, tuning fork, caliper, micrometer, orrery, scales
+
+# Free drawing
+draw pendulum; dice right of pendulum; lens right of dice
+
+# Free drawing two
+draw scales; hot air balloon right of scales; arrow scales to hot air balloon "weigh it"
+
+# Forces
+stage mountain: weathervane, girl, anemometer
+
+# Meters
+things ammeter, rheostat, electroscope, burette, crucible, weathervane
+# New words
+things fire extinguisher, theodolite, hovercraft, maglev, autoclave, ratchet
+
+# Harbour
+stage sea: hovercraft, ship
+
+# Launch
+stage space: space shuttle, astronaut
+
+# Survey
+stage mountain: woman holding theodolite, man
+
+# Draw it
+draw hot air balloon; space shuttle right of hot air balloon; valve right of space shuttle
+
+# Station
+stage city: maglev, girl, fire extinguisher

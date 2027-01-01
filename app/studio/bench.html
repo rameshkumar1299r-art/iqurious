@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>bench</title><div id="log"></div><script type="module">
+import { loadFonts } from './lib/fonts.js'; import { parse } from './lang.js'; import { Board } from './board.js'; import './scenes.js'; import { paper } from './lib/stage.js'; import { RENDER } from './lib/core.js';
+await loadFonts('./fonts/'); const q = new URLSearchParams(location.search), W = +(q.get('w') || 1280), S = parse(await (await fetch(`./tests/${q.get('set')}.txt`)).text());
+const c = document.createElement('canvas'); c.width = W; c.height = W * 9 / 16; const x = c.getContext('2d'); RENDER.scale = W / 1920; const R = []; let all = [];
+for (const [i, b0] of S.boards.entries()) { const t0 = performance.now(), b = new Board(b0), made = performance.now() - t0, F = []; let first = 0;
+  for (let k = 0; k < 48; k++) { const t = performance.now(); paper(x); x.save(); b.draw(x, k / 47 * b.dur); x.restore(); const d = performance.now() - t; if (k < 2) first = Math.max(first, d); else F.push(d); if (k % 12 === 0) await new Promise(r => setTimeout(r)); }
+  const t1 = performance.now(); x.getImageData(0, 0, 1, 1); const flush = (performance.now() - t1) / 12; F.sort((a, z) => a - z); all.push(...F); R.push([F[Math.floor(F.length * .9)] + flush, `${i}:${b0.els.map(e => e.k).filter(k => k !== 'eq').join('+')} make ${made.toFixed(0)} first ${first.toFixed(0)} p50 ${F[23].toFixed(1)} p90 ${F[41].toFixed(1)} max ${F[45].toFixed(0)} flush ${flush.toFixed(1)}`]); }
+all.sort((a, z) => a - z); document.getElementById('log').textContent = `median ${all[all.length >> 1].toFixed(1)} p95 ${all[Math.floor(all.length * .95)].toFixed(1)} | slowest: ` + R.sort((a, z) => z[0] - a[0]).slice(0, 7).map(z => z[1]).join(' || '); document.title = 'done';
+</script>

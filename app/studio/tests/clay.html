@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#fff"><canvas id=c></canvas><pre id=log></pre><script type=module>
+import { fetchClay, drawClay } from '../clay3.js';
+const P = new URLSearchParams(location.search), g = n => +P.get(n), S = g('s') || 1000, yaws = (P.get('yaw') || '0').split(','), cv = document.getElementById('c'); cv.width = S * yaws.length; cv.height = S; const x = cv.getContext('2d'), q = fetchClay(P.get('name') || 'heart'); await q.p; if (P.get('bg')) { x.fillStyle = P.get('bg'); x.fillRect(0, 0, 9999, 9999); }
+const t = performance.now(); yaws.forEach((y, i) => { const [a, p = 0] = y.split('/').map(Number), v = drawClay(q, { yaw: a, pitch: p, w: S, h: S, beat: g('beat'), r: g('r') || 0, mid: P.get('mid') ? P.get('mid').split('/').map(Number) : null }); x.drawImage(v, 0, 0, S, S, i * S, 0, S, S); }); x.getImageData(0, 0, 1, 1); document.getElementById('log').textContent = q.n + ' pts ' + ((performance.now() - t) / yaws.length).toFixed(1) + ' ms'; document.title = 'done';
+</script>

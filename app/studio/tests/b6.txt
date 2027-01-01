@@ -1,0 +1,144 @@
+# Test board
+> This is the idea, in one picture.
+trapezium 4 8 3
+
+# Test board
+> This is the idea, in one picture.
+anglesum 50 60
+
+# Test board
+> This is the idea, in one picture.
+abctriangle 50 65 sine
+
+# Test board
+> This is the idea, in one picture.
+abctriangle 50 65 cosine
+
+# Test board
+> This is the idea, in one picture.
+circletheorem 110
+
+# Test board
+> This is the idea, in one picture.
+congruent
+
+# Test board
+> This is the idea, in one picture.
+stepgraph
+
+# Test board
+> This is the idea, in one picture.
+stepgraph step
+
+# Test board
+> This is the idea, in one picture.
+diagonal
+
+# Test board
+> This is the idea, in one picture.
+konigsberg
+
+# Test board
+> This is the idea, in one picture.
+longrun 0.5
+
+# Test board
+> This is the idea, in one picture.
+walkpath 4 3
+
+# Test board
+> This is the idea, in one picture.
+stresscurve
+
+# Test board
+> This is the idea, in one picture.
+surfaceskin
+
+# Test board
+> This is the idea, in one picture.
+pipeflow
+
+# Test board
+> This is the idea, in one picture.
+spinsplit
+
+# Test board
+> This is the idea, in one picture.
+twocharges 1 -1
+
+# Test board
+> This is the idea, in one picture.
+twocharges 1 1
+
+# Test board
+> This is the idea, in one picture.
+twocharges 1 potential one
+
+# Test board
+> This is the idea, in one picture.
+twocharges 1 -1 potential
+
+# Test board
+> This is the idea, in one picture.
+coilandplates
+
+# Test board
+> This is the idea, in one picture.
+capacitorcharge 12; 2
+
+# Test board
+> This is the idea, in one picture.
+arrayboxes 4 8 15 16 23 42
+
+# Test board
+> This is the idea, in one picture.
+chainboxes 4 8 15
+
+# Test board
+> This is the idea, in one picture.
+chainboxes 4 8 15; both ways; insert 10 after 8
+
+# Test board
+> This is the idea, in one picture.
+binaryadd 1011 0110
+
+# Test board
+> This is the idea, in one picture.
+redblack
+
+# Test board
+> This is the idea, in one picture.
+countingsort
+
+# Test board
+> This is the idea, in one picture.
+countingsort radix
+
+# Test board
+> This is the idea, in one picture.
+pnpmap
+
+# Test board
+> This is the idea, in one picture.
+signedmessage
+
+# Test board
+> This is the idea, in one picture.
+samplewave
+
+# Test board
+> This is the idea, in one picture.
+pixelgrid 16
+
+# Test board
+> This is the idea, in one picture.
+processstates
+
+# Test board
+> This is the idea, in one picture.
+anglesum 20 120
+
+# Test board
+> This is the idea, in one picture.
+circletheorem 180
+

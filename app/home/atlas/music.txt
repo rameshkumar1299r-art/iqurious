@@ -1,0 +1,137 @@
+field: music
+name: Music
+group: Arts and design
+about: Hear how music is built, where it came from, and make it.
+near: theatre, film-studies, mathematics, cultural-studies, south-asian-studies
+
+## First steps | what a school leaver needs
+@ fundamentals | Music fundamentals | Read notation and play or sing simple lines from it.
+topics: pitch; rhythm; scales; keys; intervals; triads
+hours: 100
+* A Creative Approach to Music Fundamentals | William Duckworth | 9th ed., 2007 | main | MIT 21M.051 | https://ocw.mit.edu/courses/21m-051-fundamentals-of-music-spring-2007/pages/syllabus/
+* The AB Guide to Music Theory, Part 1 | Eric Taylor | 1989 | next | |
+
+@ listening | Listening to music | Name what you hear and place it in history.
+topics: melody; texture; form; instruments; periods; genres
+hours: 60
+* Listen | Joseph Kerman, Gary Tomlinson | 5th brief ed., 2004 | main | MIT 21M.011 | https://ocw.mit.edu/courses/21m-011-introduction-to-western-music-spring-2006/pages/readings/
+* What to Listen for in Music | Aaron Copland | | easier | |
+
+@ world-music | Music around the world | Describe how different societies make and use music.
+topics: fieldwork idea; rhythm cycles; modes; ritual; migration; popular forms
+hours: 70
+* Soundscapes | Kay Kaufman Shelemay | 2nd ed., 2006 | main | MIT 21M.030 | https://ocw.mit.edu/courses/21m-030-introduction-to-world-music-spring-2013/pages/syllabus/
+* Worlds of Music | Jeff Todd Titon (ed.) | | next | |
+
+## Craft | first year
+@ aural | Aural skills | Write down what you hear and sing from sight.
+needs: fundamentals
+topics: sight singing; rhythmic dictation; melodic dictation; chord hearing; keyboard harmony
+hours: 120
+* Music for Sight Singing | Robert W. Ottman | 6th ed., 2003 | main | MIT 21M.302 | https://ocw.mit.edu/courses/21m-302-harmony-and-counterpoint-ii-spring-2005/pages/readings/
+* The Musician's Guide to Aural Skills | Paul Murphy, Joel Phillips, Elizabeth West Marvin, Jane Piper Clendinning | | next | |
+
+@ harmony | Tonal harmony | Write correct chord progressions in four parts.
+needs: fundamentals
+topics: voice leading; cadences; inversions; seventh chords; modulation; chromatic chords
+hours: 180
+* Harmony and Voice Leading | Edward Aldwell, Carl Schachter | 3rd ed., 2002 | main | MIT 21M.301 | https://ocw.mit.edu/courses/21m-301-harmony-and-counterpoint-i-spring-2005/pages/readings/
+* Tonal Harmony | Stefan Kostka, Dorothy Payne | | easier | |
+
+@ counterpoint | Counterpoint | Combine independent lines in Renaissance and Baroque styles.
+needs: harmony
+topics: species; dissonance treatment; invertible counterpoint; canon; fugue
+hours: 140
+* The Study of Counterpoint | Johann Joseph Fux, trans. Alfred Mann | | classic | |
+* Counterpoint | Kent Kennan | 4th ed., 1999 | main | |
+
+## History | second year
+@ early-music | Music before 1600 | Explain chant, polyphony and their notation and patrons.
+needs: listening
+topics: Greek theory; plainchant; organum; Ars nova; Renaissance mass; madrigal
+hours: 100
+* Anthology of Renaissance Music | Allan W. Atlas (ed.) | | main | MIT 21M.220 | https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/readings/
+* Music in the Medieval West | Margot Fassler | 2014 | easier | |
+* The Cambridge History of Western Music Theory | Thomas Christensen (ed.) | 2002 | next | MIT 21M.220 | https://ocw.mit.edu/courses/21m-220-early-music-fall-2010/pages/readings/
+
+@ baroque-classical | Baroque and Classical | Follow style from Monteverdi to Mozart.
+needs: listening, fundamentals
+topics: opera; basso continuo; suite; Bach; sonata style; Haydn and Mozart
+hours: 110
+* Music in the Seventeenth and Eighteenth Centuries | Richard Taruskin | 2011 | main | MIT 21M.235 | https://ocw.mit.edu/courses/21m-235-monteverdi-to-mozart-1600-1800-fall-2013/pages/readings/
+* The Classical Style | Charles Rosen | | classic | |
+
+@ nineteenth-century | Nineteenth-century music | Explain Romantic ideas in sound, from Beethoven to Mahler.
+needs: baroque-classical
+topics: Beethoven; song; piano music; opera; nationalism; symphony
+hours: 110
+* Music in the Nineteenth Century | Richard Taruskin | 2009 | main | MIT 21M.250 | https://ocw.mit.edu/courses/21m-250-beethoven-to-mahler-spring-2014/pages/readings/
+* Nineteenth-Century Music | Carl Dahlhaus | 1989 | next | |
+
+@ modern-music | Music since 1900 | Make sense of modernism, jazz's impact and after.
+needs: nineteenth-century
+topics: Debussy; Stravinsky; twelve-note music; experiment; minimalism; electronics
+hours: 110
+* Music in the Twentieth and Twenty-First Centuries | Joseph Auner | 2013 | main | MIT 21M.260 | https://ocw.mit.edu/courses/21m-260-stravinsky-to-the-present-spring-2016/pages/syllabus/
+* The Rest Is Noise | Alex Ross | 2007 | easier | |
+
+@ indian-music | Indian classical music | Recognise ragas and talas in both great traditions.
+needs: listening
+topics: raga; tala; Vedic chant; Hindustani forms; Carnatic forms; film music
+hours: 90
+* The Raga Guide | Joep Bor (ed.) | 1999 | main | |
+* Music in South India | T. Viswanathan, Matthew Harp Allen | 2004 | next | |
+* Cassette Culture | Peter Manuel | 1993 | next | MIT 21M.291 | https://ocw.mit.edu/courses/21m-291-music-of-india-spring-2007/pages/readings/
+
+@ jazz-popular | Jazz and popular music | Analyse jazz and popular songs as music and as trade.
+needs: listening, fundamentals
+topics: blues; swing; bebop; rock; hip-hop; recording industry
+hours: 90
+* The History of Jazz | Ted Gioia | | main | |
+* The Jazz Theory Book | Mark Levine | 1995 | next | |
+
+## Analysis and making | third year
+@ analysis | Musical analysis | Show how a whole piece hangs together.
+needs: harmony, counterpoint
+topics: phrase; sonata form; Schenker; motive; set theory; analysis and performance
+hours: 120
+* A Guide to Musical Analysis | Nicholas Cook | 1987 | main | |
+* Elements of Sonata Theory | James Hepokoski, Warren Darcy | 2006 | next | |
+* Introduction to Post-Tonal Theory | Joseph N. Straus | | next | |
+
+@ composition | Composition | Write finished pieces for real players.
+needs: harmony, aural
+topics: motive; form; texture; instrumentation; notation; revision
+hours: 200
+* Fundamentals of Musical Composition | Arnold Schoenberg | 1967 | main | |
+* Behind Bars | Elaine Gould | 2011 | next | |
+* The Study of Orchestration | Samuel Adler | | next | |
+
+@ performance | Performance practice | Prepare a performance that is informed and alive.
+needs: aural
+topics: practice method; technique; style; memory; ensemble; stage nerves
+hours: 300
+* The Practice of Performance | John Rink (ed.) | 1995 | main | |
+* The Art of Practicing | Madeline Bruser | 1997 | easier | |
+
+@ technology | Music technology | Record, synthesise and program sound.
+needs: fundamentals
+topics: acoustics; recording; mixing; synthesis; MIDI; algorithmic composition
+hours: 100
+* The Computer Music Tutorial | Curtis Roads | 1996 | main | |
+* Modern Recording Techniques | David Miles Huber, Robert E. Runstein | | easier | |
+
+## Research | masters and doctoral start
+@ musicology | Musicology | Ask historical and cultural questions about music and test them.
+needs: nineteenth-century, analysis
+topics: sources; editing; criticism; reception; gender and race; writing
+hours: 180
+* Contemplating Music | Joseph Kerman | 1985 | main | |
+* Writing about Music | D. Kern Holoman | | next | |
+
+@ ethnomusicology | Ethnomusicology | Study music through fieldwork with the people who make it.
+needs: world-music
+topics: theory; fieldwork; transcription; ethics; identity; sound studies
+hours: 180
+* The Study of Ethnomusicology | Bruno Nettl | | main | |
+* Shadows in the Field | Gregory F. Barz, Timothy J. Cooley (eds.) | 2nd ed., 2008 | next | |

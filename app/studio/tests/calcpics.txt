@@ -1,0 +1,35 @@
+# Squeeze
+squeeze x^2 sin(1/x); -x^2; x^2
+
+# No limit
+nolimit sin(1/x)
+
+# Four rules
+sumrules x^2; 0 to 2
+
+# Radius
+radiusofconvergence 1/(1+x^2)
+
+# Uniform
+uniformconvergence x^n; sin(n x)/n
+
+# Newton fails
+newtonfails
+
+# Shells
+shells x(2-x); 0 to 2
+
+# Lagrange
+lagrange x + y; x^2 + y^2 = 1
+
+# Green
+greenstheorem
+
+# Divergence
+divergencetheorem
+
+# Stokes
+stokes
+
+# Double integral
+columnsum

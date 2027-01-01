@@ -1,0 +1,99 @@
+# Twoscomplement 5
+> We look at this one.
+twoscomplement 5
+
+# Floatbits 6.5
+> We look at this one.
+floatbits 6.5
+
+# Hexgroup 2025
+> We look at this one.
+hexgroup 2025
+
+# Textcodes Aé€😀
+> We look at this one.
+textcodes Aé€😀
+
+# Textcodes Hi 5!
+> We look at this one.
+textcodes Hi 5!
+
+# Rgbmix 255 140 0
+> We look at this one.
+rgbmix 255 140 0
+
+# Paritycheck 1011001
+> We look at this one.
+paritycheck 1011001
+
+# Hammingcode 1011; error 6
+> We look at this one.
+hammingcode 1011; error 6
+
+# Runlength WWWWWBBBWWR
+> We look at this one.
+runlength WWWWWBBBWWR
+
+# Huffman ABRACADABRA
+> We look at this one.
+huffman ABRACADABRA
+
+# Kmap 1 3 5 7 6
+> We look at this one.
+kmap 1 3 5 7 6
+
+# Kmap 0 2 8 10 5 7 13 15
+> We look at this one.
+kmap 0 2 8 10 5 7 13 15
+
+# Trie car, cat, can, do, dog
+> We look at this one.
+trie car, cat, can, do, dog
+
+# Levelledtree 1 2 3 4 5 6 7
+> We look at this one.
+levelledtree 1 2 3 4 5 6 7
+
+# Hanoi 3
+> We look at this one.
+hanoi 3
+
+# Dptable knapsack 1:1, 3:4, 4:5, 5:7; bag 7
+> We look at this one.
+dptable knapsack 1:1, 3:4, 4:5, 5:7; bag 7
+
+# Dptable lcs ABCB BDCAB
+> We look at this one.
+dptable lcs ABCB BDCAB
+
+# Dptable edit kitten sitting
+> We look at this one.
+dptable edit kitten sitting
+
+# Dptable coins 1 3 4 6
+> We look at this one.
+dptable coins 1 3 4 6
+
+# Queens 6
+> We look at this one.
+queens 6
+
+# Tour 8
+> We look at this one.
+tour 8
+
+# Toposort socks -> shoes; trousers -> shoes; trousers -> belt; shirt -> belt; belt -> jacket
+> We look at this one.
+toposort socks -> shoes; trousers -> shoes; trousers -> belt; shirt -> belt; belt -> jacket
+
+# Maxflow S A 10; S B 5; A B 4; A T 6; B T 8
+> We look at this one.
+maxflow S A 10; S B 5; A B 4; A T 6; B T 8
+
+# Relaxtable A B 4; A C 2; C B -1; B D 3; C D 6
+> We look at this one.
+relaxtable A B 4; A C 2; C B -1; B D 3; C D 6
+
+# Graphtable A-B, B-C, A-C, C-D
+> We look at this one.
+graphtable A-B, B-C, A-C, C-D

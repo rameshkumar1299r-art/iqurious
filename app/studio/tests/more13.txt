@@ -1,0 +1,39 @@
+# Rainbow
+rainbow
+
+# Light in glass
+opticalfibre
+
+# Where am I
+gps
+
+# Sonar
+sonar
+
+# Radar
+radar
+
+# Bat
+echolocation bat
+
+# Ice ages
+milankovitch
+
+# Rocks
+rockcycle
+
+# Carbon
+carboncycle
+
+# Nitrogen
+nitrogencycle
+
+# Microscope
+microscope 10 40
+
+# Printing
+printingpress
+
+# MRI
+mri
+

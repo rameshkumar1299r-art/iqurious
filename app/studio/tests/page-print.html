@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>Sample page</title><!-- our own words; printed to tests/page-sample.pdf by tests/page-pdf.mjs -->
+<style>@font-face{font-family:B;src:url(../fonts/STIX2Text-Regular.woff2)}@font-face{font-family:B;font-style:italic;src:url(../fonts/STIX2Text-Italic.woff2)}@font-face{font-family:B;font-weight:700;src:url(../fonts/STIX2Text-Bold.woff2)}
+@page{size:A4;margin:0}body{margin:0;font:11pt/15.5pt B;color:#111}main{width:398pt;margin:58pt 0 0 86pt}h1{font:700 18pt/24pt B;text-align:center;margin:22pt 0 16pt}p{margin:0 0 9pt;text-align:justify}table{margin:12pt auto 14pt;border-collapse:collapse;border-top:1pt solid;border-bottom:1pt solid}td{padding:2pt 26pt}tr:first-child td{border-bottom:.5pt solid;font-style:italic}header{display:flex;justify-content:space-between;font-size:9pt;color:#555}svg{display:block;margin:6pt auto}</style>
+<main><header><i>Chapter 3. Rates of Change</i><span>57</span></header><h1>3.2 How Fast Does Water Cool?</h1>
+<p>A cup of hot water loses heat quickly at first and slowly later. The reason is simple: the hotter the cup is compared with the room, the faster the heat leaves. We measure the difference between the water and the room, and we write it down every ten minutes.</p>
+<p><b>Example 1.</b> The difference in temperature halves every ten minutes. It starts at 64 degrees.</p>
+<table><tr><td>t</td><td>D</td></tr><tr><td>0</td><td>64</td></tr><tr><td>10</td><td>32</td></tr><tr><td>20</td><td>16</td></tr><tr><td>30</td><td>8</td></tr><tr><td>40</td><td>4</td></tr></table>
+<p>Each step takes away half of what is left, so the difference shrinks for ever but never reaches zero. The water comes as close to the temperature of the room as we like, if we are willing to wait.</p>
+<svg width="230pt" height="150pt" viewBox="0 0 230 150"><path d="M20 10V130H220" fill="none" stroke="#111"/><path id="c" fill="none" stroke="#2B4FA8" stroke-width="1.6"/></svg><script>let d='M20 20';for(let t=0;t<=40;t++)d+=`L${20+t*4.8} ${130-110*2**(-t/10)}`;c.setAttribute('d',d)</script>
+<p style="text-align:center;font-size:9.5pt"><b>Figure 1.</b> The curve falls steeply, then levels off.</p>
+<p><b>Definition 1.</b> The <i>half-life</i> of a falling quantity is the time it needs to drop to half of its value.</p>
+<p><b>Note.</b> The half-life here is ten minutes, whatever moment we start from. That is what makes this kind of change special.</p></main>

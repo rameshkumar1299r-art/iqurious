@@ -1,0 +1,41 @@
+# Two points close in | the slope at one point
+> A.
+graph y=x^2 from -1 to 3
+> B.
++ secant 1 to 3
+= (9 - 1)/(3 - 1) = 4 // slope between them
+> C.
++ secant 1 to 2
+= (4 - 1)/(2 - 1) = 3 // closer
+> D.
++ tangent 1
+! f'(1) = 2
+
+# Now with any gap h | the same picture in letters
+> A.
+graph y=x^2 from -1 to 3
++ secant 1 to 2
+= ((1+h)^2 - 1)/h // rise over run
+> B.
+= (2h + h^2)/h // open the square
+> C.
+= 2 + h // divide by h
+> D.
++ tangent 1
+! lim_(h->0) (2 + h) = 2
+
+# Is it still the same ship? | every plank is new
+> A.
+thought ship of Theseus
+> B.
++ replace a plank
+> C.
++ replace all
+
+# Who owns the old planks? | a second ship
+> A.
+thought ship of Theseus
+> B.
++ rebuild the old planks
+> C.
+! Matter is not identity

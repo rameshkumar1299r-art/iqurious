@@ -1,0 +1,134 @@
+# Why does a planet hurry when it is near the Sun?
+
+sketch
+let M = 45 t
+let E1 = M + 35 sind(M) + 9 sind(2 M)
+let m2 = 45 (t - 1)
+let E2 = m2 + 35 sind(m2) + 9 sind(2 m2)
+part path
+plot curve grey dash w.6: x = 56 cosd(u) - 34, y = -44.5 sind(u), u 0 to 360
+part sweep
+plot poly gold light: x = u < 1 ? 0 : 56 cosd(E2 + (E1 - E2) (u - 1)) - 34, y = u < 1 ? 0 : -44.5 sind(E2 + (E1 - E2) (u - 1)), u 0.98 to 2, steps 90
+part sun gold
+glow gold: 0 0 14
+ball gold: 0 0 6
+part planet blue
+ball: 0 0 3.4
+drive planet x = 56 cosd(E1) - 34
+drive planet y = -44.5 sind(E1)
+put path at 0 0
+put sweep at 0 0
+put sun at 0 0
+put planet at 0 0
+= Same area every second: sweep
+= Sun: sun
+= Planet: planet
+
+# How can circles draw a square wave?
+
+sketch
+let a = 60 t
+let x1 = 22 cosd(a)
+let y1 = -22 sind(a)
+let x2 = x1 + 7.33 cosd(3 a)
+let y2 = y1 - 7.33 sind(3 a)
+let x3 = x2 + 4.4 cosd(5 a)
+let y3 = y2 - 4.4 sind(5 a)
+part rings
+plot curve grey w.5: x = 22 cosd(u), y = 22 sind(u), u 0 to 360
+plot curve sky w.6: x = x1 + 7.33 cosd(u), y = y1 + 7.33 sind(u), u 0 to 360
+plot curve green w.6: x = x2 + 4.4 cosd(u), y = y2 + 4.4 sind(u), u 0 to 360
+part arms
+plot line dark w1: x = u < 1 ? x1 u : u < 2 ? x1 + (x2 - x1) (u - 1) : x2 + (x3 - x2) (u - 2), y = u < 1 ? y1 u : u < 2 ? y1 + (y2 - y1) (u - 1) : y2 + (y3 - y2) (u - 2), u 0 to 3, steps 3
+part wave
+plot curve coral w1.4: x = 38 + u / 6, y = -22 sind(a - u) - 7.33 sind(3 (a - u)) - 4.4 sind(5 (a - u)), u 0 to 540
+part pen
+plot line coral dash w.5: x = x3 + (38 - x3) u, y = y3, u 0 to 1, steps 1
+part dot coral
+circle: 0 0 1.5
+drive dot x = x3
+drive dot y = y3
+put rings at 0 0
+put pen at 0 0
+put arms at 0 0
+put wave at 0 0
+put dot at 0 0
+= Slow big circle: rings 0 -22
+= Three circles added up: arms
+= Nearly a square wave: wave 80 -20
+
+# Why does a swing need small pushes at the right time?
+
+sketch
+let s = 6 + 24 ease(t / 9)
+let q = s sind(150 t)
+part frame wood
+poly: -34 60, -30 60, -14 0, -18 0
+poly: 34 60, 30 60, 14 0, 18 0
+box: -19 -3 38 4 1
+part arc
+plot curve grey dash w.6: x = 50 sind(u), y = 50 cosd(u), u -s to s
+part swing
+line dark w.9: 0 0, 0 48
+box coral: -7 47 14 3 1
+drive swing turn = -q
+put arc at 0 0
+put swing at 0 0
+put frame at 0 0
+= Swing: swing 0 48
+= The arc grows: arc 0 50
+
+# How does a noise-cancelling headphone make silence?
+
+sketch
+knob k 0 to 1 at 0 then 1 "Anti-noise"
+part noise
+plot curve coral w1.4: x = u, y = -9 sind(6 u - 200 t) - 4 sind(11 u - 200 t), u -70 to 70
+part anti
+plot curve blue w1.4: x = u, y = k (9 sind(6 u - 200 t) + 4 sind(11 u - 200 t)), u -70 to 70
+part sum
+plot curve dark w1.8: x = u, y = (1 - k) (-9 sind(6 u - 200 t) - 4 sind(11 u - 200 t)), u -70 to 70
+put noise at 0 0
+put anti at 0 30
+put sum at 0 60
+= Noise outside: noise 0 0
+= The mirror image: anti 0 0
+= What you hear: sum 0 0
+
+# How does a vibrating ring feel that a phone has turned?
+
+sketch
+let w = 25 ease((t - 3) / 5)
+part anchor grey
+circle: 0 0 6
+part ring steel
+plot: r = 34 + 4 cosd(2 (u - w)) sind(220 t), u 0 to 360
+hole plot: r = 29.5 + 4 cosd(2 (u - w)) sind(220 t), u 0 to 360
+part spokes
+line gold w1.2: 4.2 4.2, 21.5 21.5
+line gold w1.2: -4.2 4.2, -21.5 21.5
+line gold w1.2: 4.2 -4.2, 21.5 -21.5
+line gold w1.2: -4.2 -4.2, -21.5 -21.5
+part axis
+line coral dash w.8: -44 0, 44 0
+drive axis turn = w
+put ring at 0 0
+put spokes at 0 0
+put anchor at 0 0
+put axis at 0 0
+= Ring flexes in and out: ring
+= The pattern lags as the phone turns: axis 42 0
+
+# How does a snail grow without changing shape?
+
+sketch
+let g = 90 + 990 ease(t / 4.5)
+part shell sand
+plot poly: x = 1.3 exp(u / 320) cosd(u), y = 1.3 exp(u / 320) sind(u), u max(0, g - 360) to g, steps 240
+plot curve dark w.6: x = 1.3 exp(u / 320) cosd(u), y = 1.3 exp(u / 320) sind(u), u 0 to g, steps 240
+part ray
+plot arrow coral w.8: x = 1.3 exp(g / 320) cosd(g) u, y = 1.3 exp(g / 320) sind(g) u, u 0 to 1, steps 1
+put shell at 0 0
+put ray at 0 0
+= Logarithmic spiral: shell
+= Three times longer every turn: ray

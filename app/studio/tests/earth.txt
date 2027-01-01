@@ -1,0 +1,76 @@
+# Organs at work
+body lungs (take in oxygen); heart (pumps blood); liver; stomach; kidneys (clean blood)
+
+# Digestion
+body mouth; gullet; stomach; liver; small intestine; large intestine
+
+# Skeleton
+skeleton skull; ribs; humerus; pelvis; femur; tibia
+
+# The heart
+heart right atrium; right ventricle; left atrium; left ventricle; aorta (to the body)
+
+# The eye
+eye cornea (bends light); lens (focuses); retina (senses light); optic nerve; pupil
+
+# The ear
+ear ear canal; eardrum (vibrates); hammer; cochlea; auditory nerve
+
+# The brain
+brain frontal lobe (planning); parietal lobe; temporal lobe (hearing); occipital lobe (sight); cerebellum (balance)
+
+# Elements
+periodic noble gases; Na; Cl
+
+# All elements
+periodic
+
+# One element
+periodic Iron: rusts in damp air
+
+# Subduction
+plates subduction
+
+# Mountains
+plates collide India | Asia
+
+# Ridge
+plates apart
+
+# Fault
+fault
++ earthquake
+
+# Volcano
+volcano magma chamber; vent; crater; lava; ash cloud
+
+# Water cycle
+watercycle evaporation; condensation; precipitation; river flow; groundwater
+
+# Cold front
+front cold
+
+# Warm front
+warmfront
+
+# River
+river source; tributary; meander; floodplain; delta
+
+# Greenhouse
+greenhouse
++ more gas
+
+# Moon
+moon phases
+
+# Eclipse
+eclipse solar
+
+# Lunar
+eclipse lunar
+
+# Seasons
+seasons
+
+# Leaf
+photosynthesis

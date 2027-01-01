@@ -1,0 +1,25 @@
+# Completing the square
+
+> Start with x squared plus six x plus five equals zero.
+= x^2 + 6x + 5 = 0
+> Move the five across.
+= x^2 + 6x = -5 // subtract 5
+> Add nine to both sides.
+= x^2 + 6x + 9 = 4 // add 9
+> The left side is now a perfect square.
+= (x + 3)^2 = 4 // a perfect square
+! x = -1 \text{ or } x = -5
+
+# Integration by parts
+
+> The product rule, run backwards.
+= \int u\,dv = uv - \int v\,du
+> Take u as x, and dv as e to the x.
+= \int x e^x dx = x e^x - \int e^x dx // u = x
+! x e^x - e^x + C
+
+# Entropy
+
+> Entropy counts the ways things can be arranged without anyone noticing.
+Entropy: the number of hidden arrangements that look the same from outside
+- it never falls in a closed system

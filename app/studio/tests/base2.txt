@@ -1,0 +1,159 @@
+# Projectile speed 20 angle 45
+> We look at this one.
+projectile speed 20 angle 45
+
+# Free body diagram block on slope
+> We look at this one.
+free body diagram block on slope
+
+# Newton second law
+> We look at this one.
+newton second law
+
+# Inclined plane 30
+> We look at this one.
+inclined plane 30
+
+# Friction
+> We look at this one.
+friction
+
+# Pulley
+> We look at this one.
+pulley
+
+# Collision elastic
+> We look at this one.
+collision elastic
+
+# Circular motion
+> We look at this one.
+circular motion
+
+# Gravity earth moon
+> We look at this one.
+gravity earth moon
+
+# Orbit
+> We look at this one.
+orbit
+
+# Pendulum
+> We look at this one.
+pendulum
+
+# Spring
+> We look at this one.
+spring
+
+# Wave
+> We look at this one.
+wave
+
+# Standing wave
+> We look at this one.
+standing wave
+
+# Sound wave
+> We look at this one.
+sound wave
+
+# Doppler effect
+> We look at this one.
+doppler effect
+
+# Refraction
+> We look at this one.
+refraction
+
+# Lens convex f 10 object 30
+> We look at this one.
+lens convex f 10 object 30
+
+# Prism
+> We look at this one.
+prism
+
+# Double slit
+> We look at this one.
+double slit
+
+# Electric field + -
+> We look at this one.
+electric field + -
+
+# Circuit series 2 ohm 4 ohm
+> We look at this one.
+circuit series 2 ohm 4 ohm
+
+# Circuit parallel
+> We look at this one.
+circuit parallel
+
+# Ohm's law
+> We look at this one.
+ohm's law
+
+# Magnet
+> We look at this one.
+magnet
+
+# Electromagnet
+> We look at this one.
+electromagnet
+
+# Transformer
+> We look at this one.
+transformer
+
+# Electromagnetic spectrum
+> We look at this one.
+electromagnetic spectrum
+
+# Photoelectric effect
+> We look at this one.
+photoelectric effect
+
+# Bohr atom hydrogen
+> We look at this one.
+bohr atom hydrogen
+
+# Radioactive decay
+> We look at this one.
+radioactive decay
+
+# Half life
+> We look at this one.
+half life
+
+# Nuclear fission
+> We look at this one.
+nuclear fission
+
+# Heat transfer
+> We look at this one.
+heat transfer
+
+# Pressure in fluid
+> We look at this one.
+pressure in fluid
+
+# Buoyancy
+> We look at this one.
+buoyancy
+
+# Velocity time graph
+> We look at this one.
+velocity time graph
+
+# Special relativity
+> We look at this one.
+special relativity
+
+# Black hole
+> We look at this one.
+black hole
+
+# Carnot engine
+> We look at this one.
+carnot engine

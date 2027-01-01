@@ -1,0 +1,20 @@
+# Galvanic cell
+galvanic zinc copper
+
+# Low copper
+galvanic zinc copper; 1 M; 0.001 M
+
+# Silver and iron
+galvanic silver iron
+
+# Concentration cell
+galvanic copper copper; 0.01 M; 1 M
+
+# Copper plating
+electrolytic copper; 2 A; 30 min
+
+# With working
+electrolytic silver; 1.5 A; 10 min
+= m = \frac{ItM}{zF} // Faraday's law
+= m = \frac{1.5 \times 600 \times 107.87}{1 \times 96485}
+! m = 1.01 g

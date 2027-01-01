@@ -1,0 +1,140 @@
+# How does a loudspeaker make sound?
+
+sketch
+let v = sin(6 t)
+part magnet steel
+poly: -40 -17, -22 -17, -22 -11, -34 -11, -34 -4, -20 -4, -20 4, -34 4, -34 11, -22 11, -22 17, -40 17
+part coil coral
+box: -25 -9.5 11 3 .5
+box: -25 6.5 11 3 .5
+part cone navy
+poly: -15 -9, -12 -9, 6 -26, 6 -23, -10 -6, -10 6, 6 23, 6 26, -12 9, -15 9
+part rim grey
+box: 3 -31 4 5 1
+box: 3 26 4 5 1
+part air sky
+plot curve w1.2: x = 12 + mod(16 t + 6 k, 42) + 5 cosd(u), y = 27 sind(u), u -66 to 66, k 0 to 6, fade = 1 - mod(16 t + 6 k, 42) / 42
+put air at 0 0
+put rim at 0 0
+put magnet at 0 0
+put coil at 0 0
+put cone at 0 0
+drive coil x = 1.6 v
+drive cone x = 1.6 v
+= The current shakes the coil: coil
+= The cone pushes the air: cone
+= The push travels on: air
+
+# How does a small push lift a car?
+
+sketch
+let d = 12 (.5 - .5 cos(1.2 t))
+part tank steel
+poly: -44 -20, -30 -20, -30 16, 2 16, 2 -20, 44 -20, 44 26, -44 26
+part oil gold
+plot poly: x = [-41.5, -32.5, -32.5, 4.5, 4.5, 41.5, 41.5, -41.5][u], y = [-12 + d, -12 + d, 18.5, 18.5, -8 - d / 4.1, -8 - d / 4.1, 23.5, 23.5][u], u 0 to 7, joints 7
+part small coral
+box: -41.5 -4 9 4 .6
+box: -38.5 -20 3 16
+part big coral
+box: 4.5 -4 37 4 .6
+part car blue
+blob: -16 0, -16 -6, -9 -7, -5 -13, 6 -13, 10 -7, 16 -6, 16 0
+circle black: -9 0 3.4
+circle black: 9 0 3.4
+put tank at 0 0
+put oil at 0 0
+put small at 0 -12
+put big at 0 -8
+put car at 23 -15.4
+drive small y = d
+drive big y = -d / 4.1
+drive car y = -d / 4.1
+= Same pressure everywhere: oil
+= A wide plate feels a bigger push: big
+
+# Why does ice float?
+
+sketch
+let melt = ease(clamp((t - 3) / 3, 0, 1))
+let h = 1 - .24 melt
+part mol blue
+plot poly: x = (9 (1.5 i) + [0, 9][k] - 32) (1 - .1 melt) + 1.6 melt sin(2.6 t + 5 i + 3 j + 2 k) + 3 cosd(u), y = 18 - (18 - (15.6 j + 7.8 mod(i, 2) - 24)) h + 1.4 melt cos(2.2 t + 3 i + 7 j + k) + 3 sind(u), i 0 to 4, j 0 to 2, k 0 to 1, u 0 to 360
+part level grey
+plot curve w.8: x = u, y = 26 + 0 u, u -44 to 44
+put mol at 0 0
+put level at 0 0
+= Ice holds its molecules apart: mol
+= Melted, they pack closer: mol
+
+# How does a rocket steer?
+
+sketch
+let a = 14 sin(1.1 t)
+part body white
+half blob: 0 -46, 5 -38, 8 -26, 8 14, 7.4 20
+part nose red
+half blob: 0 -46.4, 2.6 -42.4, 5.2 -37.6, 0 -36.4
+part fins red
+half poly: 7.6 4, 16 20, 16 26, 7.4 17
+part nozzle steel
+half poly: 2.4 0, 6 9, 0 9
+part fire orange
+plot poly: x = 4.6 sind(u) (1 + .55 cosd(u)), y = 21 - 13 cosd(u) + 2 (1 - cosd(u)) sin(19 t), u 0 to 360
+part core gold
+plot poly: x = 2.6 sind(u) (1 + .55 cosd(u)), y = 16 - 8 cosd(u) + 1.4 (1 - cosd(u)) sin(19 t + 1), u 0 to 360
+put fins at 0 0
+put fire at 0 19
+put core at 0 19
+put nozzle at 0 19
+put body at 0 0
+put nose at 0 0
+drive nozzle turn = a
+drive fire turn = a
+drive core turn = a
+= Tilting the nozzle turns the push: nozzle
+
+# How does a fridge move heat out?
+
+sketch
+part box ice
+box: -44 -26 44 52 3
+part room peach
+box: 0 -26 44 52 3
+part pipe steel
+plot tube w3: x = [-30, -14, -14, -30, -30, -14, -14, 14, 30, 30, 14, 14, 30, 30, -30, -30][u], y = [-16, -16, -8, -8, 0, 0, 8, 8, 8, 0, 0, -8, -8, -20, -20, -16][u], u 0 to 15, joints 15
+part heat coral
+plot arrow w1: x = 0 + 34 u - 10, y = 18 + 0 u, u 0 to 1
+put box at 0 0
+put room at 0 0
+put pipe at 0 0
+put heat at 0 0
+= The cold coil drinks heat: box
+= The hot coil lets it go: room
+
+# How does a transistor switch?
+
+sketch
+let on = clamp(t - 2.5, 0, 1)
+part base peach
+box: -40 -4 80 30 2
+part wells sky
+box: -34 -4 20 12 3
+box: 14 -4 20 12 3
+part glass cream
+box: -15 -8 30 4
+part gate steel
+box: -15 -15 30 7 1
+part channel blue
+box: -15 -4 30 3
+part electrons navy
+plot poly: x = -30 + mod(14 t + 5 k, 60) + 1.2 cosd(u), y = -1.6 + 1.2 sind(u), u 0 to 360, k 0 to 11, fade = on
+put base at 0 0
+put wells at 0 0
+put channel at 0 0
+put electrons at 0 0
+put glass at 0 0
+put gate at 0 0
+drive channel show = on
+= A voltage on the gate: gate
+= Electrons gather and cross: electrons

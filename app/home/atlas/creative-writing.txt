@@ -1,0 +1,107 @@
+field: creative-writing
+name: Creative writing
+group: Humanities
+about: Make stories, poems and scripts, and revise them honestly.
+near: english-literature, theatre, film-studies, design
+
+## First steps | what a school leaver needs
+@ practice | Writing practice | Write regularly and give useful feedback.
+topics: notebook; observation; drafting; reading as a writer; workshop manners
+hours: 60
+* Bird by Bird | Anne Lamott | 1994 | main | |
+* On Writing | Stephen King | 2000 | easier | |
+
+@ style | Sentences and style | Write clear prose and vary it on purpose.
+topics: clarity; rhythm; diction; syntax; cutting
+hours: 50
+* The Elements of Style | William Strunk Jr., E. B. White | | main | MIT 21L.004 | https://ocw.mit.edu/courses/21l-004-reading-poetry-spring-2009/pages/readings/
+* Several Short Sentences About Writing | Verlyn Klinkenborg | 2012 | next | |
+
+## Forms | first year
+@ fiction | Short fiction | Finish short stories with shape and pressure.
+needs: practice
+topics: character; point of view; scene; dialogue; structure; endings
+hours: 120
+* The Art of the Short Story | Dana Gioia, R. S. Gwynn (eds.) | 2005 | main | MIT 21W.755 | https://ocw.mit.edu/courses/21w-755-writing-and-reading-short-stories-spring-2012/pages/readings/
+* Writing Fiction | Janet Burroway | | next | |
+
+@ poetry | Poetry writing | Make poems that use line and sound deliberately.
+needs: practice
+topics: image; line; metre; free verse; forms; revision
+hours: 100
+* The New American Poetry, 1945-1960 | Donald Allen (ed.) | 1999 | main | MIT 21W.756 | https://ocw.mit.edu/courses/21w-756-writing-and-reading-poems-fall-2006/pages/readings/
+* The Poet's Companion | Kim Addonizio, Dorianne Laux | 1997 | next | |
+* The Ode Less Travelled | Stephen Fry | 2005 | problems | |
+
+@ nonfiction | Creative nonfiction | Tell true things with scene and voice without inventing.
+needs: practice
+topics: memoir; essay; reportage; research; ethics
+hours: 90
+* Tell It Slant | Brenda Miller, Suzanne Paola | | main | |
+* The Art of the Personal Essay | Phillip Lopate (ed.) | 1994 | classic | |
+
+@ drama | Writing for stage | Write scenes actors can play.
+needs: practice, english-literature/reading-drama
+topics: action; conflict; subtext; stagecraft; workshop
+hours: 90
+* Backwards and Forwards | David Ball | 1983 | main | |
+* The Art and Craft of Playwriting | Jeffrey Hatcher | | next | |
+
+@ screen | Screenwriting | Write a short film script in standard form.
+needs: practice
+topics: premise; structure; scene; visual storytelling; format
+hours: 90
+* Story | Robert McKee | 1997 | main | |
+* Screenplay | Syd Field | | easier | |
+
+## Craft in depth | second year
+@ narrative | Narrative theory for writers | Choose narrative techniques knowing what each does.
+needs: fiction
+topics: time; focalisation; free indirect style; reliability
+hours: 70
+* How Fiction Works | James Wood | 2008 | main | |
+* The Rhetoric of Fiction | Wayne C. Booth | 2nd ed., 1983 | next | |
+
+@ genre | Genre fiction | Work inside a genre's promises and bend them.
+needs: fiction
+topics: fantasy; science fiction; crime; worldbuilding; reader expectation
+hours: 80
+* Steering the Craft | Ursula K. Le Guin | | main | |
+* Wonderbook | Jeff VanderMeer | 2013 | next | |
+
+@ children | Writing for young readers | Write for a child or teenage audience with respect.
+needs: fiction
+topics: age bands; picture books; voice; theme; publishing
+hours: 60
+* Writing Picture Books | Ann Whitford Paul | | main | |
+* The Magic Words | Cheryl B. Klein | 2016 | next | |
+
+## Advanced | final year and masters
+@ novel | Writing a novel | Plan and draft a long manuscript.
+needs: fiction, narrative
+topics: premise; structure; subplot; stamina; redrafting
+hours: 500
+* Aspects of the Novel | E. M. Forster | 1927 | classic | |
+* The Art of Fiction | David Lodge | 1992 | main | |
+
+@ revision | Revision and editing | Cut and reshape your own work and others'.
+needs: fiction
+topics: structural edit; line edit; copy edit; feedback; proofs
+hours: 80
+* Self-Editing for Fiction Writers | Renni Browne, Dave King | 2nd ed., 2004 | main | |
+* The Artful Edit | Susan Bell | 2007 | next | |
+
+@ publishing | Publishing and the writing life | Submit work and understand contracts and rights.
+needs: revision
+topics: journals; agents; contracts; rights; grants; self publishing
+hours: 30
+* The Business of Being a Writer | Jane Friedman | 2018 | main | |
+* Writers' and Artists' Yearbook | Bloomsbury (publisher) | | next | |
+
+## Research | practice-based doctorate
+@ research | Practice research | Join a creative work to a critical question.
+needs: novel
+topics: poetics; reflective commentary; method; examination
+hours: 300
+* Research Methods in Creative Writing | Jeri Kroll, Graeme Harper (eds.) | 2013 | main | |
+* The Art of Recklessness | Dean Young | 2010 | next | |

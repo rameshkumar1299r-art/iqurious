@@ -1,0 +1,105 @@
+field: south-asian-studies
+name: South Asian studies
+group: Humanities
+about: Languages, pasts and present of the Indian subcontinent and its neighbours.
+near: history, religious-studies, linguistics, anthropology, world-literature
+
+## First steps | what a school leaver needs
+@ introduction | South Asia today | Locate its states, peoples, languages and main debates.
+topics: geography; states; languages; religions; economy; diaspora
+hours: 60
+* Modern South Asia: History, Culture, Political Economy | Sugata Bose, Ayesha Jalal | | main | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+* India: A Very Short Introduction | Craig Jeffrey | 2017 | easier | |
+
+@ hindi-urdu | Hindi and Urdu | Read, write and converse at an intermediate level.
+topics: Devanagari; Nastaliq; grammar; everyday speech; reading
+hours: 300
+* Teach Yourself Hindi | Rupert Snell, Simon Weightman | | main | |
+* Teach Yourself Urdu | David Matthews, Mohamed Kasim Dalvi | | next | |
+
+@ sanskrit | Sanskrit | Read simple classical prose and verse.
+topics: script; sandhi; declension; verbs; compounds
+hours: 300
+* Devavāṇīpraveśikā: An Introduction to the Sanskrit Language | Robert P. Goldman, Sally J. Sutherland Goldman | | main | |
+* The Cambridge Introduction to Sanskrit | A. M. Ruppel | 2017 | easier | |
+
+@ tamil | Tamil | Read and speak everyday Tamil and meet the classics.
+topics: script; spoken and written styles; grammar; short texts
+hours: 300
+* A Reference Grammar of Spoken Tamil | Harold F. Schiffman | 1999 | next | |
+* Colloquial Tamil | R. E. Asher, E. Annamalai | 2002 | main | |
+
+## History | first and second year
+@ early | Early and medieval South Asia | Trace states and societies from the Indus to the sultanates.
+needs: introduction
+topics: Indus cities; Vedic age; Mauryas; Guptas; southern kingdoms; sultanates
+hours: 110
+* A History of Ancient and Early Medieval India | Upinder Singh | 2008 | main | |
+* The Aryan Debate | Thomas R. Trautmann (ed.) | 2005 | next | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+
+@ mughal | Early modern South Asia | Explain Mughal and regional power and trade.
+needs: early
+topics: Mughal state; regional kingdoms; bhakti; Indian Ocean; architecture
+hours: 80
+* The Mughal Empire | John F. Richards | 1993 | main | |
+* Architecture of Mughal India | Catherine B. Asher | 1992 | next | MIT 4.614 | https://ocw.mit.edu/courses/4-614-religious-architecture-and-islamic-cultures-fall-2002/pages/readings/
+
+@ colonial | Colonialism and nationalism | Judge how British rule and resistance reshaped society.
+needs: introduction
+topics: Company rule; 1857; reform; nationalism; partition
+hours: 100
+* From Plassey to Partition and After | Sekhar Bandyopadhyay | | main | |
+* Hind Swaraj and Other Writings | M. K. Gandhi, ed. Anthony J. Parel | | classic | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+* The Travels of Dean Mahomet | Dean Mahomet, ed. Michael H. Fisher | 1997 | classic | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+
+@ since-1947 | South Asia since 1947 | Compare democracy, development and conflict across states.
+needs: colonial
+topics: constitutions; Bangladesh; Kashmir; Sri Lanka; economy
+hours: 80
+* India After Gandhi | Ramachandra Guha | 2007 | main | |
+* Modern South Asia | Sugata Bose, Ayesha Jalal | | next | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+
+## Texts and society | second and third year
+@ religions | Religious traditions | Read Hindu, Buddhist, Jain, Sikh and Muslim traditions together.
+needs: introduction
+topics: Veda; bhakti; Sufism; reform; community
+hours: 100
+* An Introduction to Hinduism | Gavin Flood | 1996 | main | |
+* The Rig Veda | trans. Wendy Doniger | | classic | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+
+@ literature | Literature and epics | Read epics and modern writing in translation.
+needs: introduction
+topics: Ramayana; Mahabharata; court poetry; novel; partition writing
+hours: 100
+* The Ramayana | R. K. Narayan | | main | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+* Sea of Poppies | Amitav Ghosh | 2008 | next | MIT 21H.357 | https://ocw.mit.edu/courses/21h-357-south-asian-migrations-spring-2018/pages/syllabus/
+
+@ gender-caste | Caste and gender | Analyse how hierarchy is made, lived and contested.
+needs: introduction
+topics: caste; Ambedkar; women's movements; law; reform
+hours: 90
+* Annihilation of Caste | B. R. Ambedkar | 1936 | main | |
+* Women in Modern India | Geraldine Forbes | 1996 | next | MIT 21H.575J | https://ocw.mit.edu/courses/21h-575j-women-in-south-asia-from-1800-to-present-fall-2006/pages/readings/
+* Recasting Women: Essays in Colonial History | Kumkum Sangari, Sudesh Vaid (eds.) | 1989 | next | MIT 21H.575J | https://ocw.mit.edu/courses/21h-575j-women-in-south-asia-from-1800-to-present-fall-2006/pages/readings/
+
+@ culture | Media and popular culture | Study music, film and media as social life.
+needs: introduction
+topics: cinema; popular music; print; television; diaspora
+hours: 70
+* Cassette Culture: Popular Music and Technology in North India | Peter Manuel | 1993 | main | MIT 21M.291 | https://ocw.mit.edu/courses/21m-291-music-of-india-spring-2007/pages/readings/
+* Ideology of the Hindi Film | M. Madhava Prasad | 1998 | next | |
+
+## Research | masters and doctoral start
+@ historiography | Theory and historiography | Weigh subaltern, Marxist and nationalist accounts.
+needs: colonial
+topics: Orientalism; subaltern studies; postcolonial theory; archives
+hours: 120
+* Selected Subaltern Studies | Ranajit Guha, Gayatri Chakravorty Spivak (eds.) | 1988 | main | |
+* Orientalism | Edward W. Said | 1978 | classic | |
+
+@ research | Research on South Asia | Carry out a study using sources in a South Asian language.
+needs: historiography
+topics: language sources; archives; fieldwork; ethics; writing
+hours: 400
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams | 4th ed., 2016 | main | |
+* Dwelling in the Archive | Antoinette Burton | 2003 | next | |

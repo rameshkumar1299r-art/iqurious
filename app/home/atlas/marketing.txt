@@ -1,0 +1,121 @@
+field: marketing
+name: Marketing
+group: Business
+about: Understand what people want and offer it at a worthwhile price.
+near: management, entrepreneurship, media-and-communication, psychology, statistics
+
+## First steps | customers and value
+@ intro | Principles of marketing | Explain how offers meet needs.
+topics: needs and value; segmentation; targeting; positioning; the marketing mix
+hours: 70
+* Principles of Marketing | Philip Kotler, Gary Armstrong |  | main | LSE MG212 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG212.htm
+* This Is Marketing | Seth Godin | 2018 | easier |  | 
+
+@ data-basics | Marketing numbers | Calculate margins, shares and response rates.
+topics: percentages; margins; break-even; market share; spreadsheets
+hours: 40
+* Marketing Metrics | Neil T. Bendle, Paul W. Farris, Phillip E. Pfeifer, David J. Reibstein |  | main |  | 
+* Cutting Edge Marketing Analytics | Rajkumar Venkatesan, Paul Farris, Ronald T. Wilcox | 2014 | next |  | 
+
+## Core | the main degree subjects
+@ consumer | Consumer behaviour | Explain how people choose and buy.
+needs: intro
+topics: perception; motivation; attitudes; memory; social influence; culture
+hours: 90
+* Consumer Behavior: Buying, Having, and Being | Michael R. Solomon |  | main |  | 
+* Influence | Robert B. Cialdini |  | easier | MIT 15.031J | https://ocw.mit.edu/courses/15-031j-energy-decisions-markets-and-policies-spring-2012/pages/readings/
+* Thinking, Fast and Slow | Daniel Kahneman | 2011 | next | LSE MG311 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG311.htm
+
+@ research | Marketing research | Design surveys and tests that answer business questions.
+needs: intro, data-basics
+topics: problem definition; qualitative work; questionnaires; sampling; experiments; analysis
+hours: 100
+* Marketing Research: An Applied Orientation | Naresh K. Malhotra |  | main | LSE MG4E9 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG4E9.htm
+* Basic Marketing Research | Gilbert A. Churchill Jr., Tom J. Brown, Tracy A. Suter |  | easier |  | 
+
+@ strategy | Marketing strategy | Plan where to compete for customers.
+needs: intro
+topics: market analysis; portfolio; positioning; competition; planning
+hours: 80
+* Marketing Management | Philip Kotler, Kevin Lane Keller, Alexander Chernev |  | main | LSE MG212 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG212.htm
+* Market-Based Management | Roger J. Best |  | next |  | 
+
+@ brand | Brand management | Build and measure brand value.
+needs: consumer
+topics: brand equity; identity; extensions; portfolios; measurement
+hours: 70
+* Strategic Brand Management | Kevin Lane Keller, Vanitha Swaminathan |  | main | LSE MG4J6 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG4J6.htm
+* How Brands Grow | Byron Sharp | 2010 | next | LSE MG316 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG316.htm
+* Building Strong Brands | David A. Aaker | 1996 | classic | LSE MG316 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG316.htm
+
+@ pricing | Pricing | Set prices that capture value.
+needs: intro, economics/microeconomics
+topics: costs; value pricing; price sensitivity; segmentation; promotions; fairness
+hours: 70
+* The Strategy and Tactics of Pricing | Thomas T. Nagle, Georg Müller |  | main | MIT 15.818 | https://ocw.mit.edu/courses/15-818-pricing-spring-2010/pages/readings/
+* Power Pricing | Robert J. Dolan, Hermann Simon | 1996 | next |  | 
+
+@ advertising | Advertising and promotion | Plan and judge campaigns.
+needs: consumer
+topics: objectives; creative; media planning; budget; effectiveness
+hours: 70
+* Advertising and Promotion: An Integrated Marketing Communications Perspective | George E. Belch, Michael A. Belch |  | main |  | 
+* Ogilvy on Advertising | David Ogilvy | 1983 | easier |  | 
+
+@ channels | Sales and channels | Get products to buyers.
+needs: intro
+topics: channel design; retail; sales process; sales force; e-commerce
+hours: 60
+* Marketing Channel Strategy | Robert W. Palmatier, Eugene Sivadas, Louis W. Stern, Adel I. El-Ansary |  | main |  | 
+* SPIN Selling | Neil Rackham | 1988 | easier |  | 
+
+@ product | Product and innovation | Develop offers customers will adopt.
+needs: research
+topics: idea generation; concept tests; design; launch; diffusion
+hours: 70
+* Product Design and Development | Karl T. Ulrich, Steven D. Eppinger, Maria C. Yang |  | main | MIT 15.783J | https://ocw.mit.edu/courses/15-783j-product-design-and-development-spring-2006/pages/readings/
+* Diffusion of Innovations | Everett M. Rogers |  | classic | MIT 15.965 | https://ocw.mit.edu/courses/15-965-technology-strategy-for-system-design-and-management-spring-2009/pages/readings/
+
+## Specialisation | modern and specialist areas
+@ digital | Digital marketing | Run and measure online campaigns.
+needs: advertising
+topics: search; social; email; content; testing; attribution; privacy
+hours: 80
+* Digital Marketing: Strategy, Implementation and Practice | Dave Chaffey, Fiona Ellis-Chadwick |  | main | LSE MG4F3 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG4F3.htm
+* Trustworthy Online Controlled Experiments | Ron Kohavi, Diane Tang, Ya Xu | 2020 | next |  | 
+
+@ services | Services marketing | Manage experiences and quality.
+needs: strategy
+topics: service design; quality gaps; people; recovery; loyalty
+hours: 50
+* Services Marketing | Jochen Wirtz, Christopher Lovelock |  | main |  | 
+* Services Marketing: Integrating Customer Focus Across the Firm | Valarie A. Zeithaml, Mary Jo Bitner, Dwayne D. Gremler |  | next | MIT 15.778 | https://ocw.mit.edu/courses/15-778-management-of-supply-networks-for-products-and-services-summer-2004/pages/readings/
+
+@ b2b | Business markets | Sell to organisations.
+needs: strategy
+topics: buying centres; value propositions; relationships; key accounts
+hours: 50
+* Business Market Management | James C. Anderson, James A. Narus, Das Narayandas |  | main |  | 
+* Business Marketing Management: B2B | Michael D. Hutt, Thomas W. Speh |  | easier |  | 
+
+@ crm | Customer analytics | Value and keep customers.
+needs: research, statistics/regression
+topics: lifetime value; churn; retention; targeting; experiments
+hours: 90
+* Database Marketing | Robert C. Blattberg, Byung-Do Kim, Scott A. Neslin | 2008 | main |  | 
+* Customer Centricity | Peter Fader |  | easier |  | 
+
+## Research | marketing science
+@ models | Marketing models | Estimate demand and response.
+needs: crm, pricing
+topics: choice models; demand estimation; mix models; structural models; causal methods
+hours: 160
+* Discrete Choice Methods with Simulation | Kenneth E. Train | 2nd ed., 2009 | free | MIT 14.271 | https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/readings/
+* Market Response Models | Dominique M. Hanssens, Leonard J. Parsons, Randall L. Schultz |  | main |  | 
+
+@ behaviour-research | Behavioural research | Run experiments on consumer judgement.
+needs: research, consumer
+topics: hypotheses; lab and field experiments; mediation; replication; ethics
+hours: 120
+* Design and Analysis: A Researcher's Handbook | Geoffrey Keppel, Thomas D. Wickens |  | main |  | 
+* Introduction to Mediation, Moderation, and Conditional Process Analysis | Andrew F. Hayes |  | next |  | 

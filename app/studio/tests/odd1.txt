@@ -1,0 +1,164 @@
+# How a film projector stops at every picture
+
+sketch
+part arm brass
+poly: -12 -7, -4 -9, 28.3 -3.6, 31.9 0, 28.3 3.6, -4 9, -12 7
+circle steel: 28.28 0 2.6
+part wheel steel light
+circle: 0 0 28.28
+hole circle x4 @0,0: 40 0 18.4
+hole line w5.6 x4 @0,0: 6.6 6.6, 24 24
+circle steel dark: 0 0 4.6
+circle silver: 0 0 2
+part crank brass
+circle: 0 0 17.8
+hole circle: 40 0 29.2
+circle #8A6420: 0 0 4.6
+circle gold light: 0 0 2
+put arm at 0 0
+put wheel at 40 0
+put crank at 0 0
+drive crank turn = 70 t
+drive arm turn = crank
+let q = (crank + 45) % 360
+drive wheel turn = -90 * floor((crank + 45) / 360) - (q < 90 ? 45 + atand(28.28 sind(crank) / (40 - 28.28 cosd(crank))) : 90)
+= Driving pin: arm 28.3 0
+= Locking disc: crank -9 6
+= Slotted wheel: wheel 13 0
+= Slot: wheel 12 12
+
+# How a steam engine kept its own speed
+
+sketch
+knob speed 4 to 7 at 4.4 then 6.6 "Speed"
+let c = min(.95, 22 / speed^2)
+let s = sqrt(1 - c^2)
+let phi = run(38 speed)
+part spindle steel
+box: -1.6 -6 3.2 66 1
+part cap brass
+box: -5 -4 10 7 2
+part foot iron
+poly: -11 0, 11 0, 14 8, -14 8
+box: -5 -4 10 5 1
+part sleeve brass
+box: -5 -4 10 8 1.4
+box #B8862F: -6.4 -1.6 12.8 3.2 1
+part ball iron
+ball: 0 0 6.6
+copy ball as ball2
+part pin brass
+circle: 0 0 1.5
+copy pin as pin2
+part lever steel
+poly: 0 -1.5, 64 -1.5, 64 1.5, 0 1.5
+circle brass: 34 0 2.6
+joint pivot: 34 0
+joint end: 62 0
+part pipe copper
+box: -20 -8 40 16 1
+hole box: -21 -5.4 42 10.8 0
+box cyan light clear flat: -20 -5.4 40 10.8 0
+part flap iron
+box: -5.2 -1 10.4 2 .8
+circle brass: 0 0 1.4
+joint tip: 4.6 0
+put spindle at 0 0
+put pipe at 64 56
+put flap at 64 56
+put lever.pivot at 34 25
+put ball2 at 0 0
+put pin2 at 0 0
+put cap at 0 0
+put foot at 0 60
+put sleeve at 0 0
+put pin at 0 0
+put ball at 0 0
+drive ball x = 34 s * cosd(phi)
+drive ball y = 34 c
+drive ball size = 1 + .1 s * sind(phi)
+drive ball2 x = -34 s * cosd(phi)
+drive ball2 y = 34 c
+drive ball2 size = 1 - .1 s * sind(phi)
+drive pin x = 17 s * cosd(phi)
+drive pin y = 17 c
+drive pin2 x = -17 s * cosd(phi)
+drive pin2 y = 17 c
+drive sleeve y = 34 c
+drive lever turn = atand((25 - 34 c) / 34)
+drive flap turn = 84 * (.95 - c) / .46
+link tube steel w2 from cap.centre to ball.centre
+link tube steel w2 from cap.centre to ball2.centre
+link tube steel w1.6 from pin.centre to sleeve.centre
+link tube steel w1.6 from pin2.centre to sleeve.centre
+link tube iron w1.2 from lever.end to flap.tip
+= Flying balls: ball
+= Sleeve: sleeve
+= Lever: lever.pivot
+= Steam valve: flap
+
+# How a scissor lift grows
+
+sketch
+knob a 12 to 52 at 14 then 50 "Angle"
+part base iron
+box: -4 0 60 7 1.4
+circle black x2 40,0: 6 9 4.4
+circle silver x2 40,0: 6 9 1.6
+part one steel
+box: -26 -1.7 52 3.4 1.7
+circle dark steel: 0 0 1.5
+part two coral
+box: -26 -1.7 52 3.4 1.7
+circle dark steel: 0 0 1.5
+circle dark steel: -24.4 0 1.1
+circle dark steel: 24.4 0 1.1
+part deck gold
+box: -6 -5 64 5 1
+line w1 dark: -5 -5, -5 -17
+line w1 dark: 57 -5, 57 -17
+line w1 dark: -5 -17, 57 -17
+line w.7 dark: -5 -11, 57 -11
+
+put base at 0 0
+row one x3 from 0 0 to 0 0
+row two x3 from 0 0 to 0 0
+put deck at 0 0
+drive one turn = a
+drive one x = 24.4 cosd(a)
+drive one y = -(2 i - 1) * 24.4 sind(a) - 2
+drive two turn = -a
+drive two x = 24.4 cosd(a)
+drive two y = -(2 i - 1) * 24.4 sind(a) - 2
+drive deck y = -6 * 24.4 sind(a) - 4
+= Deck: deck 26 -2
+= Crossed arms: two
+= Base: base 26 4
+
+# Two shafts out of line still turn together
+
+sketch
+part back steel
+circle: 0 0 34
+circle silver: 0 0 30
+box iron: -33 -3.4 66 6.8 1
+part mid copper
+circle: 0 0 25
+hole line w7: -26 0, 26 0
+box #A65A2A: -3 -24 6 48 1
+part front steel light
+circle: 0 0 16
+hole line w6.6: 0 -17, 0 17
+circle steel dark: 0 0 5
+circle silver: 0 0 2.4
+put back at -5 0
+put mid at 0 0
+put front at 5 0
+drive back turn = 50 t
+drive front turn = back
+drive mid turn = back
+drive mid x = 5 cosd(2 back)
+drive mid y = 5 sind(2 back)
+= First shaft: back 0 32
+= Sliding disc: mid 14 14
+= Second shaft: front.centre

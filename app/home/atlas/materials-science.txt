@@ -1,0 +1,116 @@
+field: materials-science
+name: Materials Science
+group: Engineering
+about: Link how matter is built to how it behaves and is made.
+near: chemistry, physics, mechanical-engineering, chemical-engineering, biomedical-engineering
+
+## School foundations | atoms, bonds and everyday materials
+@ materials-around-us | Materials Around Us | Explain why things are made of what they are.
+topics: metals; ceramics; polymers; composites; strength and stiffness; recycling
+hours: 30
+* The New Science of Strong Materials | J. E. Gordon |  | main |  | 
+* Stuff Matters | Mark Miodownik | 2013 | easier |  | 
+
+## First year | the chemistry of solids
+@ intro-materials | Introduction to Materials | Connect structure, properties and processing.
+needs: chemistry/general-chemistry
+topics: bonding; crystal structure; defects; diffusion; phase diagrams; mechanical properties
+hours: 110
+* Materials Science and Engineering: An Introduction | William D. Callister, David G. Rethwisch |  | main |  | 
+* Engineering Materials 1: An Introduction to Properties, Applications and Design | Michael F. Ashby, David R. H. Jones | 2nd ed., 1996 | easier | MIT 2.002 | https://ocw.mit.edu/courses/2-002-mechanics-and-materials-ii-spring-2004/pages/syllabus/
+
+## Core undergraduate | structure, thermodynamics, kinetics and properties
+@ structure | Structure and Crystallography | Describe and measure atomic arrangements.
+needs: intro-materials, mathematics/linear-algebra
+topics: lattices; symmetry; reciprocal space; diffraction; amorphous and polymer structure
+hours: 90
+* The Structure of Materials | Samuel M. Allen, Edwin L. Thomas | 1999 | main | MIT 3.012 | https://ocw.mit.edu/courses/3-012-fundamentals-of-materials-science-fall-2005/pages/syllabus/
+* Elements of X-Ray Diffraction | B. D. Cullity, S. R. Stock | 3rd ed., 2001 | next |  | 
+
+@ thermodynamics | Thermodynamics of Materials | Predict stable phases.
+needs: intro-materials, mathematics/multivariable-calculus
+topics: laws; free energy; solutions; phase diagrams; interfaces; statistical basics
+hours: 120
+* Introduction to the Thermodynamics of Materials | David R. Gaskell, David E. Laughlin |  | main |  | 
+* Physical Chemistry | Thomas Engel, Philip Reid |  | easier | MIT 3.012 | https://ocw.mit.edu/courses/3-012-fundamentals-of-materials-science-fall-2005/pages/syllabus/
+* Statistical Mechanics | Donald A. McQuarrie |  | next | MIT 3.20 | https://ocw.mit.edu/courses/3-20-materials-at-equilibrium-sma-5111-fall-2003/pages/syllabus/
+
+@ kinetics | Kinetics and Transformations | Predict how fast structures change.
+needs: thermodynamics, mathematics/differential-equations
+topics: diffusion; nucleation; growth; solidification; coarsening; transformation diagrams
+hours: 100
+* Phase Transformations in Metals and Alloys | David A. Porter, Kenneth E. Easterling, Mohamed Y. Sherif | 3rd ed., 2009 | main |  | 
+* Kinetics of Materials | Robert W. Balluffi, Samuel M. Allen, W. Craig Carter | 2005 | next |  | 
+
+@ mechanical-behaviour | Mechanical Behaviour | Explain yield, fracture, fatigue and creep.
+needs: intro-materials, physics/mechanics
+topics: elasticity; dislocations; strengthening; fracture; fatigue; creep
+hours: 110
+* Mechanical Behavior of Materials | Thomas H. Courtney | 2nd ed., 2005 | main | MIT 3.22 | https://ocw.mit.edu/courses/3-22-mechanical-behavior-of-materials-spring-2008/pages/syllabus/
+* Mechanical Behavior of Materials | William F. Hosford | 2005 | easier | MIT 3.032 | https://ocw.mit.edu/courses/3-032-mechanical-behavior-of-materials-fall-2007/pages/syllabus/
+
+@ electronic-properties | Electronic, Optical and Magnetic Properties | Explain conduction, light and magnetism in solids.
+needs: intro-materials, physics/electromagnetism
+topics: bands; semiconductors; dielectrics; optics; magnetism; devices
+hours: 100
+* Electronic Properties of Materials | Rolf E. Hummel | 4th ed., 2011 | main |  | 
+* The Oxford Solid State Basics | Steven H. Simon | 2013 | next | Cambridge Maths Tripos II Applications of Quantum Mechanics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ processing | Materials Processing | Choose a route that gives the wanted structure.
+needs: kinetics
+topics: casting; powder routes; deformation; thin films; heat and fluid flow in processes
+hours: 90
+* Transport Phenomena in Materials Processing | D. R. Poirier, G. H. Geiger |  | next |  | 
+* Materials Processing: A Unified Approach to Processing of Metals, Ceramics and Polymers | Lorraine F. Francis | 2016 | main |  | 
+
+## Advanced undergraduate | the material classes
+@ metals | Physical Metallurgy | Design alloys and heat treatments.
+needs: kinetics, mechanical-behaviour
+topics: steels; light alloys; superalloys; heat treatment; corrosion
+hours: 90
+* Physical Metallurgy Principles | Reza Abbaschian, Lara Abbaschian, Robert E. Reed-Hill |  | main |  | 
+* Steels: Microstructure and Properties | H. K. D. H. Bhadeshia, R. W. K. Honeycombe |  | next |  | 
+
+@ polymers | Polymers | Relate chains to softness, strength and flow.
+needs: intro-materials, thermodynamics
+topics: chain statistics; glass transition; crystallinity; viscoelasticity; blends
+hours: 90
+* Introduction to Polymers | Robert J. Young, Peter A. Lovell | 2nd ed. | main | MIT 3.063 | https://ocw.mit.edu/courses/3-063-polymer-physics-spring-2007/pages/syllabus/
+* Polymer Physics | Michael Rubinstein, Ralph H. Colby | 2003 | next |  | 
+
+@ ceramics | Ceramics and Glasses | Process brittle materials for demanding uses.
+needs: thermodynamics
+topics: ionic structures; defects; sintering; glass formation; toughness; functional ceramics
+hours: 70
+* Fundamentals of Ceramics | Michel W. Barsoum |  | main |  | 
+* Introduction to Ceramics | W. D. Kingery, H. K. Bowen, D. R. Uhlmann | 2nd ed., 1976 | classic |  | 
+
+@ characterisation | Characterisation | Choose and interpret microscopy and spectroscopy.
+needs: structure
+topics: optical and electron microscopy; diffraction; spectroscopy; thermal analysis; artefacts
+hours: 80
+* Materials Characterization: Introduction to Microscopic and Spectroscopic Methods | Yang Leng | 2nd ed., 2013 | main |  | 
+* Transmission Electron Microscopy | David B. Williams, C. Barry Carter | 2nd ed., 2009 | next |  | 
+
+@ materials-selection | Materials Selection | Choose materials against cost, weight and impact.
+needs: mechanical-behaviour
+topics: property charts; merit indices; process selection; life cycle; case studies
+hours: 50
+* Materials Selection in Mechanical Design | Michael F. Ashby |  | main |  | 
+* Materials and Design | Michael F. Ashby, Kara Johnson |  | easier |  | 
+
+## Graduate and research | electrochemistry, computation and theory
+@ electrochemistry | Electrochemical Materials | Understand batteries and corrosion.
+needs: thermodynamics, kinetics
+topics: electrode potentials; kinetics; transport; intercalation; corrosion
+hours: 80
+* Electrochemical Systems | John Newman, Karen E. Thomas-Alyea | 3rd ed., 2004 | main | MIT 10.626 | https://ocw.mit.edu/courses/10-626-electrochemical-energy-systems-spring-2014/pages/syllabus/
+* Advanced Batteries: Materials Science Aspects | Robert A. Huggins | 2009 | next |  | 
+
+@ computational-materials | Computational Materials Science | Simulate materials from electrons to grains.
+needs: thermodynamics, mathematics/numerical-analysis
+topics: density functional theory; molecular dynamics; Monte Carlo; phase field; validation
+hours: 120
+* Density Functional Theory: A Practical Introduction | David S. Sholl, Janice A. Steckel | 2009 | main |  | 
+* Understanding Molecular Simulation | Daan Frenkel, Berend Smit |  | next |  | 
+* Electronic Structure: Basic Theory and Practical Methods | Richard M. Martin |  | next |  | 

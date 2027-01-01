@@ -1,0 +1,466 @@
+# Why a woodpecker gets no headache
+
+sketch
+part body black
+half blob: 0 -17, 7 -12, 10 0, 8 13, 3 21, 0 23
+half blob white: 0 -13, 3 -9, 5 2, 3 13, 0 17
+joint neck: 1 -14
+joint hip: 6 9
+joint tail: 0 21
+part tail black
+poly: -3 0, 3 0, 2 18, 0 21, -2 18
+joint base: 0 1
+part head red
+ellipse: 0 0 10 8
+ellipse white: 4 3 5 3.4
+circle black: 5 -1 1.7
+circle white: 5.5 -1.5 .5
+blob: -9 -3, -12 -10, -3 -11, 4 -7, 0 -4
+joint neck: -3 6
+joint beak: 9 1
+part beak stone
+poly: 0 -2.4, 17 0, 0 2.4
+joint root: 1 0
+joint tip: 17 0
+part tongue
+curve pink w1.2 open: 0 1, -9 6, -13 -2, -6 -9, 2 -7
+joint root: 0 1
+part trunk bark
+box: 0 -48 26 96
+curve dark w.7: 7 -46, 8 -20, 6 20, 8 46
+curve dark w.7: 17 -46, 16 -10, 18 25, 17 46
+joint hole: 1 -21
+joint claw: 1 14
+join head.neck to body.neck
+join beak.root to head.beak
+join tongue.root to head.beak
+join tail.base to body.tail turn 8
+turn body 14
+turn head -8
+limb leg stone w1.8 from body.hip to trunk.claw bend down
+put trunk 45 0
+put body 0 0
+= Beak: beak
+= Tongue bone wraps the skull: tongue 0 1
+= Stiff tail as a prop: tail
+= Foot: leg.knee
+
+# How a crane does not fall
+
+sketch
+part mast gold
+box open: -4 -70 8 70
+line w.8: -4 -70, 4 -60, -4 -50, 4 -40, -4 -30, 4 -20, -4 -10, 4 0
+joint top: 0 -69
+part jib gold
+box open: -26 -4 96 5
+line w.7: -26 1, -20 -4, -14 1, -8 -4, -2 1, 4 -4, 10 1, 16 -4, 22 1, 28 -4, 34 1, 40 -4, 46 1, 52 -4, 58 1, 64 -4, 70 1
+joint mast: 0 0
+joint trolley: 50 1
+joint back: -20 1
+joint far: 60 -4
+joint near: -22 -4
+part peak gold
+poly: -4 0, 0 -15, 4 0
+joint base: 0 -1
+joint tip: 0 -14
+part cab glass
+box: 0 0 9 9 1
+joint corner: 1 1
+part weight concrete
+box: -8 0 16 13 1
+joint top: 0 .5
+part load coral
+box: -8 0 16 10 1
+joint top: 0 .4
+part hook iron
+box: -3 -1 6 3
+joint top: 0 -.5
+joint eye: 0 1.5
+join jib.mast to mast.top
+join peak.base to jib.mast
+join cab.corner to mast.top
+join weight.top to jib.back
+join hook.top to jib.trolley
+put load below hook gap 26
+link line black from peak.tip to jib.far
+link line black from peak.tip to jib.near
+link line black from hook.eye to load.top
+ground soil
+= Counterweight: weight
+= Load: load
+= Trolley: hook
+= Mast: mast 0 -30
+
+# A bicycle
+
+sketch
+part wheel
+circle black open w1.6: 0 0 16
+circle grey open: 0 0 14.6
+circle steel: 0 0 1.6
+line grey w.3 x12 @0,0: 0 0, 0 -14.6
+joint hub: 0 0
+part frame blue
+tube w2 sharp: 0 0, 11 -24, 34 -26
+tube w2 sharp: 0 0, 19 1, 34 -26
+tube w2: 11 -24, 19 1
+tube w2: 8.5 -31, 11 -24
+tube w2: 33 -31, 34 -26, 42 0
+joint rear: 0 0
+joint front: 42 0
+joint seat: 8.5 -31
+joint bars: 33 -31
+joint crank: 19 1
+part saddle black
+blob: -6 0, -5 -2.6, 7 -1.6, 8 0
+joint post: 0 -.8
+part bars black
+tube w1.6: 0 0, 5 -1, 8 2, 5 6
+joint stem: 0 0
+part crank steel spin24
+gear: 0 0 4 14
+tube w1.4: 0 0, 0 8
+tube w1.4: 0 0, 0 -8
+box black: -3 7 6 2
+box black: -3 -9 6 2
+joint axle: 0 0
+copy wheel as front rear
+join front.hub to frame.front behind
+join rear.hub to frame.rear behind
+join saddle.post to frame.seat
+join bars.stem to frame.bars
+join crank.axle to frame.crank
+move front spin40
+move rear spin40
+link line black w.7 from crank.axle to rear.hub
+ground grey
+= Chain ring: crank.axle
+= Saddle: saddle
+= Frame: frame 22 -25
+= Spokes: front 8 6
+
+# Why octopuses have three hearts
+
+sketch
+part body coral
+half blob: 0 -34, 12 -31, 17 -18, 11 -4, 12 4, 7 9, 0 10
+joint middle: 0 -22
+joint gl: -7 -13
+joint gr: 7 -13
+joint l: -11 5
+joint r: 11 5
+joint ml: -5 8
+joint mr: 5 8
+circle white: -6 0 3.4
+circle white: 6 0 3.4
+box black: -8 -.8 4 1.6 .8
+box black: 4 -.8 4 1.6 .8
+part arm coral
+tube w7 taper.2: 0 0, 10 6, 20 2, 28 9, 38 6
+circle pink: 9 8.4 .9
+circle pink: 14 7 .8
+circle pink: 20 4 .7
+joint root: 1 1
+part low coral
+tube w7 taper.2: 0 0, 4 14, 14 20, 16 30, 25 32
+joint root: 0 1
+copy arm as arm2 flip
+copy low as low2 flip
+join arm.root to body.r behind
+join arm2.root to body.l behind
+join low.root to body.mr behind
+join low2.root to body.ml behind
+part heart red
+half blob: 0 -2, 3 -4, 5 -1, 3 3, 0 5
+joint c: 0 0
+part gill blood
+half blob: 0 -2, 2 -3, 3.4 -1, 2 2, 0 3
+joint c: 0 0
+copy gill as gill2 flip
+join heart.c to body.middle
+join gill.c to body.gl
+join gill2.c to body.gr
+= Main heart: heart
+= Gill heart: gill
+= Second gill heart: gill2
+
+# How a chameleon catches a fly
+
+sketch
+part branch bark
+tube w6: -60 6, -20 3, 20 5, 62 1
+joint front: 8 2
+joint back: -16 1
+part body green
+blob: -26 0, -18 -13, 0 -17, 15 -13, 21 -5, 12 4, -8 6, -22 5
+curve leaf w1 open: -14 -10, -10 -3, -12 3
+curve leaf w1 open: -4 -13, -1 -4, -4 4
+curve leaf w1 open: 6 -13, 8 -4, 6 3
+joint neck: 16 -7
+joint tail: -23 2
+joint hipf: 8 1
+joint hipb: -14 2
+part head green
+blob: -8 -2, -6 -12, 0 -16, 6 -8, 17 -2, 16 2, 4 6, -6 6
+circle leaf: 4 -4 4.4
+circle white: 5 -4 2.6
+circle black: 6 -4 1.3
+joint neck: -4 1
+joint mouth: 16 0
+part tongue pink
+tube w1.8: 0 0, 14 2, 30 -2, 44 -4
+ball: 45 -4 2.6
+joint root: 0 0
+joint tip: 46 -4
+part fly black
+ellipse: 0 0 4.4 2.6
+circle red: 3.6 -1 1.4
+ellipse glass clear: -1 -4 4 1.8 -30
+joint side: -3 0
+part tail green
+tube w6 taper.25: 0 0, -14 4, -20 16, -10 23, -3 16, -9 12
+joint root: -1 0
+join head.neck to body.neck
+join tongue.root to head.mouth behind
+join fly.side to tongue.tip
+join tail.root to body.tail behind
+limb foot green w4 from body.hipf to branch.front bend right
+limb hind green w4 from body.hipb to branch.back bend left
+put branch 0 20
+put body 0 0
+= Sticky tip: tongue 43 -4
+= Tongue, longer than the body: tongue 22 0
+= Eye turns alone: head 5 -4
+= Tail grips: tail -20 16
+
+# What happens inside a kettle
+
+sketch
+part pot steel
+blob glass: -20 -24, 0 -26, 20 -24, 24 0, 22 20, 0 22, -22 20, -24 0
+blob water flat: -23.5 -4, 0 -4, 23.5 -4, 22 19, 0 21, -22 19
+joint lid: 0 -25
+joint spout: 22 -8
+joint handle: -20 -18
+joint handle2: -22 10
+joint base: 0 16
+part lid black
+half blob: 0 -5, 8 -4, 13 0, 0 1.5
+circle: 0 -7 2.4
+joint seat: 0 0
+part spout steel
+poly: -4 -3, 14 -16, 18 -12, 1 9
+joint root: 0 2
+joint tip: 16 -14
+part coil iron
+tube copper w2.4: -12 0, -6 -3, 0 0, 6 3, 12 0
+joint c: 0 0
+part steam
+cloud grey pale: 0 0 7
+cloud grey pale: 8 -8 9
+joint root: -3 3
+part base black
+box: -24 0 48 6 2
+part bubble white
+circle: 0 0 1.4
+join lid.seat to pot.lid
+join spout.root to pot.spout behind
+join steam.root to spout.tip
+join coil.c to pot.base turn 0
+row bubble x5 from pot -12 8 to pot 12 2
+limb handle black w4 from pot.handle to pot.handle2 bend left lengths 26 26 behind
+put pot on base
+= Heating coil: coil
+= Water: pot 14 6
+= Steam: steam
+
+# A knight's armour
+
+sketch
+part chest steel
+half blob: 0 -18, 10 -19, 14 -10, 12 4, 9 14, 0 16
+line iron w.8: 0 -15, 0 14
+joint neck: 0 -18
+joint sl: -13 -14
+joint sr: 13 -14
+joint waist: 0 14
+joint hl: -6 14
+joint hr: 6 14
+part helm steel
+half blob: 0 -14, 7 -12, 9 -4, 8 5, 3 10, 0 11
+box black: -7 -4 14 2.4 1
+line iron w.6: 0 -1, 0 9
+joint neck: 0 9
+part plume red
+blob: 0 0, -2 -8, 6 -14, 16 -8, 18 2, 10 -3
+joint root: 0 -1
+part skirt iron
+half blob: 0 -4, 9 -4, 13 8, 6 11, 0 9
+joint top: 0 -2
+part pad steel
+ellipse: 0 0 6.4 5
+joint c: 0 0
+part glove iron
+ellipse: 0 2 3.6 4.4
+joint wrist: 0 0
+part boot iron
+blob: -3 -3, 3 -3, 4 3, 11 5, 11 8, -3 8
+joint ankle: 0 0
+part shield blue
+half blob: 0 -16, 13 -15, 12 2, 6 13, 0 18
+half blob gold: 0 -9, 3 -2, 9 -1, 3 2, 0 10
+joint grip: 0 0
+part sword silver
+poly: -1.6 0, -1.4 -44, 0 -49, 1.4 -44, 1.6 0
+box gold: -7 0 14 2.4 1
+box bark: -1.2 2 2.4 8
+circle gold: 0 11 1.8
+joint grip: 0 5
+copy boot as boot2 flip
+copy pad as pad2
+copy glove as glove2 flip
+join skirt.top to chest.waist
+join helm.neck to chest.neck
+join plume.root to helm.top behind
+scene
+joint fl: -10 52
+joint fr: 10 52
+joint handl: -25 8
+joint handr: 30 4
+put chest at 0 0
+limb legl steel w8 from chest.hl to scene.fl bend left behind
+limb legr steel w8 from chest.hr to scene.fr bend right behind
+limb arml steel w6.4 from chest.sl to scene.handl bend left
+limb armr steel w6.4 from chest.sr to scene.handr bend down
+join boot2.ankle to legl.end
+join boot.ankle to legr.end
+join glove.wrist to armr.end
+join glove2.wrist to arml.end
+join pad.c to chest.sl
+join pad2.c to chest.sr
+join sword.grip to glove.centre turn 24
+join shield.grip to glove2.centre
+ground grass
+= Visor: helm 0 -3
+= Breastplate: chest 9 -10
+= Shield: shield 0 0
+= Sword: sword 0 -30
+
+# How a guitar string becomes a sound
+
+sketch
+part body wood
+half blob: 0 -20, 12 -21, 17 -12, 12 -1, 20 12, 17 26, 0 31
+circle black: 0 -2 6.4
+circle bark open w1: 0 -2 7.6
+box bark: -8 17 16 3 1
+joint neck: 0 -18
+joint saddle: 0 18
+joint p: -19 0
+part neck bark
+poly: -2.6 4, -2.2 -52, 2.2 -52, 2.6 4
+line silver w.5 x9 0,-5.6: -2.4 0, 2.4 0
+joint heel: 0 0
+joint nut: 0 -51
+part headstock wood
+half blob: 0 -13, 4.6 -13, 5 -4, 2.4 1, 0 1
+circle steel x3 0,4: -6 -11 1.3
+circle steel x3 0,4: 6 -11 1.3
+joint nut: 0 0
+part ring blue
+arc open w1: 0 0 12 -40 40
+arc open w1: 0 0 19 -40 40
+arc open w1: 0 0 26 -40 40
+joint c: 0 0
+turn body 90
+join neck.heel to body.neck behind
+join headstock.nut to neck.nut
+link line silver w.5 from headstock.nut to body.saddle
+put ring above body.p gap 6
+= Sound hole: body 0 -2
+= Bridge: body 0 18
+= Frets: neck 0 -20
+= Tuning pegs: headstock -6 -7
+
+# How a scorpion stings
+
+sketch
+part body brown
+ellipse: 0 0 16 8
+curve dark w.8 x4 7,0: -11 -6, -9 0, -11 6
+joint tail: -14 -2
+joint claw: 13 -2
+joint l1: -8 5
+joint l2: -2 6
+joint l3: 4 6
+joint l4: 9 4
+part tail brown
+circle: 0 0 5
+circle: -8 -6 4.8
+circle: -13 -15 4.5
+circle: -13 -25 4.2
+circle: -7 -33 4
+circle: 2 -36 3.8
+joint root: 2 2
+joint tip: 4 -36
+part sting bark
+blob: -3 -3, 4 -4, 8 1, 7 9, 5 3, -2 3
+joint root: -1 0
+part claw brown
+blob: 0 -3, 10 -7, 22 -5, 14 -2, 21 3, 9 6, 0 3
+joint root: 1 0
+scene
+joint f1: -18 18
+joint f2: -7 19
+joint f3: 6 19
+joint f4: 17 18
+joint far: 30 -8
+put body at 0 0
+join tail.root to body.tail behind
+join sting.root to tail.tip
+limb leg1 brown w2 from body.l1 to scene.f1 bend left behind
+limb leg2 brown w2 from body.l2 to scene.f2 bend left behind
+limb leg3 brown w2 from body.l3 to scene.f3 bend right behind
+limb leg4 brown w2 from body.l4 to scene.f4 bend right behind
+limb arm brown w4 from body.claw to scene.far bend up behind
+join claw.root to arm.end
+move tail sway4
+ground sand
+= Venom gland: sting 0 0
+= Barb: sting 7 5
+= Pincer: claw 9 0
+
+# The trebuchet
+
+sketch
+part base wood
+box: -34 -5 68 5 1
+tube w4: -18 -4, 0 -46
+tube w4: 18 -4, 0 -46
+tube w2.4: -11 -20, 11 -20
+joint axle: 0 -45
+part beam bark
+poly: -16 -2.4, 62 -1, 62 1, -16 2.4
+joint axle: 0 0
+joint short: -14 0
+joint long: 61 0
+part weight stone
+poly: -9 0, 9 0, 7 16, -7 16
+joint top: 0 1
+part pin iron
+circle: 0 0 2.4
+joint c: 0 0
+part ball rock
+ball: 0 0 4
+joint c: 0 0
+join beam.axle to base.axle turn 32
+join pin.c to beam.axle
+join weight.top to beam.short turn -32
+put ball at 22 -4
+link rope brown from beam.long to ball.c sag 3
+ground grass
+= Counterweight: weight 0 8
+= Axle: pin
+= Long arm: beam 35 0
+= Sling: ball

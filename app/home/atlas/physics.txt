@@ -1,0 +1,306 @@
+field: physics
+name: Physics
+group: Natural sciences
+about: Find the few laws behind motion, fields, heat and matter.
+near: mathematics, astronomy, chemistry, earth-science
+
+## School physics | the groundwork every later course assumes
+
+@ school-physics | School Physics | Solve basic problems on motion, energy, circuits and waves.
+topics: measurement and units; motion and forces; energy; electric circuits; waves and light
+hours: 150
+* Fundamentals of Physics | David Halliday, Robert Resnick, Jearl Walker |  | main |  | 
+* University Physics (OpenStax) | Samuel Ling, Jeff Sanny, William Moebs | 2016 | free |  | https://openstax.org/details/books/university-physics-volume-1
+* The Feynman Lectures on Physics (online) | Richard Feynman, Robert Leighton, Matthew Sands |  | free |  | https://www.feynmanlectures.caltech.edu/
+
+@ measurement | Measurement and Uncertainty | Report a result with an honest error bar.
+needs: school-physics
+topics: units and dimensions; random and systematic error; propagating uncertainty; fitting a line; lab notebooks
+hours: 40
+* An Introduction to Error Analysis | John R. Taylor | 2nd ed., 1997 | main |  | 
+* Measurements and their Uncertainties | Ifan Hughes, Thomas Hase | 2010 | easier |  | 
+* Data Reduction and Error Analysis for the Physical Sciences | Philip Bevington, D. Keith Robinson | 3rd ed. | next |  | 
+
+## First year | the core of university physics
+
+@ mechanics | Classical Mechanics | Predict motion from forces, energy and momentum.
+needs: school-physics, mathematics/calculus
+topics: Newton's laws; momentum; work and energy; rotation; central forces; rotating frames
+hours: 160
+* An Introduction to Mechanics | Daniel Kleppner, Robert Kolenkow | 2nd ed., 2013 | main | MIT 8.012 | https://ocw.mit.edu/courses/8-012-physics-i-classical-mechanics-fall-2008/pages/syllabus/
+* University Physics with Modern Physics | Hugh D. Young, Roger A. Freedman |  | easier |  | 
+* Introduction to Classical Mechanics | David Morin | 2008 | problems |  | 
+* Classical Mechanics | John R. Taylor | 2005 | next |  | 
+
+@ electromagnetism | Electromagnetism | Calculate fields, circuits and induction from Maxwell's equations.
+needs: mechanics, mathematics/multivariable-calculus
+topics: electric fields; potential; currents; magnetic fields; induction; Maxwell's equations
+hours: 150
+* Electricity and Magnetism | Edward Purcell, David Morin | 3rd ed., 2013 | main |  | 
+* University Physics with Modern Physics | Hugh D. Young, Roger A. Freedman |  | easier |  | 
+* Introduction to Electrodynamics | David J. Griffiths | 4th ed. | next | MIT 8.07 | https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/pages/syllabus/
+
+@ waves | Vibrations and Waves | Analyse oscillators, normal modes and travelling waves.
+needs: mechanics, mathematics/differential-equations
+topics: simple harmonic motion; damping and resonance; coupled oscillators; wave equation; Fourier series; interference
+hours: 110
+* The Physics of Waves | Howard Georgi | 1992 | main | MIT 8.03SC | https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/syllabus/
+* Vibrations and Waves | A. P. French | 1971 | easier | MIT 8.03SC | https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/pages/syllabus/
+
+@ relativity | Special Relativity | Work with time dilation, four-vectors and relativistic collisions.
+needs: mechanics
+topics: Einstein's postulates; Lorentz transformations; spacetime diagrams; four-vectors; relativistic energy
+hours: 50
+* Special Relativity | A. P. French | 1968 | main | MIT 8.033 | https://ocw.mit.edu/courses/8-033-relativity-fall-2006/pages/syllabus/
+* Spacetime Physics | Edwin Taylor, John Archibald Wheeler | 2nd ed., 1992 | easier |  | 
+* Introduction to Special Relativity | Robert Resnick | 1968 | next | MIT 8.033 | https://ocw.mit.edu/courses/8-033-relativity-fall-2006/pages/syllabus/
+
+@ thermodynamics | Thermal Physics | Use the laws of thermodynamics and count microstates.
+needs: mechanics, mathematics/multivariable-calculus
+topics: temperature; first law; entropy; heat engines; free energies; kinetic theory
+hours: 120
+* Concepts in Thermal Physics | Stephen Blundell, Katherine Blundell | 2nd ed., 2009 | main | MIT 8.044 | https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/pages/syllabus/
+* An Introduction to Thermal Physics | Daniel V. Schroeder | 2000 | easier |  | 
+* Heat and Thermodynamics | Mark Zemansky, Richard Dittman |  | classic | MIT 8.044 | https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/pages/syllabus/
+* Thermal Physics | Charles Kittel, Herbert Kroemer | 2nd ed., 1980 | next | MIT 8.044 | https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/pages/syllabus/
+
+@ math-methods | Mathematical Methods | Use the standard mathematical tools of theoretical physics.
+needs: mathematics/multivariable-calculus, mathematics/linear-algebra, mathematics/differential-equations
+topics: vector calculus; Fourier analysis; partial differential equations; special functions; complex contour integrals; tensors
+hours: 200
+* Mathematical Methods for Physics and Engineering | K. F. Riley, M. P. Hobson, S. J. Bence | 3rd ed., 2006 | main |  | 
+* Mathematical Methods in the Physical Sciences | Mary L. Boas | 3rd ed., 2006 | easier |  | 
+* Mathematical Methods for Physicists | George Arfken, Hans Weber, Frank Harris | 7th ed. | next |  | 
+
+## Second and third year | the theories and the lab
+
+@ modern-physics | Modern Physics | Explain the experiments that forced quantum ideas.
+needs: electromagnetism, waves
+topics: photoelectric effect; atomic spectra; matter waves; Bohr model; nuclei
+hours: 70
+* Modern Physics | Kenneth Krane |  | main |  | 
+* Modern Physics | Paul Tipler, Ralph Llewellyn |  | easier |  | 
+
+@ computational-physics | Computational Physics | Simulate physical systems and analyse the numbers.
+needs: mechanics, computer-science/programming
+topics: integration; differential equations; linear systems; Monte Carlo; Fourier transforms
+hours: 100
+* Computational Physics | Mark Newman | 2012 | main |  | 
+* An Introduction to Computer Simulation Methods | Harvey Gould, Jan Tobochnik, Wolfgang Christian |  | next |  | 
+
+@ electronics | Electronics | Design and debug analogue and digital circuits.
+needs: electromagnetism
+topics: circuit theorems; filters; transistors; operational amplifiers; digital logic
+hours: 120
+* The Art of Electronics | Paul Horowitz, Winfield Hill | 3rd ed., 2015 | main |  | 
+* Experiments in Modern Physics | Adrian Melissinos, Jim Napolitano | 2nd ed. | next |  | 
+
+@ laboratory | Experimental Physics | Plan an experiment, control errors and write it up.
+needs: measurement, modern-physics
+topics: experiment design; noise; detectors; data fitting; scientific writing
+hours: 120
+* Experiments in Modern Physics | Adrian Melissinos, Jim Napolitano | 2nd ed. | main |  | 
+* Data Reduction and Error Analysis for the Physical Sciences | Philip Bevington, D. Keith Robinson | 3rd ed. | next |  | 
+
+@ analytical-mechanics | Analytical Mechanics | Solve systems using Lagrangians, Hamiltonians and symmetry.
+needs: mechanics, math-methods
+topics: variational principle; Lagrangians; Noether's theorem; rigid bodies; Hamiltonians; canonical transformations
+hours: 130
+* Classical Mechanics | Herbert Goldstein, Charles Poole, John Safko | 3rd ed. | main | MIT 8.09 | https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/pages/syllabus/
+* Classical Mechanics | John R. Taylor | 2005 | easier |  | 
+* Mechanics | L. D. Landau, E. M. Lifshitz |  | classic | MIT 8.09 | https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/pages/syllabus/
+* Mathematical Methods of Classical Mechanics | V. I. Arnold | 2nd ed. | next |  | 
+
+@ electrodynamics | Electrodynamics | Solve boundary problems, radiation and relativistic fields.
+needs: electromagnetism, math-methods
+topics: potentials; multipoles; fields in matter; electromagnetic waves; radiation; covariant formulation
+hours: 160
+* Introduction to Electrodynamics | David J. Griffiths | 4th ed. | main | MIT 8.07 | https://ocw.mit.edu/courses/8-07-electromagnetism-ii-fall-2012/pages/syllabus/
+* Electricity and Magnetism | Edward Purcell, David Morin | 3rd ed., 2013 | easier |  | 
+* Classical Electrodynamics | John David Jackson | 3rd ed., 1998 | next |  | 
+
+@ optics | Optics | Design and explain optical systems, interference and diffraction.
+needs: waves, electromagnetism
+topics: geometrical optics; polarisation; interference; diffraction; lasers
+hours: 90
+* Optics | Eugene Hecht | 5th ed. | main |  | 
+* Introduction to Optics | Frank Pedrotti, Leno Pedrotti, Leno S. Pedrotti |  | easier |  | 
+
+@ quantum-mechanics | Quantum Mechanics | Solve the Schrödinger equation and interpret measurements.
+needs: modern-physics, mathematics/linear-algebra, mathematics/differential-equations
+topics: wave function; one-dimensional potentials; operators; angular momentum; hydrogen atom; spin
+hours: 180
+* Introduction to Quantum Mechanics | David J. Griffiths, Darrell Schroeter | 3rd ed., 2018 | main | MIT 8.06 | https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/syllabus/
+* Psychiatric Mental Health Nursing: Concepts of Care in Evidence-Based Practice | Mary Townsend, Karyn Morgan |  | easier |  | 
+* Principles of Quantum Mechanics | R. Shankar | 2nd ed. | next | MIT 8.05 | https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/pages/syllabus/
+* The Principles of Quantum Mechanics | P. A. M. Dirac | 4th ed., 1958 | classic | MIT 8.05 | https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/pages/syllabus/
+
+@ statistical-mechanics | Statistical Mechanics | Derive thermal behaviour from microscopic states.
+needs: thermodynamics, quantum-mechanics, statistics/probability
+topics: ensembles; partition functions; quantum gases; kinetic theory; simple interacting systems
+hours: 150
+* Statistical Physics of Particles | Mehran Kardar | 2007 | main | MIT 8.333 | https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/pages/syllabus/
+* An Introduction to Thermal Physics | Daniel V. Schroeder | 2000 | easier |  | 
+* Statistical Mechanics | R. K. Pathria, Paul Beale | 3rd ed. | next | MIT 8.333 | https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/pages/syllabus/
+* Statistical Mechanics | Kerson Huang | 2nd ed., 1987 | next | MIT 8.333 | https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/pages/syllabus/
+
+@ fluids | Fluid Dynamics | Model flows, waves, boundary layers and turbulence.
+needs: mechanics, math-methods
+topics: continuity; Euler equations; viscosity; boundary layers; waves; instability
+hours: 130
+* Fluid Mechanics | Pijush Kundu, Ira Cohen |  | main | MIT 12.800 | https://ocw.mit.edu/courses/12-800-fluid-dynamics-of-the-atmosphere-and-ocean-fall-2004/pages/syllabus/
+* Elementary Fluid Dynamics | D. J. Acheson | 1990 | easier |  | 
+* Fluid Mechanics | L. D. Landau, E. M. Lifshitz | 2nd ed. | classic | MIT 8.09 | https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/pages/syllabus/
+* Physical Fluid Dynamics | D. J. Tritton | 2nd ed., 1988 | next | MIT 12.800 | https://ocw.mit.edu/courses/12-800-fluid-dynamics-of-the-atmosphere-and-ocean-fall-2004/pages/syllabus/
+
+@ nonlinear-dynamics | Nonlinear Dynamics | Analyse bifurcations, limit cycles and chaos.
+needs: mechanics, mathematics/differential-equations
+topics: phase portraits; bifurcations; limit cycles; Lorenz system; fractals
+hours: 90
+* Nonlinear Dynamics and Chaos | Steven Strogatz |  | main | MIT 8.09 | https://ocw.mit.edu/courses/8-09-classical-mechanics-iii-fall-2014/pages/syllabus/
+* Chaotic Dynamics: An Introduction | Gregory Baker, Jerry Gollub |  | next |  | 
+
+## Third and fourth year | the branches of physics
+
+@ advanced-quantum | Advanced Quantum Mechanics | Use perturbation theory, scattering and symmetry.
+needs: quantum-mechanics
+topics: perturbation theory; identical particles; scattering; path integrals; entanglement
+hours: 150
+* Modern Quantum Mechanics | J. J. Sakurai, Jim Napolitano | 3rd ed. | main | MIT 8.06 | https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/syllabus/
+* Introduction to Quantum Mechanics | David J. Griffiths, Darrell Schroeter | 3rd ed., 2018 | easier | MIT 8.06 | https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/syllabus/
+* Principles of Quantum Mechanics | R. Shankar | 2nd ed. | next | MIT 8.05 | https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/pages/syllabus/
+
+@ solid-state | Solid State Physics | Explain bands, phonons, semiconductors and magnetism.
+needs: quantum-mechanics, statistical-mechanics
+topics: crystal structure; reciprocal lattice; phonons; band theory; semiconductors; superconductivity
+hours: 150
+* Introduction to Solid State Physics | Charles Kittel | 8th ed., 2005 | main | MIT 8.231 | https://ocw.mit.edu/courses/8-231-physics-of-solids-i-fall-2006/pages/syllabus/
+* The Oxford Solid State Basics | Steven H. Simon | 2013 | easier |  | 
+* Solid State Physics | Neil Ashcroft, N. David Mermin | 1976 | next | MIT 8.231 | https://ocw.mit.edu/courses/8-231-physics-of-solids-i-fall-2006/pages/syllabus/
+
+@ semiconductors | Semiconductor Devices | Explain diodes, transistors and light emitters from bands.
+needs: solid-state
+topics: carrier statistics; p-n junctions; transistors; optoelectronics; fabrication
+hours: 90
+* Solid State Electronic Devices | Ben Streetman, Sanjay Banerjee |  | main |  | 
+* Physics of Semiconductor Devices | S. M. Sze, Kwok K. Ng |  | next |  | 
+
+@ atomic-physics | Atomic and Molecular Physics | Read atomic spectra and use light to control atoms.
+needs: advanced-quantum
+topics: fine structure; hyperfine structure; external fields; selection rules; laser cooling
+hours: 110
+* Atomic Physics | C. J. Foot | 2005 | main |  | 
+* Physics of Atoms and Molecules | B. H. Bransden, C. J. Joachain |  | next |  | 
+* Laser Cooling and Trapping | Harold Metcalf, Peter van der Straten |  | next |  | 
+
+@ quantum-optics | Quantum Optics | Describe light and its interaction with atoms quantum mechanically.
+needs: quantum-mechanics, optics
+topics: photon statistics; coherent states; two-level atoms; cavities; entangled photons
+hours: 90
+* Quantum Optics: An Introduction | Mark Fox | 2006 | main |  | 
+* Introductory Quantum Optics | Christopher Gerry, Peter Knight |  | next |  | 
+
+@ nuclear-physics | Nuclear Physics | Explain nuclear structure, decay and reactions.
+needs: quantum-mechanics
+topics: binding energy; shell model; radioactive decay; reactions; fission and fusion
+hours: 100
+* Introductory Nuclear Physics | Kenneth Krane |  | main | MIT 8.701 | https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/syllabus/
+* Introductory Nuclear Physics | Samuel S. M. Wong |  | next | MIT 8.701 | https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/syllabus/
+* Techniques for Nuclear and Particle Physics Experiments | William R. Leo |  | problems | MIT 8.701 | https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/syllabus/
+
+@ particle-physics | Particle Physics | Use the Standard Model and calculate simple processes.
+needs: advanced-quantum, relativity
+topics: particles and forces; Feynman diagrams; quarks; weak interaction; Higgs boson; detectors
+hours: 150
+* Introduction to Elementary Particles | David Griffiths | 2nd ed. | main | MIT 8.701 | https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/syllabus/
+* Modern Particle Physics | Mark Thomson | 2013 | next | MIT 8.701 | https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/syllabus/
+* Techniques for Nuclear and Particle Physics Experiments | William R. Leo |  | problems | MIT 8.701 | https://ocw.mit.edu/courses/8-701-introduction-to-nuclear-and-particle-physics-fall-2020/pages/syllabus/
+
+@ plasma | Plasma Physics | Model ionised gases in space and fusion devices.
+needs: electrodynamics, fluids
+topics: particle drifts; fluid description; plasma waves; instabilities; magnetic confinement
+hours: 100
+* Introduction to Plasma Physics and Controlled Fusion | Francis F. Chen |  | main |  | 
+* Fundamentals of Plasma Physics | Paul Bellan | 2006 | next |  | 
+
+@ biophysics | Biological Physics | Explain living processes with statistical physics.
+needs: thermodynamics, biology/cell-biology
+topics: diffusion; entropic forces; molecular motors; membranes; gene circuits; nerve impulses
+hours: 100
+* Biological Physics | Philip Nelson |  | main |  | 
+* Physical Biology of the Cell | Rob Phillips, Jane Kondev, Julie Theriot, Hernan Garcia | 2nd ed. | next |  | 
+* An Introduction to Systems Biology | Uri Alon |  | next | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+
+@ quantum-information | Quantum Information | Build quantum circuits, algorithms and error correction.
+needs: quantum-mechanics, mathematics/linear-algebra
+topics: qubits; entanglement; circuits; quantum algorithms; error correction; cryptography
+hours: 110
+* Quantum Computation and Quantum Information | Michael Nielsen, Isaac Chuang | 2010 | main |  | 
+* Quantum Computer Science: An Introduction | N. David Mermin | 2007 | easier |  | 
+* Quantum Processes, Systems, and Information | Benjamin Schumacher, Michael Westmoreland | 2010 | next | MIT 8.06 | https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/pages/syllabus/
+
+## Graduate and research | the frontier tools
+
+@ group-theory | Symmetry and Groups | Use representations to classify states and particles.
+needs: quantum-mechanics, mathematics/linear-algebra
+topics: finite groups; representations; rotation group; Lie algebras; SU(3)
+hours: 90
+* Group Theory in a Nutshell for Physicists | A. Zee | 2016 | main |  | 
+* Lie Algebras in Particle Physics | Howard Georgi | 2nd ed. | next |  | 
+
+@ geometry-physics | Geometry and Topology | Use manifolds, bundles and topological invariants in physics.
+needs: math-methods, group-theory
+topics: manifolds; differential forms; homotopy; fibre bundles; gauge fields
+hours: 130
+* Geometry, Topology and Physics | Mikio Nakahara | 2nd ed. | main |  | 
+* Mathematical Methods of Classical Mechanics | V. I. Arnold | 2nd ed. | next |  | 
+
+@ general-relativity | General Relativity | Solve Einstein's equations for orbits, black holes and waves.
+needs: relativity, analytical-mechanics, mathematics/linear-algebra
+topics: manifolds and metrics; geodesics; curvature; Einstein equations; black holes; gravitational waves
+hours: 180
+* Spacetime and Geometry | Sean Carroll | 2019 | main | MIT 8.962 | https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/pages/syllabus/
+* Gravity: An Introduction to Einstein's General Relativity | James Hartle | 2003 | easier |  | 
+* A First Course in General Relativity | Bernard Schutz | 2nd ed. | easier |  | 
+* General Relativity | Robert Wald | 1984 | next |  | 
+
+@ cosmology | Cosmology | Model the expanding universe and its early history.
+needs: general-relativity, statistical-mechanics
+topics: expansion; dark matter; dark energy; cosmic microwave background; inflation; structure formation
+hours: 120
+* Introduction to Cosmology | Barbara Ryden | 2nd ed. | main | MIT 8.286 | https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/pages/syllabus/
+* An Introduction to Modern Cosmology | Andrew Liddle | 2nd ed., 2003 | easier | MIT 8.286 | https://ocw.mit.edu/courses/8-286-the-early-universe-fall-2013/pages/syllabus/
+* Modern Cosmology | Scott Dodelson, Fabian Schmidt | 2nd ed. | next |  | 
+
+@ field-theory | Quantum Field Theory | Calculate with fields and renormalise the results.
+needs: advanced-quantum, electrodynamics, analytical-mechanics, relativity
+topics: canonical quantisation; path integrals; Feynman rules; quantum electrodynamics; renormalisation; gauge theories
+hours: 300
+* An Introduction to Quantum Field Theory | Michael Peskin, Daniel Schroeder | 1995 | main |  | 
+* Quantum Field Theory in a Nutshell | A. Zee | 2nd ed., 2010 | easier |  | 
+* Quantum Field Theory and the Standard Model | Matthew D. Schwartz | 2014 | next |  | 
+* Quantum Field Theory | Mark Srednicki | 2007 | next |  | 
+* The Quantum Theory of Fields | Steven Weinberg | 1995 | classic |  | 
+
+@ critical-phenomena | Phase Transitions | Explain critical behaviour with the renormalisation group.
+needs: statistical-mechanics
+topics: order parameters; mean field theory; scaling; renormalisation group; universality
+hours: 120
+* Lectures on Phase Transitions and the Renormalization Group | Nigel Goldenfeld | 1992 | main |  | 
+* Statistical Physics of Fields | Mehran Kardar | 2007 | next |  | 
+* Principles of Condensed Matter Physics | P. M. Chaikin, T. C. Lubensky |  | next |  | 
+
+@ condensed-matter | Condensed Matter Theory | Study many-electron systems with field methods.
+needs: solid-state, advanced-quantum
+topics: second quantisation; interacting electrons; Green's functions; superconductivity; topological phases
+hours: 200
+* Condensed Matter Physics | Michael Marder |  | main |  | 
+* Condensed Matter Field Theory | Alexander Altland, Ben Simons |  | next |  | 
+* Solid State Physics | Neil Ashcroft, N. David Mermin | 1976 | classic | MIT 8.231 | https://ocw.mit.edu/courses/8-231-physics-of-solids-i-fall-2006/pages/syllabus/
+
+@ string-theory | String Theory | Quantise strings and follow the research literature.
+needs: field-theory, general-relativity
+topics: classical strings; quantisation; conformal symmetry; D-branes; dualities
+hours: 250
+* A First Course in String Theory | Barton Zwiebach | 2nd ed. | main |  | 
+* String Theory | Joseph Polchinski | 1998 | next |  | 

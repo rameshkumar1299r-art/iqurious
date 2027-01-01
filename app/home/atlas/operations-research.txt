@@ -1,0 +1,109 @@
+field: operations-research
+name: Operations Research
+group: Mathematics and computing
+about: Use models to make better decisions with limited resources.
+near: mathematics, statistics, computer-science, economics, management
+
+## School foundations | turning problems into models
+@ decision-modelling | Modelling Decisions | State goals, choices and limits of a practical problem.
+needs: mathematics/algebra-precalculus
+topics: variables; constraints; objectives; spreadsheets; trade-offs
+hours: 40
+* In Pursuit of the Traveling Salesman | William J. Cook | 2012 | easier |  | 
+* Model Building in Mathematical Programming | H. Paul Williams | 5th ed., 2013 | main |  | 
+
+## First year | the broad toolkit
+@ intro-or | Introduction to Operations Research | Use linear, network and queueing models.
+needs: decision-modelling, mathematics/linear-algebra
+topics: linear programming; transportation; networks; inventory; queues; simulation
+hours: 120
+* Introduction to Operations Research | Frederick S. Hillier, Gerald J. Lieberman | 9th ed. | main | MIT 16.410 | https://ocw.mit.edu/courses/16-410-principles-of-autonomy-and-decision-making-fall-2010/pages/syllabus/
+* Applied Mathematical Programming | Stephen P. Bradley, Arnoldo C. Hax, Thomas L. Magnanti | 1977 | classic | MIT 15.053 | https://ocw.mit.edu/courses/15-053-optimization-methods-in-management-science-spring-2013/pages/syllabus/
+
+## Core undergraduate | deterministic and stochastic methods
+@ linear-optimisation | Linear Optimisation | Solve linear programmes and read the duals.
+needs: intro-or, mathematics/proofs
+topics: polyhedra; simplex; duality; sensitivity; decomposition; interior point methods
+hours: 110
+* Introduction to Linear Optimization | Dimitris Bertsimas, John N. Tsitsiklis | 1997 | main | Cambridge Maths Tripos IB Optimisation | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Linear Programming and Network Flows | Mokhtar S. Bazaraa, John J. Jarvis, Hanif D. Sherali |  | easier | Cambridge Maths Tripos IB Optimisation | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ network-optimisation | Network Flows | Solve shortest path, flow and matching problems.
+needs: linear-optimisation, mathematics/discrete-mathematics
+topics: shortest paths; maximum flow; minimum cost flow; spanning trees; matching
+hours: 90
+* Network Flows: Theory, Algorithms, and Applications | Ravindra K. Ahuja, Thomas L. Magnanti, James B. Orlin | 1993 | main | MIT 15.082J | https://ocw.mit.edu/courses/15-082j-network-optimization-fall-2010/pages/syllabus/
+* Combinatorial Optimization | William J. Cook, William H. Cunningham, William R. Pulleyblank, Alexander Schrijver | 1998 | next |  | 
+
+@ stochastic-models | Stochastic Models | Model uncertainty that evolves over time.
+needs: statistics/probability
+topics: Markov chains; Poisson processes; continuous-time chains; renewal; birth-death models
+hours: 100
+* Introduction to Probability Models | Sheldon M. Ross |  | main |  | 
+* Markov Chains | J. R. Norris | 1997 | next | Cambridge Maths Tripos IB Markov Chains | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ simulation | Simulation | Build, run and analyse a discrete-event model.
+needs: statistics/inference, computer-science/programming
+topics: random variates; event scheduling; input modelling; output analysis; variance reduction
+hours: 90
+* Simulation Modeling and Analysis | Averill M. Law | 5th ed., 2015 | main |  | 
+* Simulation | Sheldon M. Ross |  | easier |  | 
+
+## Advanced undergraduate | discrete, nonlinear and operational models
+@ integer-optimisation | Integer Optimisation | Model and solve yes-or-no decisions.
+needs: linear-optimisation
+topics: modelling; relaxations; branch and bound; cutting planes; heuristics
+hours: 100
+* Optimization over Integers | Dimitris Bertsimas, Robert Weismantel | 2005 | main | MIT 15.083J | https://ocw.mit.edu/courses/15-083j-integer-programming-and-combinatorial-optimization-fall-2009/pages/syllabus/
+* Integer Programming | Laurence A. Wolsey |  | easier |  | 
+* Integer and Combinatorial Optimization | George L. Nemhauser, Laurence A. Wolsey | 1988 | classic |  | 
+
+@ nonlinear-optimisation | Nonlinear and Convex Optimisation | Solve smooth and convex problems with guarantees.
+needs: linear-optimisation, mathematics/multivariable-calculus
+topics: convexity; optimality conditions; duality; Newton methods; constrained methods
+hours: 110
+* Convex Optimization | Stephen Boyd, Lieven Vandenberghe | 2004 | main | Cambridge Maths Tripos IB Optimisation | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Numerical Optimization | Jorge Nocedal, Stephen J. Wright | 2nd ed., 2006 | next |  | 
+
+@ queueing | Queueing Theory | Predict waiting and size capacity.
+needs: stochastic-models
+topics: Little's law; Markov queues; general service; networks of queues; staffing
+hours: 80
+* Fundamentals of Queueing Theory | Donald Gross, Carl M. Harris and co-authors |  | main |  | 
+* Reversibility and Stochastic Networks | Frank P. Kelly | 1979 | classic |  | 
+
+@ inventory-supply | Inventory and Supply Chains | Set stock levels and coordinate suppliers.
+needs: intro-or, statistics/probability
+topics: order quantities; newsvendor; safety stock; multi-echelon; contracts
+hours: 70
+* Inventory and Production Management in Supply Chains | Edward A. Silver, David F. Pyke, Douglas J. Thomas | 4th ed., 2017 | main |  | 
+* Foundations of Inventory Management | Paul H. Zipkin | 2000 | next |  | 
+
+@ decision-analysis | Decision Analysis and Games | Decide under risk and against other players.
+needs: intro-or, statistics/probability
+topics: decision trees; utility; value of information; multiple criteria; matrix games
+hours: 70
+* Making Hard Decisions | Robert T. Clemen, Terence Reilly |  | main |  | 
+* Games and Decisions | R. Duncan Luce, Howard Raiffa | 1957 | classic |  | 
+
+## Graduate and research | sequential decisions and uncertainty
+@ dynamic-programming | Dynamic Programming and Control | Make optimal sequential decisions.
+needs: stochastic-models, nonlinear-optimisation
+topics: Bellman equation; finite and infinite horizon; partial information; approximation
+hours: 130
+* Dynamic Programming and Optimal Control | Dimitri P. Bertsekas |  | main | MIT 6.231 | https://ocw.mit.edu/courses/6-231-dynamic-programming-and-stochastic-control-fall-2015/pages/syllabus/
+* Markov Decision Processes | Martin L. Puterman | 1994 | next |  | 
+
+@ stochastic-optimisation | Stochastic and Robust Optimisation | Optimise when the data are uncertain.
+needs: nonlinear-optimisation, stochastic-models
+topics: recourse models; chance constraints; sampling methods; robust sets; risk measures
+hours: 120
+* Introduction to Stochastic Programming | John R. Birge, François Louveaux | 2nd ed., 2011 | main |  | 
+* Robust Optimization | Aharon Ben-Tal, Laurent El Ghaoui, Arkadi Nemirovski | 2009 | next |  | 
+
+@ approximation-algorithms | Approximation Algorithms | Get guaranteed near-optimal answers to hard problems.
+needs: integer-optimisation, computer-science/algorithms
+topics: greedy; rounding; primal-dual; local search; hardness
+hours: 90
+* The Design of Approximation Algorithms | David P. Williamson, David B. Shmoys | 2011 | main |  | 
+* Approximation Algorithms | Vijay V. Vazirani | 2001 | next |  | 

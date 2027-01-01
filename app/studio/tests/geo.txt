@@ -1,0 +1,42 @@
+# Rings
+citymodel
+# Hoyt
+hoyt model
+# Many centres
+citymodel centres
+# Hexagons
+central place theory
+# Pull
+gravitymodel Mumbai 20; Pune 7; 150 km
+# Mumbai
+climate graph
+# Moscow
+climategraph Moscow
+# Pressure
+isobars
+# Winds
+monsoon
+# Breeze
+sea breeze
+# Where
+latlong 19 N, 73 E
+# South America
+latlong 23 S, 43 W
+# Clocks
+time zones
+# Volcanoes
+volcano types
+# Folds
+fold mountains
+# Hill
+topographic map
+# Bend
+oxbow lake
+# Fall
+waterfall formation
+# Flood
+floodplain
+# Basin
+drainage basin
+# Artesian
+artesian well

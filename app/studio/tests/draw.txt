@@ -1,0 +1,63 @@
+# Gravity holds an orbit | mutual pull
+> The sun pulls the earth, and the earth carries the moon.
+draw sun; earth orbits sun; moon orbits earth
+# A force on a slope | weight points down
+> A ball rests on the ramp. Its weight pulls straight down.
+draw ramp; ball on ramp; arrow down from ball "weight"
+# The slope sets the width | one letter, everywhere
+> As a grows, the curve closes and the ball runs along it.
+link a red
+draw curve y = a x^2; ball follows curve; slider a 1 to 3; show a
+= y = a x^2
+# A cell divides | one becomes two
+> The nucleus copies itself. Then the cell pinches in two.
+draw cell; nucleus inside cell
++ split cell into 2
+# A triangle becomes round | corners fall away
+> The triangle becomes a circle.
+draw triangle; morph triangle into circle
+# Blood goes round | heart and lungs
+> The heart pumps blood to the lungs, and it returns.
+draw heart; lungs right of heart; blood flows from heart to lungs; arrow lungs to heart "oxygen"
+# Producer and consumer | a queue between
+> The producer fills the queue and the consumer empties it.
+draw box "Producer"; box "Queue" right of it; box "Consumer" right of Queue; arrow Producer to Queue "puts"; arrow Queue to Consumer "takes"
+# Sets inside sets | numbers
+> Whole numbers sit inside fractions, and fractions inside the reals.
+draw circle "Reals"; circle "Fractions" inside Reals; circle "Whole" inside Fractions
+# Rome against Carthage | across the sea
+> Rome sent its ships to Carthage.
+draw castle "Rome"; castle "Carthage" right of Rome; ship between Rome and Carthage
++ ship moves to Carthage
+# Fractions of a circle | equal parts
+> Cut the circle into three equal parts.
+draw red circle; split circle into 3
+# A leaf up close | the zoom
+> Look closer at a leaf, and you find cells.
+draw tree; zoom into tree show leaf
+# Two become one | fusion
+> Two small nuclei fuse, and light comes out.
+draw red ball A; blue ball B right of A; merge A and B into star
+# Forces in balance | equal and opposite
+> The book pushes down. The table pushes up.
+draw striped box "Book"; arrow up from Book "N"; arrow down from Book "mg"; arrow left from Book "friction"; arrow right from Book "pull"
+# Cut the earth open | layers
+> Cut the planet open and a hot core shows.
+draw orange circle "Mantle"; glowing red circle "Core" inside Mantle; cut open Mantle
+# Squares add up | side a
+> The square on side a grows as a grows.
+link a blue
+draw square with side a; slider a 1 to 3; show a^2
+= A = a^2
+# Trace the wave | one period
+> Follow the pen along the sine curve.
+draw curve y = sin(x) from 0 to 2pi; trace the curve
+# Gears turn together | opposite ways
+> One gear turns the next.
+draw gear A; gear B right of A; turn A; turn B; ground below A
+# Many arrows | a food web
+> Grass feeds the rabbit, and the rabbit feeds the fox.
+draw sun; grass right of sun; rabbit right of grass; fox above rabbit; arrow sun to grass; arrow grass to rabbit; arrow rabbit to fox; arrow fox to grass "decay"
+# A sloppy line | misspelt
+> Still a picture.
+drw cricle A; sqaure B rigt of A; arow A too B

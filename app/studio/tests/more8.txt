@@ -1,0 +1,78 @@
+# The air above
+atmosphere
+# Our galaxy
+galaxy
+# Refractor
+telescope
+# Reflector
+telescope reflector
+# Hurricane
+hurricane
+# Faraday
+induction
+# Splitting water
+electrolysis
+# Four strokes
+engine
+# Carnot
+carnot 600 300
+# Wing
+wing 8
+# Heat spreads
+conduction 100 20
+# Resonance
+resonance
+# Enzyme
+enzyme sucrase; sugar; glucose; fructose
+# Memory
+immune
+# Relatives
+cladogram Shark; Frog: four legs; Lizard: dry eggs; Cat: fur; Human: walks upright
+# Food chain
+foodchain Grass 10000; Grasshopper 1000; Frog 100; Hawk 10
+# Moths
+selection
+# Flower
+flower
+# Lungs
+lungs
+# Torus
+torus
+# Strip
+mobius
+# Klein
+klein
+# Saddle
+saddle
+# Five solids
+platonic
+# Eigen
+eigen 2 1; 1 2
+# Determinant
+determinant 3 1; 1 2
+# Projection
+projection (2, 4) onto (5, 1)
+# Contours
+contour x^2 + 2y^2
+# Waves
+contour sin(x)*cos(y)
+# Triangle symmetries
+group D3
+# Clock
+group Z6
+# Weather
+markov Sun: Sun .8, Rain .2; Rain: Sun .4, Rain .6
+# Three moods
+markov Calm: Calm .7, Busy .2, Angry .1; Busy: Calm .3, Busy .5, Angry .2; Angry: Calm .5, Busy .5
+# Surprise
+pvalue 2.1
+# Pipeline
+cpu LOAD; ADD; SUB; STORE
+# Cache
+cache 3; A B C A D B A
+# Turing
+turing increment 1011
+# Beaver
+turing beaver
+# Animals
+decisiontree Has fur? > yes: Barks? > yes: Dog; no: Cat | no: Has scales? > yes: Fish; no: Frog

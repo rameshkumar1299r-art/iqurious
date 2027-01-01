@@ -1,0 +1,134 @@
+# Photoelectric effect
+photoelectric effect
+
+# Compton effect
+compton effect
+
+# X-ray diffraction
+x-ray diffraction
+
+# Newton's cradle
+newton's cradle
+
+# Static friction
+static friction
+
+# Feynman diagram
+feynman diagram
+
+# Electron positron annihilation
+electron positron annihilation
+
+# Twin paradox
+twin paradox
+
+# Nuclear fusion
+nuclear fusion
+
+# Dark matter
+dark matter
+
+# Cosmic microwave background
+cosmic microwave background
+
+# Rate of reaction
+rate of reaction
+
+# Le chatelier's principle
+le chatelier's principle
+
+# Equilibrium constant
+equilibrium constant
+
+# Isotopes
+isotopes
+
+# Electron configuration
+electron configuration
+
+# Mole
+mole
+
+# Balancing equations
+balancing equations
+
+# Intermolecular forces
+intermolecular forces
+
+# Chi-square
+chi-square
+
+# Anova
+anova
+
+# Logistic regression
+logistic regression
+
+# Fermat's little theorem
+fermat's little theorem
+
+# Euler's totient
+euler's totient
+
+# Compactness
+compactness
+
+# Residue theorem
+residue theorem
+
+# Cauchy-riemann equations
+cauchy-riemann equations
+
+# Laplace transform
+laplace transform
+
+# Instruction pipeline
+instruction pipeline
+
+# Bloom filter
+bloom filter
+
+# Union find
+union find
+
+# Lru cache
+lru cache
+
+# Mapreduce
+mapreduce
+
+# Consensus
+consensus
+
+# Cap theorem
+cap theorem
+
+# Amortised analysis
+amortised analysis
+
+# Autoencoder
+autoencoder
+
+# Diffusion model
+diffusion model
+
+# Gan
+gan
+
+# Lambda calculus
+lambda calculus
+
+# Master theorem
+master theorem
+
+# Production possibility frontier
+production possibility frontier
+
+# Comparative advantage
+comparative advantage
+
+# French revolution
+french revolution
+
+# Cold war
+cold war

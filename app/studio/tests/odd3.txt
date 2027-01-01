@@ -1,0 +1,340 @@
+# How an archerfish aims at a lie
+
+sketch
+knob a 15 to 52 at 20 then 50 "Slant"
+let b = asind(sind(a) / 1.33)
+let sx = 36 tand(a)
+part air #DCEBF7
+box flat: -14 -68 110 68 0
+part sea sea
+box flat: -14 0 110 40 0
+part skin sky light
+wave w.8: -14 0 96 0 .8 11
+part bug navy dark
+ellipse: 0 0 3.4 2.2
+circle red dark: 3.2 -.4 1.4
+ellipse white clear: -1.6 -2.8 3.6 1.4 -24
+line w.4: 1 2, 1.8 4
+line w.4: -1 2, -1.6 4
+copy bug as ghost
+part twig bark
+tube w2.6 taper.4: -14 8, -4 5.4, 6 5, 14 6
+blob leaf: 12 5.4, 17 1, 23 1, 19 6
+part fish silver
+blob silver dark: 18 0, 24 -4.4, 26 -4.4, 24.6 1.6, 26 7, 23.6 6.8
+blob sharp #55606B: 11 -5, 16 -10, 19 -7, 18 -1
+blob #55606B: 9 5, 15 9.6, 18.4 6, 17 1.6
+blob silver light: 0 0, 3 -2, 8 -4.4, 14 -5.4, 18 -2, 19.4 0, 18 3, 13 7, 7 6.4, 3 3.4
+blob #22262E: 6.4 -3.6, 8.2 -4.4, 8.6 -1, 7.4 .6
+blob #22262E: 11 -5, 13.4 -5.4, 13.6 -1, 12 .8
+blob #22262E: 15.4 -4.4, 17.2 -3, 17.2 -.6, 16 .4
+circle white: 3.8 -.4 1.5
+circle #15181E: 3.7 -.4 .85
+line w.4 #55606B: 0 .2, 2 1.4
+joint eye: 3.8 -.4
+joint mouth: 0 0
+part hit white
+circle: 0 0 .1
+put air at 0 0
+put sea at 0 0
+put twig at 0 -38
+put ghost at 0 0
+put bug at 0 -36
+put hit at 0 0
+put fish at 0 0
+put skin at 0 0
+drive hit x = sx
+drive fish x = sx + 20 tand(b) - 3.8
+drive fish y = 20.4
+drive fish turn = 42 - .4 a
+drive ghost y = -36 tand(a) / tand(b)
+drive ghost show = .35
+link line gold w.9 from bug.centre to hit.centre
+link line gold w.9 from hit.centre to fish.eye
+link line dash blue w.7 from hit.centre to ghost.centre
+= Insect: bug
+= Where it seems to be: ghost
+= Light bends here: hit
+= Archerfish: fish 10 1
+
+# The smallest motor in the world
+
+sketch
+part oil gold
+circle: 0 -5 2
+line w.7: -.8 -3, -.8 1
+line w.7: .8 -3, .8 1
+circle: 0 7 2
+line w.7: -.8 5, -.8 1.6
+line w.7: .8 5, .8 1.6
+part oilb gold
+circle: 0 -5 2
+line w.7: -.8 -3, -.8 1
+line w.7: .8 -3, .8 1
+circle: 0 7 2
+line w.7: -.8 5, -.8 1.6
+line w.7: .8 5, .8 1.6
+part mesh violet light
+box: -72 -1.2 144 2.4 .6
+part rod steel
+box: -3 -22 6 62 1
+part disc coral
+box: -16 -4 32 8 2.4
+part low coral dark
+box: -13 -4 26 8 2.4
+part ringp teal
+box: -11 -2.6 22 5.2 1.8
+part ringl teal
+box: -11 -2.6 22 5.2 1.8
+part stripe coral light
+box: -1 -3.2 2 6.4 .8
+part stripeb coral
+box: -.9 -3.2 1.8 6.4 .8
+part hook brass
+tube w6: 0 0, 0 -6, 3 -12, 9 -15
+part tail brass light
+wave rooted w4: 0 0 62 -10 6 2.2
+part stator blue
+blob: -4 -9, 4 -9, 5 0, 4 9, -4 9, -5 0
+part proton red
+circle: 0 0 1.5
+let w = 120 t
+row oil x17 from -72 0 to 72 0
+row oilb x17 from -72 34 to 72 34
+put mesh at 0 18
+put tail at 9 -27
+put hook at 0 -12
+put rod at 0 6
+put ringl at 0 1
+put ringp at 0 18
+put disc at 0 35
+put low at 0 45
+put stator at -23 35
+copy stator as statorb
+put statorb at 23 35
+row stripe x9 from 0 35 to 0 35
+row stripeb x9 from 0 45 to 0 45
+row proton x4 from -23 26 to -23 26
+drive stripe x = 15 sind(w + 40 i)
+drive stripe wide = max(.1, cosd(w + 40 i))
+drive stripe show = (cosd(w + 40 i) > .1)
+drive stripeb x = 12 sind(w + 40 i)
+drive stripeb wide = max(.1, cosd(w + 40 i))
+drive stripeb show = (cosd(w + 40 i) > .1)
+drive proton y = 26 * saw(t / 2 + i / 4) - 4
+= Tail: tail 20 -4
+= Hook: hook 5 -13
+= Rotor: disc 0 0
+= Stator: stator
+= Protons flow in: proton1
+= Outer membrane: oil3
+= Inner membrane: oilb4
+
+# Longer tube, lower note
+
+sketch
+knob s 0 to 40 at 2 then 38 "Slide"
+let lam = 6 + s / 8
+part bell brass
+tube w3: -8 14, -46 14, -53 10.6, -56 3.5, -53 -3.6, -46 -7, 4 -7
+blob: 4 -8.6, 20 -9.4, 32 -12, 40 -17, 44 -23, 46 -23, 46 9, 44 9, 40 3, 32 -2, 20 -4.6, 4 -5.4
+ellipse #8A6420: 45.6 -7 2 16
+part inner silver
+tube w2: -6 0, 58 0
+tube w2: -8 14, 58 14
+tube w1.6: -4 0, -4 14
+part mouth silver
+poly: -7 -1.4, -13 -3.4, -15 -4, -15 4, -13 3.4, -7 1.4
+part slide brass
+tube w3.4: 4 0, 60 0, 65 2, 67 7, 65 12, 60 14, 4 14
+tube w1.8: 6 0, 6 14
+part note blue
+arc open w1.4: -26 0 30 -32 32
+put bell at 0 0
+put inner at 0 0
+put mouth at 0 0
+put slide at 0 0
+row note x6 from 50 -7 to 50 -7
+drive slide x = s
+drive note x = lam * mod(i + t, 6)
+drive note show = ease(mod(i + t, 6) / .7) * (1 - mod(i + t, 6) / 6)
+= Slide: slide 40 0
+= Bell: bell 40 -8
+= Mouthpiece: mouth
+= Sound waves: note3
+
+# A fountain with no pump
+
+sketch
+let q = 1 - .7 * tri(t / 24)
+part glass glass
+box clear: -17 0 34 24 3
+box open w.8 steel: -17 0 34 24 3
+copy glass as glassb
+part dish copper
+poly: -24 -7, -21 -7, -18 0, 18 0, 21 -7, 24 -7, 20 3, -20 3
+part pool water
+poly: -20.6 -5.4, 20.6 -5.4, 18 0, -18 0
+part fall water
+box flat: -1.2 0 2.4 74 0
+part level water light
+box flat: -16.4 -22 32.8 22 .4
+part levelb water light
+box flat: -16.4 -22 32.8 22 .4
+part down copper
+tube w1 butt: -1.9 0, -1.9 76
+tube w1 butt: 1.9 0, 1.9 76
+part jet copper
+tube w2 butt: 0 0, 0 34
+part puff copper
+tube w2.6 butt: 0 0, 0 25
+part drop water
+drop: 0 0 2.4
+part bubble white
+circle: 0 0 .8
+put glass at 0 14
+put glassb at 0 56
+put level at 0 37.4
+put levelb at 0 79.4
+put fall at 11 2
+put down at 11 0
+put jet at 0 -8
+put puff at -11 33.5
+put pool at 0 0
+put dish at 0 0
+row drop x12 from 0 -9 to 0 -9
+row bubble x3 from -11 56 to -11 56
+drive level tall = .15 + .75 q
+drive levelb tall = .9 - .75 q
+let v = 1.4
+drive drop x = (6 + 3 sin(i * 2.4)) * sin(i * 2.1) * mod(t / v + i / 12, 1)
+drive drop y = 72 * (mod(t / v + i / 12, 1) - .5)^2 - 18
+drive bubble y = -20 * saw(t / 2 + i / 3)
+= Jet: jet 0 2
+= Basin: dish 0 1.6
+= Upper vessel: glass 16.6 4
+= Lower vessel: glassb -16.6 10
+= Air pipe: puff
+= Water falls: down 1.9 30
+
+# The fastest arm in the grass
+
+sketch
+part belly grass
+blob: 0 -4, -10 -6, -24 -4, -38 2, -46 8, -40 11, -26 10, -10 6, 0 4
+line grass dark w.5 x5 -7,1: -6 -5, -7 5
+part wing leaf
+blob: 2 -5, -12 -9, -30 -6, -44 4, -30 1, -12 -2
+part chest grass
+tube w6 taper.7: 0 0, 12 -14, 22 -32
+joint tail: 0 0
+joint neck: 23 -34
+joint shoulder: 17 -24
+joint hipa: 3 -2
+joint hipb: 6 -6
+part head grass light
+blob: -7 -7, 0 -8, 7 -7, 4 -1, 1 4, -1 4, -4 -1
+ellipse grass dark: -6.4 -6 2.8 3.6 -20
+ellipse grass dark: 6.4 -6 2.8 3.6 20
+circle black: -6.4 -5 .7
+circle black: 6.4 -5 .7
+curve w.5: -2 -8, -4 -16, -12 -22
+curve w.5: 2 -8, 5 -17, 14 -22
+joint neck: 0 3
+part claw grass dark
+blob sharp: 0 -1.6, 8 -1, 15 1, 18 5, 13 3.6, 6 2.4, 0 1.6
+line w.5 x5 2.6,.3: 3 1.6, 3.6 4
+joint wrist: 0 0
+part foot grass dark
+tube w1.2: 0 0, 5 1
+joint ankle: 0 0
+copy foot as footb
+copy foot as footc
+copy foot as footd flip
+part fly navy dark
+ellipse: 0 0 4 2.6
+circle red dark: 4 -.4 1.7
+ellipse sky clear: -2 -3 4.2 1.6 -24
+let u = t % 5
+let hit = ease((u - 2) / .09) - ease((u - 2.7) / .7)
+put footb at 22 34
+put footd at -30 34
+limb legb grass dark w1.6 from chest.hipb to footb.ankle bend left
+limb legd grass dark w1.6 from chest.hipa to footd.ankle bend right
+put belly at 0 0
+join wing.right to belly.right
+put chest at 0 0
+join head.neck to chest.neck
+put fly at 66 -30
+put claw at 30 -22
+limb arm grass w4 from chest.shoulder to claw.wrist bend right
+put foot at 10 34
+limb leg grass w1.8 from chest.hipb to foot.ankle bend left
+put footc at -18 34
+limb legc grass w1.8 from chest.hipa to footc.ankle bend right
+ground soil
+drive claw x = 21 hit
+drive claw y = -4 hit
+drive claw turn = 74 - 74 hit
+drive fly x = -34 * ease((u - 2.7) / .7) * (u < 4.4) + 1.5 sin(3 t) * (u < 2)
+drive fly y = 8 * ease((u - 2.7) / .7) * (u < 4.4) + 1.5 sin(4 t) * (u < 2)
+drive fly show = 1 - ease((u - 4) / .3) + ease((u - 4.6) / .3)
+= Spiked forearm: claw 8 0
+= Folded arm: arm
+= Eyes: head -6.4 -6
+= Prey: fly
+
+# Sticks that float in a net of strings
+
+sketch
+part bar coral
+tube w3.4: 0 -24, 0 24
+circle white: 0 -24 1
+circle white: 0 24 1
+joint a: 0 -24
+joint b: 0 24
+part barb blue
+tube w3.4: -24 0, 24 0
+circle white: -24 0 1
+circle white: 24 0 1
+joint a: -24 0
+joint b: 24 0
+part barc gold
+tube w3.4: -15 -15, 15 15
+circle white: -15 -15 1
+circle white: 15 15 1
+joint a: -15 -15
+joint b: 15 15
+copy bar as bar2
+copy barb as barb2
+copy barc as barc2
+put bar2 at 14 4
+put barb2 at 3 14
+put barc2 at -8 9
+put bar at -11 -4
+put barb at -3 -11
+put barc at 8 -6
+drive bar y = 1.2 sin(1.4 t)
+drive bar2 y = -1.2 sin(1.4 t)
+drive barb x = 1.2 sin(1.4 t + 1)
+drive barb2 x = -1.2 sin(1.4 t + 1)
+link line navy w.6 from bar.a to barb.a
+link line navy w.6 from bar.a to barb.b
+link line navy w.6 from bar.b to barb2.a
+link line navy w.6 from bar.b to barb2.b
+link line navy w.6 from bar2.a to barb.a
+link line navy w.6 from bar2.a to barb.b
+link line navy w.6 from bar2.b to barb2.a
+link line navy w.6 from bar2.b to barb2.b
+link line navy w.6 from bar.a to barc.a
+link line navy w.6 from bar2.a to barc.a
+link line navy w.6 from bar.b to barc2.b
+link line navy w.6 from bar2.b to barc2.b
+link line navy w.6 from barb.a to barc.a
+link line navy w.6 from barb.a to barc2.a
+link line navy w.6 from barb.b to barc.b
+link line navy w.6 from barb2.b to barc.b
+link line navy w.6 from barb2.a to barc2.a
+link line navy w.6 from barb2.b to barc2.b
+= Stiff bar: bar 0 8
+= Tight string: link9

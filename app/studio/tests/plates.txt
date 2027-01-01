@@ -1,0 +1,19 @@
+# The kidney's filter | blood in, urine out
+nephron
+
+# Inside a cell
+animal cell
++ nucleus
+
+# Saturn
+plate saturn
+
+# Thrust | air in, fire out
+plate jet engine
+
+# A flower
+flower parts
++ hide names
+
+# Raw SVG | drawn by any model
+sketch <svg viewBox="0 0 160 90"><circle cx="80" cy="45" r="30" fill="#ffd166" stroke="#333"/><path d="M60 50 Q80 70 100 50" fill="none" stroke="#333" stroke-width="3"/><circle cx="70" cy="36" r="4"/><circle cx="90" cy="36" r="4"/></svg>

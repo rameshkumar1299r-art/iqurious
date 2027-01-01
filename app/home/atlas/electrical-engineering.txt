@@ -1,0 +1,127 @@
+field: electrical-engineering
+name: Electrical Engineering
+group: Engineering
+about: Use electricity and signals to move energy and information.
+near: computer-science, physics, mechanical-engineering, robotics, biomedical-engineering
+
+## School foundations | current, voltage and simple circuits
+@ electricity-basics | Electricity Basics | Build and measure simple circuits safely.
+topics: charge and current; voltage; resistance; series and parallel; safety; simple components
+hours: 60
+* Make: Electronics | Charles Platt | 3rd ed., 2021 | main |  | 
+* Practical Electronics for Inventors | Paul Scherz, Simon Monk | 4th ed., 2016 | next |  | 
+
+## First year | circuits, logic and the mathematics
+@ circuits | Circuit Analysis | Analyse linear and simple nonlinear circuits.
+needs: electricity-basics, mathematics/differential-equations
+topics: Kirchhoff's laws; network theorems; op-amps; capacitors and inductors; transients; phasors
+hours: 130
+* Foundations of Analog and Digital Electronic Circuits | Anant Agarwal, Jeffrey H. Lang | 2005 | main | MIT 6.002 | https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/syllabus/
+* The Art of Electronics | Paul Horowitz, Winfield Hill | 3rd ed., 2015 | next | Cambridge Computer Science Digital Electronics | https://www.cl.cam.ac.uk/teaching/2425/DigElec/
+* Fundamentals of Electric Circuits | Charles K. Alexander, Matthew N. O. Sadiku |  | easier |  | 
+
+@ digital-electronics | Digital Electronics | Design logic circuits and state machines.
+needs: electricity-basics
+topics: Boolean algebra; combinational logic; flip-flops; state machines; timing; hardware description
+hours: 100
+* Digital Design and Computer Architecture | David Money Harris, Sarah L. Harris | 2nd ed., 2013 | main | Cambridge Computer Science Digital Electronics | https://www.cl.cam.ac.uk/teaching/2425/DigElec/
+* Contemporary Logic Design | Randy H. Katz, Gaetano Borriello | 2nd ed., 2004 | easier | MIT 6.111 | https://ocw.mit.edu/courses/6-111-introductory-digital-systems-laboratory-spring-2006/pages/syllabus/
+
+## Core undergraduate | signals, fields and devices
+@ signals-systems | Signals and Systems | Describe systems in time and frequency.
+needs: circuits
+topics: convolution; Fourier series and transforms; Laplace and z transforms; sampling; filters; stability
+hours: 140
+* Signals and Systems | Alan V. Oppenheim, Alan S. Willsky | 2nd ed., 1996 | main | MIT 6.003 | https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/pages/syllabus/
+* Signal Processing and Linear Systems | B. P. Lathi |  | easier |  | 
+
+@ electromagnetics | Fields and Waves | Analyse electromagnetic fields, waves and transmission lines.
+needs: physics/electromagnetism, mathematics/multivariable-calculus
+topics: Maxwell's equations; boundary conditions; plane waves; transmission lines; waveguides; radiation
+hours: 130
+* Electromagnetic Waves | David H. Staelin, Ann W. Morgenthaler, Jin Au Kong | 1994 | main | MIT 6.013 | https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-spring-2009/pages/syllabus/
+* Field and Wave Electromagnetics | David K. Cheng | 2nd ed. | easier |  | 
+* Modern Electrodynamics | Andrew Zangwill | 2013 | next | Cambridge Maths Tripos II Electrodynamics | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ electronic-devices | Semiconductor Devices | Explain diodes and transistors from the physics.
+needs: circuits, chemistry/general-chemistry
+topics: semiconductors; pn junction; MOSFET; bipolar transistor; small-signal models
+hours: 100
+* Microelectronic Devices and Circuits | Clifton G. Fonstad | 2006 electronic ed. | main | MIT 6.012 | https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/pages/syllabus/
+* Microelectronics: An Integrated Approach | Roger T. Howe, Charles G. Sodini | 1996 | easier | MIT 6.012 | https://ocw.mit.edu/courses/6-012-microelectronic-devices-and-circuits-fall-2009/pages/syllabus/
+* Physics of Semiconductor Devices | S. M. Sze, Kwok K. Ng | 3rd ed. | next |  | 
+
+@ analog-electronics | Analogue Electronics | Design amplifiers and analogue building blocks.
+needs: electronic-devices
+topics: biasing; amplifiers; frequency response; feedback; oscillators; noise
+hours: 120
+* Microelectronic Circuits | Adel S. Sedra, Kenneth C. Smith |  | main |  | 
+* Analysis and Design of Analog Integrated Circuits | Paul R. Gray, Paul J. Hurst, Stephen H. Lewis, Robert G. Meyer | 5th ed., 2009 | next |  | 
+
+@ control | Feedback Control | Design stable controllers that track a target.
+needs: signals-systems
+topics: modelling; transfer functions; root locus; Bode and Nyquist; PID; state space
+hours: 120
+* Feedback Control of Dynamic Systems | Gene F. Franklin, J. David Powell, Abbas Emami-Naeini | 6th ed., 2009 | main | MIT 16.06 | https://ocw.mit.edu/courses/16-06-principles-of-automatic-control-fall-2012/pages/syllabus/
+* Control Systems Engineering | Norman S. Nise |  | easier | MIT 2.004 | https://ocw.mit.edu/courses/2-004-dynamics-and-control-ii-spring-2008/pages/syllabus/
+* Feedback Systems | Karl Johan Åström, Richard M. Murray |  | free |  | https://fbswiki.org/
+
+## Advanced undergraduate | communications, power and embedded systems
+@ signal-processing | Digital Signal Processing | Design and analyse digital filters and transforms.
+needs: signals-systems, statistics/probability
+topics: discrete Fourier transform; fast transforms; FIR and IIR filters; multirate; spectral estimation
+hours: 110
+* Discrete-Time Signal Processing | Alan V. Oppenheim, Ronald W. Schafer |  | main | Cambridge Computer Science Digital Signal Processing | https://www.cl.cam.ac.uk/teaching/2425/DSP/
+* Understanding Digital Signal Processing | Richard G. Lyons | 3rd ed., 2010 | easier | Cambridge Computer Science Digital Signal Processing | https://www.cl.cam.ac.uk/teaching/2425/DSP/
+
+@ communications | Communication Systems | Send bits reliably over noisy channels.
+needs: signals-systems, statistics/probability
+topics: modulation; noise; detection; matched filter; coding; capacity
+hours: 120
+* Communication Systems Engineering | John G. Proakis, Masoud Salehi | 2nd ed. | main | MIT 6.450 | https://ocw.mit.edu/courses/6-450-principles-of-digital-communications-i-fall-2006/pages/syllabus/
+* Digital Communications | John G. Proakis, Masoud Salehi |  | next |  | 
+* Principles of Digital Communication | Robert G. Gallager | 2008 | next |  | 
+
+@ power-systems | Power Systems and Machines | Analyse generation, transmission and motors.
+needs: circuits, electromagnetics
+topics: three-phase power; transformers; lines; load flow; machines; protection
+hours: 120
+* Electric Power Principles: Sources, Conversion, Distribution and Use | James L. Kirtley | 2010 | main | MIT 6.061 | https://ocw.mit.edu/courses/6-061-introduction-to-electric-power-systems-spring-2011/pages/syllabus/
+* Electric Machinery | A. E. Fitzgerald, Charles Kingsley Jr., Stephen D. Umans |  | easier |  | 
+
+@ power-electronics | Power Electronics | Convert electrical power efficiently with switches.
+needs: analog-electronics, control
+topics: rectifiers; dc-dc converters; inverters; magnetics; thermal design
+hours: 90
+* Principles of Power Electronics | John G. Kassakian, Martin F. Schlecht, George C. Verghese | 1991 | main | MIT 6.334 | https://ocw.mit.edu/courses/6-334-power-electronics-spring-2007/pages/syllabus/
+* Fundamentals of Power Electronics | Robert W. Erickson, Dragan Maksimović | 3rd ed., 2020 | next |  | 
+
+@ embedded-systems | Embedded Systems | Program microcontrollers that sense and act in real time.
+needs: digital-electronics, computer-science/programming
+topics: microcontrollers; interrupts; peripherals; real-time scheduling; buses
+hours: 90
+* Introduction to Embedded Systems | Edward A. Lee, Sanjit A. Seshia | 2nd ed., 2017 | main |  | 
+* Making Embedded Systems | Elecia White |  | easier |  | 
+
+## Graduate and research | integrated circuits, estimation and antennas
+@ vlsi | Integrated Circuit Design | Design digital and analogue chips.
+needs: analog-electronics, digital-electronics
+topics: CMOS logic; layout; timing; power; memories; verification
+hours: 130
+* CMOS VLSI Design: A Circuits and Systems Perspective | Neil H. E. Weste, David Money Harris |  | main | Cambridge Computer Science Digital Electronics | https://www.cl.cam.ac.uk/teaching/2425/DigElec/
+* Design of Analog CMOS Integrated Circuits | Behzad Razavi | 2nd ed., 2017 | next |  | 
+* Introduction to VLSI Systems | Carver Mead, Lynn Conway | 1980 | classic | Cambridge Computer Science Digital Electronics | https://www.cl.cam.ac.uk/teaching/2425/DigElec/
+
+@ rf-microwave | RF and Antennas | Design high-frequency circuits and antennas.
+needs: electromagnetics, analog-electronics
+topics: S-parameters; matching; microwave networks; antennas; arrays; receivers
+hours: 110
+* Microwave Engineering | David M. Pozar | 4th ed., 2011 | main |  | 
+* Antenna Theory: Analysis and Design | Constantine A. Balanis |  | next |  | 
+
+@ estimation | Estimation and Detection | Extract signals and states from noisy measurements.
+needs: signal-processing, mathematics/linear-algebra
+topics: estimators; Wiener filtering; Kalman filtering; detection theory; random processes
+hours: 110
+* Introduction to Random Signals and Applied Kalman Filtering | Robert Grover Brown, Patrick Y. C. Hwang | 1992 | main | MIT 16.322 | https://ocw.mit.edu/courses/16-322-stochastic-estimation-and-control-fall-2004/pages/syllabus/
+* Fundamentals of Statistical Signal Processing | Steven M. Kay | 1993 | next |  | 

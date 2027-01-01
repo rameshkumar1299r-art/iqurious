@@ -1,0 +1,212 @@
+# Wedge
+wedge
+# Dna replication
+dna replication
+# Eclipse solar
+eclipse solar
+# Eclipse lunar
+eclipse lunar
+# Nitrogen cycle
+nitrogen cycle
+# Urban heat island
+urban heat island
+# Scale of a map
+scale of a map
+# Desertification
+desertification
+# Remittances
+remittances
+# Gini coefficient
+gini coefficient
+# Human development index
+human development index
+# Dependency ratio
+dependency ratio
+# Epicentre
+epicentre
+# Acid rain
+acid rain
+# Ecological footprint
+ecological footprint
+# Renewable energy
+renewable energy
+# Geothermal power
+geothermal power
+# Tidal power
+tidal power
+# Green revolution
+green revolution
+# Special economic zone
+special economic zone
+# Adding fractions
+adding fractions
+# Subtracting fractions
+subtracting fractions
+# Telling the time
+telling the time
+# Bar chart
+bar chart
+# Pie chart
+pie chart
+# Probability scale
+probability scale
+# Parts of speech
+parts of speech
+# Punctuation
+punctuation
+# Synonyms
+synonyms
+# Alliteration
+alliteration
+# Onomatopoeia
+onomatopoeia
+# Personification
+personification
+# Essay structure
+essay structure
+# Paragraph structure
+paragraph structure
+# Food chain
+food chain
+# The five senses
+the five senses
+# Internet
+internet
+# Email
+email
+# Password safety
+password safety
+# Colour harmony
+colour harmony
+# Warm and cool colours
+warm and cool colours
+# Negative space
+negative space
+# Gesture drawing
+gesture drawing
+# Grid layout
+grid layout
+# Logo design
+logo design
+# 180 degree rule
+180 degree rule
+# Storyboard
+storyboard
+# Chord progression
+chord progression
+# Bass clef
+bass clef
+# Rondo form
+rondo form
+# Sonata form
+sonata form
+# Equal temperament
+equal temperament
+# Checks and balances
+checks and balances
+# Bicameral legislature
+bicameral legislature
+# Electoral college
+electoral college
+# Contract formation
+contract formation
+# Offer and acceptance
+offer and acceptance
+# Consideration
+consideration
+# Habeas corpus
+habeas corpus
+# Precedent
+precedent
+# Trademark
+trademark
+# Mind body dualism
+mind body dualism
+# Modus ponens
+modus ponens
+# Modus tollens
+modus tollens
+# Straw man
+straw man
+# Dialectic
+dialectic
+# Occam's razor
+occam's razor
+# Brain in a vat
+brain in a vat
+# Freud iceberg
+freud iceberg
+# Stages of grief
+stages of grief
+# Stages of sleep
+stages of sleep
+# Nature vs nurture
+nature vs nurture
+# Conflict theory
+conflict theory
+# Functionalism
+functionalism
+# Cultural capital
+cultural capital
+# Participant observation
+participant observation
+# Phoneme
+phoneme
+# International phonetic alphabet
+international phonetic alphabet
+# Great vowel shift
+great vowel shift
+# Language family tree
+language family tree
+# Pidgin and creole
+pidgin and creole
+# Speech acts
+speech acts
+# Grice maxims
+grice maxims
+# Semantics
+semantics
+# Pragmatics
+pragmatics
+# Writing systems
+writing systems
+# Rosetta stone
+rosetta stone
+# Feudal system
+feudal system
+# World war one trenches
+world war one trenches
+# Schlieffen plan
+schlieffen plan
+# Roman republic
+roman republic
+# Magna carta
+magna carta
+# Scramble for africa
+scramble for africa
+# Indus valley
+indus valley
+# Roman road
+roman road
+# Telegraph
+telegraph
+# Serif and sans serif
+serif and sans serif
+# Greek temple orders
+greek temple orders
+# Keyboard layout
+keyboard layout
+# Dome
+dome
+# pointillism
+pointillism
+# vowelchart
+vowelchart
+# vowelchart shift
+vowelchart shift
+# serif
+serif
+# jetstream
+jetstream
+# replicationfork
+replicationfork

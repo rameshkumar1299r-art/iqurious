@@ -1,0 +1,296 @@
+field: medicine
+name: Medicine
+group: Medicine and health
+about: Understand the body, find disease and care for people.
+near: biology, biochemistry, pharmacology, public-health, neuroscience, nursing
+
+## Before medical school | the science you bring
+
+@ premed-science | Premedical Science | Use school science to follow how the body works.
+needs: biology/cell-biology, chemistry/organic-chemistry
+topics: cells; biomolecules; genetics; chemistry of solutions; physics of flow and pressure
+hours: 300
+* Campbell Biology | Lisa Urry, Michael Cain, Steven Wasserman and others | 12th ed. | main |  | 
+* Essential Cell Biology | Bruce Alberts and others | 5th ed. | next | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+
+## Preclinical foundations | the normal body
+
+@ anatomy | Human Anatomy | Identify structures and relate them to function.
+needs: premed-science
+topics: thorax; abdomen; pelvis; limbs; back; head and neck
+hours: 250
+* Gray's Anatomy for Students | Richard Drake, A. Wayne Vogl, Adam Mitchell | 5th ed., 2024 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Atlas of Human Anatomy | Frank Netter |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Clinically Oriented Anatomy | Keith Moore, Arthur Dalley, Anne Agur | 9th ed. | next | Loma Linda MS3 | https://medicine.llu.edu/sites/medicine.llu.edu/files/2026-04/clinical-clerkships-required-textbooks-2025_26-ac.pdf
+* Grant's Atlas of Anatomy | Anne Agur, Arthur Dalley | 2025 | problems | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+
+@ histology | Histology | Recognise normal tissues under the microscope.
+needs: premed-science
+topics: epithelium; connective tissue; muscle; nerve; organ histology
+hours: 80
+* Histology: A Text and Atlas | Wojciech Pawlina, Michael Ross | 8th ed., 2020 | main | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+* Junqueira's Basic Histology | Anthony Mescher |  | easier | MIT HST.035 | https://ocw.mit.edu/courses/hst-035-principle-and-practice-of-human-pathology-spring-2003/pages/syllabus/
+
+@ embryology | Embryology | Explain how organs form and why defects arise.
+needs: anatomy
+topics: early weeks; germ layers; heart and gut; nervous system; birth defects
+hours: 50
+* Larsen's Human Embryology | Gary Schoenwolf, Steven Bleyl, Philip Brauer, Philippa Francis-West | 6th ed., 2021 | main | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+* The Developing Human | Keith Moore, T. V. N. Persaud, Mark Torchia | 11th ed., 2019 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Langman's Medical Embryology | T. W. Sadler |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ biochemistry | Medical Biochemistry | Link metabolic pathways to disease.
+needs: premed-science
+topics: proteins; enzymes; carbohydrates; lipids; nitrogen metabolism; hormones
+hours: 130
+* Lippincott Illustrated Reviews: Biochemistry | Emine Abali and others | 8th ed., 2022 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Harper's Illustrated Biochemistry | Victor Rodwell and others |  | next |  | 
+
+@ physiology | Medical Physiology | Explain how each organ system is regulated.
+needs: premed-science
+topics: cell transport; nerve and muscle; heart; lungs; kidneys; gut; endocrine
+hours: 250
+* Physiology | Linda Costanzo | 8th ed., 2026 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Guyton and Hall Textbook of Medical Physiology | John E. Hall, Michael Hall | 14th ed., 2021 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Medical Physiology | Walter Boron, Emile Boulpaep |  | next |  | 
+* Berne and Levy Physiology | Bruce Koeppen, Bruce Stanton |  | next | MIT HST.542J | https://ocw.mit.edu/courses/hst-542j-quantitative-physiology-organ-transport-systems-spring-2004/pages/syllabus/
+
+@ neuroanatomy | Neuroscience and Neuroanatomy | Locate a nervous system lesion from its signs.
+needs: anatomy, physiology
+topics: spinal cord; brainstem; cranial nerves; cortex; pathways; localisation
+hours: 100
+* Neuroanatomy through Clinical Cases | Hal Blumenfeld | 3rd ed., 2021 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Neuroanatomy: An Illustrated Colour Text | Alan Crossman, David Neary |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Nolte's The Human Brain | Todd Vanderah, Douglas Gould | 7th ed., 2016 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Principles of Neural Science | Eric Kandel and others | 6th ed., 2021 | next | MIT 7.29J | https://ocw.mit.edu/courses/7-29j-cellular-neurobiology-spring-2012/pages/syllabus/
+
+@ medical-genetics | Medical Genetics | Assess inherited risk and interpret genetic tests.
+needs: biochemistry
+topics: inheritance; chromosomes; variants; screening; cancer genetics; counselling
+hours: 60
+* Genetics and Genomics in Medicine | Tom Strachan, Judith Goodship, Patrick Chinnery | 2nd ed. | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Thompson and Thompson Genetics and Genomics in Medicine | Ronald Cohn, Stephen Scherer, Ada Hamosh |  | easier |  | 
+
+## Disease mechanisms | before the wards
+
+@ immunology | Medical Immunology | Explain immune defence and how it harms.
+needs: biochemistry, histology
+topics: innate immunity; adaptive immunity; hypersensitivity; autoimmunity; immunodeficiency; transplantation
+hours: 70
+* Basic Immunology | Abul Abbas, Andrew Lichtman, Shiv Pillai | 7th ed., 2024 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Cellular and Molecular Immunology | Abul Abbas, Andrew Lichtman, Shiv Pillai | 10th ed., 2022 | next | MIT HST.176 | https://ocw.mit.edu/courses/hst-176-cellular-and-molecular-immunology-fall-2005/pages/syllabus/
+* Janeway's Immunobiology | Kenneth Murphy, Casey Weaver | 10th ed., 2022 | next | NC State VET 911 | https://www.lib.ncsu.edu/node/56186
+
+@ microbiology | Medical Microbiology | Identify likely pathogens and how they spread.
+needs: immunology
+topics: bacteria; viruses; fungi; parasites; diagnosis; infection control
+hours: 120
+* Medical Microbiology | Patrick Murray, Ken Rosenthal, Michael Pfaller | 9th ed., 2021 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Brock Biology of Microorganisms | Michael Madigan, John Martinko and others |  | easier | MIT 20.106J | https://ocw.mit.edu/courses/20-106j-systems-microbiology-fall-2006/pages/syllabus/
+
+@ pathology | Pathology | Explain what disease does to cells and organs.
+needs: physiology, histology, immunology
+topics: cell injury; inflammation; repair; haemodynamics; neoplasia; organ pathology
+hours: 250
+* Robbins and Cotran Pathologic Basis of Disease | Vinay Kumar, Abul Abbas, Jon Aster | 10th ed., 2021 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Robbins Basic Pathology | Vinay Kumar, Abul Abbas, Jon Aster | 11th ed., 2023 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+
+@ pharmacology | Medical Pharmacology | Choose drugs and predict their effects.
+needs: physiology, biochemistry
+topics: pharmacokinetics; receptors; autonomic drugs; cardiovascular drugs; antimicrobials; adverse effects
+hours: 160
+* Rang and Dale's Pharmacology | James Ritter, Rod Flower, Graeme Henderson and others | 9th ed., 2019 | main | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+* Basic and Clinical Pharmacology | Bertram Katzung, Todd Vanderah |  | easier |  | 
+* Principles of Pharmacology: The Pathophysiologic Basis of Drug Therapy | David Golan and others |  | easier | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+* Goodman and Gilman's The Pharmacological Basis of Therapeutics | Laurence Brunton and others |  | next | MIT HST.151 | https://ocw.mit.edu/courses/hst-151-principles-of-pharmacology-spring-2005/pages/syllabus/
+
+@ epidemiology | Epidemiology and Statistics | Judge whether a study should change practice.
+needs: premed-science
+topics: rates; study designs; bias; test accuracy; inference; evidence appraisal
+hours: 60
+* Gordis Epidemiology | David Celentano, Moyses Szklo | 6th ed. | main | Minnesota PubH 3350 | https://www.sph.umn.edu/sph-2018/wp-content/uploads/syllabi/2018/spring/pubh-3350.pdf
+* Jekel's Epidemiology, Biostatistics, Preventive Medicine, and Public Health | Joann Elmore, Dorothea Wild, Heidi Nelson, David Katz | 5th ed. | easier | Loma Linda MS4 | https://medicine.llu.edu/sites/medicine.llu.edu/files/2026-04/clinical-clerkships-required-textbooks-2025_26-ac.pdf
+* Principles of Biostatistics | Marcello Pagano, Kimberlee Gauvreau |  | next |  | 
+
+@ clinical-skills | Clinical Skills | Take a history and examine a patient.
+needs: anatomy, physiology
+topics: consultation; history; examination; communication; documentation
+hours: 150
+* Bates' Guide to Physical Examination and History Taking | Rainier Soriano | 14th ed., 2026 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Macleod's Clinical Examination | Anna Dover, J. Alastair Innes, Karen Fairhurst |  | easier |  | 
+
+@ ethics | Medical Ethics and Law | Reason through consent, confidentiality and hard choices.
+topics: autonomy; consent; capacity; confidentiality; end of life; resource allocation
+hours: 40
+* Resolving Ethical Dilemmas: A Guide for Clinicians | Bernard Lo |  | main | Loma Linda MS3 | https://medicine.llu.edu/sites/medicine.llu.edu/files/2026-04/clinical-clerkships-required-textbooks-2025_26-ac.pdf
+* Principles of Biomedical Ethics | Tom Beauchamp, James Childress | 8th ed., 2019 | next |  | 
+
+## Core clinical rotations | learning on the wards
+
+@ diagnosis | Clinical Reasoning | Turn symptoms into a ranked list of causes.
+needs: clinical-skills, pathology
+topics: chest pain; breathlessness; abdominal pain; headache; fever; fatigue
+hours: 80
+* Symptom to Diagnosis | Scott Stern, Adam Cifu, Diane Altkorn |  | main |  | 
+* Oxford Handbook of Clinical Medicine | Ian Wilkinson and others |  | easier |  | 
+
+@ internal-medicine | Internal Medicine | Diagnose and manage common adult illness.
+needs: diagnosis, pharmacology, microbiology
+topics: admission; heart and lung disease; kidney disease; diabetes; infection; chronic care
+hours: 400
+* Step-Up to Medicine | Steven Agabegi, Elizabeth Agabegi | 6th ed. | main | Loma Linda MS3 | https://medicine.llu.edu/sites/medicine.llu.edu/files/2026-04/clinical-clerkships-required-textbooks-2025_26-ac.pdf
+* Davidson's Principles and Practice of Medicine | Ian Penman, Stuart Ralston, Mark Strachan, Richard Hobson |  | easier |  | 
+* Harrison's Principles of Internal Medicine | Joseph Loscalzo and others | 21st ed., 2022 | next | Mount Sinai medicine clerkship | https://libguides.mssm.edu/clerkship/im
+
+@ surgery | General Surgery | Assess the surgical patient before and after operation.
+needs: diagnosis, anatomy
+topics: acute abdomen; trauma; wounds; fluids; perioperative care; hernia and gallbladder
+hours: 300
+* Essentials of General Surgery and Surgical Specialties | Peter Lawrence | 6th ed. | main | Loma Linda MS3 | https://medicine.llu.edu/sites/medicine.llu.edu/files/2026-04/clinical-clerkships-required-textbooks-2025_26-ac.pdf
+* Bailey and Love's Short Practice of Surgery | P. Ronan O'Connell, Andrew McCaskie, Robert Sayers |  | easier |  | 
+* Sabiston Textbook of Surgery | Courtney Townsend and others |  | next |  | 
+
+@ paediatrics | Paediatrics | Assess growth and treat illness in children.
+needs: internal-medicine, embryology
+topics: growth and development; newborn; immunisation; infections; breathing problems; safeguarding
+hours: 200
+* Current Diagnosis and Treatment: Pediatrics | William Hay and others | 25th ed. | main | Mount Sinai pediatrics clerkship | https://libguides.mssm.edu/clerkship/pediatrics
+* Nelson Textbook of Pediatrics | Robert Kliegman and others |  | next | Mount Sinai pediatrics clerkship | https://libguides.mssm.edu/clerkship/pediatrics
+
+@ obstetrics | Obstetrics and Gynaecology | Manage pregnancy, birth and reproductive disease.
+needs: diagnosis, embryology
+topics: antenatal care; labour; postnatal care; contraception; menstrual disorders; gynaecological cancer
+hours: 220
+* Beckmann and Ling's Obstetrics and Gynecology | Robert Casanova and others | 9th ed. | main | Loma Linda MS3 | https://medicine.llu.edu/sites/medicine.llu.edu/files/2026-04/clinical-clerkships-required-textbooks-2025_26-ac.pdf
+* Williams Obstetrics | F. Gary Cunningham and others | 25th ed. | next | Mount Sinai OB/GYN clerkship | https://libguides.mssm.edu/clerkship/obgyn
+* Williams Gynecology | Barbara Hoffman and others | 4th ed. | next | Mount Sinai OB/GYN clerkship | https://libguides.mssm.edu/clerkship/obgyn
+
+@ psychiatry | Psychiatry | Assess mental state and risk, and plan treatment.
+needs: diagnosis, pharmacology
+topics: interview; mood disorders; psychosis; anxiety; substance use; suicide risk
+hours: 180
+* Introductory Textbook of Psychiatry | Donald Black, Nancy Andreasen | 7th ed., 2021 | main | Mount Sinai psychiatry clerkship | https://libguides.mssm.edu/clerkship/psychiatry
+* Kaplan and Sadock's Comprehensive Textbook of Psychiatry | Benjamin Sadock, Virginia Sadock, Pedro Ruiz | 11th ed. | next | Mount Sinai psychiatry clerkship | https://libguides.mssm.edu/clerkship/psychiatry
+
+@ neurology | Neurology | Localise and treat disease of the nervous system.
+needs: neuroanatomy, internal-medicine
+topics: stroke; epilepsy; headache; movement disorders; neuropathy; dementia
+hours: 120
+* Lange Clinical Neurology | Roger Simon, David Greenberg, Michael Aminoff | 11th ed. | main | Mount Sinai neurology clerkship | https://libguides.mssm.edu/clerkship/neurology
+* Clinical Neurology and Neuroanatomy | Aaron Berkowitz | 2nd ed., 2022 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Adams and Victor's Principles of Neurology | Allan Ropper and others | 12th ed. | next | Mount Sinai neurology clerkship | https://libguides.mssm.edu/clerkship/neurology
+
+@ family-medicine | Family Medicine | Manage undifferentiated problems in the community.
+needs: internal-medicine
+topics: prevention; chronic disease; common complaints; continuity; referral
+hours: 160
+* Murtagh's General Practice | John Murtagh |  | main |  | 
+* McWhinney's Textbook of Family Medicine | Thomas Freeman |  | next |  | 
+
+@ emergency | Emergency Medicine | Recognise and stabilise the acutely ill.
+needs: internal-medicine, surgery
+topics: triage; resuscitation; shock; poisoning; trauma; common emergencies
+hours: 140
+* Tintinalli's Emergency Medicine: A Comprehensive Study Guide | Judith Tintinalli and others |  | main |  | 
+* Rosen's Emergency Medicine | Ron Walls and others |  | next |  | 
+
+## Specialties | rotations and early postgraduate study
+
+@ cardiology | Cardiology | Manage coronary, rhythm, valve and heart failure problems.
+needs: internal-medicine
+topics: electrocardiograms; ischaemia; arrhythmia; heart failure; valves; hypertension
+hours: 100
+* Pathophysiology of Heart Disease | Leonard Lilly | 6th ed., 2016 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Harrison's Principles of Internal Medicine | Joseph Loscalzo and others | 21st ed., 2022 | next | Mount Sinai medicine clerkship | https://libguides.mssm.edu/clerkship/im
+
+@ respiratory | Respiratory Medicine | Read lung function and treat lung disease.
+needs: internal-medicine
+topics: gas exchange; asthma; chronic obstructive disease; pneumonia; lung cancer
+hours: 80
+* Principles of Pulmonary Medicine | Steven Weinberger, Barbara Cockrill, Jess Mandel | 8th ed., 2023 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* West's Respiratory Physiology: The Essentials | John West, Andrew Luks | 11th ed., 2021 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+
+@ nephrology | Nephrology | Manage fluid, salt, acid and kidney disease.
+needs: internal-medicine
+topics: kidney function; electrolytes; acid-base; glomerular disease; dialysis
+hours: 80
+* Renal Pathophysiology: The Essentials | Helmut Rennke, Bradley Denker | 6th ed., 2025 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Harrison's Principles of Internal Medicine | Joseph Loscalzo and others | 21st ed., 2022 | next | Mount Sinai medicine clerkship | https://libguides.mssm.edu/clerkship/im
+
+@ endocrinology | Endocrinology | Diagnose and treat hormone disorders.
+needs: internal-medicine
+topics: diabetes; thyroid; adrenal; pituitary; bone
+hours: 80
+* Williams Textbook of Endocrinology | Shlomo Melmed and others | 15th ed., 2024 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Harrison's Principles of Internal Medicine | Joseph Loscalzo and others | 21st ed., 2022 | easier | Mount Sinai medicine clerkship | https://libguides.mssm.edu/clerkship/im
+
+@ haematology-oncology | Blood Disease and Cancer | Investigate blood disorders and plan cancer care.
+needs: internal-medicine, medical-genetics
+topics: anaemia; clotting; leukaemia; staging; systemic therapy; supportive care
+hours: 120
+* Pathophysiology of Blood Disorders | H. Franklin Bunn, Jon Aster | 2nd ed., 2017 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* DeVita, Hellman, and Rosenberg's Cancer: Principles and Practice of Oncology | Vincent DeVita, Theodore Lawrence, Steven Rosenberg |  | next |  | 
+
+@ rheumatology | Rheumatology | Recognise arthritis and systemic autoimmune disease.
+needs: internal-medicine
+topics: inflammatory arthritis; lupus; vasculitis; gout; immunosuppression
+hours: 60
+* Primer on the Rheumatic Diseases | John Klippel, John Stone, Leslie Crofford, Patience White | 13th ed., 2008 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Essentials of Musculoskeletal Care | April Armstrong, Mark Hubbard | 5th ed., 2016 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+
+@ orthopaedics | Orthopaedics | Examine joints and manage fractures.
+needs: surgery
+topics: fractures; joint examination; spine; children's hips; sports injuries
+hours: 90
+* Apley and Solomon's System of Orthopaedics and Trauma | Ashley Blom, David Warwick, Michael Whitehouse |  | main |  | 
+* Essentials of Musculoskeletal Care | April Armstrong, Mark Hubbard | 5th ed., 2016 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+
+@ anaesthesia | Anaesthesia and Critical Care | Keep a patient safe under anaesthetic and in intensive care.
+needs: surgery, pharmacology
+topics: airway; anaesthetic drugs; monitoring; pain; ventilation; organ support
+hours: 120
+* Morgan and Mikhail's Clinical Anesthesiology | John Butterworth, David Mackey, John Wasnick | 6th ed. | main | Mount Sinai surgery clerkship | https://libguides.mssm.edu/clerkship/surgery
+* The Washington Manual of Critical Care | Marin Kollef, Warren Isakow | 3rd ed. | easier | Loma Linda MS4 | https://medicine.llu.edu/sites/medicine.llu.edu/files/2026-04/clinical-clerkships-required-textbooks-2025_26-ac.pdf
+* Irwin and Rippe's Intensive Care Medicine | Richard Irwin and others |  | next |  | 
+
+@ radiology | Radiology | Choose the right image and read the basics.
+needs: anatomy, pathology
+topics: radiation safety; chest films; computed tomography; magnetic resonance; ultrasound
+hours: 60
+* Learning Radiology: Recognizing the Basics | William Herring |  | main |  | 
+* Brant and Helms' Fundamentals of Diagnostic Radiology | Jeffrey Klein and others |  | next |  | 
+
+@ dermatology | Dermatology | Describe skin lesions and treat common disease.
+needs: internal-medicine
+topics: describing lesions; eczema; psoriasis; infections; skin cancer
+hours: 50
+* Clinical Dermatology | James Dinulos |  | main |  | 
+* Fitzpatrick's Dermatology | Sewon Kang and others |  | next |  | 
+
+@ ophthalmology | Ophthalmology | Examine the eye and spot threats to sight.
+needs: clinical-skills, pathology
+topics: acuity; red eye; glaucoma; cataract; retina
+hours: 50
+* Basic Ophthalmology | Cynthia Bradford |  | main |  | 
+* Kanski's Clinical Ophthalmology | John Salmon |  | next |  | 
+
+@ ent | Ear, Nose and Throat | Manage hearing, airway and throat problems.
+needs: clinical-skills, pathology
+topics: hearing loss; dizziness; sinus disease; voice; neck lumps
+hours: 50
+* Diseases of Ear, Nose and Throat | P. L. Dhingra, Shruti Dhingra |  | main |  | 
+* Cummings Otolaryngology: Head and Neck Surgery | Paul Flint and others |  | next |  | 
+
+@ geriatrics | Geriatric Medicine | Care for frail older people with many problems.
+needs: internal-medicine
+topics: frailty; falls; delirium; dementia; prescribing
+hours: 60
+* Hazzard's Geriatric Medicine and Gerontology | Jeffrey Halter and others |  | main |  | 
+* Davidson's Principles and Practice of Medicine | Ian Penman, Stuart Ralston, Mark Strachan, Richard Hobson |  | easier |  | 
+
+@ infectious-disease | Infectious Diseases | Treat serious infection and use antibiotics wisely.
+needs: internal-medicine, microbiology
+topics: sepsis; antimicrobial stewardship; tuberculosis; human immunodeficiency virus; travel infections
+hours: 100
+* Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases | John Bennett, Raphael Dolin, Martin Blaser | 9th ed., 2020 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Harrison's Principles of Internal Medicine | Joseph Loscalzo and others | 21st ed., 2022 | easier | Mount Sinai medicine clerkship | https://libguides.mssm.edu/clerkship/im

@@ -1,0 +1,109 @@
+field: biomedical-engineering
+name: Biomedical Engineering
+group: Engineering
+about: Apply engineering to measure, repair and support the living body.
+near: biology, medicine, electrical-engineering, mechanical-engineering, chemical-engineering
+
+## School foundations | the body as a system
+@ body-systems | The Body as a System | Explain the main organs and what can fail.
+needs: biology/cell-biology
+topics: circulation; breathing; nerves; muscles and bones; kidneys; medical devices
+hours: 60
+* Human Physiology: An Integrated Approach | Dee Unglaub Silverthorn |  | main |  | 
+* Life in Moving Fluids | Steven Vogel |  | next |  | 
+
+## First year | physiology and modelling
+@ physiology | Quantitative Physiology | Model membranes and cells with physics.
+needs: body-systems, mathematics/differential-equations, physics/electromagnetism
+topics: diffusion; osmosis; membrane potential; action potentials; ion channels
+hours: 110
+* Cellular Biophysics, Volume 1: Transport | Thomas F. Weiss | 1996 | main | MIT 6.021J | https://ocw.mit.edu/courses/6-021j-quantitative-physiology-cells-and-tissues-fall-2004/pages/syllabus/
+* Cellular Biophysics, Volume 2: Electrical Properties | Thomas F. Weiss | 1996 | next | MIT 6.021J | https://ocw.mit.edu/courses/6-021j-quantitative-physiology-cells-and-tissues-fall-2004/pages/syllabus/
+* Physical Biology of the Cell | Rob Phillips, Jane Kondev, Julie Theriot, Hernan Garcia | 2nd ed., 2012 | easier |  | 
+
+@ biostatistics | Statistics for Biomedicine | Judge evidence from experiments and trials.
+needs: statistics/probability
+topics: description; estimation; testing; regression; study design; diagnostic accuracy
+hours: 80
+* Fundamentals of Biostatistics | Bernard Rosner |  | main |  | 
+* Intuitive Biostatistics | Harvey Motulsky |  | easier |  | 
+
+## Core undergraduate | mechanics, materials, transport and signals
+@ biomechanics | Biomechanics | Analyse forces in tissues and joints.
+needs: physics/mechanics, body-systems
+topics: statics of joints; tissue properties; viscoelasticity; gait; blood vessels
+hours: 110
+* Biomechanics: Mechanical Properties of Living Tissues | Y. C. Fung | 2nd ed., 1993 | main |  | 
+* Mechanics of the Cell | David Boal |  | next | MIT 20.310J | https://ocw.mit.edu/courses/20-310j-molecular-cellular-and-tissue-biomechanics-spring-2015/pages/syllabus/
+
+@ biomaterials | Biomaterials | Choose materials the body will accept.
+needs: body-systems, chemistry/organic-chemistry
+topics: material classes; protein adsorption; immune response; degradation; implants; testing
+hours: 90
+* Biomaterials Science: An Introduction to Materials in Medicine | Buddy D. Ratner, Allan S. Hoffman, Frederick J. Schoen, Jack E. Lemons |  | main |  | 
+* Biomaterials: The Intersection of Biology and Materials Science | Johnna S. Temenoff, Antonios G. Mikos | 2008 | easier |  | 
+
+@ biotransport | Biological Transport | Predict how fluid and solutes move in the body.
+needs: physiology, mathematics/multivariable-calculus
+topics: blood flow; diffusion and reaction; convection; membrane transport; drug delivery
+hours: 110
+* Transport Phenomena in Biological Systems | George A. Truskey, Fan Yuan, David F. Katz | 2003 | main | MIT 20.330J | https://ocw.mit.edu/courses/20-330j-fields-forces-and-flows-in-biological-systems-spring-2007/pages/syllabus/
+* Fields, Forces and Flows in Biological Systems | Alan J. Grodzinsky | 2011 | next | MIT 20.310J | https://ocw.mit.edu/courses/20-310j-molecular-cellular-and-tissue-biomechanics-spring-2015/pages/syllabus/
+
+@ bioinstrumentation | Bioinstrumentation | Measure body signals safely.
+needs: physiology, physics/electromagnetism
+topics: sensors; amplifiers; noise; electrodes; safety; calibration
+hours: 100
+* Medical Instrumentation: Application and Design | John G. Webster |  | main |  | 
+* The Art of Electronics | Paul Horowitz, Winfield Hill | 3rd ed., 2015 | next | Cambridge Computer Science Digital Electronics | https://www.cl.cam.ac.uk/teaching/2425/DigElec/
+
+@ biosignals | Biomedical Signals | Filter and interpret physiological recordings.
+needs: bioinstrumentation, mathematics/linear-algebra
+topics: sampling; spectra; filtering; event detection; classification
+hours: 90
+* Biomedical Signal Analysis | Rangaraj M. Rangayyan |  | main |  | 
+* Signals and Systems | Alan V. Oppenheim, Alan S. Willsky | 2nd ed., 1996 | easier | MIT 6.003 | https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/pages/syllabus/
+
+## Advanced undergraduate | imaging, tissues and devices
+@ medical-imaging | Medical Imaging | Explain how X-ray, MRI and ultrasound form images.
+needs: biosignals, physics/electromagnetism
+topics: X-ray and CT; nuclear imaging; ultrasound; magnetic resonance; reconstruction; image quality
+hours: 110
+* Medical Imaging Signals and Systems | Jerry L. Prince, Jonathan M. Links |  | main |  | 
+* Introduction to Medical Imaging | Nadine Barrie Smith, Andrew Webb | 2011 | easier |  | 
+
+@ systems-biology | Systems Biology | Model gene and signalling circuits.
+needs: physiology, biology/genetics
+topics: gene regulation; feedback; network motifs; signalling; robustness
+hours: 80
+* An Introduction to Systems Biology | Uri Alon | 2nd ed., 2019 | main |  | 
+* Mathematical Models in Biology | Leah Edelstein-Keshet |  | next | Cambridge Maths Tripos II Mathematical Biology | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ tissue-engineering | Tissue Engineering | Combine cells and scaffolds to repair tissue.
+needs: biomaterials, biotransport
+topics: cell sources; scaffolds; bioreactors; signalling; vascularisation; regulation
+hours: 80
+* Principles of Tissue Engineering | Robert Lanza, Robert Langer, Joseph Vacanti |  | main |  | 
+* Tissue Engineering | Bernhard O. Palsson, Sangeeta N. Bhatia | 2004 | easier |  | 
+
+@ device-design | Medical Device Design | Take a clinical need to a tested, approved device.
+needs: bioinstrumentation, biostatistics
+topics: need finding; design controls; risk; verification; trials; regulation
+hours: 70
+* Biodesign: The Process of Innovating Medical Technologies | Paul G. Yock and others | 2nd ed., 2015 | main |  | 
+* Design of Biomedical Devices and Systems | Paul H. King, Richard C. Fries, Arthur T. Johnson |  | next |  | 
+
+## Graduate and research | neural engineering and computational models
+@ neural-engineering | Neural Engineering | Record from and stimulate the nervous system.
+needs: physiology, biosignals
+topics: neuron models; neural coding; electrodes; stimulation; brain-computer interfaces
+hours: 100
+* Theoretical Neuroscience | Peter Dayan, L. F. Abbott | 2001 | main |  | 
+* Neural Engineering | Chris Eliasmith, Charles H. Anderson | 2003 | next |  | 
+
+@ computational-biomedicine | Computational Biomedicine | Simulate physiological systems and check them.
+needs: biotransport, biomechanics, mathematics/numerical-analysis
+topics: cardiac models; blood flow simulation; organ models; parameter estimation; validation
+hours: 110
+* Mathematical Physiology | James Keener, James Sneyd | 2nd ed., 2009 | next |  | 
+* Mathematical Biology | J. D. Murray | 3rd ed., 2002 | main | Cambridge Maths Tripos II Mathematical Biology | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf

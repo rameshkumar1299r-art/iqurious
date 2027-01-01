@@ -1,0 +1,34 @@
+# Charges
+chargefield +1 at (-2,0); -1 at (2,0); +1 at (0,1.5)
+# Capacitor edges
+fringefield 4; 1.2
+# Wire
+magfield wire
+# Loop
+magfield loop
+# Solenoid
+magfield solenoid
+# Moving charge
+movingcharge proton 2e6 m/s; 0.5 T
+# Spiral
+movingcharge electron 60°
+# Induction
+magnetcoil
+# Two slits
+slitpattern 550 nm; width 40 um; apart 160 um; screen 1 m
+# One slit
+slitpattern single 650 nm; width 50 um
+# Thin film
+thinfilm 300 nm; 1.33
+# Tunnelling
+wavepacket 1.2; 1.5
+# Oscillator
+oscillatorstates 4
+# Hydrogen
+hydrogendensity 3d
+# Spacetime
+minkowski 0.6; event 3, 4
+# Light clock
+lightclock 0.8
+# Light bending
+lightbending 7

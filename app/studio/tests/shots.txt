@@ -1,0 +1,39 @@
+# The heart from inside | four rooms
+> Blood comes into the right atrium. The left ventricle has the thickest wall, because it sends blood round the whole body.
+plate heart
+shot push left ventricle
+# An animal cell | the parts
+> The nucleus holds the plan. The mitochondria release energy.
+plate animal cell
++ nucleus
++ mitochondria
+# The same cell, with names in it | labels inside
+> The nucleus holds the plan.
+plate animal cell, labels inside
+# A bacterium | reveal by part
+> One small cell does everything a living thing must do, with no nucleus at all.
+plate bacterium
+shot reveal
+# The moon goes round | follow
+> The moon keeps falling round the earth, and it never lands.
+draw planet "Earth"; moon orbits earth
+shot follow moon
+# Two forces | pan
+> A pull to the left is met by a pull to the right.
+draw box "Crate"; arrow left from Crate "pull"; arrow right from Crate "friction"
+shot pan left
+shot pan right
+shot hold
+# Match cut | from near to far
+> We start at the sail, then step back to see the ship.
+plate caravel
+shot match cut to sail
+# Packets on their way | words on the sheet become names
+> The router reads where each packet wants to go.
+plate router and packets
+# The eye | a solid
+> The lens bends the light onto the retina.
+plate eye in 3d
+# Newton's home | a photograph
+> He was born in a small stone house in Woolsthorpe.
+photos Woolsthorpe Manor | the family farm

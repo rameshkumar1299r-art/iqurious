@@ -1,0 +1,17 @@
+# The slope at a point | what the limit does
+> The derivative at a equals the limit, as h goes to zero, of f of a plus h minus f of a, over h.
+= f'(a) = lim_(h->0) (f(a+h) - f(a)) / h
+> It is the slope of the curve at one single point.
+- The slope of the curve at one single point
+
+# What a force does | Newton
+> Force equals mass times acceleration.
+! F = m a
+> Double the mass and the same push gives half the acceleration.
+- Double the mass: the same push gives half the acceleration
+
+# Entropy
+> Heat flows from hot to cold, never the other way round.
+- Heat flows from hot to cold, never the other way
+> The change in entropy is the heat divided by the temperature.
+= Delta S = Q / T // heat over temperature

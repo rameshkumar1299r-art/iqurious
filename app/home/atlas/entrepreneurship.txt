@@ -1,0 +1,109 @@
+field: entrepreneurship
+name: Entrepreneurship
+group: Business
+about: Start and grow new ventures that solve real problems.
+near: management, marketing, finance, economics, computer-science
+
+## Getting started | from idea to first customer
+@ mindset | The entrepreneurial path | Judge whether starting a venture suits you.
+topics: what founders do; opportunity; risk; effectuation; failure
+hours: 30
+* Effectual Entrepreneurship | Stuart Read, Saras Sarasvathy, Nick Dew, Robert Wiltbank |  | main |  | 
+* Zero to One | Peter Thiel, Blake Masters | 2014 | easier |  | 
+
+@ discovery | Customer discovery | Find a problem worth solving by talking to people.
+needs: mindset
+topics: interviews; jobs to be done; early adopters; market size; assumptions
+hours: 40
+* The Mom Test | Rob Fitzpatrick | 2013 | main |  | 
+* The Four Steps to the Epiphany | Steve Blank |  | classic |  | 
+
+@ design | Design thinking | Prototype and test solutions quickly.
+needs: discovery
+topics: empathy; framing; ideation; prototypes; user tests
+hours: 40
+* Creative Confidence | Tom Kelley, David Kelley | 2013 | easier |  | 
+* The Design of Everyday Things | Don Norman | 2013 | main | MIT CMS.608 | https://ocw.mit.edu/courses/cms-608-game-design-spring-2014/pages/readings/
+
+## Building the venture | the core course
+@ lean | Lean startup | Test a business model with small experiments.
+needs: discovery
+topics: hypotheses; minimum viable product; metrics; pivots; product-market fit
+hours: 50
+* The Lean Startup | Eric Ries | 2011 | main |  | 
+* The Startup Owner's Manual | Steve Blank, Bob Dorf | 2012 | next |  | 
+* Business Model Generation | Alexander Osterwalder, Yves Pigneur | 2010 | easier |  | 
+
+@ accounting | Founder's accounting | Track cash and unit economics.
+needs: mindset
+topics: statements; cash flow; runway; unit economics; forecasts
+hours: 50
+* Financial Intelligence for Entrepreneurs | Karen Berman, Joe Knight, John Case | 2008 | main |  | 
+* Simple Numbers, Straight Talk, Big Profits! | Greg Crabtree, Beverly Blair Harzog | 2011 | easier |  | 
+
+@ marketing | Go-to-market | Win early customers and channels.
+needs: lean
+topics: positioning; channels; sales; pricing; growth loops
+hours: 60
+* Crossing the Chasm | Geoffrey A. Moore |  | main | MIT 15.965 | https://ocw.mit.edu/courses/15-965-technology-strategy-for-system-design-and-management-spring-2009/pages/readings/
+* Traction | Gabriel Weinberg, Justin Mares |  | next |  | 
+
+@ teams | Founding teams | Split roles and equity and hire well.
+needs: mindset
+topics: cofounders; equity splits; vesting; early hires; culture; conflict
+hours: 30
+* The Founder's Dilemmas | Noam Wasserman | 2012 | main |  | 
+* Slicing Pie | Mike Moyer |  | easier |  | 
+
+@ legal | Legal basics for ventures | Set up, protect and contract safely.
+needs: teams
+topics: company forms; founder agreements; intellectual property; contracts; compliance
+hours: 30
+* The Entrepreneur's Guide to Law and Strategy | Constance E. Bagley, Craig E. Dauchy |  | main |  | 
+* Venture Deals | Brad Feld, Jason Mendelson |  | next |  | 
+
+@ planning | Venture planning | Turn evidence into an operating plan.
+needs: lean, accounting
+topics: milestones; budgets; operations; risks; pitching
+hours: 40
+* New Venture Creation | Stephen Spinelli Jr., Robert J. Adams Jr. |  | main |  | 
+* Entrepreneurship: Successfully Launching New Ventures | Bruce R. Barringer, R. Duane Ireland |  | easier |  | 
+
+## Growing | funding and scale
+@ finance | Entrepreneurial finance | Raise money and understand the terms.
+needs: planning
+topics: bootstrapping; angels; venture capital; valuation; term sheets; dilution
+hours: 60
+* Venture Deals | Brad Feld, Jason Mendelson |  | main |  | 
+* Entrepreneurial Finance | J. Chris Leach, Ronald W. Melicher |  | next |  | 
+* Secrets of Sand Hill Road | Scott Kupor | 2019 | easier |  | 
+
+@ scaling | Scaling up | Build systems as the venture grows.
+needs: marketing, finance
+topics: hiring; process; management layers; internationalisation; exit
+hours: 50
+* The Hard Thing About Hard Things | Ben Horowitz | 2014 | main |  | 
+* High Output Management | Andrew S. Grove | 1983 | classic |  | 
+
+@ social | Social entrepreneurship | Build ventures for public good.
+needs: lean
+topics: theory of change; hybrid models; impact measurement; grants and investors
+hours: 40
+* How to Change the World | David Bornstein | 2004 | easier |  | 
+* The Fortune at the Bottom of the Pyramid | C. K. Prahalad | 2004 | main | MIT 11.005 | https://ocw.mit.edu/courses/11-005-introduction-to-international-development-spring-2015/pages/readings/
+
+@ corporate | Innovation in firms | Create new ventures inside established companies.
+needs: lean
+topics: disruption; ambidexterity; internal ventures; open innovation
+hours: 40
+* The Innovator's Dilemma | Clayton M. Christensen | 1997 | main |  | 
+* Open Innovation | Henry Chesbrough | 2003 | next | LSE MG418 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG418.htm
+
+## Research | the study of new ventures
+@ research | Entrepreneurship research | Study founding and growth with evidence.
+needs: finance, economics/econometrics
+topics: opportunity theory; founder traits; regional clusters; financing; data and identification
+hours: 200
+* The Theory of Economic Development | Joseph A. Schumpeter | 1911 | classic |  | 
+* The Illusions of Entrepreneurship | Scott A. Shane | 2008 | main |  | 
+* Risk, Uncertainty and Profit | Frank H. Knight | 1921 | classic | LSE EH463 | https://www.lse.ac.uk/resources/calendar/courseGuides/EH/2026_EH463.htm

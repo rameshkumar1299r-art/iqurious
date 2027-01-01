@@ -1,0 +1,5 @@
+/* One board, finished, as a picture */
+import { loadFonts } from './studio/lib/fonts.js'; import { RENDER } from './studio/lib/core.js'; import { STAGE } from './studio/screens.js'; import { paper } from './studio/lib/stage.js'; import { Board } from './studio/board.js'; import { guardSlowly } from './studio/guard.js'; import './studio/scenes.js'; import './studio/plates.js';
+let fonts = null;
+export const settled = async B => { try { const j = guardSlowly(B); while (!j.turn(() => true)) await new Promise(r => setTimeout(r)); } catch (e) { console.warn('guard', e); } return B; };
+export async function still(b, w = 1600) { await (fonts ||= loadFonts('./studio/fonts/')); const B = await settled(new Board(b)), c = document.createElement('canvas'); c.width = w; c.height = Math.round(w * STAGE.H / 1920); const g = c.getContext('2d'); const put = () => { const was = RENDER.scale; RENDER.scale = w / 1920; g.setTransform(1, 0, 0, 1, 0, 0); paper(g); g.save(); B.draw(g, B.dur - .05, true); g.restore(); RENDER.scale = was; }; put(); await new Promise(r => setTimeout(r, 60)); put(); return c; }

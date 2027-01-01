@@ -1,0 +1,144 @@
+# How does a key open a lock?
+
+sketch
+let s = ease(clamp((t - 1) / 3, 0, 1))
+let open = ease(clamp((t - 5) / 2, 0, 1))
+let lift = [5, 3, 6.4]
+part body steel
+box: -34 -32 68 54 5
+part barrel brass
+circle: 0 0 15
+hole box: -13 -1.8 28 3.6
+part wells white
+box: -10.7 -30 3.4 30
+box: -1.7 -30 3.4 30
+box: 7.3 -30 3.4 30
+part key gold
+circle: 30 0 8
+hole circle: 33 0 2.6
+poly: 23 1.6, -12 1.6, -13.4 0, -12 -1.4, -11 -1.6, -9 -4.4, -7 -1.6, -2 -1.6, 0 -3.2, 2 -1.6, 7 -1.6, 9 -6, 11 -1.6, 23 -1.6
+part pins coral
+plot: x = [-9, 0, 9][k] + [-1.4, 1.4, 1.4, 0, -1.4][u], y = [-14.4, -14.4, -4, -2.4, -4][u] + [2.6, 1.4, 4.2][k] - [2.6, 1.4, 4.2][k] s, k 0 to 2, u 0 to 4, joints 4
+part drivers blue
+plot: x = [-9, 0, 9][k] + [-1.4, 1.4, 1.4, -1.4][u], y = [-21, -21, -14.8, -14.8][u] + [2.6, 1.4, 4.2][k] (1 - s), k 0 to 2, u 0 to 3, joints 3
+put body at 0 0
+put barrel at 0 0
+put wells at 0 0
+put drivers at 0 0
+put pins at 0 0
+put key at 0 0
+drive key x = 50 (1 - s)
+= The key lifts each pin by its own height: pins
+= Now every gap lines up with the edge: barrel
+
+# How does a zip close?
+
+sketch
+part tape navy
+plot curve w4: x = m (4 + 11 max(0, (u - s) / 34)), y = u, u -30 to 34, m -1 to 1 step 2
+let s = 20 - 9 mod(t, 5)
+part teeth steel
+plot: x = m (1.2 + 11 max(0, (2.4 k + 1.2 m * .5 - s) / 34)) + 2.2 cosd(u) (abs(cosd(u)))^.2 * 1, y = 2.4 k + .6 m + .9 sind(u), u 0 to 360, m -1 to 1 step 2, k -12 to 14
+part slider gold
+box: -5 -4 10 9 2.4
+box: -1.4 3 2.8 12 1.2
+put tape at 0 0
+put teeth at 0 0
+put slider at 0 0
+drive slider y = s
+= Each tooth drops into a gap: teeth
+= The slider wedges them together: slider
+
+# How does a nerve pass a signal on?
+
+sketch
+part axon cream
+box: -46 -5 92 10 5
+part sheath peach
+box: -40 -8 18 16 6
+box: -18 -8 18 16 6
+box: 4 -8 18 16 6
+box: 26 -8 18 16 6
+part spark gold
+let p = floor(mod(2 t, 6))
+plot: x = [-42, -20, 2, 24, 45, 45][p] + (3.4 + 1.2 sin(9 t)) (1 + .35 cosd(7 u)) cosd(u), y = (3.4 + 1.2 sin(9 t)) (1 + .35 cosd(7 u)) sind(u), u 0 to 360
+part trace coral
+plot curve w1: x = u, y = 26 - 14 exp(-((u + 46 - 92 mod(2 t, 6) / 5) / 5)^2) + 4 exp(-((u + 56 - 92 mod(2 t, 6) / 5) / 6)^2), u -46 to 46
+put axon at 0 0
+put sheath at 0 0
+put spark at 0 0
+put trace at 0 0
+= The signal leaps from gap to gap: spark
+= Wrapping keeps the charge in: sheath
+
+# How does a jet engine push?
+
+sketch
+part shell steel
+plot curve w2.4: x = u, y = m (15.5 - 5 smooth((u - 18) / 22)), u -40 to 42, m -1 to 1 step 2
+part fire coral
+plot poly: x = 0 + (9 + 1.4 sin(11 t + m)) cosd(u), y = 7.6 m + 2.6 sind(u), u 0 to 360, m -1 to 1 step 2
+part shaft grey
+box: -34 -1.4 66 2.8 1
+part blades blue
+plot curve w1.2: x = -32 + 5 k + .9 m sin(20 t + k), y = m (1.4 + u (12.6 - 1.2 k)), u 0 to 1, k 0 to 4, m -1 to 1 step 2
+put fire at 0 0
+put shaft at 0 0
+put shell at 0 0
+put blades at 0 0
+= Fans squeeze the air: blades
+
+# How does the eye focus?
+
+sketch
+let f = .5 + .5 sin(t)
+part ball white
+circle: 0 0 24
+part back coral
+plot curve w1.4: x = 23 cosd(u), y = 23 sind(u), u -70 to 70
+part lens sky
+plot: x = -17 + (3 + 2.4 f) cosd(u), y = (9 - 1.4 f) sind(u), u 0 to 360
+part cornea steel
+plot curve w1: x = -19 - 8 cosd(u), y = 13 sind(u), u -78 to 78
+part rays gold
+plot curve w.5: x = [-60 + 20 f, -20, 23][j], y = [0, 5 m, 0][j], j 0 to 2, m -1 to 1
+part thing green
+circle: 0 0 2
+put ball at 0 0
+put cornea at 0 0
+put rays at 0 0
+put lens at 0 0
+put back at 0 0
+put thing at 0 0
+drive thing x = -60 + 20 f
+= Near things need a fatter lens: lens
+= Light meets on the back wall: back
+
+# How does a tap washer stop water?
+
+sketch
+let up = 7 (.5 - .5 cos(t))
+part pipe steel
+box: -44 0 88 16
+box: -11 -16 22 20
+part bore white
+box: -44 3 88 10
+box: -8 -13 16 18
+part water blue
+box: -44 3 38 10
+plot poly: x = -7 + 51 [0, 1, 1, 0][u], y = [13 - 1.43 up, 13 - 1.43 up, 13, 13][u], u 0 to 3, joints 3
+part washer coral
+box: -7 -4.4 14 4.4 1
+part stem brass
+box: -2 -26 4 22
+part handle red
+box: -12 -31 24 5 2
+put pipe at 0 0
+put bore at 0 0
+put water at 0 0
+put washer at 0 13
+put stem on washer
+put handle on stem
+drive washer y = 13 - up
+= Turning the handle lifts the washer: washer
+= Now the way is clear: water

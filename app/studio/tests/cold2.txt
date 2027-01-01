@@ -1,0 +1,130 @@
+# Which ramp is fastest?
+
+sketch
+part line grey
+plot curve w.5: x = -40 + 80 u, y = -22 + 36 u, u 0 to 1
+part bowl blue
+plot curve w.6: x = -40 + 19.25 (u - sin(u)), y = -22 + 19.25 (1 - cos(u)), u 0 to 3.66
+part b1 grey
+circle: 0 -2 2
+part b2 coral
+circle: 0 -2 2
+put line at 0 0
+put bowl at 0 0
+put b1 at -40 -22
+put b2 at -40 -22
+let s = mod(t, 5)
+drive b2 x = 19.25 (min(1.2 s, 3.66) - sin(min(1.2 s, 3.66)))
+drive b2 y = 19.25 (1 - cos(min(1.2 s, 3.66)))
+drive b1 x = 80 min(1, (s / 3.9)^2)
+drive b1 y = 36 min(1, (s / 3.9)^2)
+= The curve drops first: bowl
+= The straight ramp loses: line
+
+# What does a matrix do to the plane?
+
+sketch
+part net blue
+let s = ease(clamp((t - 1) / 3, 0, 1))
+plot curve w.25: x = 8 (k + s (k + u) / 2), y = -8 (u + s (k + u) / 2) , u -2 to 2, k -2 to 2 step .5
+plot curve w.25: x = 8 (u + s (k + u) / 2), y = -8 (k + s (k + u) / 2) , u -2 to 2, k -2 to 2 step .5
+part eig coral
+plot curve w.8: x = 8 u (1 + s), y = -8 u (1 + s), u -2 to 2
+plot curve w.8: x = 8 u, y = 8 u, u -2 to 2
+put net at 0 0
+put eig at 0 0
+= These lines only stretch: eig
+
+# How does an electron leak through a wall?
+
+sketch
+part box
+cells: p' = -4 lap(q) + (abs(x) < 1) 5 q, q' = 4 lap(p) - (abs(x) < 1) 5 p, start p = exp(-((x + 18)^2 + y^2) / 40) cos(x), start q = exp(-((x + 18)^2 + y^2) / 40) sin(x), x -44 to 44, y -20 to 20, heat = p^2 + q^2, range 0 to .6, in night
+put box at 0 0
+= Some gets through: box
+
+# Where does Newton's method end up?
+
+sketch
+part map
+cells: a next = a - (a^3 - 3 a b^2 - 1) (a^2 - b^2) / (3 (a^2 + b^2)^2) - (3 a^2 b - b^3) 2 a b / (3 (a^2 + b^2)^2), b next = b - (3 a^2 b - b^3) (a^2 - b^2) / (3 (a^2 + b^2)^2) + (a^3 - 3 a b^2 - 1) 2 a b / (3 (a^2 + b^2)^2), start a = x / 14, start b = y / 14, every .3, grid 300, x -30 to 30, y -20 to 20, heat = .5 + atan2(b, a) / 6.2832, in wheel
+put map at 0 0
+= Three roots share the plane: map
+
+# How do spots grow on a leopard?
+
+sketch
+part skin
+cells: a' = .16 lap(a) - a b^2 + .035 (1 - a), b' = .08 lap(b) + a b^2 - .1 b, start a = 1, start b = noise(x / 5, y / 5) > .66, x -40 to 40, y -25 to 25, pace 600, heat = 3 b, from cream over gold to brown
+put skin at 0 0
+= Two chemicals chase each other: skin
+
+# What shape is a d orbital?
+
+sketch
+part d
+tilt 20
+turn 20 t
+surface: x = 9 abs(3 cosd(u)^2 - 1) sind(u) cosd(v), y = 9 abs(3 cosd(u)^2 - 1) sind(u) sind(v), z = 9 abs(3 cosd(u)^2 - 1) cosd(u), u 0 to 180, v 0 to 360, heat = 3 cosd(u)^2 > 1, from blue over cream to coral
+put d at 0 0
+= Two lobes and a ring: d
+
+# Why does a double pendulum go wild?
+
+sketch
+part rods blue
+motion d: a'' = (-27 sin(a) - 9 sin(a - 2 b) - 2 sin(a - b) (b'^2 + a'^2 cos(a - b))) / (3 - cos(2 a - 2 b)), b'' = 2 sin(a - b) (2 a'^2 + 18 cos(a) + b'^2 cos(a - b)) / (3 - cos(2 a - 2 b)), start 2.2 0 2.2 + .002 k 0, k 1 to 6, for 20
+plot curve w.6: x = (j > 0) 14 sin(d.a(t)) + (j > 1) 14 sin(d.b(t)), y = (j > 0) 14 cos(d.a(t)) + (j > 1) 14 cos(d.b(t)), j 0 to 2, heat = k / 6 in rainbow
+put rods at 0 0
+= Six near twins part ways: rods
+
+# How does a planet sweep its orbit?
+
+sketch
+part orbit grey
+motion p: x'' = -4000 x / (x^2 + y^2)^1.5, y'' = -4000 y / (x^2 + y^2)^1.5, start 36 0 0 6.6, for 20
+plot curve w.4: x = p.x(u), y = -p.y(u), u 0 to 12
+part area gold
+plot poly: x = u > 0 ? p.x(1.5 k + u - .01) : 0, y = u > 0 ? -p.y(1.5 k + u - .01) : 0, u 0 to .8, k 0 to 4, heat = k / 4 in dawn
+part sun coral
+circle: 0 0 3
+put area at 0 0
+put orbit at 0 0
+put sun at 0 0
+= Equal times, equal areas: area
+
+# How do rectangles find an area?
+
+sketch
+part bars blue
+let n = floor(4 + 2 clamp(2 t, 0, 20))
+plot poly: x = -36 + 72 (k + (u > 1 && u < 3)) / n, y = u < 2 && u > 0 ? 18 : 18 - 34 sin(3 (k + .5) / n), u 0 to 4, k 0 to n - 1
+part curve coral
+plot curve: x = -36 + 72 u, y = 18 - 34 sin(3 u), u 0 to 1
+put bars at 0 0
+put curve at 0 0
+= Thin bars add up: bars
+
+# How does a sphere flatten onto a plane?
+
+sketch
+part ball blue
+tilt 24
+turn 10 t
+surface: x = 12 sind(u) cosd(v), y = 12 sind(u) sind(v), z = 12 cosd(u), u 0 to 180, v 0 to 360, in ocean
+strand coral: x = 34 u cosd(45 k), y = 34 u sind(45 k), z = 12 - 24 u, u 0 to 1, r .3, k 0 to 7
+strand gold: x = 34 cosd(u), y = 34 sind(u), z = -12, u 0 to 360, r .4
+put ball at 0 0
+= Each point casts a shadow: ball
+
+# How do sides turn into a circle?
+
+sketch
+part poly blue
+let n = 3 + floor(clamp(t, 0, 9))
+plot curve: x = 22 cosd(360 k / n - 90), y = 22 sind(360 k / n - 90), k 0 to n
+part rim coral
+plot curve w.3: x = 22 cosd(u), y = 22 sind(u), u 0 to 360
+put rim at 0 0
+put poly at 0 0
+= More sides, nearer pi: poly

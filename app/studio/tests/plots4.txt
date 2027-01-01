@@ -1,0 +1,82 @@
+# How does a ripple spread?
+
+sketch
+part rings blue
+plot curve w.9: r = 14 mod(t + k, 5), u 0 to 360, k 0 to 4, fade = 1 - mod(t + k, 5) / 5
+put rings at 0 0
+= Waves: rings
+
+# How does the Doppler effect squeeze waves?
+
+sketch
+part waves blue
+plot curve w.9: x = -60 + 11 k + max(0, 20 (t - k)) cosd(u), y = max(0, 20 (t - k)) sind(u), u 0 to 360, steps 90, k 0 to 7, fade = t < k ? 0 : 1.15 - (t - k) / 3.4
+part car coral
+box: -6 -3 12 5
+circle dark: -3.4 2.4 1.7
+circle dark: 3.4 2.4 1.7
+drive car x = -60 + 11 min(t, 8)
+put waves at 0 0
+put car at 0 0
+= Close together: high note: waves 38 0
+= Stretched out: low note: waves -70 0
+
+# Why does the rod's other end get hot?
+
+sketch
+part bar
+plot poly flat: x = u < 1 ? k + 4.2 u : u < 2 ? k + 4.2 : u < 3 ? k + 4.2 (3 - u) : k, y = u < 1 ? -7 : u < 2 ? -7 + 14 (u - 1) : u < 3 ? 7 : 7 - 14 (u - 3), u 0 to 4, steps 4, k -48 to 48 step 4, heat = exp(-(k + 48) / (4 + 16 t)) from blue over cream over gold to red
+part flame gold
+flame: -46 18 9
+put flame at 0 0
+put bar at 0 0
+= Heat spreads along: bar 0 0
+
+# What is an electric field?
+
+sketch
+part field
+plot arrow w.7: x = 12 k + 5 (12 k + 32) / ((12 k + 32)^2 + (12 j)^2)^.5 u (1 - 0), y = 12 j + 5 (12 j) / ((12 k + 32)^2 + (12 j)^2)^.5 u, u 0 to 1, steps 1, k -5 to 5, j -3 to 3, heat = 30 / ((12 k + 32)^2 + (12 j)^2)^.5 from grey to coral
+part charge coral
+ball: 0 0 5
+put field at 0 0
+put charge at -32 0
+= Charge: charge
+= Weak far away: field 60 0
+
+# Why do planets speed up near the Sun?
+
+sketch
+let m = 45 t
+let e = m + 34.4 sind(m + 34.4 sind(m + 34.4 sind(m + 34.4 sind(m))))
+part orbit
+plot curve grey dash w.7: x = 50 cosd(u), y = 40 sind(u), u 0 to 360
+part swept sky
+plot poly: x = u < 0 ? 30 : 50 cosd(e - 28 / (1 - .6 cosd(e)) u), y = u < 0 ? 0 : 40 sind(e - 28 / (1 - .6 cosd(e)) u), u -.02 to 1, steps 60
+part sun gold
+ball: 0 0 6
+part planet blue
+ball: 0 0 3
+drive planet x = 50 cosd(e)
+drive planet y = 40 sind(e)
+put orbit at 0 0
+put swept at 0 0
+put sun at 30 0
+put planet at 0 0
+= Sun: sun
+= Same area every month: swept
+
+# How does a drop make a rainbow?
+
+sketch
+part drop sky
+circle: 0 0 30
+part light
+plot line gold w1.6: x = -80 + 57 u, y = -20, u 0 to min(1, t)
+part colours
+plot curve w1: x = u < 1 ? -23 + 51 u : u < 2 ? 28 - (42 + .6 k) (u - 1) : -14 - .6 k - 60 (u - 2), y = u < 1 ? -20 + (24 + 1.4 k) u : u < 2 ? 4 + 1.4 k + (22 - 1.2 k) (u - 1) : 26 + .2 k + (20 + 4 k) (u - 2), u 0 to 3 clamp((t - 1) / 3), steps 120, k 0 to 5, heat = k / 5 in rainbow
+put drop at 0 0
+put light at 0 0
+put colours at 0 0
+= White light: light
+= Each colour bends its own amount: colours

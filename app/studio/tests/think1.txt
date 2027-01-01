@@ -1,0 +1,47 @@
+# Read the classics | with a prepared mind
+> A.
+draw book A; person B below A; arrow A to B "read"
+> B.
+draw box Classics; box Shelf C
+
+# Engineers of thought | what are the parts?
+> A.
+draw box Blueprint "blueprint"; bridge B below Blueprint; arrow Blueprint to B "same structure"
+
+# Two builders | one method
+> A.
+draw engineer A; philosopher B right of A
+> B.
+draw bridge below A; brain below B
+
+# Read the classics | with a prepared mind
+> A.
+draw book above person B; arrow book to person B "read"; box "Classics" right of B; box "Shelf C" right of Classics
+
+# What can be doubted? | almost everything
+> A.
+draw philosopher; box "I see a table" right of philosopher; box "I think" below "I see a table"; arrow philosopher to "I see a table"; arrow philosopher to "I think"
+> B.
++ hide "I see a table"
+> C.
++ highlight "I think"
+
+# Price settles | buyers meet sellers
+> A.
+draw buyer A; seller B right of A; coin C between A and B
+> B.
++ C moves to B
+> C.
+draw apple D below C; arrow D to A "goods"
+
+# Two ships | which is the real one?
+> A.
+draw ship A blue; ship B grey right of A
+> B.
+draw plank C below A; arrow C to B "old planks"
+
+# Kant answers Hume | the mind sorts experience
+> A.
+draw Kant; Hume left of Kant; arrow Kant to Hume "reply"
+> B.
+draw box Experience below Hume; box Categories below Kant; arrow Experience to Categories

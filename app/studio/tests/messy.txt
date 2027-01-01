@@ -1,0 +1,27 @@
+Sure! Here is the score:
+**Force changes motion**
+Say: A push changes how a thing moves.
+F = ma (Newton's second law)
+Forces: weight 3 down; push 5 right
++ net force
+## Board 2: Solving it
+> We want x alone.
+Solve: 2x + 3 = 11
+1. subtract first
+* then divide
+grpah y = x^2 from -2 to 3
++ tangent at 1
+- derivative of x^3 = 3x^2
+### Wrong maths
+= (x+1)^2 = x^2 + 1
+= x^2 - 4 = (x-2)(x+2)
+hologram of a cat
+| Metal | Melts |
+|---|---|
+| Iron | 1538 |
+| Gold | 1064 |
+flowchart Rain → River → Flood
+```
+### Matrices
+A = [1 2; 3 4]
+$$\frac{a}{b} = c$$

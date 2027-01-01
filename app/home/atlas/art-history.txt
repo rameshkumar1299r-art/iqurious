@@ -1,0 +1,114 @@
+field: art-history
+name: Art history
+group: Arts and design
+about: Look hard at works of art and explain why they are so.
+near: visual-art, architecture, history, classics, cultural-studies, design
+
+## First steps | what a school leaver needs
+@ looking | Looking at art | Describe what you see before explaining it.
+topics: line; colour; composition; material; scale; description
+hours: 50
+* Ways of Seeing | John Berger | | main | MIT 4.602 | https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/readings/
+* A Short Guide to Writing About Art | Sylvan Barnet | 7th ed. | problems | MIT 4.602 | https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/readings/
+
+@ survey | Survey of world art | Place major works in time and region.
+topics: prehistory; antiquity; Asia; Africa; Americas; Europe; modern
+hours: 120
+* Art History | Marilyn Stokstad, Michael W. Cothren | | main | |
+* The Story of Art | E. H. Gombrich | | easier | |
+
+## Periods and regions | first and second year
+@ ancient | Ancient art | Interpret Egyptian, Near Eastern, Greek and Roman works.
+needs: survey
+topics: ritual; kingship; Greek sculpture; pottery; Roman images
+hours: 90
+* Greek Art | John Boardman | | main | |
+* The Power of Images in the Age of Augustus | Paul Zanker | 1988 | next | |
+
+@ medieval | Medieval art | Explain images made for worship and power.
+needs: survey
+topics: icons; manuscripts; mosaics; Romanesque; Gothic
+hours: 80
+* Early Medieval Art | Lawrence Nees | 2002 | main | |
+* Likeness and Presence | Hans Belting | 1994 | next | |
+
+@ renaissance | Renaissance art | Connect Italian and northern painting to patrons and ideas.
+needs: survey
+topics: perspective; patronage; workshops; Netherlandish painting; print
+hours: 100
+* Painting and Experience in Fifteenth-Century Italy | Michael Baxandall | 1972 | main | |
+* The Lives of the Artists | Giorgio Vasari | | classic | |
+
+@ baroque | Seventeenth and eighteenth centuries | Compare court, church and market art.
+needs: renaissance
+topics: Caravaggio; Dutch painting; academies; Salons; public museums
+hours: 80
+* The Art of Describing | Svetlana Alpers | 1983 | main | |
+* Art in Theory 1648-1815 | Charles Harrison, Paul Wood, Jason Gaiger (eds.) | 2000 | classic | MIT 4.601 | https://ocw.mit.edu/courses/4-601-introduction-to-art-history-fall-2018/pages/readings/
+
+@ modern | Modern art and mass culture | Explain modernism against photography and popular media.
+needs: survey
+topics: realism; Manet; avant-gardes; photography; abstraction; pop
+hours: 110
+* Modern Art and Modernism: A Critical Anthology | Francis Frascina, Charles Harrison (eds.) | | main | MIT 4.602 | https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/readings/
+* The Painter of Modern Life and Other Essays | Charles Baudelaire, ed. J. Mayne | | classic | MIT 4.601 | https://ocw.mit.edu/courses/4-601-introduction-to-art-history-fall-2018/pages/readings/
+* Conceptual Art: A Critical Anthology | Alexander Alberro, Blake Stimson (eds.) | | next | MIT 4.602 | https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/readings/
+
+@ contemporary | Contemporary art | Judge art since 1960 in its global market and politics.
+needs: modern
+topics: conceptual art; performance; installation; biennials; identity
+hours: 80
+* Art Since 1900 | Hal Foster, Rosalind Krauss, Yve-Alain Bois, Benjamin H. D. Buchloh | | main | |
+* Biennials and Beyond | Bruce Altshuler (ed.) | 2013 | next | MIT 4.609 | https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/readings/
+
+@ south-asian | South Asian art | Read temple, stupa, painting and modern art.
+needs: survey
+topics: Indus; Buddhist sites; temples; Mughal and Rajput painting; colonial and modern
+hours: 90
+* Indian Art | Partha Mitter | 2001 | main | |
+* The Art and Architecture of the Indian Subcontinent | J. C. Harle | 2nd ed., 1994 | next | |
+
+@ east-asian | East Asian art | Follow Chinese, Japanese and Korean traditions.
+needs: survey
+topics: bronzes; Buddhist art; ink painting; ceramics; prints
+hours: 80
+* The Arts of China | Michael Sullivan | | main | |
+* History of Japanese Art | Penelope E. Mason | | next | |
+
+@ islamic | Islamic art | Explain architecture, ornament and the arts of the book.
+needs: survey
+topics: mosques; calligraphy; ornament; courts; ceramics; painting
+hours: 80
+* The Art and Architecture of Islam 1250-1800 | Sheila S. Blair, Jonathan M. Bloom | 1994 | main | MIT 4.614 | https://ocw.mit.edu/courses/4-614-religious-architecture-and-islamic-cultures-fall-2002/pages/readings/
+* The Art and Architecture of Islam 650-1250 | Richard Ettinghausen, Oleg Grabar | 1987 | next | MIT 4.614 | https://ocw.mit.edu/courses/4-614-religious-architecture-and-islamic-cultures-fall-2002/pages/readings/
+
+@ african | African art | Interpret works with their uses and makers.
+needs: survey
+topics: ritual objects; courts; masquerade; colonial collecting; contemporary
+hours: 70
+* African Art in Transit | Christopher B. Steiner | 1994 | next | |
+* A History of Art in Africa | Monica Blackmun Visonà and others | | main | |
+
+## Methods and museums | third year
+@ methods | Methods and theory | Choose and defend a way of interpreting.
+needs: survey
+topics: style; iconography; social history; feminism; psychoanalysis; postcolonial
+hours: 100
+* The Art of Art History | Donald Preziosi (ed.) | | main | |
+* Meaning in the Visual Arts | Erwin Panofsky | 1955 | classic | |
+* Why Have There Been No Great Women Artists? | Linda Nochlin | 1971 | classic | |
+
+@ museums | Museums and curating | Ask who museums are for and plan a display.
+needs: looking
+topics: history of museums; display; ownership; audiences; controversy
+hours: 70
+* Civilizing Rituals: Inside Public Art Museums | Carol Duncan | 1995 | main | MIT 4.609 | https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/readings/
+* Whose Muse? | James Cuno (ed.) | 2004 | next | |
+
+## Research | masters and doctoral start
+@ research | Art historical research | Use objects and archives to make a new argument.
+needs: methods
+topics: connoisseurship; provenance; archives; historiography; writing
+hours: 300
+* The Books that Shaped Art History | Richard Shone, John-Paul Stonard (eds.) | 2013 | main | |
+* Critical Terms for Art History | Robert S. Nelson, Richard Shiff (eds.) | 2nd ed., 2003 | next | |

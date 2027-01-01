@@ -1,0 +1,135 @@
+# Placevalue 3482.56
+> We look at this one.
+placevalue 3482.56
+
+# Powers 2^8
+> We look at this one.
+powers 2^8
+
+# Powers 3^4
+> We look at this one.
+powers 3^4
+
+# Euclid 48 18
+> We look at this one.
+euclid 48 18
+
+# Areamodel (x+2)(x+3)
+> We look at this one.
+areamodel (x+2)(x+3)
+
+# Areamodel complete x^2+6x+2
+> We look at this one.
+areamodel complete x^2+6x+2
+
+# Areamodel x^2+x-6
+> We look at this one.
+areamodel x^2+x-6
+
+# Matmul 1 2; 3 4 x 5 6; 7 8
+> We look at this one.
+matmul 1 2; 3 4 x 5 6; 7 8
+
+# Mapping 1 -> a; 2 -> b; 3 -> b; 4 -> c
+> We look at this one.
+mapping 1 -> a; 2 -> b; 3 -> b; 4 -> c
+
+# Mapping Counting numbers, Even numbers: 1 -> 2; 2 -> 4; 3 -> 6; 4 -> 8
+> We look at this one.
+mapping Counting numbers, Even numbers: 1 -> 2; 2 -> 4; 3 -> 6; 4 -> 8
+
+# Righttriangle 35 hyp 10
+> We look at this one.
+righttriangle 35 hyp 10
+
+# Transversal 60
+> We look at this one.
+transversal 60
+
+# Segment (1,1) (5,4)
+> We look at this one.
+segment (1,1) (5,4)
+
+# Moveshape reflect x = 0
+> We look at this one.
+moveshape reflect x = 0
+
+# Moveshape rotate 90
+> We look at this one.
+moveshape rotate 90
+
+# Moveshape enlarge 2
+> We look at this one.
+moveshape enlarge 2
+
+# Moveshape translate 4 2
+> We look at this one.
+moveshape translate 4 2
+
+# Symmetry square
+> We look at this one.
+symmetry square
+
+# Symmetry hexagon
+> We look at this one.
+symmetry hexagon
+
+# Meanvalue x^2; 0 to 2
+> We look at this one.
+meanvalue x^2; 0 to 2
+
+# Accumulate x^2; 0 to 3
+> We look at this one.
+accumulate x^2; 0 to 3
+
+# Productrule
+> We look at this one.
+productrule
+
+# Slidingladder 5
+> We look at this one.
+slidingladder 5
+
+# Vectorfield -y, x
+> We look at this one.
+vectorfield -y, x
+
+# Vectorfield x, y
+> We look at this one.
+vectorfield x, y
+
+# Average 2 3 3 5 7
+> We look at this one.
+average 2 3 3 5 7
+
+# Deviation 2 4 4 4 5 5 7 9
+> We look at this one.
+deviation 2 4 4 4 5 5 7 9
+
+# Randomwalk 100
+> We look at this one.
+randomwalk 100
+
+# Montecarlo 2000
+> We look at this one.
+montecarlo 2000
+
+# Pigeonhole 10 9
+> We look at this one.
+pigeonhole 10 9
+
+# Cantor
+> We look at this one.
+cantor
+
+# Unitball
+> We look at this one.
+unitball
+
+# Manifold
+> We look at this one.
+manifold
+
+# Gramschmidt (3,1) (1.5,2.6)
+> We look at this one.
+gramschmidt (3,1) (1.5,2.6)

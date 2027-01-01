@@ -1,0 +1,111 @@
+# How does a sextant measure the height of the Sun?
+
+sketch
+let a = 20 + 12 sin(.8 t)
+part frame gold
+plot curve w2: x = 34 sind(u), y = -20 + 40 cosd(u), u -35 to 35
+plot curve w1.6: x = [-19.5, 0, 19.5][u], y = [12.8, -20, 12.8][u], u 0 to 2, joints 2
+part arm steel
+plot curve w2: x = 38 u sind(a), y = -20 + 42 u cosd(a), u 0 to 1
+part mirror sky
+plot curve w2.4: x = 6 u cosd(a), y = -20 - 6 u sind(a), u -1 to 1
+part ray coral
+plot arrow w1: x = -40 + 40 u, y = -20 - 24 (1 - u), u 0 to 1
+put frame at 0 0
+put arm at 0 0
+put mirror at 0 0
+put ray at 0 0
+= The arm turns the mirror: mirror
+= The scale reads the angle: frame
+
+# How does a random crowd of gas fill a room?
+
+sketch
+let open = ease(clamp((t - 1) / 5, 0, 1))
+part room grey
+plot curve w1.4: x = [-42, 42, 42, -42, -42][u], y = [-24, -24, 24, 24, -24][u], u 0 to 4, joints 4
+part gas blue
+plot dots r1: x = bounce((9 + 12 rand(k + 200)) t + 160 rand(k), -41, -23 + 64 open), y = bounce((8 + 12 rand(k + 300)) t + 92 rand(k + 50), -23, 23), k 0 to 140
+put room at 0 0
+put gas at 0 0
+= The gas spreads by chance alone: gas
+
+# Why does a stick look bent in water?
+
+sketch
+part water sky
+box: -44 0 88 28
+part stick wood
+plot curve w2: x = -28 + 28 u, y = -26 + 26 u, u 0 to 1
+part seen coral
+plot curve w2: x = 26 u, y = 15 u, u 0 to 1
+part real grey
+plot curve w.8 dashed: x = 26 u, y = 26 u, u 0 to 1
+put water at 0 0
+put stick at 0 0
+put real at 0 0
+put seen at 0 0
+= The part under water seems higher: seen
+= It is really here: real
+
+# How do three bodies share one orbit?
+
+sketch
+part path grey
+plot curve w.8: x = 34 sin(u) / (1 + cos(u)^2), y = 34 sin(u) cos(u) / (1 + cos(u)^2), u 0 to 6.283
+part stars gold
+plot poly: x = 34 sin(t + 2.094 k) / (1 + cos(t + 2.094 k)^2) + 3 cosd(u), y = 34 sin(t + 2.094 k) cos(t + 2.094 k) / (1 + cos(t + 2.094 k)^2) + 3 sind(u), u 0 to 360, k 0 to 2
+put path at 0 0
+put stars at 0 0
+= Three equal stars chase one path: stars
+
+# What does curl measure?
+
+sketch
+let w = 40 t
+part flow blue
+plot arrow w.8: x = 8 i - 3 j / 3.2 u + 0 u, y = 8 j + 3 i / 3.2 u, u 0 to 1, i -4 to 4, j -3 to 3
+part wheel coral
+plot curve w1.8: x = 7 u cosd(w + 60 k), y = 7 u sind(w + 60 k), u -1 to 1, k 0 to 2
+put flow at 0 0
+put wheel at 0 0
+= The flow turns the paddle: wheel
+
+# How does a spider's web carry a load?
+
+sketch
+part spokes grey
+plot curve w.9: x = 32 u cosd(30 k), y = 26 u sind(30 k), u 0 to 1, k 0 to 11
+part spiral blue
+plot curve w.7: x = 30 u / 2160 cosd(u) (1 - .08 abs(sind(6 u))), y = 24 u / 2160 sind(u) (1 - .08 abs(sind(6 u))), u 200 to 2160
+part fly navy
+circle: 0 0 2.4
+put spokes at 0 0
+put spiral at 0 0
+put fly at 12 7
+= Spokes carry the weight: spokes
+= The spiral stretches: spiral
+
+# What is the shape of e to the i t?
+
+sketch
+part axis grey
+plot curve w.8: x = u, y = 0, z = 0, u -36 to 36
+part helix coral
+plot curve w2: x = -34 + 68 u, y = 12 cos(18.85 u - 2 t), z = 12 sin(18.85 u - 2 t), u 0 to 1
+part shadow blue
+plot curve w1: x = -34 + 68 u, y = 0, z = 12 sin(18.85 u - 2 t) , u 0 to 1
+tilt 20
+turn 25
+put axis at 0 0
+put helix at 0 0
+put shadow at 0 0
+= One turning point, drawn through time: helix
+
+# How does heat leave a hot plate?
+
+sketch
+part plate steel
+cells: a' = 6 lap(a), start a = x^2 + y^2 < 60, x -40 to 40, y -24 to 24, pace 6, heat = a, from navy over coral to gold
+put plate at 0 0
+= Heat runs from hot to cold: plate

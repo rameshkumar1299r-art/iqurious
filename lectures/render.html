@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Lecture renderer</title>
+<style>html,body{margin:0;background:#fff}canvas{display:block;width:960px;height:540px}</style></head>
+<body>
+<canvas id="cv" width="1920" height="1080"></canvas>
+<script type="module">
+// The encoder: draws a block frame by frame with the same runner the player uses,
+// encodes H.264 with WebCodecs, muxes MP4, and posts it to the server (tools/render.mjs drives this page).
+import { Lecture } from './lib/runner.js';
+import { Muxer, ArrayBufferTarget } from './vendor/mp4-muxer.mjs';
+const cv = document.getElementById('cv'), g = cv.getContext('2d');   // alpha on: grayscale text antialiasing (no colour fringes in video)
+// ?scale=2 draws the 1920×1080 design at 3840×2160 (4K); 4/3 gives 2560×1440
+const S = +(new URLSearchParams(location.search).get('scale') || 1);
+cv.width = Math.round(1920 * S); cv.height = Math.round(1080 * S);
+const lec = new Lecture('./', (new URLSearchParams(location.search).get('ch') || 'demo-ch1') + '/');
+await lec.load({ scale: S });
+window.__lec = lec;
+
+window.renderBlock = async (i, o = {}) => {
+  const b = lec.blocks[i], fps = lec.cfg.fps, W = cv.width, H = cv.height;
+  const codec = o.codec || 'avc1.64002A';
+  const bitrate = o.bitrate || 10e6, gop = o.gop || fps * 2;
+  const muxer = new Muxer({ target: new ArrayBufferTarget(), video: { codec: 'avc', width: W, height: H, frameRate: fps }, fastStart: 'in-memory' });
+  let err = null;
+  const enc = new VideoEncoder({ output: (ch, meta) => muxer.addVideoChunk(ch, meta), error: e => { err = e; } });
+  const cf = { codec, width: W, height: H, bitrate, bitrateMode: 'variable', framerate: fps, latencyMode: 'quality', avc: { format: 'avc' } };
+  const hw = await VideoEncoder.isConfigSupported({ ...cf, hardwareAcceleration: 'prefer-hardware' }).catch(() => null);
+  enc.configure(hw && hw.supported ? { ...cf, hardwareAcceleration: 'prefer-hardware' } : cf);
+  const t0 = performance.now();
+  const n = o.frames ?? b.frames;
+  for (let f = 0; f < n; f++) {
+    lec.frame(g, i, f / fps);
+    const vf = new VideoFrame(cv, { timestamp: Math.round(f * 1e6 / fps), duration: Math.round(1e6 / fps) });
+    enc.encode(vf, { keyFrame: f % gop === 0 }); vf.close();
+    if (enc.encodeQueueSize > 6) await new Promise(r => { const f = () => { if (enc.encodeQueueSize <= 3) { enc.removeEventListener("dequeue", f); r(); } }; enc.addEventListener("dequeue", f); });
+    if (err) throw err;
+    if (o.progress && f % 60 === 0) console.log(`progress ${b.id} ${f}/${n}`);
+  }
+  await enc.flush(); muxer.finalize(); enc.close();
+  const buf = muxer.target.buffer;
+  const r = await fetch('/__save?name=' + encodeURIComponent(o.name || b.id + '.mp4'), { method: 'POST', body: buf });
+  if (!r.ok) throw new Error('save failed');
+  return { id: b.id, frames: n, ms: Math.round(performance.now() - t0), bytes: buf.byteLength };
+};
+
+// a still frame as PNG data (for checks); spec time may be a number or a cue
+window.still = (i, spec, scale = 1) => {
+  const b = lec.blocks[i]; const t = typeof spec === 'number' ? spec : b.tl.c(spec);
+  lec.frame(g, i, Math.max(0, Math.min(b.dur - 1e-3, t)));
+  if (scale === 1) return cv.toDataURL('image/png');
+  const c2 = document.createElement('canvas'); c2.width = cv.width * scale; c2.height = cv.height * scale;
+  const g2 = c2.getContext('2d'); g2.imageSmoothingQuality = 'high'; g2.drawImage(cv, 0, 0, c2.width, c2.height);
+  return c2.toDataURL('image/png');
+};
+// a contact sheet: cols x rows small frames of one block, each labelled with its time
+window.sheet = (i, times, cols = 3, w = 640) => {
+  const b = lec.blocks[i], h = Math.round(w * 9 / 16), rows = Math.ceil(times.length / cols), pad = 26;
+  const c2 = document.createElement('canvas'); c2.width = cols * w; c2.height = rows * (h + pad);
+  const g2 = c2.getContext('2d'); g2.fillStyle = '#F2F2F4'; g2.fillRect(0, 0, c2.width, c2.height);
+  times.forEach((spec, k) => {
+    const t = typeof spec === 'number' ? spec : b.tl.c(spec);
+    lec.frame(g, i, Math.max(0, Math.min(b.dur - 1e-3, t)));
+    const x = (k % cols) * w, y = Math.floor(k / cols) * (h + pad);
+    g2.drawImage(cv, x + 2, y + 2, w - 4, h - 4);
+    g2.fillStyle = '#1D1D1F'; g2.font = '500 15px Geist, sans-serif'; g2.fillText(`${b.id}  t=${t.toFixed(2)}s  ${typeof spec === 'string' ? spec : ''}`, x + 8, y + h + 18);
+  });
+  return c2.toDataURL('image/png');
+};
+window.info = () => lec.blocks.map((b, i) => ({ i, id: b.id, dur: b.dur, frames: b.frames, stale: b.stale, placeholder: !!(b.mod && b.mod.placeholder), cues: b.tl.cues, lines: b.tl.lines.map(l => [l.t0, l.t1]) }));
+window.ready = true;
+// worker mode (?worker=name): another device pulls blocks from the coordinator (tools/render.mjs --workers) until none are left
+const WK = new URLSearchParams(location.search).get('worker');
+if (WK) {
+  const say = t => { document.body.insertAdjacentHTML('beforeend', ''); document.getElementById('wk').textContent = t; };
+  document.body.insertAdjacentHTML('afterbegin', '<pre id="wk" style="font:16px monospace;margin:8px"></pre>');
+  let n = 0;
+  for (;;) {
+    const r = await fetch('/__job?w=' + WK); if (r.status === 204) { say(WK + ': waiting for work. done ' + n); await new Promise(r => setTimeout(r, 3000)); continue; }
+    const j = await r.json(); say(WK + ': rendering ' + j.name + ' (done ' + n + ')');
+    try {
+      const sup = await VideoEncoder.isConfigSupported({ codec: j.codec, width: cv.width, height: cv.height, bitrate: j.bitrate, framerate: lec.cfg.fps });
+      if (!sup.supported) throw new Error('this device cannot encode ' + j.codec + ' at ' + cv.width + 'x' + cv.height);
+      await renderBlock(j.i, { name: j.name, bitrate: j.bitrate, codec: j.codec }); n++;
+      await fetch('/__done?w=' + WK + '&id=' + j.id);
+    } catch (e) { await fetch('/__fail?w=' + WK + '&id=' + j.id + '&msg=' + encodeURIComponent(String(e))); say(WK + ': stopped: ' + e); throw e; }
+  }
+}
+</script>
+</body>
+</html>

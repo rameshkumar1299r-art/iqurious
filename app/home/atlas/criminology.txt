@@ -1,0 +1,125 @@
+field: criminology
+name: Criminology
+group: Law and government
+about: Study why crime happens and how societies respond to it.
+near: sociology, law, social-work, psychology, public-policy
+
+## First steps | crime and how we count it
+@ intro | Introduction to criminology | Question common beliefs about crime.
+topics: defining crime; history of the field; media images; offenders and victims; justice agencies
+hours: 70
+* The Oxford Handbook of Criminology | Alison Liebling, Shadd Maruna, Lesley McAra |  | next | LSE LL272 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL272.htm
+* Criminology | Tim Newburn |  | main | LSE LL272 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL272.htm
+* Criminology: A Very Short Introduction | Tim Newburn |  | easier |  | 
+
+@ justice-system | Criminal justice system | Follow a case from arrest to release.
+topics: police; prosecution; courts; sentencing; prisons; probation
+hours: 70
+* The Criminal Process | Andrew Ashworth, Mike Redmayne |  | next | LSE LL233 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL233.htm
+* The American System of Criminal Justice | George F. Cole, Christopher E. Smith, Christina DeJong |  | main |  | 
+
+## Core | theory and evidence
+@ theory | Criminological theory | Compare explanations of offending.
+needs: intro
+topics: classical school; biological and psychological views; strain; learning; control; labelling; critical theory
+hours: 100
+* Vold's Theoretical Criminology | Jeffrey B. Snipes, Thomas J. Bernard, Rick Trinkner | 9th ed., 2024 | main | Maryland CCJS 454 | https://ccjs.umd.edu/sites/ccjs.umd.edu/files/syllabi/CCJS454%20Fall%202024%20%28Velez%29.pdf
+* Causes of Delinquency | Travis Hirschi | 1969 | classic |  | 
+* Outsiders | Howard S. Becker | 1963 | classic | MIT 15.968 | https://ocw.mit.edu/courses/15-968-the-sociology-of-strategy-spring-2005/pages/readings/
+
+@ methods | Criminological methods | Collect and judge crime data.
+needs: intro
+topics: police figures; victim surveys; self-report; fieldwork; experiments; ethics
+hours: 90
+* Fundamentals of Research in Criminology and Criminal Justice | Ronet D. Bachman, Russell K. Schutt |  | main |  | 
+* Understanding Criminological Research | Chris Crowther-Dowey, Pete Fussey |  | next |  | 
+
+@ statistics | Statistics for criminology | Analyse offending data.
+needs: methods
+topics: rates; distributions; sampling; tests; regression
+hours: 80
+* Statistics in Criminal Justice | David Weisburd, Chester Britt |  | main |  | 
+* Fundamentals of Statistics for the Social and Behavioral Sciences | Howard T. Tokunaga |  | easier |  | 
+* OpenIntro Statistics | David Diez, Mine Çetinkaya-Rundel, Christopher Barr | 4th ed., 2019 | free |  | 
+
+@ policing | Policing | Assess what police do and what works.
+needs: justice-system
+topics: history; discretion; legitimacy; hot spots; community policing; accountability
+hours: 80
+* The Politics of the Police | Benjamin Bowling, Robert Reiner, James Sheptycki |  | main |  | 
+* Policing Problem Places | Anthony A. Braga, David L. Weisburd | 2010 | next |  | 
+
+@ punishment | Punishment and prisons | Argue about why and how to punish.
+needs: justice-system
+topics: theories of punishment; sentencing; imprisonment; prison life; alternatives; reentry
+hours: 80
+* Punishment and Modern Society | David Garland | 1990 | main | LSE LL4CL | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL4CL.htm
+* The Society of Captives | Gresham M. Sykes | 1958 | classic |  | 
+* Discipline and Punish | Michel Foucault | 1975 | classic | MIT 21A.859J | https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/
+* The Culture of Control | David Garland | 2001 | next |  | 
+
+@ victimology | Victims | Understand harm and the needs of victims.
+needs: intro
+topics: victim surveys; risk; repeat victimisation; support services; restorative justice; rights
+hours: 60
+* Victimology | Sandra Walklate |  | main |  | 
+* Changing Lenses | Howard Zehr | 1990 | next |  | 
+
+@ youth | Youth crime | Explain offending over childhood and adolescence.
+needs: theory
+topics: age-crime curve; risk factors; gangs; youth justice; desistance
+hours: 70
+* Youth and Crime | John Muncie |  | main |  | 
+* Shared Beginnings, Divergent Lives | John H. Laub, Robert J. Sampson | 2003 | next |  | 
+
+## Specialisms | focus areas
+@ psychology-crime | Criminal psychology | Explain individual differences in offending.
+needs: theory, psychology/introduction
+topics: development; personality; psychopathy; violence; assessment; rehabilitation
+hours: 70
+* The Psychology of Criminal Conduct | James Bonta, D. A. Andrews |  | main |  | 
+* Introduction to Forensic Psychology | Curt R. Bartol, Anne M. Bartol |  | easier |  | 
+
+@ forensics | Forensic science basics | Know what physical evidence can show.
+needs: justice-system
+topics: crime scenes; fingerprints; DNA; trace evidence; error rates; court use
+hours: 60
+* Criminalistics: An Introduction to Forensic Science | Richard Saferstein |  | main |  | 
+* Forensic Science | Andrew R. W. Jackson, Julie M. Jackson |  | next |  | 
+
+@ prevention | Crime prevention | Reduce chances for crime.
+needs: theory
+topics: situational prevention; routine activities; design; early intervention; evaluation
+hours: 60
+* Environmental Criminology and Crime Analysis | Richard Wortley, Michael Townsley |  | main |  | 
+* Great American City | Robert J. Sampson | 2012 | next |  | 
+
+@ corporate-organised | White-collar and organised crime | Explain crimes of the powerful and networks.
+needs: theory
+topics: fraud; corporate harm; corruption; organised groups; trafficking; regulation
+hours: 70
+* White Collar Crime | Edwin H. Sutherland | 1949 | classic |  | 
+* Trusted Criminals | David O. Friedrichs |  | main |  | 
+* The Sicilian Mafia | Diego Gambetta | 1993 | next | LSE GV4A8 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV4A8.htm
+
+@ cybercrime | Cybercrime | Explain online offending and responses.
+needs: theory
+topics: hacking; fraud; harassment; dark markets; digital evidence; law
+hours: 50
+* Cybercrime and Society | Majid Yar, Kevin F. Steinmetz |  | main |  | 
+* Principles of Cybercrime | Jonathan Clough |  | next |  | 
+
+## Research | graduate study
+@ advanced-methods | Advanced methods | Model criminal careers and evaluate policy.
+needs: statistics
+topics: longitudinal data; trajectory models; experiments; quasi-experiments; spatial analysis; review
+hours: 130
+* Handbook of Quantitative Criminology | Alex R. Piquero, David Weisburd | 2010 | main |  | 
+* Experimental and Quasi-Experimental Designs for Generalized Causal Inference | William R. Shadish, Thomas D. Cook, Donald T. Campbell | 2002 | next |  | 
+
+@ research | Criminology research | Complete an original study.
+needs: advanced-methods, theory
+topics: question; ethics; access; analysis; writing
+hours: 300
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Doing Research on Crime and Justice | Roy D. King, Emma Wincup |  | next |  | 

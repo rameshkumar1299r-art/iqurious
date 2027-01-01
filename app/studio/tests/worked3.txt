@@ -1,0 +1,20 @@
+integrate e^x sin x
+integrate (3x^2+2)/((x-1)(x^2+4))
+integrate sin^2 x cos^3 x
+solve y'' + 5y' + 6y = 0, y(0)=1, y'(0)=0
+solve dy/dx + 2y = 6, y(0) = 1
+dy/dx = x/y, y(0)=2
+solve 2 sin^2 x - sin x - 1 = 0 for 0 <= x <= 2pi
+solve cos(2x) = 0.5, 0 <= x <= 360
+solve ln x + ln(x-2) = ln 3
+solve e^(2x) - 3e^x + 2 = 0
+solve |x-1| = 2x
+solve |2x+1| < 5
+divide x^4+1 by x^2+x+1
+is (x-2) a factor of x^3 - 3x^2 + 4
+prove by induction that 1^2+2^2+...+n^2 = n(n+1)(2n+1)/6
+A ball is dropped from a height of 20 m. What is its final speed?
+A 1200 kg car brakes from 72 km/h and comes to rest in 50 m. Find the braking force.
+A heater draws 5 A from a 230 V supply. How much energy does it use in 2 minutes?
+Calculate the volume of 2 mol of gas at 27 °C and 100 kPa.
+Find the current when a 12 V battery is connected to a 4 ohm resistor.

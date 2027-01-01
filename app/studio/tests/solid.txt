@@ -1,0 +1,43 @@
+# Earth | cut
+> The Earth is a ball.
+plate Earth in 3D
++ cut open
++ Outer core
++ hide names
+
+# Bearing | apart
+> A bearing.
+plate Bearing in 3D
++ Inner ring
++ take apart
+
+# Motor | turn
+> A motor.
+plate Electric motor in 3D
++ Coil
++ turn 180
+
+# Battery | names off
+> A cell.
+plate Battery in 3D
++ hide names
+
+# Drawn from nothing | a table lamp
+> Any object can be written.
+sketch
+view 30 18
+floor
+cylinder dark: 0 0 0 .8 .1
+rod grey w.08: 0 0 .1, 0 0 1.6
+cone orange hollow: 0 0 1.5 .9 .8
+ball yellow glow: 0 0 1.65 .2
+= Base: 0 -.8 .05
+= Stem: 0 -.08 .8
+= Shade: -.4 -.5 1.8
+= Bulb: 0 -.2 1.65
+
+# Earth | together
+> Back.
+plate Earth in 3D
++ take apart
++ together

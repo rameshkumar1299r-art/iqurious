@@ -1,0 +1,135 @@
+field: earth-science
+name: Earth Science
+group: Natural sciences
+about: Read the history and workings of the planet from its rocks.
+near: climate-science, physics, chemistry, ecology, astronomy
+
+## Groundwork | school to first year
+
+@ intro-geology | Introductory Geology | Explain how rocks, plates and surface processes shape Earth.
+topics: Earth structure; minerals; rock cycle; plate tectonics; geologic time; surface processes
+hours: 90
+* Understanding Earth | John Grotzinger, Thomas Jordan | 2006 | main | MIT 12.001 | https://ocw.mit.edu/courses/12-001-introduction-to-geology-fall-2013/pages/syllabus/
+* Earth: Portrait of a Planet | Stephen Marshak |  | easier |  | 
+
+@ field-skills | Field Geology | Map rocks and record observations outdoors.
+needs: intro-geology
+topics: field notebooks; compass clinometer; logging; geological maps; cross sections; safety
+hours: 80
+* Geological Field Techniques | Angela Coe | 2010 | main |  | 
+* Geology in the Field | Robert Compton |  | next |  | 
+
+## Core geology | first and second year
+
+@ mineralogy | Mineralogy | Identify minerals and explain their structures.
+needs: intro-geology, chemistry/general-chemistry
+topics: crystallography; bonding; physical properties; optical methods; silicates; phase stability
+hours: 100
+* Manual of Mineralogy | Cornelis Klein, Cornelius Hurlbut | 21st ed., 1993 | main | MIT 12.108 | https://ocw.mit.edu/courses/12-108-structure-of-earth-materials-fall-2004/pages/syllabus/
+* An Introduction to Mineral Sciences | Andrew Putnis | 1992 | next | MIT 12.108 | https://ocw.mit.edu/courses/12-108-structure-of-earth-materials-fall-2004/pages/syllabus/
+* An Introduction to the Rock-Forming Minerals | W. A. Deer, R. A. Howie, J. Zussman |  | next | MIT 12.108 | https://ocw.mit.edu/courses/12-108-structure-of-earth-materials-fall-2004/pages/syllabus/
+
+@ sedimentology | Sedimentology and Stratigraphy | Read past environments from layered rocks.
+needs: intro-geology
+topics: sediment transport; sedimentary structures; facies; diagenesis; correlation; sequences
+hours: 90
+* Sedimentology and Stratigraphy | Gary Nichols | 2nd ed., 2009 | main |  | 
+* Principles of Sedimentology and Stratigraphy | Sam Boggs |  | next |  | 
+
+@ structural | Structural Geology | Interpret folds and faults and the forces behind them.
+needs: intro-geology, physics/mechanics
+topics: stress; strain; fractures; faults; folds; shear zones
+hours: 90
+* Structural Geology | Robert Twiss, Eldridge Moores | 1992 | main | MIT 12.113 | https://ocw.mit.edu/courses/12-113-structural-geology-fall-2005/pages/syllabus/
+* Structural Geology | Haakon Fossen | 2nd ed., 2016 | easier |  | 
+
+@ paleontology | Palaeontology | Use fossils to reconstruct past life and time.
+needs: intro-geology
+topics: fossilisation; major groups; evolution; extinctions; biostratigraphy; palaeoecology
+hours: 70
+* Introduction to Paleobiology and the Fossil Record | Michael Benton, David Harper |  | main |  | 
+* Bringing Fossils to Life: An Introduction to Paleobiology | Donald Prothero |  | easier |  | 
+
+@ geomorphology | Geomorphology | Explain how landscapes form and change.
+needs: intro-geology
+topics: weathering; hillslopes; rivers; glaciers; coasts; dating surfaces
+hours: 70
+* Geomorphology: The Mechanics and Chemistry of Landscapes | Robert Anderson, Suzanne Anderson | 2010 | main |  | 
+* Key Concepts in Geomorphology | Paul Bierman, David Montgomery |  | easier |  | 
+
+## Intermediate | second and third year
+
+@ petrology | Igneous and Metamorphic Petrology | Infer how crystalline rocks formed.
+needs: mineralogy, physics/thermodynamics
+topics: melting; crystallisation; phase diagrams; magma series; metamorphic facies; pressure temperature paths
+hours: 100
+* Principles of Igneous and Metamorphic Petrology | John Winter | 2nd ed. | main |  | 
+* Principles of Igneous and Metamorphic Petrology | Anthony Philpotts, Jay Ague | 2nd ed., 2009 | next |  | 
+
+@ geochemistry | Geochemistry | Use elements and isotopes to trace Earth processes.
+needs: mineralogy
+topics: thermodynamics; aqueous chemistry; trace elements; stable isotopes; radiometric dating; cycles
+hours: 100
+* Geochemistry: Pathways and Processes | Harry McSween, Steven Richardson, Maria Uhle | 2003 | main | MIT 12.479 | https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/pages/syllabus/
+* Using Geochemical Data | Hugh Rollinson | 1993 | problems | MIT 12.479 | https://ocw.mit.edu/courses/12-479-trace-element-geochemistry-spring-2013/pages/syllabus/
+* Geochemistry | William White |  | next |  | 
+
+@ geophysics | Geophysics | Probe the interior using gravity, magnetism and waves.
+needs: intro-geology, physics/electromagnetism, mathematics/multivariable-calculus
+topics: gravity; magnetism; seismic waves; heat flow; dating; rheology
+hours: 110
+* Fundamentals of Geophysics | William Lowrie |  | main | MIT 12.002 | https://ocw.mit.edu/courses/12-002-physics-and-chemistry-of-the-terrestrial-planets-fall-2008/pages/syllabus/
+* Geodynamics | Donald Turcotte, Gerald Schubert | 3rd ed., 2014 | next |  | 
+
+@ tectonics | Global Tectonics | Explain how plates create oceans and mountains.
+needs: structural
+topics: ridges; subduction; collision; rifts; plate kinematics; driving forces
+hours: 60
+* Global Tectonics | Philip Kearey, Keith Klepeis, Frederick Vine | 3rd ed., 2009 | main |  | 
+* Plate Tectonics: How It Works | Allan Cox, Robert Hart | 1986 | classic |  | 
+
+@ gis | Mapping and Remote Sensing | Analyse spatial data from satellites and surveys.
+needs: intro-geology
+topics: coordinates; map layers; imagery; spectral analysis; elevation models; spatial queries
+hours: 70
+* Geographic Information Science and Systems | Paul Longley, Michael Goodchild, David Maguire, David Rhind |  | main |  | 
+* Remote Sensing and Image Interpretation | Thomas Lillesand, Ralph Kiefer, Jonathan Chipman |  | next |  | 
+
+## Applied and specialist | third and fourth year
+
+@ hydrogeology | Hydrogeology | Predict how groundwater flows and carries contaminants.
+needs: sedimentology, mathematics/differential-equations
+topics: porosity; Darcy law; wells; aquifer tests; water chemistry; contaminant transport
+hours: 90
+* Applied Hydrogeology | C. W. Fetter | 4th ed. | main |  | 
+* Groundwater | R. Allan Freeze, John Cherry | 1979 | classic |  | 
+
+@ seismology | Seismology | Locate earthquakes and image the interior.
+needs: geophysics, mathematics/differential-equations
+topics: elasticity; wave types; ray theory; surface waves; source mechanisms; hazard
+hours: 100
+* An Introduction to Seismology, Earthquakes, and Earth Structure | Seth Stein, Michael Wysession | 2003 | main |  | 
+* Introduction to Seismology | Peter Shearer |  | next |  | 
+
+@ volcanology | Volcanology | Explain eruptions and judge their hazards.
+needs: petrology
+topics: magma properties; eruption styles; lava; pyroclastic flows; monitoring; hazards
+hours: 60
+* Volcanoes | Peter Francis, Clive Oppenheimer | 2nd ed., 2003 | main |  | 
+* Volcanism | Hans-Ulrich Schmincke | 2004 | next |  | 
+
+@ resources | Ore and Energy Resources | Explain where metals and fuels accumulate.
+needs: petrology, sedimentology, geochemistry
+topics: ore fluids; magmatic deposits; hydrothermal deposits; source rocks; traps; sustainability
+hours: 80
+* Introduction to Ore-Forming Processes | Laurence Robb | 2005 | main |  | 
+* Elements of Petroleum Geology | Richard Selley, Stephen Sonnenberg |  | next |  | 
+
+## Research methods | toward original work
+
+@ geodata | Earth Data Analysis | Invert and interpret noisy geological measurements.
+needs: geophysics, mathematics/linear-algebra, statistics/probability
+topics: time series; spatial statistics; least squares; inverse theory; uncertainty; computing
+hours: 90
+* Geophysical Data Analysis: Discrete Inverse Theory | William Menke |  | main |  | 
+* MATLAB Recipes for Earth Sciences | Martin Trauth |  | easier |  | 

@@ -1,0 +1,526 @@
+# maths
+place value
+rounding
+negative numbers
+order of operations
+powers and exponents
+square root
+scientific notation
+fractions
+decimals
+percentages
+ratio and proportion
+prime factorisation
+greatest common divisor
+least common multiple
+divisibility
+linear equation
+quadratic formula
+completing the square
+simultaneous equations
+inequalities
+absolute value
+polynomial division
+factorising
+binomial theorem
+arithmetic sequence
+geometric series
+sigma notation
+logarithm
+exponential growth
+exponential decay
+compound interest
+function
+inverse function
+composite function
+domain and range
+piecewise function
+transformations of graphs
+asymptotes
+parabola
+ellipse
+hyperbola
+circle theorems
+angles in a triangle
+parallel lines and a transversal
+similar triangles
+congruent triangles
+pythagorean theorem
+sine rule
+cosine rule
+sine cosine tangent
+unit circle
+trig identities
+radians
+area of a circle
+area of a trapezium
+surface area
+volume
+reflection
+rotation
+translation
+enlargement
+symmetry
+tessellation
+coordinate plane
+distance between two points
+midpoint
+gradient of a line
+limits
+continuity
+derivative
+chain rule
+product rule
+maximum and minimum
+optimisation
+related rates
+mean value theorem
+integration
+fundamental theorem of calculus
+integration by parts
+volume of revolution
+arc length
+improper integral
+taylor series
+fourier series
+differential equation
+slope field
+partial derivatives
+gradient vector
+directional derivative
+lagrange multipliers
+double integral
+line integral
+green's theorem
+stokes theorem
+divergence theorem
+curl
+divergence
+vector field
+vector addition
+dot product
+cross product
+matrix multiplication
+determinant
+inverse matrix
+gaussian elimination
+linear transformation
+eigenvalues
+basis
+span
+linear independence
+rank and nullity
+least squares
+gram schmidt
+singular value decomposition
+complex numbers
+euler's formula
+roots of unity
+mandelbrot set
+sets
+venn diagram
+truth table
+logical implication
+quantifiers
+proof by induction
+proof by contradiction
+pigeonhole principle
+permutations
+combinations
+graph theory
+euler path
+tree
+group theory
+symmetry group
+ring
+homomorphism
+topology
+mobius strip
+torus
+knot
+manifold
+metric space
+open set
+cantor set
+countable infinity
+probability
+conditional probability
+bayes theorem
+random variable
+expected value
+variance
+standard deviation
+normal distribution
+binomial distribution
+poisson distribution
+central limit theorem
+law of large numbers
+confidence interval
+hypothesis test
+p value
+correlation
+linear regression
+box plot
+histogram
+mean median mode
+markov chain
+random walk
+monte carlo
+golden ratio
+fibonacci
+pascal's triangle
+modular arithmetic
+euclidean algorithm
+chinese remainder theorem
+# physics
+displacement and distance
+speed and velocity
+acceleration
+free fall
+projectile motion
+newton's first law
+newton's second law
+newton's third law
+free body diagram
+friction
+tension
+inclined plane
+circular motion
+centripetal force
+gravity
+orbits
+kepler's laws
+escape velocity
+work
+kinetic energy
+potential energy
+conservation of energy
+power
+momentum
+impulse
+collision
+centre of mass
+torque
+moment of inertia
+angular momentum
+gyroscope
+rolling
+simple harmonic motion
+pendulum
+resonance
+damping
+waves
+transverse wave
+longitudinal wave
+superposition
+interference
+diffraction
+standing waves
+doppler effect
+beats
+sound
+decibels
+reflection of light
+refraction
+snell's law
+total internal reflection
+lens
+mirror
+dispersion
+polarisation
+diffraction grating
+thin film
+double slit experiment
+photoelectric effect
+wave particle duality
+uncertainty principle
+schrodinger equation
+particle in a box
+quantum tunnelling
+hydrogen atom
+atomic orbitals
+electron spin
+energy levels
+emission spectrum
+blackbody radiation
+nuclear fission
+nuclear fusion
+radioactive decay
+alpha beta gamma
+half life
+binding energy
+standard model
+quarks
+special relativity
+time dilation
+length contraction
+lorentz transformation
+mass energy
+general relativity
+spacetime curvature
+black hole
+gravitational waves
+big bang
+temperature
+heat transfer
+conduction
+convection
+radiation
+specific heat
+latent heat
+phase change
+ideal gas law
+kinetic theory
+first law of thermodynamics
+second law of thermodynamics
+entropy
+carnot cycle
+heat engine
+refrigerator
+pressure
+hydrostatic pressure
+archimedes principle
+pascal's principle
+bernoulli
+viscosity
+surface tension
+continuity equation
+stress and strain
+hooke's law
+young's modulus
+electric charge
+coulomb's law
+electric field
+electric potential
+gauss's law
+capacitor
+current
+resistance
+ohm's law
+series circuit
+parallel circuit
+kirchhoff's laws
+rc circuit
+lc circuit
+magnetic field
+lorentz force
+right hand rule
+solenoid
+faraday's law
+lenz's law
+generator
+motor
+transformer
+alternating current
+maxwell's equations
+electromagnetic wave
+electromagnetic spectrum
+semiconductor
+pn junction
+transistor
+laser
+superconductivity
+units and dimensions
+significant figures
+# computing
+bits and bytes
+binary numbers
+hexadecimal
+binary addition
+two's complement
+floating point
+ascii
+unicode
+logic gates
+half adder
+full adder
+flip flop
+register
+multiplexer
+karnaugh map
+cpu
+fetch execute cycle
+pipelining
+cache
+ram
+virtual memory
+interrupt
+stack
+queue
+linked list
+doubly linked list
+array
+hash table
+binary tree
+binary search tree
+avl tree
+red black tree
+b tree
+heap
+trie
+graph
+adjacency matrix
+tree traversal
+bfs
+dfs
+dijkstra
+bellman ford
+minimum spanning tree
+kruskal
+prim
+topological sort
+a star search
+max flow
+bubble sort
+insertion sort
+selection sort
+merge sort
+quick sort
+heap sort
+radix sort
+counting sort
+linear search
+binary search
+recursion
+towers of hanoi
+divide and conquer
+dynamic programming
+greedy algorithm
+backtracking
+n queens
+knapsack
+travelling salesman
+big o notation
+p vs np
+halting problem
+turing machine
+finite automaton
+regular expression
+context free grammar
+parse tree
+compiler
+interpreter
+operating system
+process
+thread
+scheduling
+round robin
+deadlock
+semaphore
+race condition
+file system
+inode
+raid
+ip address
+tcp handshake
+osi model
+packet switching
+dns
+http request
+routing
+subnet
+firewall
+load balancer
+symmetric encryption
+public key encryption
+diffie hellman
+hashing
+digital signature
+blockchain
+database
+primary key
+er diagram
+normalisation
+sql join
+index
+transaction
+acid
+object oriented programming
+class and object
+inheritance
+polymorphism
+variables
+loops
+if statement
+function call
+pointers
+garbage collection
+unit test
+version control
+agile
+waterfall model
+design patterns
+model view controller
+neural network
+perceptron
+backpropagation
+gradient descent
+activation function
+convolution
+attention
+overfitting
+bias variance
+confusion matrix
+decision tree
+k means
+k nearest neighbours
+support vector machine
+random forest
+principal component analysis
+reinforcement learning
+word embeddings
+huffman coding
+run length encoding
+error correction
+parity bit
+hamming code
+image pixels
+rgb colour
+ray tracing
+bezier curve
+sound sampling
+photoelectric effect
+compton effect
+x-ray diffraction
+newton's cradle
+static friction
+feynman diagram
+electron positron annihilation
+twin paradox
+nuclear fusion
+dark matter
+cosmic microwave background
+rate of reaction
+le chatelier's principle
+equilibrium constant
+isotopes
+electron configuration
+mole
+balancing equations
+intermolecular forces
+chi-square
+anova
+logistic regression
+fermat's little theorem
+euler's totient
+compactness
+residue theorem
+cauchy-riemann equations
+laplace transform
+instruction pipeline
+bloom filter
+union find
+lru cache
+mapreduce
+consensus
+cap theorem
+amortised analysis
+autoencoder
+diffusion model
+gan
+lambda calculus
+master theorem
+production possibility frontier
+comparative advantage
+french revolution
+cold war

@@ -1,0 +1,40 @@
+# Beamload
+beamload 10 m; 20 at 4; 5 per m
+# Beamload
+beamload cantilever 3 m; 10 at 3; 2 per m
+# Bode
+bode 10/(s(s+2)(s+10))
+# Nyquist
+nyquist 20/((s+1)(s+2)(s+3))
+# Polezero
+polezero 5/(s^2+2s+5)
+# Rootlocus
+rootlocus 1/(s(s+2)(s+4))
+# Pid
+pid 6 3 2; plant 1/(s^2+s+1)
+# Blockdiagram
+blockdiagram Wanted -> + -> Controller -> Heater -> Room; back Thermometer
+# Linkage
+linkage 1 3 2.5 3
+# Camfollower
+camfollower
+# Buckling
+buckling
+# Fatigue
+fatigue
+# Creep
+creep
+# Ironcarbon
+ironcarbon 0.4
+# Mohr
+mohr 80 -40 30
+# Boundarylayer
+boundarylayer
+# Heatexchanger
+heatexchanger
+# Hydraulicjump
+hydraulicjump
+# Pumpcurve
+pumpcurve
+# Smithchart
+smithchart 100 + 50j; 50

@@ -1,0 +1,107 @@
+field: cultural-studies
+name: Cultural studies
+group: Humanities
+about: Read everyday culture as a place where meaning and power meet.
+near: sociology, english-literature, film-studies, gender-studies, anthropology, philosophy
+
+## First steps | what a school leaver needs
+@ introduction | Everyday culture | Treat adverts, music and habits as things to interpret.
+topics: culture; meaning; audience; identity; popular and high
+hours: 50
+* Cultural Theory and Popular Culture: An Introduction | John Storey | | main | |
+* Ways of Seeing | John Berger | 1972 | easier | MIT 4.602 | https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/readings/
+
+@ signs | Signs and representation | Analyse how words and images make meaning.
+needs: introduction
+topics: semiotics; myth; discourse; stereotypes; encoding
+hours: 70
+* Representation | Stuart Hall (ed.) | 1997 | main | |
+* Mythologies | Roland Barthes | 1957 | classic | |
+
+## Theory | first and second year
+@ founding | Founding works | Explain what the British school set out to do.
+needs: introduction
+topics: class; working-class culture; structures of feeling; hegemony
+hours: 80
+* Culture and Society 1780-1950 | Raymond Williams | 1958 | main | |
+* The Making of the English Working Class | E. P. Thompson | 1963 | classic | |
+
+@ critical-theory | Critical theory | Weigh Marxist accounts of mass culture and ideology.
+needs: founding
+topics: ideology; culture industry; reproduction; hegemony
+hours: 100
+* The Arcades Project | Walter Benjamin | | classic | MIT 4.645 | https://ocw.mit.edu/courses/4-645-selected-topics-in-architecture-architecture-from-1750-to-the-present-fall-2004/pages/readings/
+* The Cultural Studies Reader | Simon During (ed.) | | main | |
+
+@ poststructural | Poststructuralism | Use ideas about discourse, power and difference.
+needs: signs
+topics: discourse; power; deconstruction; subject
+hours: 90
+* On Deconstruction | Jonathan Culler | | next | MIT 21L.451 | https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/pages/readings/
+* Literary Theory: An Introduction | Terry Eagleton | | main | |
+
+@ postcolonial | Postcolonial and race studies | Analyse empire, race and diaspora.
+needs: signs
+topics: Orientalism; race; hybridity; diaspora; subaltern
+hours: 90
+* Orientalism | Edward W. Said | 1978 | main | |
+* The Black Atlantic | Paul Gilroy | 1993 | next | |
+* Black Skin, White Masks | Frantz Fanon | 1952 | classic | |
+
+## Sites of culture | second and third year
+@ media | Media and audiences | Study how media are made and received.
+needs: signs
+topics: industries; audiences; fandom; platforms
+hours: 80
+* Understanding Media | Marshall McLuhan | 1964 | classic | |
+* Media and Cultural Studies: Keyworks | Meenakshi Gigi Durham, Douglas M. Kellner (eds.) | | main | |
+
+@ consumption | Consumption and taste | Explain how buying and liking mark class.
+needs: introduction
+topics: taste; class; fashion; commodities
+hours: 70
+* Distinction | Pierre Bourdieu | | next | |
+* Class: A Guide Through the American Status System | Paul Fussell | | main | MIT 4.607 | https://ocw.mit.edu/courses/4-607-thinking-about-architecture-in-history-and-at-present-fall-2009/pages/readings/
+
+@ popular-music | Popular music and youth | Read music scenes and youth styles socially.
+needs: introduction
+topics: subculture; style; technology; scenes
+hours: 60
+* Subculture: The Meaning of Style | Dick Hebdige | 1979 | next | |
+* Cassette Culture | Peter Manuel | 1993 | main | MIT 21M.291 | https://ocw.mit.edu/courses/21m-291-music-of-india-spring-2007/pages/readings/
+
+@ space | Space, city and museum | Read cities and museums as cultural texts.
+needs: founding
+topics: everyday practice; urban space; display; heritage
+hours: 60
+* The Practice of Everyday Life | Michel de Certeau | | next | |
+* Civilizing Rituals | Carol Duncan | 1995 | main | MIT 4.609 | https://ocw.mit.edu/courses/4-609-the-art-museum-history-theory-controversy-spring-2014/pages/readings/
+
+@ digital | Digital culture | Question how networks and data shape life.
+needs: media
+topics: platforms; data; algorithms; online communities
+hours: 60
+* The Language of New Media | Lev Manovich | 2001 | main | |
+* Algorithms of Oppression | Safiya Umoja Noble | 2018 | next | |
+
+@ gender | Gender and the body | Analyse how culture marks bodies.
+needs: signs
+topics: gaze; performance; body; sexuality
+hours: 50
+* Gender Trouble | Judith Butler | 1990 | main | |
+* Powers of Desire | Ann Snitow, Christine Stansell, Sharon Thompson (eds.) | 1983 | next | MIT 21A.231J | https://ocw.mit.edu/courses/21a-231j-gender-sexuality-and-society-spring-2006/pages/readings/
+
+## Research | masters and doctoral start
+@ methods | Methods in cultural research | Combine textual, historical and field methods.
+needs: signs
+topics: textual analysis; ethnography; discourse analysis; archives
+hours: 90
+* Research Methods for Cultural Studies | Michael Pickering (ed.) | 2008 | main | |
+* Doing Cultural Studies: The Story of the Sony Walkman | Paul du Gay, Stuart Hall and others | 1997 | problems | |
+
+@ research | Research project | Make an original argument about a cultural site.
+needs: methods, founding
+topics: question; theory; evidence; reflexivity; writing
+hours: 350
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams | 4th ed., 2016 | main | |
+* Keywords: A Vocabulary of Culture and Society | Raymond Williams | | next | |

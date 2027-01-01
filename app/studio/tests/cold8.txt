@@ -1,0 +1,115 @@
+# Which way does a cross product point?
+
+sketch
+let a = 50 + 25 sin(.7 t)
+part u coral
+plot arrow w2: x = 26 u, y = 0, z = 0, u 0 to 1
+part v blue
+plot arrow w2: x = 22 u cosd(a), y = 22 u sind(a), z = 0, u 0 to 1
+part w gold
+plot arrow w2: x = 0, y = 0, z = 24 u sind(a), u 0 to 1
+part sheet sky
+surface: x = 26 u + 22 v cosd(a), y = 22 v sind(a), z = 0, u 0 to 1, v 0 to 1
+tilt 24
+turn 30
+put sheet at 0 0
+put u at 0 0
+put v at 0 0
+put w at 0 0
+= It stands square to both: w
+= Its length is this area: sheet
+
+# How do two planes meet?
+
+sketch
+tilt 22
+turn 35
+part one blue
+surface: x = u, y = v, z = .5 u, u -20 to 20, v -20 to 20
+part two coral
+surface: x = u, y = v, z = -.6 u + .3 v, u -20 to 20, v -20 to 20
+part line gold
+strand: x = .2727 u, y = u, z = .13636 u, u -22 to 22, r .8
+put one at 0 0
+put two at 0 0
+put line at 0 0
+= They share one line: line
+
+# How does a curve sweep out a solid?
+
+sketch
+let a = 360 ease(t / 5)
+part axis grey
+strand: x = u, y = 0, z = 0, u -26 to 30, r .3
+part solid blue
+surface: x = u, y = (6 + 3 sin(u / 5)) cosd(v), z = (6 + 3 sin(u / 5)) sind(v), u -20 to 24, v 0 to a
+part curve coral
+strand: x = u, y = 0, z = 6 + 3 sin(u / 5), u -20 to 24, r .7
+tilt 18
+turn 24
+put axis at 0 0
+put solid at 0 0
+put curve at 0 0
+= One curve, turned once: solid
+
+# Where does the slope point on a hill?
+
+sketch
+part hill
+surface: z = 16 exp(-(x^2 + y^2) / 260), x -30 to 30, y -30 to 30, in earth, contours 7
+tilt 36
+turn 20
+part slope coral
+plot arrow w1.4: x = 20 cosd(45 k) - 7 u cosd(45 k), y = 20 sind(45 k) - 7 u sind(45 k), z = 16 exp(-(20 - 7 u)^2 / 260) + .6, u 0 to 1, k 0 to 7
+put hill at 0 0
+put slope at 0 0
+= Steepest way up: slope
+
+# How do slices fill a ball?
+
+sketch
+let n = min(16, floor(4 + 2 t))
+part ball blue
+surface: x = 20 v sqrt(1 - (2 (k + .5) / n - 1)^2) cosd(u), y = 20 v sqrt(1 - (2 (k + .5) / n - 1)^2) sind(u), z = -20 + 40 (k + .5) / n, u 0 to 360, v 0 to 1, k 0 to n - 1, steps 16, plain
+put ball at 0 0
+= Thin discs add up to it: ball
+
+# What does a matrix do to a cube?
+
+sketch
+let s = ease(mod(t, 6) / 3)
+part cube blue
+strand: x = 12 [-1, 1, 1, -1, -1][u] + 10 s (2 k - 1), y = 12 [-1, -1, 1, 1, -1][u], z = 12 (2 k - 1), u 0 to 4, r .5, k 0 to 1
+strand: x = 12 [-1, 1, 1, -1][j] + 10 s (2 u - 1), y = 12 [-1, -1, 1, 1][j], z = 12 (2 u - 1), u 0 to 1, r .5, j 0 to 3
+tilt 20
+turn 28
+put cube at 0 0
+= The top slides, the volume stays: cube
+
+# How close must x be?
+
+sketch
+let d = 4 + 3 sin(t)
+part band gold
+plot poly: x = [-40, 40, 40, -40][u], y = -d + 2 d [0, 0, 1, 1][u], u 0 to 3, joints 3
+part gate sky
+plot poly: x = [-1, 1, 1, -1][u] d / .8, y = [-24, -24, 24, 24][u], u 0 to 3, joints 3
+part curve blue
+plot curve w1.6: x = u, y = -.8 u - .0004 u^3, u -26 to 26
+put band at 0 0
+put gate at 0 0
+put curve at 0 0
+= Name any height: band
+= I can find a width: gate
+
+# How does a wave packet spread?
+
+sketch
+let s = 5 + 1.5 t
+part wave blue
+plot curve w1.4: x = u, y = -18 sqrt(5 / s) exp(-(u + 20 - 7 t)^2 / (2 s^2)) cos(1.6 u - 3 t), u -44 to 44, steps 900
+part hull coral
+plot curve w1: x = u, y = -18 sqrt(5 / s) exp(-(u + 20 - 7 t)^2 / (2 s^2)), u -44 to 44
+put wave at 0 0
+put hull at 0 0
+= The hump moves and widens: hull

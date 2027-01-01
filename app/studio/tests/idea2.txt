@@ -1,0 +1,23 @@
+# Light becomes sugar | inside a leaf
+> The sun shines, the leaf traps the light, and sugar feeds the tree.
+flow Sun -> Leaf -> Tree (sugar stored)
+
+# From seed to bread | four hands
+> A seed grows into wheat, the windmill grinds it, and we eat bread.
+flow Seed -> Wheat -> Windmill -> Bread
+
+# Why banks fail | fear spreads itself
+> A rumour starts, savers queue, cash runs out, and the bank closes.
+flow Rumour starts -> Savers queue -> Cash runs out -> Bank closes
+
+# Three kinds of energy
+> Energy can be electricity, heat or chemical.
+tree Energy: Electricity (moving charge); Heat (tiny motion); Chemical (in bonds)
+
+# Three dates | one long war
+> The war begins in 1914. The Somme follows in 1916. Peace comes in 1918.
+timeline 1914 War begins; 1916 The Somme; 1918 Peace
+
+# Three in ten vote
+> Three in ten people vote.
+dots 3 of 10 people vote

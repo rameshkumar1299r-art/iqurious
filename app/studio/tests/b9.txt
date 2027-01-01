@@ -1,0 +1,45 @@
+# Surface area of a box
+surface area
+
+# Surface area of a cylinder
+surface area of a cylinder
+
+# Arc length
+arc length
+
+# Line integral
+line integral
+
+# Green's theorem
+curltiles 4
+
+# Double integral
+double integral
+
+# Multiples
+lcm
+
+# RL circuit
+rl circuit
+
+# RLC circuit
+rlc circuit
+
+# Hamiltonian path
+hamiltonian path
+
+# Power
+power
+
+# Second derivative
+second derivative
+
+# Area under x^2
+graph y=x^2 from -1 to 3
++ area 0 to 2
+
+# Chain rule
+chain rule
+
+# RAM
+ram

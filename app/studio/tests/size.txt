@@ -1,0 +1,26 @@
+# Acids and bases | one strip, fourteen steps
+ph Lemon 2; Coffee 5; Water 7; Soap 10; Bleach 13
+# A stretched spring | pulls back
+spring k 20 mass 1 stretch 0.3
+# On a ramp | gravity splits in two
+incline 30 friction 0.2 mass 2
+# Momentum is kept
+collision 2 kg at 3; 1 kg at -1
+# The double helix
+dna ATGCCGTAAGCT
+# DNA copies itself
+dna ATGCCGTAAGCT
++ unzip
++ pairs
+# Oxygen is magnetic
+modiagram O2
+# Reaction orders
+rateorder
+# Greater than two
+numberline -2 to 6; x > 2
+# Between two numbers
+numberline -4 to 5; interval -3 to 2
+# Up to three
+numberline -2 to 6; x <= 3
+# A hop
+numberline 0 to 8; jump 2 to 5

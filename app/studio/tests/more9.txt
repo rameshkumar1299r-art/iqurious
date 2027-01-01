@@ -1,0 +1,68 @@
+# Four different cells
+meiosis
+
+# Plastic
+polymer ethene
+
+# Muscle
+muscle
+
+# Kidney
+kidney
+
+# Tsunami
+tsunami
+
+# Glacier
+glacier
+
+# One seller
+monopoly 100 1 20
+
+# Who pays a tax
+tax 20
+
+# Best mix
+linprog max 3x + 2y; x + y <= 4; x + 3y <= 6; x <= 3
+
+# Turn, stretch, turn
+svd 3 1 1 2
+
+# Calls an hour
+distribution poisson 4 P(X <= 2)
+
+# Free throws
+distribution binomial 10 0.3
+
+# Waiting time
+exponential 0.5 P(X > 3)
+
+# Secret message
+rsa 3 11 7 4
+
+# Shared secret
+keyexchange 23 5 6 15
+
+# Word arithmetic
+embedding king - man + woman = queen; apple; pear; Paris; London
+
+# Orders of three
+permutations A B C
+
+# Two from five
+combinations 5 choose 2
+
+# Orders of four
+permutations 4
+
+# The queue
+queueing 4 5
+
+# Sentence tree
+parsetree [S [NP [Det the] [N cat]] [VP [V sat] [PP [P on] [NP the mat]]]]
+
+# Even or odd
+dfa even a odd; odd a even; even b even; odd b odd; accept even; run abba
+
+# Transistor
+transistor

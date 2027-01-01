@@ -1,0 +1,128 @@
+# Photoelectric 1
+photoelectric sodium
+
+# Photoelectric 2
+photoelectric zinc 600
+
+# Compton 3
+compton 90
+
+# Compton 4
+compton 150
+
+# Bragg 5
+bragg 30
+
+# Newtonscradle 6
+newtonscradle 5 2
+
+# Frictioncurve 7
+frictioncurve 100 0.5 0.35
+
+# Feynman 8
+feynman repel
+
+# Feynman 9
+feynman annihilate
+
+# Feynman 10
+feynman beta decay
+
+# Worldlines 11
+worldlines 0.8 10
+
+# Boltzmann 12
+boltzmann 300 400 50
+
+# Lechatelier 13
+lechatelier add N2
+
+# Lechatelier 14
+lechatelier heat
+
+# Lechatelier 15
+lechatelier pressure
+
+# Isotopes 16
+isotopes carbon
+
+# Isotopes 17
+isotopes uranium
+
+# Electronboxes 18
+electronboxes iron
+
+# Electronboxes 19
+electronboxes chromium
+
+# Molecount 20
+molecount water 36
+
+# Chisquare 21
+chisquare 8 12 9 11 6 14
+
+# Chisquare 22
+chisquare 315 108 101 32 expect 9 3 3 1
+
+# Anova 23
+anova 4 5 6; 7 8 9; 5 6 7
+
+# Logistic 24
+logistic
+
+# Powercycle 25
+powercycle 3 7
+
+# Powercycle 26
+powercycle 2 11
+
+# Coprimes 27
+coprimes 12
+
+# Coprimes 28
+coprimes 30
+
+# Opencover 29
+opencover
+
+# Residues 30
+residues
+
+# Pipeline 31
+pipeline 5
+
+# Pipeline 32
+pipeline 5 stall 3
+
+# Bloomfilter 33
+bloomfilter cat, dog; ask owl
+
+# Unionfind 34
+unionfind 8; 1-2 3-4 1-3 5-6
+
+# Lrucache 35
+lrucache 3: A B C A D B
+
+# Mapreduce 36
+mapreduce
+
+# Quorum 37
+quorum 5 2
+
+# Quorum 38
+quorum 5 3
+
+# Doubling 39
+doubling 17
+
+# Squeezenet 40
+squeezenet
+
+# Denoise 41
+denoise
+
+# Ppf 42
+ppf 100 cars; 400 computers
+
+# Tradegains 43
+tradegains

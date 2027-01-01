@@ -1,0 +1,86 @@
+# Free drawing one
+draw a cat beside a dog
+
+# Free drawing two
+draw a horse left of a cow right of a tree
+
+# Free drawing three
+draw a car with an arrow right labelled v
+
+# Free drawing four
+draw a bird above a tree and a rabbit beside the tree
+
+# Free drawing five
+draw an elephant beside a bicycle
+
+# Free drawing six
+draw a plane above a car
+
+# Free drawing seven
+draw a clock and an eye and a leaf
+
+# Free drawing eight
+draw a dog on an inclined plane
+
+# Free drawing nine
+draw a person beside a horse
+
+# Free drawing ten
+draw a person with a force down labelled mg and a force up labelled N
+
+# Free drawing eleven
+draw a woman beside a car with an arrow right labelled v
+
+# Free drawing twelve
+draw a block with a force right labelled F
+
+# Free drawing thirteen
+draw ramp; ball on ramp; arrow down from ball "mg"; arrow right from ball "mg sin θ"
+
+# Free drawing fourteen
+draw a man beside a woman beside a dog
+
+# Free drawing fifteen
+draw a proton with an arrow up labelled F_1 and an arrow right labelled qvB
+
+# Free drawing sixteen
+draw a student beside a telescope
+
+# Free drawing seventeen
+draw ramp; ball on ramp; arrow down from ball "mg"; arrow normal to the slope from ball "N"; arrow up the slope from ball "f"
+
+# Free drawing eighteen
+draw ramp; block on ramp; arrow down from block "mg"; arrow down the slope from block "mg sin θ"; arrow normal to the slope "N"
+
+# Free drawing nineteen
+draw a car on a ramp with an arrow up the slope labelled F
+
+# Free drawing twenty
+draw a box on a slope; arrow along the incline "T"; arrow down "W"
+
+# Free drawing twenty one
+draw a tractor left of a drone
+
+# Free drawing twenty two
+draw an astronaut beside a flight of stairs
+
+# Free drawing twenty three
+draw an orange above a kitchen scale with an arrow down labelled mg
+
+# Free drawing twenty four
+draw a parachute with an arrow up labelled D; arrow down from the parachute "mg"
+
+# Free drawing twenty five
+draw a crab beside an ant beside a sunflower
+
+# Free drawing twenty six
+draw an ear left of a brain; arrow from ear to brain "signal"
+
+# Free drawing twenty seven
+draw a red ball beside a pair of glasses
+
+# Free drawing twenty eight
+draw a socket, a wire right of the socket and a fan right of the wire
+
+# Free drawing twenty nine
+draw a bone beside a ruler

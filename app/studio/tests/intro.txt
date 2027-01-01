@@ -1,0 +1,83 @@
+# A film inside every book | words become pictures
+> There is a film inside every book.
+galaxy
+
+# Small change, new world | chaos
+> Two paths start almost at the same point.
+lorenz
+
+# Area | thin strips, one answer
+> How large is the space under a curve?
+area x^2; 0 to 2
+
+# Any wave | is a sum of circles
+> A sharp wave can be built from smooth ones.
+fourier square n 9
+
+# Volume | columns under a surface
+> The same idea works in space.
+columnsum 4 - x^2 - y^2
+
+# Eigenvectors | the directions that stay
+> A matrix moves every arrow.
+eigen 2 1; 1 2
+
+# Light meets light
+> Two waves cross.
+interference spacing 3
+
+# Gravity | mass bends space
+> A heavy star bends the space around it.
+spacetime
+
+# Black hole | light falls in
+> Close to a black hole even light is caught.
+blackhole
+
+# Ripples in space
+> Two stars circle and space itself shakes.
+gravitationalwave
+
+# DNA
+> Life keeps its plans on a twisted ladder.
+dna
+
+# Neuron
+> A thought is a signal running down a nerve.
+neuron
+
+# Volcano
+> Under a mountain, melted rock waits.
+volcano magma chamber; vent; crater; lava; ash cloud
+
+# Engine | four strokes
+> Fire pushes a piston, and a car moves.
+engine
+
+# Plato's cave | shadows or things?
+> Prisoners see only shadows.
+thought cave
+> One of them walks out to the sun.
++ escape
+
+# The trolley | five or one?
+> Five people are on the track.
+thought trolley
+> You can pull the lever.
++ pull the lever
+
+# Ship of Theseus | same ship?
+> Every plank is replaced.
+thought ship of Theseus
+
+# Trefoil | a knot that never opens
+> Turn it with a finger.
+knot trefoil
+
+# Orbitals | where an electron may be
+> An electron is a cloud with a shape.
+orbital 3d
+
+# Three pendulums | one tiny difference
+> Three let go together.
+doublependulum

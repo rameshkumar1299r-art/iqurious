@@ -1,0 +1,18 @@
+# Lewis structures
+lewis H2O, CO2, NH3
+
+# One ion
+lewis SO4^2-
+
+# Four molecules
+lewis N2, O2, HCN, NO3-
+
+# Shapes of molecules
+vsepr CO2, BF3, CH4, NH3, H2O
+
+# Bigger shapes
+vsepr PCl5, SF6, SF4, ClF3, XeF4, BrF5
+
+# sp3
+hybrid sp3
+

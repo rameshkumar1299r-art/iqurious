@@ -1,0 +1,159 @@
+# Binary 13
+> We look at this one.
+binary 13
+
+# Logic gate and
+> We look at this one.
+logic gate and
+
+# Truth table a and b
+> We look at this one.
+truth table a and b
+
+# Half adder
+> We look at this one.
+half adder
+
+# Binary search 7 in 1 3 5 7 9 11
+> We look at this one.
+binary search 7 in 1 3 5 7 9 11
+
+# Bubble sort 5 2 8 1
+> We look at this one.
+bubble sort 5 2 8 1
+
+# Merge sort 5 2 8 1
+> We look at this one.
+merge sort 5 2 8 1
+
+# Quick sort 5 2 8 1
+> We look at this one.
+quick sort 5 2 8 1
+
+# Binary tree 5 3 8 1 4
+> We look at this one.
+binary tree 5 3 8 1 4
+
+# Hash table
+> We look at this one.
+hash table
+
+# Graph A-B, B-C, A-C
+> We look at this one.
+graph A-B, B-C, A-C
+
+# Bfs A
+> We look at this one.
+bfs A
+
+# Dijkstra
+> We look at this one.
+dijkstra
+
+# Recursion factorial 4
+> We look at this one.
+recursion factorial 4
+
+# Big o
+> We look at this one.
+big o
+
+# Cpu
+> We look at this one.
+cpu
+
+# Memory
+> We look at this one.
+memory
+
+# Pointer
+> We look at this one.
+pointer
+
+# Stack
+> We look at this one.
+stack
+
+# Http request
+> We look at this one.
+http request
+
+# Tcp handshake
+> We look at this one.
+tcp handshake
+
+# Neural network
+> We look at this one.
+neural network
+
+# Decision tree
+> We look at this one.
+decision tree
+
+# Flowchart
+> We look at this one.
+flowchart
+
+# State machine
+> We look at this one.
+state machine
+
+# Turing machine
+> We look at this one.
+turing machine
+
+# Database table
+> We look at this one.
+database table
+
+# Sql join
+> We look at this one.
+sql join
+
+# Class diagram
+> We look at this one.
+class diagram
+
+# Operating system
+> We look at this one.
+operating system
+
+# Cache
+> We look at this one.
+cache
+
+# Encryption
+> We look at this one.
+encryption
+
+# Compiler
+> We look at this one.
+compiler
+
+# Regex
+> We look at this one.
+regex
+
+# Linked list 4 8 15
+> We look at this one.
+linked list 4 8 15
+
+# Heap 9 7 5 3 1
+> We look at this one.
+heap 9 7 5 3 1
+
+# Loop 1 to 5
+> We look at this one.
+loop 1 to 5
+
+# If else
+> We look at this one.
+if else
+
+# Function f(x)
+> We look at this one.
+function f(x)
+
+# Api
+> We look at this one.
+api

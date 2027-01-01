@@ -1,0 +1,130 @@
+field: actuarial-science
+name: Actuarial Science
+group: Business
+about: Measure and price risk in insurance, pensions and finance.
+near: statistics, mathematics, finance, economics
+
+## School to first year | the mathematics
+@ calculus | Calculus for actuaries | Use derivatives, integrals and series.
+needs: mathematics/calculus
+topics: integration; sequences and series; several variables; optimisation; differential equations
+hours: 100
+* Calculus: Early Transcendentals | James Stewart |  | main |  | 
+* Calculus | Michael Spivak |  | next |  | 
+
+@ probability | Actuarial probability | Solve exam-level probability problems.
+needs: mathematics/calculus, statistics/probability
+topics: distributions; joint laws; moments; transforms; order statistics; loss applications
+hours: 150
+* A First Course in Probability | Sheldon Ross |  | main | MIT 18.440 | https://ocw.mit.edu/courses/18-440-probability-and-random-variables-spring-2014/pages/syllabus/
+* Probability for Risk Management | Matthew J. Hassett, Donald G. Stewart |  | easier |  | 
+
+@ interest | Theory of interest | Value streams of payments.
+needs: mathematics/calculus
+topics: accumulation; annuities; loans; bonds; yield; duration; immunisation
+hours: 120
+* Mathematics of Investment and Credit | Samuel A. Broverman |  | main |  | 
+* The Theory of Interest | Stephen G. Kellison | 3rd ed., 2009 | classic |  | 
+
+@ economics | Economics for actuaries | Read markets and the wider economy.
+needs: economics/microeconomics, economics/macroeconomics
+topics: demand and supply; firm behaviour; interest rates; inflation; policy; insurance markets
+hours: 60
+* Economics | N. Gregory Mankiw, Mark P. Taylor |  | main |  | 
+* The Economics of Money, Banking, and Financial Markets | Frederic S. Mishkin |  | next |  | 
+
+## Core | the central actuarial subjects
+@ statistics | Mathematical statistics | Estimate and test models.
+needs: probability, statistics/inference
+topics: estimators; likelihood; intervals; tests; regression; Bayesian ideas
+hours: 140
+* Mathematical Statistics with Applications | Dennis D. Wackerly, William Mendenhall, Richard L. Scheaffer |  | main |  | 
+* Statistical Inference | George Casella, Roger L. Berger | 2nd ed., 2002 | next | MIT 14.381 | https://ocw.mit.edu/courses/14-381-statistical-method-in-economics-fall-2018/pages/readings/
+
+@ stochastic | Stochastic processes | Model risks that evolve in time.
+needs: probability, mathematics/linear-algebra
+topics: Markov chains; Poisson process; continuous-time chains; random walks; Brownian motion
+hours: 130
+* Introduction to Probability Models | Sheldon Ross |  | main |  | 
+* Essentials of Stochastic Processes | Richard Durrett |  | free |  | 
+
+@ life-contingencies | Life contingencies | Price and reserve life insurance.
+needs: interest, probability
+topics: survival models; life tables; insurance benefits; annuities; premiums; reserves; multiple states
+hours: 250
+* Actuarial Mathematics for Life Contingent Risks | David C. M. Dickson, Mary R. Hardy, Howard R. Waters | 3rd ed., 2020 | main | Western AS 2427B | https://www.uwo.ca/stats/undergraduate/course-outlines/20242025/Course-Outline-AS-2427B-2025.pdf
+* Actuarial Mathematics | Newton L. Bowers, Hans U. Gerber, James C. Hickman, Donald A. Jones, Cecil J. Nesbitt | 2nd ed., 1997 | classic |  | 
+
+@ loss-models | Loss models | Model claim counts and sizes.
+needs: statistics
+topics: frequency; severity; aggregate loss; fitting; model selection; ruin basics
+hours: 180
+* Loss Models: From Data to Decisions | Stuart A. Klugman, Harry H. Panjer, Gordon E. Willmot |  | main | Illinois ASRM 461 | https://math.illinois.edu/resources/syllabus-asrm-461
+* Modern Actuarial Risk Theory | Rob Kaas, Marc Goovaerts, Jan Dhaene, Michel Denuit |  | next |  | 
+
+@ financial-math | Financial mathematics | Price options and assets.
+needs: interest, stochastic
+topics: arbitrage; binomial models; Black-Scholes; portfolio theory; term structure
+hours: 150
+* Derivatives Markets | Robert L. McDonald |  | main | LSE FM408 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM408.htm
+* Options, Futures, and Other Derivatives | John C. Hull |  | next | LSE FM322 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM322.htm
+* Stochastic Calculus for Finance II | Steven E. Shreve | 2004 | next |  | 
+
+@ predictive | Predictive modelling | Build and explain statistical learning models.
+needs: statistics, computer-science/programming
+topics: linear models; generalised linear models; trees; validation; clustering; communication
+hours: 150
+* Regression Modeling with Actuarial and Financial Applications | Edward W. Frees | 2010 | main |  | 
+* An Introduction to Statistical Learning | Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani |  | free | LSE EC4C8 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC4C8.htm
+
+@ time-series | Time series | Forecast rates and claims.
+needs: statistics
+topics: ARMA; trends; seasonality; volatility; forecasting
+hours: 90
+* Time Series Analysis and Its Applications | Robert H. Shumway, David S. Stoffer |  | main |  | 
+* Forecasting: Principles and Practice | Rob J. Hyndman, George Athanasopoulos | 3rd ed., 2021 | free |  | 
+
+## Practice areas | where actuaries work
+@ credibility | Credibility and ratemaking | Blend experience with prior data to set prices.
+needs: loss-models
+topics: classical credibility; Bühlmann; Bayesian; rate making; experience rating
+hours: 90
+* A Course in Credibility Theory and its Applications | Hans Bühlmann, Alois Gisler | 2005 | main |  | 
+* Basic Ratemaking | Geoff Werner, Claudine Modlin |  | free |  | 
+
+@ reserving | General insurance reserving | Estimate money needed for unpaid claims.
+needs: loss-models
+topics: claim triangles; chain ladder; Bornhuetter-Ferguson; stochastic reserving; uncertainty
+hours: 80
+* Estimating Unpaid Claims Using Basic Techniques | Jacqueline Friedland | 2010 | free |  | 
+* Stochastic Claims Reserving Methods in Insurance | Mario V. Wüthrich, Michael Merz | 2008 | main |  | 
+
+@ pensions | Pensions and retirement | Fund retirement promises.
+needs: life-contingencies
+topics: plan designs; funding methods; assumptions; investment; regulation
+hours: 70
+* Fundamentals of Private Pensions | Dan M. McGill, Kyle N. Brown, John J. Haley, Sylvester J. Schieber, Mark J. Warshawsky | 9th ed., 2010 | main |  | 
+* Pension Mathematics for Actuaries | Arthur W. Anderson |  | next |  | 
+
+@ erm | Enterprise risk management | Set capital and risk appetite for a whole firm.
+needs: loss-models, financial-math
+topics: risk measures; dependence; capital models; solvency rules; governance
+hours: 90
+* Financial Enterprise Risk Management | Paul Sweeting |  | main |  | 
+* Quantitative Risk Management | Alexander J. McNeil, Rüdiger Frey, Paul Embrechts |  | next | LSE FM321 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM321.htm
+
+@ health | Health insurance | Price and manage health cover.
+needs: life-contingencies, loss-models
+topics: morbidity; pricing; reserving; underwriting; public schemes
+hours: 60
+* Group Insurance | Daniel D. Skwire |  | main |  | 
+* Health Insurance | Michael A. Morrisey |  | easier |  | 
+
+## Research | actuarial theory
+@ risk-theory | Ruin and risk theory | Prove results on solvency and extremes.
+needs: loss-models, stochastic
+topics: compound Poisson; ruin probability; Lundberg bounds; heavy tails; extreme values
+hours: 130
+* Insurance Risk and Ruin | David C. M. Dickson |  | main |  | 
+* Modelling Extremal Events | Paul Embrechts, Claudia Klüppelberg, Thomas Mikosch | 1997 | next |  | 
+* Ruin Probabilities | Søren Asmussen, Hansjörg Albrecher | 2nd ed., 2010 | next |  | 

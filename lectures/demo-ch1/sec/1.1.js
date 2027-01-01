@@ -1,0 +1,31 @@
+export default {
+  blocks: ['1.1-01-odd-squares', '1.1-02-use-it'],
+  topics: ['Odd numbers build a square', 'Using the pattern'],
+  key: '$1 + 3 + 5 + \\cdots + (2n - 1) = n^2$',
+  recap: 'Each odd number is a corner strip that turns one square into the next, so the first n odd numbers add up to n squared.',
+  captions: {
+    '1.1-01-odd-squares': [
+      'Add the odd numbers and watch the totals.',
+      '$1$, then $1 + 3 = 4$, then $1 + 3 + 5 = 9$.',
+      '$1, 4, 9$ are square numbers. Is that luck?',
+      'Draw the number 1 as one tile.',
+      'Add 3 tiles around the corner: a 2 by 2 square.',
+      'Add 5 more: a 3 by 3 square.',
+      'A strip has two equal arms and one corner tile.',
+      'Two equal arms make an even number. The corner makes it odd.',
+      'So the next odd number always fits.',
+      'The first $n$ odd numbers add up to $n^2$.',
+    ],
+    '1.1-02-use-it': [
+      'The rule needs one thing: how many odd numbers there are.',
+      'Take $1 + 3 + 5 + 7 + 9$.',
+      'Count them: there are 5.',
+      'So the sum is $5^2 = 25$.',
+      'The last odd number is $2n - 1$. For $n = 5$ that is 9.',
+      'Your turn: add the odd numbers from 1 to 19.',
+      null,
+      '$2n - 1 = 19$, so $n = 10$.',
+      'The sum is $10^2 = 100$.',
+    ],
+  },
+};

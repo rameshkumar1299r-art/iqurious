@@ -1,0 +1,99 @@
+# The tangent is a speed | not a line
+> Walk along the curve and the ground tilts.
+graph y=x^2 from -2 to 3
+> At x equals one, the tilt is exactly two.
++ tangent 1
+= f(x) = x^2
+> So f prime of x equals two x.
+= f'(x) = 2x // bring the power down
+> At one, that gives two.
+! f'(1) = 2
+
+# Area is a sum | of thin strips
+> Cut the region into strips and add them.
+graph y=x^2/3+1 from 0 to 4
++ riemann 0 to 3 n 24
+> The sum closes in on the integral.
+= int_0^3 (x^2/3+1) dx = 6
+
+# Secants close in | on the tangent
+> Join two points on the curve.
+graph y=x^3/3-x from -2.4 to 2.6
++ secant 1 to 2.4
+> Slide the second point toward the first.
++ tangent 1
+
+# Two arrows add | tip to tail
+> Take a and b.
+vectors a (3,1); b (1,2)
+> Slide b to the tip of a, and the sum appears.
++ sum
+
+# The cross product | stands upright
+> Two vectors span a sheet.
+space a (2,0,1); b (0,2,1)
++ span
+> Their cross product is perpendicular to both.
++ cross
+
+# A matrix moves space | all at once
+> The matrix carries every point of the grid.
+transform [2 1; 1 2]
+> Two directions keep their line, the eigenvectors.
++ eigen
+
+# A saddle | up one way, down the other
+> This surface rises along x and falls along y.
+surface z=x^2-y^2 from -2 to 2
+> The gradient points straight uphill.
++ gradient (1,0.5)
+
+# Spin a curve | get a solid
+> Turn the region about the axis.
+solid y=sqrt(x) from 0 to 4
+> Slice it into discs and add them up.
++ discs
+
+# Three squares | one triangle
+> A right triangle with sides three, four and five.
+triangle 3 4 5
+> The two small squares fill the big one.
++ squares
+= 3^2 + 4^2 = 5^2
+= 9 + 16 = 25
+
+# Sine is a height | seen from a wheel
+> A point goes round the circle, and its height draws a wave.
+circle 0 to 360
+
+# Solve it | step by step
+solve x^2-5x+6=0
+
+# Most people are near the middle
+> Heights pile up around the mean.
+bell mean 170 sd 8
+> About two thirds lie within one standard deviation.
++ within 1
+
+# Where they overlap
+> Mammals and swimmers share a few members, like the whale.
+venn Mammals: cat, dog; Swimmers: tuna, crab; both: whale, otter
+
+# A square wave | from round ones
+> Add more circles and corners appear.
+fourier square n 12
+
+# An infinite sum | with a finite total
+> Each term is half of the last.
+series 1/2^n
+
+# Greater than two
+> Everything to the right of two.
+numberline -2 to 6; x > 2
+
+# More study, more marks
+> Each dot is one student, and the line is the trend.
+scatter hours, score: 1 50; 2 55; 3 65; 4 70; 5 82; 6 80; 7 91
+
+# Reduce the rows
+reduce [1 2 3; 2 5 8]

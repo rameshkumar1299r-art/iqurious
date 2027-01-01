@@ -1,0 +1,282 @@
+field: economics
+name: Economics
+group: Social sciences
+about: Study how people, firms and governments choose when things are scarce.
+near: finance, political-science, public-policy, development-studies, mathematics, statistics
+
+## Starting out | what a school leaver needs
+@ first-economics | Economic thinking | Explain prices, trade-offs and incentives in everyday life.
+topics: scarcity and choice; opportunity cost; supply and demand; incentives; markets and government; reading simple graphs
+hours: 80
+* The Economy | The CORE Econ Team |  | main | LSE EC1A5 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1A5.htm
+* Principles of Economics | N. Gregory Mankiw |  | easier |  | 
+* Economics | Paul A. Samuelson, William D. Nordhaus | 19th ed., 2009 | classic |  | 
+
+@ math-for-econ | Mathematics for economists | Set up and solve the optimisation problems economic models use.
+needs: mathematics/calculus
+topics: functions; derivatives; matrices; unconstrained optimisation; Lagrange multipliers; comparative statics; differential equations
+hours: 120
+* Mathematics for Economists | Carl P. Simon, Lawrence Blume | 1994 | main | LSE FM102 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM102.htm
+* Essential Mathematics for Economic Analysis | Knut Sydsaeter, Peter Hammond, Arne Strom, Andrés Carvajal |  | easier | LSE MG4E7 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG4E7.htm
+* Fundamental Methods of Mathematical Economics | Alpha C. Chiang, Kevin Wainwright | 4th ed., 2005 | classic |  | 
+
+@ econ-history | Economic history | Explain why some societies grew rich and others did not.
+needs: first-economics
+topics: Malthusian world; industrial revolution; globalisation; Great Depression; postwar growth; great divergence
+hours: 80
+* A Farewell to Alms | Gregory Clark | 2007 | main | LSE EH111 | https://www.lse.ac.uk/resources/calendar/courseGuides/EH/2026_EH111.htm
+* Global Economic History: A Very Short Introduction | Robert C. Allen | 2011 | easier | LSE EH101 | https://www.lse.ac.uk/resources/calendar/courseGuides/EH/2026_EH101.htm
+* The Great Divergence | Kenneth Pomeranz | 2000 | next | MIT 14.731 | https://ocw.mit.edu/courses/14-731-economic-history-spring-2009/pages/readings/
+* The British Industrial Revolution in Global Perspective | Robert C. Allen | 2009 | next | MIT 14.731 | https://ocw.mit.edu/courses/14-731-economic-history-spring-2009/pages/readings/
+
+## First year | the two halves of the subject
+@ microeconomics | Microeconomics | Analyse how consumers, firms and markets behave.
+needs: first-economics
+topics: preferences and utility; demand; production and cost; competition; monopoly; game theory basics; market failure
+hours: 140
+* Microeconomics | Robert S. Pindyck, Daniel L. Rubinfeld |  | main | MIT 14.44 | https://ocw.mit.edu/courses/14-44-energy-economics-spring-2007/pages/readings/
+* Microeconomics | Paul Krugman, Robin Wells |  | easier |  | 
+* Microeconomics | Austan Goolsbee, Steven Levitt, Chad Syverson |  | next |  | 
+* Principles of Economics | Libby Rittenberg, Timothy Tregarthen |  | free |  | 
+
+@ macroeconomics | Macroeconomics | Explain growth, unemployment, inflation and what policy can do.
+needs: first-economics
+topics: national accounts; long-run growth; unemployment; money and inflation; IS-LM; Phillips curve; open economy
+hours: 140
+* Macroeconomics | Olivier Blanchard |  | main | MIT 14.454 | https://ocw.mit.edu/courses/14-454-economic-crises-spring-2026/pages/readings/
+* Macroeconomics | N. Gregory Mankiw |  | easier | LSE EC1B3 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1B3.htm
+* Macroeconomics | Charles I. Jones |  | next | LSE EC1B1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1B1.htm
+
+@ statistics-for-econ | Statistics for economists | Describe data and draw careful conclusions from samples.
+needs: mathematics/calculus
+topics: descriptive statistics; probability; random variables; sampling; estimation; hypothesis tests; simple regression
+hours: 110
+* Statistics for Business and Economics | Paul Newbold, William L. Carlson, Betty Thorne |  | main |  | 
+* OpenIntro Statistics | David Diez, Mine Çetinkaya-Rundel, Christopher Barr | 4th ed., 2019 | free |  | 
+* Introductory Statistics for Business and Economics | Thomas H. Wonnacott, Ronald J. Wonnacott |  | classic | MIT 11.481J | https://ocw.mit.edu/courses/11-481j-analyzing-and-accounting-for-regional-economic-growth-spring-2009/pages/readings/
+
+## Core theory | the middle undergraduate years
+@ intermediate-micro | Intermediate microeconomics | Derive choices and equilibrium with calculus.
+needs: microeconomics, math-for-econ
+topics: consumer optimisation; duality; firm theory; general equilibrium; welfare theorems; uncertainty; externalities
+hours: 150
+* Intermediate Microeconomics | Hal R. Varian |  | main | LSE EC1A1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1A1.htm
+* Microeconomic Theory: Basic Principles and Extensions | Walter Nicholson, Christopher Snyder |  | next |  | 
+* Microeconomics and Behavior | Robert H. Frank |  | easier |  | 
+
+@ intermediate-macro | Intermediate macroeconomics | Build and test models of growth and business cycles.
+needs: macroeconomics, math-for-econ
+topics: Solow model; endogenous growth; consumption; investment; New Keynesian model; monetary policy; public debt
+hours: 140
+* Macroeconomics | Charles I. Jones |  | main | LSE EC1B1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1B1.htm
+* Macroeconomics | Stephen D. Williamson |  | next | LSE EC1B3 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1B3.htm
+* Introduction to Economic Growth | Charles I. Jones, Dietrich Vollrath |  | next | LSE EC2B1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC2B1.htm
+
+@ econometrics | Econometrics | Estimate relationships from data and judge whether they are causal.
+needs: statistics-for-econ, mathematics/linear-algebra
+topics: multiple regression; inference; omitted variables; instrumental variables; panel data; limited outcomes; time series basics
+hours: 150
+* Introductory Econometrics: A Modern Approach | Jeffrey M. Wooldridge |  | main | LSE EC2C1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC2C1.htm
+* Introduction to Econometrics | James H. Stock, Mark W. Watson |  | next | LSE EC1C1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1C1.htm
+* Mastering 'Metrics | Joshua D. Angrist, Jörn-Steffen Pischke | 2015 | easier | LSE EC1C1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1C1.htm
+* Introduction to Econometrics with R | Christoph Hanck, Martin Arnold, Alexander Gerber, Martin Schmelzer |  | free |  | 
+
+@ game-theory | Game theory | Predict behaviour when each choice depends on others' choices.
+needs: microeconomics
+topics: dominance; Nash equilibrium; mixed strategies; backward induction; repeated games; Bayesian games; signalling
+hours: 110
+* Strategy: An Introduction to Game Theory | Joel Watson |  | main | LSE EC2A1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC2A1.htm
+* Game Theory for Applied Economists | Robert Gibbons | 1992 | next | MIT 17.810 | https://ocw.mit.edu/courses/17-810-game-theory-spring-2021/pages/readings/
+* Thinking Strategically | Avinash K. Dixit, Barry J. Nalebuff | 1991 | easier | LSE MG301 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG301.htm
+* An Introduction to Game Theory | Martin J. Osborne | 2004 | next | LSE EC319 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC319.htm
+
+## Applied fields | choose what interests you
+@ public-finance | Public economics | Judge taxes and spending by efficiency and fairness.
+needs: intermediate-micro
+topics: externalities; public goods; social insurance; tax incidence; efficient taxation; redistribution; cost-benefit analysis
+hours: 110
+* Public Finance and Public Policy | Jonathan Gruber |  | main | LSE EC325 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC325.htm
+* Economics of the Public Sector | Joseph E. Stiglitz, Jay K. Rosengard |  | next | LSE GY447 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY447.htm
+* Public Finance | Harvey S. Rosen, Ted Gayer |  | easier | MIT 11.487 | https://ocw.mit.edu/courses/11-487-urban-public-finance-in-developing-countries-fall-2004/pages/readings/
+
+@ labor | Labour economics | Explain wages, employment and skills.
+needs: intermediate-micro, econometrics
+topics: labour supply; labour demand; minimum wages; human capital; discrimination; unions; migration
+hours: 100
+* Labor Economics | George J. Borjas |  | main | LSE EC317 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC317.htm
+* Modern Labor Economics | Ronald G. Ehrenberg, Robert S. Smith |  | easier |  | 
+* Labor Economics | Pierre Cahuc, Stéphane Carcillo, André Zylberberg | 2nd ed., 2014 | next |  | 
+
+@ industrial-org | Industrial organisation | Analyse market power, pricing and competition policy.
+needs: game-theory, intermediate-micro
+topics: oligopoly; collusion; entry deterrence; price discrimination; product differentiation; mergers; regulation
+hours: 110
+* Introduction to Industrial Organization | Luís M. B. Cabral |  | main |  | 
+* The Theory of Industrial Organization | Jean Tirole | 1988 | next | MIT 14.271 | https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/readings/
+* Modern Industrial Organization | Dennis W. Carlton, Jeffrey M. Perloff |  | easier |  | 
+
+@ international-trade | International trade | Explain why countries trade and who gains or loses.
+needs: microeconomics
+topics: comparative advantage; factor endowments; scale and variety; tariffs; quotas; trade agreements; multinationals
+hours: 90
+* International Economics: Theory and Policy | Paul R. Krugman, Maurice Obstfeld, Marc J. Melitz |  | main | LSE EC338 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC338.htm
+* International Trade | Robert C. Feenstra, Alan M. Taylor |  | easier | LSE EC338 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC338.htm
+* Advanced International Trade: Theory and Evidence | Robert C. Feenstra | 2nd ed., 2015 | next | LSE EC421 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC421.htm
+
+@ international-macro | International macroeconomics | Explain exchange rates, capital flows and currency crises.
+needs: macroeconomics
+topics: balance of payments; exchange rates; parity conditions; open-economy policy; currency unions; financial crises
+hours: 90
+* International Macroeconomics | Stephanie Schmitt-Grohé, Martín Uribe, Michael Woodford | 2022 | main |  | 
+* International Economics: Theory and Policy | Paul R. Krugman, Maurice Obstfeld, Marc J. Melitz |  | easier | LSE EC338 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC338.htm
+* Foundations of International Macroeconomics | Maurice Obstfeld, Kenneth Rogoff | 1996 | next | LSE EC421 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC421.htm
+
+@ development | Development economics | Weigh evidence on what reduces poverty.
+needs: microeconomics, econometrics
+topics: poverty measurement; health; education; credit and insurance; land; institutions; randomised trials
+hours: 110
+* Development Economics | Debraj Ray | 1998 | main | LSE EC307 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC307.htm
+* Poor Economics | Abhijit V. Banerjee, Esther Duflo | 2011 | easier | LSE EC1P1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1P1.htm
+* The Economics of Microfinance | Beatriz Armendáriz, Jonathan Morduch | 2nd ed., 2010 | next | MIT 11.471 | https://ocw.mit.edu/courses/11-471-targeting-the-poor-local-economic-development-in-developing-countries-spring-2010/pages/readings/
+
+@ money-banking | Money and banking | Explain what banks and central banks do and why crises happen.
+needs: macroeconomics
+topics: money; interest rates; bank balance sheets; bank runs; central banking; monetary transmission; regulation
+hours: 100
+* The Economics of Money, Banking, and Financial Markets | Frederic S. Mishkin |  | main |  | 
+* Money, Banking, and Financial Markets | Stephen G. Cecchetti, Kermit L. Schoenholtz |  | easier | LSE FM101 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM101.htm
+* Microeconomics of Banking | Xavier Freixas, Jean-Charles Rochet | 2nd ed., 2008 | next | LSE EC319 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC319.htm
+
+@ financial-econ | Financial economics | Price risky assets and explain how markets share risk.
+needs: intermediate-micro, statistics/probability
+topics: expected utility; portfolio choice; CAPM; arbitrage pricing; state prices; options; market efficiency
+hours: 110
+* Investments | Zvi Bodie, Alex Kane, Alan J. Marcus |  | main | LSE FM310 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM310.htm
+* Asset Pricing | John H. Cochrane | 2005 | next | MIT 14.453 | https://ocw.mit.edu/courses/14-453-macroeconomic-theory-iii-fall-2006/pages/readings/
+* The Economics of Financial Markets | Roy E. Bailey | 2005 | easier |  | 
+
+@ behavioral | Behavioural economics | Explain choices that depart from textbook rationality.
+needs: microeconomics
+topics: heuristics and biases; prospect theory; present bias; social preferences; mental accounting; nudges
+hours: 80
+* A Course in Behavioral Economics | Erik Angner |  | main |  | 
+* Thinking, Fast and Slow | Daniel Kahneman | 2011 | easier | LSE MG311 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG311.htm
+* Behavioral Economics: Theory and Evidence | Sanjit Dhami | 2016 | next |  | 
+* Misbehaving | Richard H. Thaler | 2015 | easier |  | 
+
+@ environmental | Environmental economics | Design policies that price pollution and protect resources.
+needs: microeconomics
+topics: externalities; valuation; taxes and permits; climate change; discounting; fisheries and forests; exhaustible resources
+hours: 80
+* Environmental and Natural Resource Economics | Tom Tietenberg, Lynne Lewis |  | main | MIT 14.42 | https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/syllabus/
+* Environmental Economics | Charles D. Kolstad |  | next | MIT 14.42 | https://ocw.mit.edu/courses/14-42-environmental-policy-and-economics-spring-2011/pages/readings/
+* Economics and the Environment | Eban S. Goodstein, Stephen Polasky |  | easier |  | 
+
+@ health-econ | Health economics | Explain why health care and insurance markets behave oddly.
+needs: intermediate-micro
+topics: demand for health; insurance; adverse selection; moral hazard; physician incentives; health system design; evaluation
+hours: 80
+* Health Economics | Jay Bhattacharya, Timothy Hyde, Peter Tu | 2014 | main | LSE HP420 | https://www.lse.ac.uk/resources/calendar/courseGuides/HP/2026_HP420.htm
+* The Economics of Health and Health Care | Sherman Folland, Allen C. Goodman, Miron Stano |  | next | LSE HP4A4E | https://www.lse.ac.uk/resources/calendar/courseGuides/HP/2026_HP4A4E.htm
+* Methods for the Economic Evaluation of Health Care Programmes | Michael F. Drummond, Mark J. Sculpher, Karl Claxton, Greg L. Stoddart, George W. Torrance | 4th ed., 2015 | next | LSE HP422 | https://www.lse.ac.uk/resources/calendar/courseGuides/HP/2026_HP422.htm
+
+@ urban-econ | Urban economics | Explain why cities exist and how land and housing are priced.
+needs: intermediate-micro
+topics: agglomeration; location choice; land rent; housing; transport and congestion; local public goods
+hours: 80
+* Urban Economics | Arthur O'Sullivan |  | main | LSE GY447 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY447.htm
+* Triumph of the City | Edward Glaeser | 2011 | easier | LSE GY457 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY457.htm
+* Lectures on Urban Economics | Jan K. Brueckner | 2011 | next | LSE GY457 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY457.htm
+
+@ political-econ | Political economy | Explain how politics shapes economic policy and institutions.
+needs: intermediate-micro, game-theory
+topics: voting; electoral competition; lobbying; legislatures; redistribution; institutions and growth; democratisation
+hours: 90
+* Political Economics: Explaining Economic Policy | Torsten Persson, Guido Tabellini | 2000 | main | LSE EC241 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC241.htm
+* Why Nations Fail | Daron Acemoglu, James A. Robinson | 2012 | easier | LSE EC241 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC241.htm
+* Economic Origins of Dictatorship and Democracy | Daron Acemoglu, James A. Robinson | 2006 | next | MIT 14.770 | https://ocw.mit.edu/courses/14-770-introduction-to-political-economy-fall-2017/pages/readings/
+
+@ history-of-thought | History of economic thought | Trace how the main economic ideas arose and were disputed.
+needs: microeconomics, macroeconomics
+topics: mercantilists; Smith and Ricardo; Marx; marginalists; Keynes; monetarism; modern schools
+hours: 80
+* The Worldly Philosophers | Robert L. Heilbroner |  | main | LSE EC311 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC311.htm
+* The Ordinary Business of Life | Roger E. Backhouse | 2002 | next |  | 
+* An Inquiry into the Nature and Causes of the Wealth of Nations | Adam Smith | 1776 | classic | LSE IR354 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR354.htm
+
+## Advanced undergraduate | tools for serious work
+@ causal-inference | Causal inference | Design studies that separate cause from coincidence.
+needs: econometrics
+topics: potential outcomes; experiments; matching; instrumental variables; difference-in-differences; regression discontinuity; synthetic control
+hours: 100
+* Mostly Harmless Econometrics | Joshua D. Angrist, Jörn-Steffen Pischke | 2009 | main | LSE EC333 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC333.htm
+* Causal Inference: The Mixtape | Scott Cunningham | 2021 | free | LSE DV494 | https://www.lse.ac.uk/resources/calendar/courseGuides/DV/2026_DV494.htm
+* The Effect | Nick Huntington-Klein | 2022 | easier |  | 
+
+@ time-series | Time series econometrics | Model and forecast data that move through time.
+needs: econometrics
+topics: stationarity; ARMA; forecasting; unit roots; cointegration; vector autoregressions; volatility
+hours: 110
+* Applied Econometric Time Series | Walter Enders |  | main |  | 
+* Time Series Analysis | James D. Hamilton | 1994 | next | LSE EC402 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC402.htm
+* Forecasting: Principles and Practice | Rob J. Hyndman, George Athanasopoulos | 3rd ed., 2021 | free |  | 
+
+@ computational-econ | Computational economics | Solve and simulate economic models with code.
+needs: intermediate-macro, computer-science/programming
+topics: numerical optimisation; root finding; dynamic programming; simulation; heterogeneous agents; reproducible work
+hours: 110
+* Quantitative Economics with Python | Thomas J. Sargent, John Stachurski |  | main |  | 
+* Applied Computational Economics and Finance | Mario J. Miranda, Paul L. Fackler | 2002 | next |  | 
+* Numerical Methods in Economics | Kenneth L. Judd | 1998 | classic |  | 
+
+@ mechanism-design | Market and mechanism design | Design auctions and matching rules that work.
+needs: game-theory
+topics: auctions; revenue equivalence; incentive compatibility; VCG; contracts; stable matching; market design cases
+hours: 90
+* Auction Theory | Vijay Krishna | 2nd ed., 2009 | main | MIT 14.271 | https://ocw.mit.edu/courses/14-271-industrial-organization-i-fall-2022/pages/readings/
+* Who Gets What and Why | Alvin E. Roth | 2015 | easier |  | 
+* Putting Auction Theory to Work | Paul Milgrom | 2004 | next | LSE EC319 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC319.htm
+* Contract Theory | Patrick Bolton, Mathias Dewatripont | 2005 | next | LSE EC319 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC319.htm
+
+## Graduate and research | the doctoral core
+@ econ-analysis | Analysis for economists | Prove existence, optimality and fixed point results.
+needs: math-for-econ, mathematics/real-analysis
+topics: metric spaces; compactness; convexity; correspondences; fixed point theorems; maximum theorem; dynamic programming
+hours: 120
+* Real Analysis with Economic Applications | Efe A. Ok | 2007 | main |  | 
+* A First Course in Optimization Theory | Rangarajan K. Sundaram | 1996 | easier |  | 
+* Recursive Methods in Economic Dynamics | Nancy L. Stokey, Robert E. Lucas Jr., Edward C. Prescott | 1989 | next | LSE EC417 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC417.htm
+
+@ advanced-micro | Graduate microeconomics | Read and prove the results of modern price theory.
+needs: intermediate-micro, game-theory, econ-analysis
+topics: choice theory; consumer and producer theory; general equilibrium; uncertainty; information economics; social choice
+hours: 220
+* Microeconomic Theory | Andreu Mas-Colell, Michael D. Whinston, Jerry R. Green | 1995 | main | LSE EC411 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC411.htm
+* Advanced Microeconomic Theory | Geoffrey A. Jehle, Philip J. Reny | 3rd ed., 2011 | easier | LSE EC441 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC441.htm
+* A Course in Microeconomic Theory | David M. Kreps | 1990 | next | MIT 14.04 | https://ocw.mit.edu/courses/14-04-intermediate-microeconomic-theory-fall-2020/pages/readings/
+* Game Theory | Drew Fudenberg, Jean Tirole | 1991 | next | LSE EC441 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC441.htm
+
+@ advanced-macro | Graduate macroeconomics | Work with dynamic general equilibrium models.
+needs: intermediate-macro, econ-analysis
+topics: overlapping generations; optimal growth; real business cycles; nominal rigidities; search unemployment; fiscal and monetary policy
+hours: 220
+* Advanced Macroeconomics | David Romer | 5th ed., 2019 | main | LSE EC442 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC442.htm
+* Recursive Macroeconomic Theory | Lars Ljungqvist, Thomas J. Sargent | 4th ed., 2018 | next | LSE EC417 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC417.htm
+* Introduction to Modern Economic Growth | Daron Acemoglu | 2009 | next | LSE EC413 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC413.htm
+* Monetary Policy, Inflation, and the Business Cycle | Jordi Galí | 2nd ed., 2015 | next | LSE EC442 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC442.htm
+
+@ advanced-metrics | Graduate econometrics | Prove why estimators work and choose among them.
+needs: econometrics, statistics/inference
+topics: asymptotics; GMM; maximum likelihood; panel methods; nonparametrics; identification
+hours: 220
+* Econometrics | Bruce E. Hansen | 2022 | main | LSE EC336 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC336.htm
+* Econometric Analysis of Cross Section and Panel Data | Jeffrey M. Wooldridge | 2nd ed., 2010 | next | LSE EC402 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC402.htm
+* Econometric Analysis | William H. Greene |  | next | LSE EC402 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC402.htm
+* Econometrics | Fumio Hayashi | 2000 | classic | MIT 14.385 | https://ocw.mit.edu/courses/14-385-nonlinear-econometric-analysis-fall-2007/pages/readings/
+
+@ econ-research | Economics research | Pose a question, find identification and write a paper.
+needs: advanced-micro, advanced-macro, advanced-metrics, causal-inference
+topics: finding questions; literature; data and replication; identification strategy; writing; seminar presentation; referee reports
+hours: 400
+* Economical Writing | Deirdre N. McCloskey | 3rd ed., 2019 | main |  | 
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | next | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm

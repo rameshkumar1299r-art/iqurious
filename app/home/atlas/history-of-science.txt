@@ -1,0 +1,111 @@
+field: history-of-science
+name: History of science
+group: Humanities
+about: How people came to know nature, and what that knowledge did.
+near: history, philosophy, physics, biology, mathematics, sociology
+
+## First steps | what a school leaver needs
+@ introduction | Why science has history | See discoveries as work done by people in their times.
+topics: evidence; theory change; institutions; instruments; myths about genius
+hours: 50
+* The Golem: What You Should Know about Science | Harry Collins, Trevor Pinch | 2nd ed., 1998 | main | MIT STS.002 | https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/pages/readings/
+* The Scientific Revolution: A Very Short Introduction | Lawrence M. Principe | 2011 | easier | |
+
+## Periods | first year
+@ ancient | Ancient science | Explain Greek and other early inquiries into nature.
+needs: introduction
+topics: Babylonian astronomy; Greek cosmology; Aristotle; medicine; mathematics
+hours: 90
+* Early Greek Science: Thales to Aristotle | G. E. R. Lloyd | 1970 | main | |
+* A Source Book in Greek Science | Morris R. Cohen, I. E. Drabkin | | classic | MIT STS.002 | https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/pages/readings/
+* The Complete Works of Aristotle | ed. Jonathan Barnes | 1984 | classic | MIT STS.002 | https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/pages/readings/
+
+@ medieval | Medieval and Islamic science | Follow learning through Arabic, Latin and Asian centres.
+needs: ancient
+topics: translation; astronomy; optics; universities; China and India
+hours: 80
+* The Beginnings of Western Science | David C. Lindberg | 2nd ed., 2007 | main | |
+* Islamic Science and the Making of the European Renaissance | George Saliba | 2007 | next | |
+
+@ revolution | The Scientific Revolution | Assess what changed between Copernicus and Newton.
+needs: medieval
+topics: Copernicus; Galileo; experiment; mechanical philosophy; Newton
+hours: 100
+* The Scientific Revolution | Steven Shapin | 1996 | main | |
+* Newton: Texts, Backgrounds, Commentaries | I. Bernard Cohen, Richard S. Westfall (eds.) | 1995 | classic | MIT STS.002 | https://ocw.mit.edu/courses/sts-002-toward-the-scientific-revolution-fall-2003/pages/readings/
+
+@ modern | Making modern science | Trace how science became a profession after 1750.
+needs: introduction
+topics: chemical revolution; geology; energy; laboratories; big science
+hours: 100
+* Making Modern Science | Peter J. Bowler, Iwan Rhys Morus | 2005 | main | MIT STS.003 | https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/readings/
+* The Structure of Scientific Revolutions | Thomas S. Kuhn | 1962 | classic | |
+
+## Sciences and machines | second year
+@ evolution | Evolution and life | Follow ideas of evolution and their public quarrels.
+needs: modern
+topics: natural history; Darwin; genetics; synthesis; eugenics
+hours: 90
+* Evolution: The History of an Idea | Peter J. Bowler | | main | MIT STS.003 | https://ocw.mit.edu/courses/sts-003-the-rise-of-modern-science-fall-2010/pages/readings/
+* On the Origin of Species | Charles Darwin | 1859 | classic | MIT STS.009 | https://ocw.mit.edu/courses/sts-009-evolution-and-society-spring-2012/pages/readings/
+* The Voyage of the Beagle | Charles Darwin | | classic | MIT STS.009 | https://ocw.mit.edu/courses/sts-009-evolution-and-society-spring-2012/pages/readings/
+
+@ physics | Modern physics | Connect field theory, relativity and quanta to institutions and war.
+needs: modern
+topics: electromagnetism; relativity; quantum theory; the bomb
+hours: 90
+* The Maxwellians | Bruce J. Hunt | 1991 | main | MIT STS.042 | https://ocw.mit.edu/courses/sts-042-einstein-oppenheimer-feynman-physics-in-the-20th-century-fall-2020/pages/readings/
+* Quantum Legacies | David Kaiser | 2020 | next | MIT STS.042 | https://ocw.mit.edu/courses/sts-042-einstein-oppenheimer-feynman-physics-in-the-20th-century-fall-2020/pages/readings/
+
+@ medicine | History of medicine | Explain changes in ideas of disease and care.
+needs: introduction
+topics: humours; hospitals; germ theory; public health; ethics
+hours: 90
+* The Greatest Benefit to Mankind | Roy Porter | 1997 | main | |
+* The Cholera Years | Charles E. Rosenberg | 1962 | next | |
+
+@ technology | History of technology | Ask how machines and societies shape each other.
+needs: introduction
+topics: industry; railways; electricity; users; maintenance
+hours: 80
+* The Railway Journey | Wolfgang Schivelbusch | | main | MIT STS.007 | https://ocw.mit.edu/courses/sts-007-technology-in-history-fall-2010/pages/readings/
+* Retooling: A Historian Confronts Technological Change | Rosalind Williams | 2002 | next | MIT STS.007 | https://ocw.mit.edu/courses/sts-007-technology-in-history-fall-2010/pages/readings/
+
+@ computing | History of computing | Trace computers from calculation to networks.
+needs: technology
+topics: calculators; war research; mainframes; personal computers; internet
+hours: 70
+* Beyond the Limits: Flight Enters the Computer Age | Paul E. Ceruzzi | 1989 | next | MIT STS.035 | https://ocw.mit.edu/courses/sts-035-the-history-of-computing-spring-2004/pages/readings/
+* A History of Modern Computing | Paul E. Ceruzzi | | main | |
+* The Closed World | Paul N. Edwards | 1996 | next | MIT STS.035 | https://ocw.mit.edu/courses/sts-035-the-history-of-computing-spring-2004/pages/readings/
+
+## Methods | third year
+@ social-studies | Sociology of knowledge | Explain how facts are made and become trusted.
+needs: modern, philosophy/introduction
+topics: laboratory studies; controversy; expertise; objectivity; gender
+hours: 90
+* Leviathan and the Air-Pump | Steven Shapin, Simon Schaffer | 1985 | main | |
+* Objectivity | Lorraine Daston, Peter Galison | 2007 | next | |
+
+@ global | Science and empire | Study knowledge moving between continents and unequal powers.
+needs: modern
+topics: collecting; surveys; translation; colonial medicine; Indian science
+hours: 80
+* Relocating Modern Science | Kapil Raj | 2007 | main | |
+* Another Reason: Science and the Imagination of Modern India | Gyan Prakash | 1999 | next | |
+
+## Research | masters and doctoral start
+@ research | Research in the field | Use archives, instruments and texts for an original study.
+needs: social-studies
+topics: archives; historiography; material culture; interviews; writing
+hours: 350
+* A Companion to the History of Science | Bernard Lightman (ed.) | 2016 | main | |
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams | 4th ed., 2016 | next | |
+
+## Mathematics | an optional strand
+@ mathematics | History of mathematics | Follow how ideas of number, shape and proof grew.
+needs: introduction
+topics: Mesopotamia; Greece; India; Islamic algebra; calculus; rigour
+hours: 90
+* A History of Mathematics: An Introduction | Victor J. Katz | 3rd ed., 2009 | main | |
+* Mathematics and Its History | John Stillwell | 3rd ed., 2010 | next | |

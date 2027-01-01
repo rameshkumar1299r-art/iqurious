@@ -1,0 +1,135 @@
+field: climate-science
+name: Climate Science
+group: Natural sciences
+about: Explain Earth's climate, why it changes and what follows.
+near: earth-science, physics, ecology, chemistry, public-health
+
+## Groundwork | school to first year
+
+@ intro-climate | Climate Basics | Explain the greenhouse effect and the evidence for warming.
+topics: weather and climate; energy balance; greenhouse gases; carbon cycle; observed change; projections
+hours: 50
+* Global Warming: Understanding the Forecast | David Archer | 2011 | main | MIT 12.340 | https://ocw.mit.edu/courses/12-340-global-warming-science-spring-2012/pages/syllabus/
+* The Science and Politics of Global Climate Change | Andrew Dessler, Edward Parson |  | easier |  | 
+
+@ climate-data | Climate Data Skills | Handle time series and maps of climate measurements.
+needs: intro-climate, computer-science/programming, statistics/probability
+topics: observation networks; reanalysis; anomalies; trends; spatial fields; uncertainty
+hours: 70
+* Statistical Methods in the Atmospheric Sciences | Daniel Wilks |  | main |  | 
+* MATLAB Recipes for Earth Sciences | Martin Trauth |  | easier |  | 
+
+## Physical foundations | second year
+
+@ atmosphere | Atmospheric Science | Describe the structure and behaviour of the atmosphere.
+needs: intro-climate, physics/thermodynamics
+topics: composition; thermodynamics; clouds; radiation; dynamics; boundary layer
+hours: 110
+* Atmosphere, Ocean, and Climate Dynamics | John Marshall, R. Alan Plumb | 2007 | main | MIT 12.307 | https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/pages/syllabus/
+* Atmospheric Science: An Introductory Survey | John Wallace, Peter Hobbs | 2nd ed., 2006 | next |  | 
+
+@ oceanography | Physical Oceanography | Explain ocean properties and circulation.
+needs: intro-climate, physics/mechanics
+topics: seawater; heat budget; wind driven currents; deep circulation; waves; tides
+hours: 90
+* Descriptive Physical Oceanography | Lynne Talley, George Pickard, William Emery, James Swift | 6th ed., 2011 | main |  | 
+* Atmosphere, Ocean, and Climate Dynamics | John Marshall, R. Alan Plumb | 2007 | easier | MIT 12.307 | https://ocw.mit.edu/courses/12-307-weather-and-climate-laboratory-spring-2009/pages/syllabus/
+
+@ radiation | Atmospheric Radiation | Calculate how sunlight and heat pass through air.
+needs: atmosphere, mathematics/multivariable-calculus
+topics: blackbody laws; absorption; scattering; transfer equation; greenhouse effect; satellites
+hours: 80
+* A First Course in Atmospheric Radiation | Grant Petty | 2nd ed., 2006 | main |  | 
+* Principles of Planetary Climate | Raymond Pierrehumbert | 2010 | next |  | 
+
+@ clouds | Cloud Physics | Explain how droplets and ice form rain.
+needs: atmosphere
+topics: saturation; nucleation; condensation growth; collision; ice processes; aerosols
+hours: 60
+* A Short Course in Cloud Physics | R. R. Rogers, M. K. Yau |  | main |  | 
+* Physics and Chemistry of Clouds | Dennis Lamb, Johannes Verlinde | 2011 | next |  | 
+
+## Dynamics and chemistry | third year
+
+@ gfd | Geophysical Fluid Dynamics | Analyse flows shaped by rotation and layering.
+needs: atmosphere, mathematics/differential-equations, physics/fluids
+topics: rotating frames; geostrophy; shallow water; waves; instability; potential vorticity
+hours: 120
+* Introduction to Geophysical Fluid Dynamics | Benoit Cushman-Roisin, Jean-Marie Beckers |  | main | MIT 12.800 | https://ocw.mit.edu/courses/12-800-fluid-dynamics-of-the-atmosphere-and-ocean-fall-2004/pages/syllabus/
+* Atmospheric and Oceanic Fluid Dynamics | Geoffrey Vallis | 2nd ed., 2017 | next |  | 
+* Atmosphere-Ocean Dynamics | Adrian Gill | 1982 | classic | MIT 12.800 | https://ocw.mit.edu/courses/12-800-fluid-dynamics-of-the-atmosphere-and-ocean-fall-2004/pages/syllabus/
+
+@ dynamic-met | Dynamic Meteorology | Explain weather systems with the equations of motion.
+needs: gfd
+topics: governing equations; vorticity; quasigeostrophy; fronts; tropical circulation; general circulation
+hours: 100
+* An Introduction to Dynamic Meteorology | James Holton, Gregory Hakim |  | main | MIT 12.800 | https://ocw.mit.edu/courses/12-800-fluid-dynamics-of-the-atmosphere-and-ocean-fall-2004/pages/syllabus/
+* Mid-Latitude Atmospheric Dynamics | Jonathan Martin | 2006 | easier |  | 
+
+@ atm-chemistry | Atmospheric Chemistry | Follow the reactions that control air composition.
+needs: atmosphere, chemistry/general-chemistry
+topics: budgets; kinetics; ozone; oxidants; aerosols; acid rain
+hours: 80
+* Introduction to Atmospheric Chemistry | Daniel Jacob | 1999 | main |  | 
+* Atmospheric Chemistry and Physics | John Seinfeld, Spyros Pandis | 3rd ed., 2016 | next |  | 
+
+@ carbon | Carbon Cycle | Track carbon between air, sea, land and rock.
+needs: oceanography, chemistry/general-chemistry
+topics: carbonate chemistry; air sea exchange; biological pump; land uptake; isotopes; acidification
+hours: 70
+* Chemical Oceanography and the Marine Carbon Cycle | Steven Emerson, John Hedges | 2008 | main |  | 
+* Ocean Biogeochemical Dynamics | Jorge Sarmiento, Nicolas Gruber | 2006 | next |  | 
+
+## Climate system | fourth year and masters
+
+@ physical-climate | Physical Climatology | Quantify climate balances, feedbacks and sensitivity.
+needs: radiation, oceanography
+topics: energy budget; water cycle; circulation; variability; forcing; feedbacks
+hours: 100
+* Global Physical Climatology | Dennis Hartmann | 2nd ed., 2016 | main |  | 
+* Principles of Planetary Climate | Raymond Pierrehumbert | 2010 | next |  | 
+
+@ paleoclimate | Palaeoclimate | Reconstruct past climates from natural archives.
+needs: physical-climate
+topics: dating; ice cores; sediments; tree rings; orbital cycles; abrupt change
+hours: 70
+* Earth's Climate: Past and Future | William Ruddiman |  | main |  | 
+* Paleoclimatology: Reconstructing Climates of the Quaternary | Raymond Bradley | 3rd ed., 2015 | next |  | 
+
+@ ice | Ice and Glaciers | Explain how ice sheets flow and affect sea level.
+needs: intro-climate, physics/mechanics, mathematics/differential-equations
+topics: mass balance; ice flow; basal sliding; ice sheets; sea ice; sea level
+hours: 70
+* The Physics of Glaciers | Kurt Cuffey, W. S. B. Paterson | 4th ed., 2010 | main |  | 
+* Glaciers and Glaciation | Douglas Benn, David Evans | 2nd ed., 2010 | easier |  | 
+
+@ impacts | Impacts and Adaptation | Judge climate risks and the ways to reduce harm.
+needs: intro-climate
+topics: risk; water; food; health; ecosystems; adaptation
+hours: 60
+* Climate Change: Impacts, Adaptation and Vulnerability (Working Group II report) | IPCC | 2022 | main |  | https://www.ipcc.ch/report/ar6/wg2/
+* Environmental Health: From Global to Local | Howard Frumkin | 3rd ed., 2016 | next | Rutgers PHCO 0503 | https://sph.rutgers.edu/sites/default/files/2023-04/PHCO0503OnlineSummer2022.pdf
+
+@ mitigation | Mitigation and Policy | Compare routes to lower emissions and their costs.
+needs: intro-climate, economics/microeconomics
+topics: emission sources; energy options; carbon pricing; integrated assessment; agreements; equity
+hours: 70
+* The Climate Casino | William Nordhaus | 2013 | main |  | 
+* Sustainable Energy: Without the Hot Air | David MacKay | 2009 | free |  | https://www.withouthotair.com/
+
+## Research | graduate
+
+@ climate-modelling | Climate Modelling | Build, run and evaluate numerical climate models.
+needs: physical-climate, gfd, computer-science/programming
+topics: model hierarchy; discretisation; parameterisation; coupling; evaluation; scenarios
+hours: 120
+* The Climate Modelling Primer | Kendal McGuffie, Ann Henderson-Sellers |  | main |  | 
+* Parameterization Schemes | David Stensrud | 2007 | next |  | 
+* Atmospheric Modeling, Data Assimilation and Predictability | Eugenia Kalnay | 2003 | next |  | 
+
+@ assessment | Frontiers and Assessment | Read and weigh current climate research evidence.
+needs: physical-climate
+topics: observations; attribution; sensitivity; extremes; scenarios; uncertainty language
+hours: 60
+* Climate Change: The Physical Science Basis (Working Group I report) | IPCC | 2021 | main |  | https://www.ipcc.ch/report/ar6/wg1/
+* The Warming Papers | David Archer, Raymond Pierrehumbert | 2011 | classic |  | 

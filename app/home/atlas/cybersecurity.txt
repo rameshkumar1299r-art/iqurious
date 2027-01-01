@@ -1,0 +1,122 @@
+field: cybersecurity
+name: Cybersecurity
+group: Mathematics and computing
+about: Protect systems and people against deliberate attack.
+near: computer-science, mathematics, electrical-engineering, law
+
+## School foundations | safe habits and how machines talk
+@ security-basics | Security Basics | Protect your own accounts and recognise common attacks.
+topics: passwords and keys; phishing; updates; backups; privacy; ethics and law
+hours: 30
+* The Code Book | Simon Singh | 1999 | main |  | 
+* The Cuckoo's Egg | Clifford Stoll | 1989 | classic |  | 
+
+@ linux-and-networks | Linux and Networking | Run a Linux machine and read network traffic.
+needs: computer-science/programming
+topics: shell; files and permissions; processes; TCP/IP; DNS; packet capture
+hours: 90
+* How Linux Works | Brian Ward | 3rd ed., 2021 | main |  | 
+* Computer Networking: A Top-Down Approach | James F. Kurose, Keith W. Ross |  | next | Cambridge Computer Science Computer Networking | https://www.cl.cam.ac.uk/teaching/2425/CompNet/
+
+## Core undergraduate | cryptography and the security of systems
+@ cryptography | Cryptography | Choose and analyse encryption and signature schemes.
+needs: mathematics/proofs, statistics/probability
+topics: symmetric encryption; hashing; message authentication; public key; signatures; security definitions
+hours: 120
+* Introduction to Modern Cryptography | Jonathan Katz, Yehuda Lindell | 2nd ed., 2015 | main | Cambridge Computer Science Cryptography | https://www.cl.cam.ac.uk/teaching/2425/Crypto/
+* Understanding Cryptography | Christof Paar, Jan Pelzl | 2011 | easier | MIT 6.857 | https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/related-resources/
+* Serious Cryptography | Jean-Philippe Aumasson |  | easier |  | 
+* A Graduate Course in Applied Cryptography | Dan Boneh, Victor Shoup |  | free |  | https://toc.cryptobook.us/
+* Introduction to Cryptography with Coding Theory | Wade Trappe, Lawrence C. Washington |  | easier | Cambridge Maths Tripos II Coding and Cryptography | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ security-engineering | Security Engineering | Threat-model a whole system, people included.
+needs: security-basics, linux-and-networks
+topics: threat models; protocols; access control; human factors; economics; assurance
+hours: 110
+* Security Engineering | Ross Anderson |  | main | MIT 6.857 | https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/pages/related-resources/
+* Security Engineering (author's book page) | Ross Anderson | 3rd ed., 2020 | free |  | https://www.cl.cam.ac.uk/~rja14/book.html
+* Computer Security: Principles and Practice | William Stallings, Lawrie Brown |  | easier |  | 
+* Threat Modeling: Designing for Security | Adam Shostack | 2014 | next |  | 
+
+@ software-security | Software Security | Find and prevent memory and logic flaws in your own code.
+needs: linux-and-networks, computer-science/programming
+topics: memory safety; injection; sandboxing; code review; fuzzing; secure design
+hours: 100
+* The Art of Software Security Assessment | Mark Dowd, John McDonald, Justin Schuh | 2006 | main |  | 
+* Hacking: The Art of Exploitation | Jon Erickson | 2nd ed., 2008 | easier |  | 
+* Computer Systems: A Programmer's Perspective | Randal E. Bryant, David R. O'Hallaron | 3rd ed., 2015 | next |  | 
+
+@ web-security | Web Security | Secure a web application and its users.
+needs: linux-and-networks
+topics: HTTP; sessions; cross-site scripting; request forgery; injection; authentication
+hours: 70
+* The Web Application Hacker's Handbook | Dafydd Stuttard, Marcus Pinto | 2nd ed., 2011 | main |  | 
+* The Tangled Web | Michal Zalewski | 2011 | next |  | 
+
+@ network-security | Network Security | Defend traffic and services on a network.
+needs: linux-and-networks, cryptography
+topics: TLS; VPNs; firewalls; intrusion detection; wireless; denial-of-service defence
+hours: 90
+* Network Security: Private Communication in a Public World | Charlie Kaufman, Radia Perlman, Mike Speciner, Ray Perlner | 3rd ed. | main |  | 
+* Cryptography and Network Security | William Stallings |  | easier |  | 
+* Bulletproof TLS and PKI | Ivan Ristić |  | next |  | 
+
+## Advanced undergraduate | defence in practice
+@ incident-response | Forensics and Incident Response | Investigate a breach and preserve evidence.
+needs: linux-and-networks, security-engineering
+topics: logging; disk and memory forensics; timelines; containment; reporting; legal process
+hours: 80
+* The Art of Memory Forensics | Michael Hale Ligh, Andrew Case, Jamie Levy, AAron Walters | 2014 | main |  | 
+* File System Forensic Analysis | Brian Carrier | 2005 | next |  | 
+* The Practice of Network Security Monitoring | Richard Bejtlich | 2013 | easier |  | 
+
+@ penetration-testing | Authorised Penetration Testing | Test systems you have permission to test, and report well.
+needs: network-security, web-security
+topics: scope and consent; reconnaissance; vulnerability assessment; verification; reporting
+hours: 90
+* Penetration Testing: A Hands-On Introduction to Hacking | Georgia Weidman | 2014 | main |  | 
+* The Hacker Playbook 3 | Peter Kim | 2018 | next |  | 
+
+@ malware-analysis | Malware Analysis | Work out safely what a hostile program does.
+needs: software-security
+topics: isolation; static analysis; dynamic analysis; disassembly; packing; indicators
+hours: 90
+* Practical Malware Analysis | Michael Sikorski, Andrew Honig | 2012 | main |  | 
+* Reversing: Secrets of Reverse Engineering | Eldad Eilam | 2005 | next |  | 
+
+@ privacy-engineering | Privacy and Data Protection | Design systems that collect and reveal less.
+needs: cryptography
+topics: data minimisation; anonymisation; differential privacy; consent; regulation
+hours: 60
+* The Algorithmic Foundations of Differential Privacy | Cynthia Dwork, Aaron Roth | 2014 | next |  | 
+* Privacy Engineering: A Dataflow and Ontological Approach | Ian Oliver | 2014 | easier |  | 
+* Understanding Privacy | Daniel J. Solove | 2008 | main |  | 
+
+@ security-management | Risk and Governance | Decide what to protect and explain the trade-offs.
+needs: security-engineering
+topics: risk assessment; standards; policy; supply chains; crisis communication
+hours: 50
+* How to Measure Anything in Cybersecurity Risk | Douglas W. Hubbard, Richard Seiersen |  | main |  | 
+* Security Engineering | Ross Anderson | 3rd ed., 2020 | next |  | https://www.cl.cam.ac.uk/~rja14/book.html
+
+## Graduate and research | proofs, hardware and new threats
+@ theoretical-cryptography | Theory of Cryptography | Prove security from hardness assumptions.
+needs: cryptography, computer-science/complexity
+topics: one-way functions; pseudorandomness; zero knowledge; secure computation; lattices
+hours: 140
+* Foundations of Cryptography | Oded Goldreich | 2001 and 2004 | main |  | 
+* A Graduate Course in Applied Cryptography | Dan Boneh, Victor Shoup |  | free |  | https://toc.cryptobook.us/
+
+@ formal-security | Protocol and Program Verification | Prove that protocols and code keep their promises.
+needs: cryptography, computer-science/logic-for-cs
+topics: symbolic models; model checking; theorem proving; information flow; verified implementations
+hours: 100
+* Logic in Computer Science | Michael Huth, Mark Ryan | 2nd ed., 2004 | main | Cambridge Computer Science Logic and Proof | https://www.cl.cam.ac.uk/teaching/2425/LogicProof/
+* Operational Semantics and Verification of Security Protocols | Cas Cremers, Sjouke Mauw | 2012 | next |  | 
+
+@ hardware-security | Hardware and Side Channels | Understand leaks from timing, power and speculation.
+needs: cryptography, computer-science/digital-logic
+topics: side channels; power analysis; fault attacks; secure elements; microarchitecture
+hours: 90
+* Power Analysis Attacks | Stefan Mangard, Elisabeth Oswald, Thomas Popp | 2007 | main |  | 
+* Introduction to Hardware Security and Trust | Mohammad Tehranipoor, Cliff Wang | 2012 | next |  | 

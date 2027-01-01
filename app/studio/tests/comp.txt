@@ -1,0 +1,63 @@
+# Adding a list
+code total = 0 | for n in [3, 5, 8]: |   total = total + n | print(total)
+
+# A function
+code def area(w, h): |   return w * h | a = area(3, 4) | if a > 10: |   print("big") | else: |   print("small")
+
+# Code it cannot run
+code import pandas as pd | df = pd.read_csv("sales.csv") | df.groupby("city").sum()
+
+# Stack
+stack push A; push B; push C; pop
+
+# Queue
+queue join Ana; join Ben; join Cy; leave; join Dee
+
+# Memory
+memory x 5; y 7; p -> x
++ y = 12
++ p -> y
+
+# Array
+array 4 8 15 16 23 42
+
+# Linked list
+linkedlist 3 -> 8 -> 1 -> 9
+
+# Factorial
+recursion fact(4)
+
+# Fibonacci
+recursion fib(5)
+
+# Own rule
+recursion f(n) = f(n-1) + 2; f(0) = 1; f(3)
+
+# To the server
+network Laptop -> Router -> Internet -> Server
++ reply
+
+# A small office
+network Laptop -> Switch; Phone -> Switch; Printer -> Switch; Switch -> Firewall -> Internet
+
+# Handshake
+handshake Client -> Server: SYN; Server -> Client: SYN-ACK; Client -> Server: ACK
+
+# Turnstile
+machine Locked -> Unlocked: coin; Unlocked -> Locked: push; Locked -> Locked: push
+
+# Traffic light
+machine Red -> Green: timer; Green -> Amber: timer; Amber -> Red: timer
+
+# Gates
+gates (A and B) or not C
+
+# Half adder
+gates A xor B
+
+# Truth
+truth P and (Q or not P)
+
+# Implies
+truth P -> Q
++ P=1 Q=0

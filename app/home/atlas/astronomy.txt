@@ -1,0 +1,164 @@
+field: astronomy
+name: Astronomy and Astrophysics
+group: Natural sciences
+about: Use physics to explain planets, stars, galaxies and the universe.
+near: physics, mathematics, earth-science
+
+## First look | what a school leaver needs
+
+@ sky | The Sky and Universe | Describe the objects in the sky and their scales.
+topics: seasons and phases; planets; stars; galaxies; expanding universe; telescopes
+hours: 90
+* The Cosmic Perspective | Jeffrey Bennett, Megan Donahue, Nicholas Schneider, Mark Voit |  | main |  | 
+* Astronomy 2e (OpenStax) | Andrew Fraknoi, David Morrison, Sidney Wolff | 2022 | free |  | https://openstax.org/details/books/astronomy-2e
+
+## First year | physics meets astronomy
+
+@ introductory-astrophysics | Introductory Astrophysics | Estimate distances, masses and temperatures of objects.
+needs: sky, physics/mechanics, mathematics/calculus
+topics: orbits; light and spectra; magnitudes; stellar properties; galaxies
+hours: 120
+* Introductory Astronomy and Astrophysics | Michael Zeilik, Stephen Gregory | 4th ed., 1997 | main | MIT 8.282J | https://ocw.mit.edu/courses/8-282j-introduction-to-astronomy-spring-2006/pages/syllabus/
+* Foundations of Astrophysics | Barbara Ryden, Bradley Peterson |  | next |  | 
+* Fundamental Astronomy | Hannu Karttunen and others |  | easier | MIT 12.425 | https://ocw.mit.edu/courses/12-425-extrasolar-planets-physics-and-detection-techniques-fall-2007/pages/syllabus/
+
+@ celestial-mechanics | Celestial Mechanics | Compute orbits of planets, moons and spacecraft.
+needs: introductory-astrophysics, mathematics/differential-equations
+topics: two-body problem; orbital elements; perturbations; resonances; three-body problem
+hours: 90
+* Solar System Dynamics | Carl Murray, Stanley Dermott | 1999 | main |  | 
+* Fundamentals of Astrodynamics | Roger Bate, Donald Mueller, Jerry White |  | easier |  | 
+
+@ observing | Observational Astronomy | Take and reduce telescope data.
+needs: introductory-astrophysics
+topics: coordinates; telescopes; detectors; photometry; spectroscopy; noise
+hours: 90
+* To Measure the Sky: An Introduction to Observational Astronomy | Frederick Chromey |  | main |  | 
+* Handbook of CCD Astronomy | Steve Howell | 2nd ed. | next |  | 
+
+@ astrostatistics | Astronomical Data | Infer physical quantities from noisy surveys.
+needs: observing, statistics/probability, computer-science/programming
+topics: likelihood; Bayesian fitting; time series; classification; sky surveys
+hours: 110
+* Statistics, Data Mining, and Machine Learning in Astronomy | Željko Ivezić, Andrew Connolly, Jacob VanderPlas, Alexander Gray |  | main |  | 
+* Practical Statistics for Astronomers | J. V. Wall, C. R. Jenkins |  | easier |  | 
+
+## Core astrophysics | second and third year
+
+@ astrophysics | Modern Astrophysics | Apply physics across stars, galaxies and cosmology.
+needs: introductory-astrophysics, physics/electromagnetism, physics/modern-physics
+topics: radiation; stellar atmospheres; stellar interiors; compact objects; galaxies; cosmology
+hours: 200
+* An Introduction to Modern Astrophysics | Bradley Carroll, Dale Ostlie | 2nd ed. | main | MIT 8.901 | https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/pages/syllabus/
+* Foundations of Astrophysics | Barbara Ryden, Bradley Peterson |  | easier |  | 
+* Fundamental Astronomy | Hannu Karttunen and others |  | easier | MIT 12.425 | https://ocw.mit.edu/courses/12-425-extrasolar-planets-physics-and-detection-techniques-fall-2007/pages/syllabus/
+
+@ radiative | Radiative Processes | Explain how matter emits and absorbs light.
+needs: astrophysics, physics/electrodynamics
+topics: radiative transfer; bremsstrahlung; synchrotron; Compton scattering; atomic lines
+hours: 110
+* Radiative Processes in Astrophysics | George Rybicki, Alan Lightman | 1979 | main |  | 
+* Physics of the Interstellar and Intergalactic Medium | Bruce Draine | 2011 | next |  | 
+
+@ stars | Stellar Structure and Evolution | Model a star from birth to death.
+needs: astrophysics, physics/thermodynamics
+topics: equations of structure; energy transport; nuclear burning; main sequence; late stages
+hours: 120
+* Stellar Interiors | Carl Hansen, Steven Kawaler, Virginia Trimble | 2nd ed., 2004 | main | MIT 8.901 | https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/pages/syllabus/
+* An Introduction to the Theory of Stellar Structure and Evolution | Dina Prialnik | 2nd ed. | easier |  | 
+* Stellar Structure and Evolution | Rudolf Kippenhahn, Alfred Weigert |  | next | MIT 8.901 | https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/pages/syllabus/
+
+@ planets | Planetary Science | Explain the surfaces, interiors and air of planets.
+needs: introductory-astrophysics
+topics: formation; surfaces; interiors; atmospheres; small bodies; meteorites
+hours: 100
+* Planetary Sciences | Imke de Pater, Jack Lissauer |  | main | MIT 12.425 | https://ocw.mit.edu/courses/12-425-extrasolar-planets-physics-and-detection-techniques-fall-2007/pages/syllabus/
+* The Cosmic Perspective | Jeffrey Bennett, Megan Donahue, Nicholas Schneider, Mark Voit |  | easier |  | 
+
+@ galaxies | Galaxies | Describe the structure and contents of galaxies.
+needs: astrophysics
+topics: Milky Way; rotation curves; dark matter; galaxy types; active nuclei
+hours: 90
+* Galaxies in the Universe | Linda Sparke, John Gallagher | 2nd ed., 2007 | main |  | 
+* Extragalactic Astronomy and Cosmology | Peter Schneider | 2nd ed. | next |  | 
+
+## Specialised study | fourth year
+
+@ interstellar | Interstellar Medium | Diagnose gas and dust between the stars.
+needs: radiative
+topics: phases of gas; ionised regions; molecular clouds; dust; star formation
+hours: 110
+* Physics of the Interstellar and Intergalactic Medium | Bruce Draine | 2011 | main |  | 
+* Radiative Processes in Astrophysics | George Rybicki, Alan Lightman | 1979 | classic |  | 
+
+@ exoplanets | Exoplanets | Detect planets around other stars and study their air.
+needs: planets, observing
+topics: radial velocity; transits; imaging; demographics; atmospheres
+hours: 80
+* The Exoplanet Handbook | Michael Perryman | 2nd ed. | main |  | 
+* Exoplanet Atmospheres: Physical Processes | Sara Seager | 2010 | next |  | 
+
+@ compact | Compact Objects | Explain white dwarfs, neutron stars and black holes.
+needs: stars, physics/relativity
+topics: degenerate matter; mass limits; pulsars; black holes; binaries
+hours: 100
+* Black Holes, White Dwarfs, and Neutron Stars | Stuart Shapiro, Saul Teukolsky | 1983 | main | MIT 8.901 | https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/pages/syllabus/
+* Gravitational Waves | Michele Maggiore |  | next |  | 
+
+@ high-energy | High Energy Astrophysics | Interpret X-rays, gamma rays, jets and cosmic rays.
+needs: radiative
+topics: particle acceleration; accretion; jets; supernova remnants; cosmic rays
+hours: 110
+* High Energy Astrophysics | Malcolm Longair | 3rd ed., 2011 | main |  | 
+* Accretion Power in Astrophysics | Juhan Frank, Andrew King, Derek Raine |  | next |  | 
+
+@ solar | Solar Physics | Explain the Sun's magnetism, corona and wind.
+needs: astrophysics, physics/fluids
+topics: magnetohydrodynamics; sunspots; flares; corona; solar wind
+hours: 90
+* Magnetohydrodynamics of the Sun | Eric Priest | 2014 | main |  | 
+* Physics of the Solar Corona | Markus Aschwanden |  | next |  | 
+
+@ radio | Radio Astronomy | Observe and interpret the radio sky.
+needs: observing, physics/waves
+topics: antennas; receivers; interferometry; continuum emission; spectral lines
+hours: 80
+* Essential Radio Astronomy | James Condon, Scott Ransom | 2016 | main |  | 
+* Clinical Sports Nutrition | Louise Burke, Vicki Deakin |  | easier |  | 
+
+## Research | frontier topics
+
+@ nucleosynthesis | Nuclear Astrophysics | Trace how stars make the elements.
+needs: stars, physics/nuclear-physics
+topics: reaction rates; burning stages; slow and rapid capture; supernovae; abundances
+hours: 100
+* Nuclear Physics of Stars | Christian Iliadis |  | main |  | 
+* Principles of Stellar Evolution and Nucleosynthesis | Donald Clayton |  | classic |  | 
+
+@ dynamics | Galactic Dynamics | Model stellar systems held by gravity.
+needs: galaxies, physics/analytical-mechanics
+topics: potentials; orbits; distribution functions; stability; relaxation
+hours: 150
+* Galactic Dynamics | James Binney, Scott Tremaine | 2nd ed., 2008 | main |  | 
+* Galaxies in the Universe | Linda Sparke, John Gallagher | 2nd ed., 2007 | easier |  | 
+
+@ galaxy-formation | Galaxy Formation | Follow galaxies growing inside dark matter haloes.
+needs: galaxies, physics/cosmology
+topics: structure growth; haloes; gas cooling; feedback; mergers
+hours: 140
+* Galaxy Formation and Evolution | Houjun Mo, Frank van den Bosch, Simon White | 2010 | main |  | 
+* Extragalactic Astronomy and Cosmology | Peter Schneider | 2nd ed. | easier |  | 
+
+@ gravitational-waves | Gravitational Wave Astronomy | Read mergers from spacetime ripples.
+needs: compact, physics/general-relativity
+topics: linearised gravity; sources; detectors; data analysis; multi-messenger signals
+hours: 120
+* Gravitational Waves | Michele Maggiore |  | main |  | 
+* Black Holes, White Dwarfs, and Neutron Stars | Stuart Shapiro, Saul Teukolsky | 1983 | classic | MIT 8.901 | https://ocw.mit.edu/courses/8-901-astrophysics-i-spring-2006/pages/syllabus/
+
+@ astrobiology | Astrobiology | Assess where life could exist and how to find it.
+needs: planets
+topics: origin of life; extreme life; habitable zones; icy moons; biosignatures
+hours: 50
+* Astrobiology: A Multidisciplinary Approach | Jonathan Lunine |  | main |  | 
+* Exoplanet Atmospheres: Physical Processes | Sara Seager | 2010 | next |  | 

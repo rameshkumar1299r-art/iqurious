@@ -1,0 +1,127 @@
+field: nutrition
+name: Nutrition
+group: Medicine and health
+about: Understand how food affects the body, health and disease.
+near: biochemistry, medicine, public-health, agriculture, nursing
+
+## Groundwork | school to first year
+
+@ intro-nutrition | Introductory Nutrition | Judge a diet using the major nutrients.
+topics: nutrients; energy; digestion; guidelines; food labels; myths
+hours: 60
+* Understanding Nutrition | Ellie Whitney, Sharon Rady Rolfes |  | main |  | 
+* Wardlaw's Perspectives in Nutrition | Carol Byrd-Bredbenner and others |  | easier |  | 
+* Introduction to Human Nutrition | Susan Lanham-New and others |  | next |  | 
+
+@ physiology | Physiology of Digestion | Follow food from the mouth to the cells.
+needs: biology/cell-biology
+topics: gut structure; secretion; absorption; hormones; appetite; microbiota
+hours: 80
+* Physiology | Linda Costanzo | 8th ed., 2026 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Guyton and Hall Textbook of Medical Physiology | John E. Hall, Michael Hall | 14th ed., 2021 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ food-science | Food Science | Explain what happens when food is prepared.
+needs: chemistry/general-chemistry
+topics: water; carbohydrates; fats; proteins; preservation; sensory testing
+hours: 70
+* Foods: Experimental Perspectives | Margaret McWilliams |  | main |  | 
+* Fennema's Food Chemistry | Srinivasan Damodaran, Kirk Parkin |  | next |  | 
+
+## Core sciences | second year
+
+@ metabolism | Nutrient Metabolism | Trace how the body uses energy nutrients.
+needs: intro-nutrition, chemistry/organic-chemistry, physiology
+topics: glucose; lipids; amino acids; fed state; fasting; regulation
+hours: 110
+* Advanced Nutrition and Human Metabolism | Sareen Gropper, Jack Smith, Timothy Carr | 8th ed., 2022 | main | Point Loma NUT 3065 | https://assessment.pointloma.edu/wp-content/uploads/2022/10/NUT_3065_Advanced_Nutrition.pdf
+* Lippincott Illustrated Reviews: Biochemistry | Emine Abali and others | 8th ed., 2022 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+
+@ micronutrients | Vitamins and Minerals | Explain functions, shortages and excess.
+needs: metabolism
+topics: fat soluble vitamins; water soluble vitamins; bone minerals; trace elements; antioxidants; fluid balance
+hours: 70
+* Advanced Nutrition and Human Metabolism | Sareen Gropper, Jack Smith, Timothy Carr | 8th ed., 2022 | main | Point Loma NUT 3065 | https://assessment.pointloma.edu/wp-content/uploads/2022/10/NUT_3065_Advanced_Nutrition.pdf
+* Modern Nutrition in Health and Disease | A. Catharine Ross and others |  | next |  | 
+
+@ food-micro | Food Microbiology and Safety | Prevent illness carried by food.
+needs: food-science, biology/cell-biology
+topics: microbes; spoilage; pathogens; fermentation; control points; regulation
+hours: 60
+* Modern Food Microbiology | James Jay, Martin Loessner, David Golden |  | main |  | 
+* Microbiology: An Introduction | Gerard Tortora, Berdell Funke, Christine Case |  | easier |  | 
+
+@ lifecycle | Life Cycle Nutrition | Adjust diets from pregnancy to old age.
+needs: intro-nutrition, physiology
+topics: pregnancy; infancy; childhood; adolescence; adulthood; ageing
+hours: 60
+* Nutrition Through the Life Cycle | Judith Brown |  | main |  | 
+* Pediatric Nutrition | American Academy of Pediatrics |  | next |  | 
+
+## Applied nutrition | third year
+
+@ assessment | Nutritional Assessment | Measure what people eat and their nutrition status.
+needs: metabolism, statistics/inference
+topics: diet records; recalls; body measurements; biochemical tests; reference values; validity
+hours: 70
+* Principles of Nutritional Assessment | Rosalind Gibson |  | main |  | 
+* Nutrition Therapy and Pathophysiology | Marcia Nelms, Kathryn Sucher | 4th ed., 2020 | next | UNE syllabus | https://syllabi.une.edu/?p=62758
+
+@ sport | Exercise and Sports Nutrition | Plan fuelling for training and competition.
+needs: metabolism
+topics: energy systems; carbohydrate; protein; hydration; supplements; body composition
+hours: 60
+* Exercise Physiology: Nutrition, Energy, and Human Performance | William McArdle, Frank Katch, Victor Katch |  | main |  | 
+* Clinical Sports Nutrition | Louise Burke, Vicki Deakin |  | next |  | 
+
+@ counselling | Nutrition Counselling | Help people change eating habits.
+needs: intro-nutrition, psychology/introduction
+topics: interviewing; goal setting; motivation; culture; teaching; follow up
+hours: 40
+* Nutrition Counseling and Education Skills | Betsy Holli, Judith Beto |  | main |  | 
+* Health Behavior: Theory, Research, and Practice | Karen Glanz, Barbara Rimer, K. Viswanath | 5th ed., 2015 | next | UNC HBEH 730 | https://sph.unc.edu/wp-content/uploads/sites/112/2016/09/HB_sy_hbeh730_fall2016.pdf
+
+@ foodservice | Foodservice Management | Run safe meal services at scale.
+needs: food-micro
+topics: menus; purchasing; production; hygiene; staffing; budgets
+hours: 60
+* Foodservice Management: Principles and Practices | June Payne-Palacio, Monica Theis |  | main |  | 
+* Food for Fifty | Mary Molt |  | problems |  | 
+
+## Clinical and community | fourth year and internship
+
+@ clinical | Medical Nutrition Therapy | Plan diets that treat disease.
+needs: assessment, micronutrients
+topics: diabetes; heart disease; kidney disease; gut disease; cancer; tube feeding
+hours: 180
+* Krause and Mahan's Food and the Nutrition Care Process | Janice Raymond, Kelly Morrow | 16th ed., 2023 | main | UNC Greensboro NTR 674 | https://syllabus.uncg.edu/NTR-674-Medical-Nutrition-Therapy-1-01-Fall-2026
+* Nutrition Therapy and Pathophysiology | Marcia Nelms, Kathryn Sucher | 4th ed., 2020 | easier | UNE syllabus | https://syllabi.une.edu/?p=62758
+
+@ community | Community Nutrition | Design programmes that improve how groups eat.
+needs: assessment, lifecycle
+topics: needs assessment; food security; programmes; education; evaluation; advocacy
+hours: 60
+* Community Nutrition in Action | Marie Boyle |  | main |  | 
+* Designing and Managing Programs | Peter Kettner, Robert Moroney, Lawrence Martin |  | next |  | 
+
+@ food-policy | Food Policy | Weigh how industry and government shape diets.
+needs: intro-nutrition
+topics: food systems; marketing; labelling; subsidies; lobbying; school food
+hours: 40
+* Food Politics | Marion Nestle |  | main |  | 
+* Agroecology: The Ecology of Sustainable Food Systems | Stephen Gliessman |  | next |  | 
+
+## Research | graduate
+
+@ nutr-epi | Nutritional Epidemiology | Weigh evidence linking diet to disease.
+needs: assessment, public-health/epidemiology
+topics: cohorts; measurement error; energy adjustment; trials; synthesis; guidelines
+hours: 70
+* Nutritional Epidemiology | Walter Willett | 3rd ed., 2013 | main |  | 
+* Gordis Epidemiology | David Celentano, Moyses Szklo | 6th ed. | easier | Minnesota PubH 3350 | https://www.sph.umn.edu/sph-2018/wp-content/uploads/syllabi/2018/spring/pubh-3350.pdf
+
+@ advanced | Advanced Human Nutrition | Read and critique current nutrition research.
+needs: clinical, micronutrients
+topics: energy balance; nutrient genes; microbiome; obesity; study critique; requirements
+hours: 80
+* Modern Nutrition in Health and Disease | A. Catharine Ross and others |  | main |  | 
+* Human Metabolism: A Regulatory Perspective | Keith Frayn, Rhys Evans |  | easier |  | 

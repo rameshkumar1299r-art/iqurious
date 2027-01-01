@@ -1,0 +1,136 @@
+field: international-relations
+name: International Relations
+group: Law and government
+about: Explain war, peace, trade and cooperation between states and others.
+near: political-science, law, public-policy, economics, development-studies, history
+
+## First steps | the world as it is
+@ intro | Introducing world politics | Name the actors and main problems of world affairs.
+topics: states; sovereignty; international organisations; war; trade; global problems
+hours: 70
+* The Globalization of World Politics | John Baylis, Steve Smith, Patricia Owens |  | main | MIT 17.914 | https://ocw.mit.edu/courses/17-914-international-politics-in-the-new-century-via-simulation-interactive-gaming-and-edutainment-january-iap-2005/pages/readings/
+* International Relations: A Very Short Introduction | Christian Reus-Smit | 2020 | easier |  | 
+* World Politics: Interests, Interactions, Institutions | Jeffry A. Frieden, David A. Lake, Kenneth A. Schultz |  | next | MIT 17.41 | https://ocw.mit.edu/courses/17-41-introduction-to-international-relations-spring-2023/pages/readings/
+
+@ international-history | International history | Trace how today's state system came about.
+topics: Westphalia; empires; world wars; decolonisation; Cold War; post-1991 order
+hours: 90
+* Understanding International Conflicts | Joseph S. Nye, David A. Welch |  | main |  | 
+* The Cold War: A New History | John Lewis Gaddis | 2005 | easier | MIT 17.40 | https://ocw.mit.edu/courses/17-40-american-foreign-policy-past-present-and-future-fall-2017/pages/readings/
+* Diplomacy | Henry Kissinger | 1994 | next |  | 
+
+## Core | the undergraduate centre
+@ theory | Theories of international relations | Apply competing theories to the same event.
+needs: intro
+topics: realism; liberalism; constructivism; Marxism; feminism; English school; postcolonial views
+hours: 110
+* Introduction to International Relations: Theories and Approaches | Robert Jackson, Georg Sørensen, Jørgen Møller |  | main | MIT 17.445 | https://ocw.mit.edu/courses/17-445-international-relations-theory-in-the-cyber-age-fall-2015/pages/readings/
+* Theory of International Politics | Kenneth N. Waltz | 1979 | next | MIT 17.445 | https://ocw.mit.edu/courses/17-445-international-relations-theory-in-the-cyber-age-fall-2015/pages/readings/
+* Social Theory of International Politics | Alexander Wendt | 1999 | next |  | 
+* The Anarchical Society | Hedley Bull | 1977 | classic | LSE IR462 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR462.htm
+
+@ security | Security studies | Analyse threats, deterrence and war.
+needs: intro
+topics: causes of war; deterrence; nuclear weapons; alliances; civil wars; terrorism; cyber
+hours: 90
+* Contemporary Security Studies | Alan Collins |  | main |  | 
+* The Tragedy of Great Power Politics | John J. Mearsheimer | 2001 | next | MIT 17.486 | https://ocw.mit.edu/courses/17-486-japan-and-east-asian-security-fall-2016/pages/readings/
+* Arms and Influence | Thomas C. Schelling | 1966 | classic | MIT 17.42 | https://ocw.mit.edu/courses/17-42-causes-and-prevention-of-war-spring-2018/pages/readings/
+
+@ foreign-policy | Foreign policy analysis | Explain why governments decide as they do.
+needs: intro
+topics: rational actor; bureaucratic politics; leaders and psychology; domestic politics; crisis decisions
+hours: 70
+* Foreign Policy: Theories, Actors, Cases | Steve Smith, Amelia Hadfield, Tim Dunne |  | main | LSE IR40B | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR40B.htm
+* Essence of Decision | Graham Allison, Philip Zelikow | 2nd ed., 1999 | classic |  | 
+* Perception and Misperception in International Politics | Robert Jervis | 1976 | next | MIT 17.42 | https://ocw.mit.edu/courses/17-42-causes-and-prevention-of-war-spring-2018/pages/readings/
+
+@ organisations | International organisations | Explain what global institutions can and cannot do.
+needs: intro
+topics: United Nations; regimes; delegation; compliance; regional bodies; reform
+hours: 70
+* International Organizations | Ian Hurd |  | main | LSE IR203 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR203.htm
+* After Hegemony | Robert O. Keohane | 1984 | classic | MIT 17.418 | https://ocw.mit.edu/courses/17-418-field-seminar-international-relations-theory-fall-2011/pages/readings/
+* Rules for the World | Michael Barnett, Martha Finnemore | 2004 | next | LSE IR495 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR495.htm
+
+@ ipe | International political economy | Explain the politics of trade, money and investment.
+needs: intro, economics/macroeconomics
+topics: trade regimes; monetary system; multinationals; aid and debt; development; sanctions
+hours: 100
+* Global Political Economy | John Ravenhill |  | main | LSE IR206 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR206.htm
+* International Political Economy | Thomas Oatley |  | easier | LSE IR206 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR206.htm
+* Globalizing Capital | Barry Eichengreen |  | next | LSE IR369 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR369.htm
+
+@ international-law | International law | Use the legal rules that states accept.
+needs: intro
+topics: sources; treaties; statehood; use of force; human rights; courts
+hours: 90
+* International Law | Malcolm N. Shaw |  | main | LSE LL279 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL279.htm
+* International Law | Vaughan Lowe | 2007 | easier | LSE LL279 | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL279.htm
+
+@ diplomacy | Diplomacy | Negotiate and represent a state's interests.
+needs: international-history
+topics: embassies; negotiation; summits; multilateral conferences; mediation; public diplomacy
+hours: 60
+* Diplomacy: Theory and Practice | G. R. Berridge |  | main | LSE IR472 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR472.htm
+* Getting to Yes | Roger Fisher, William Ury, Bruce Patton |  | easier | LSE MG473 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG473.htm
+
+## Regions and issues | choose your focus
+@ strategy | Strategic studies | Link military means to political ends.
+needs: security
+topics: Clausewitz; Sun Tzu; land, sea and air power; limited war; insurgency; grand strategy
+hours: 80
+* Strategy in the Contemporary World | John Baylis, James J. Wirtz, Jeannie L. Johnson |  | main | LSE IR443E | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR443E.htm
+* On War | Carl von Clausewitz | 1832 | classic | LSE IR415 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR415.htm
+* Strategy: A History | Lawrence Freedman | 2013 | next | LSE IR443E | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR443E.htm
+
+@ indian-foreign-policy | India in world affairs | Explain India's foreign and security choices.
+needs: international-history
+topics: non-alignment; Pakistan; China; neighbourhood; economic diplomacy; Indo-Pacific
+hours: 70
+* Does the Elephant Dance? | David M. Malone | 2011 | main |  | 
+* The Oxford Handbook of Indian Foreign Policy | David M. Malone, C. Raja Mohan, Srinath Raghavan | 2015 | next |  | 
+* The India Way | S. Jaishankar | 2020 | easier |  | 
+
+@ china | China and Asia | Understand the politics of a rising region.
+needs: international-history
+topics: China's rise; territorial disputes; alliances; regional institutions; economic ties
+hours: 70
+* China Goes Global | David Shambaugh | 2013 | main |  | 
+* The Rise of China vs. the Logic of Strategy | Edward N. Luttwak | 2012 | next |  | 
+
+@ humanitarian | Intervention and humanitarianism | Judge when outsiders should act.
+needs: international-law, security
+topics: just war; responsibility to protect; peacekeeping; refugees; aid dilemmas
+hours: 60
+* Saving Strangers | Nicholas J. Wheeler | 2000 | main |  | 
+* Just and Unjust Wars | Michael Walzer | 1977 | classic | LSE LL401E | https://www.lse.ac.uk/resources/calendar/courseGuides/LL/2026_LL401E.htm
+
+@ global-environment | Global environmental politics | Explain why climate cooperation is hard.
+needs: organisations
+topics: collective action; climate regime; biodiversity; finance; justice; non-state actors
+hours: 60
+* Global Environmental Politics | Pamela S. Chasek, David L. Downie |  | main | MIT 11.364 | https://ocw.mit.edu/courses/11-364-international-environmental-negotiation-fall-2010/pages/readings/
+* Why Cooperate? | Scott Barrett | 2007 | next |  | 
+
+## Methods and research | graduate work
+@ methods | Methods in international relations | Test claims about world politics.
+needs: theory
+topics: case studies; datasets; statistics; formal models; discourse analysis; archives
+hours: 110
+* Research Methods in International Relations | Christopher Lamont |  | main |  | 
+* Case Studies and Theory Development in the Social Sciences | Alexander L. George, Andrew Bennett | 2005 | next | LSE IR485 | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR485.htm
+
+@ bargaining | War and bargaining models | Model why states fight instead of settling.
+needs: security, economics/game-theory
+topics: bargaining range; private information; commitment problems; indivisibility; audience costs
+hours: 80
+* War and Punishment | H. E. Goemans | 2000 | next |  | 
+* Game Theory for Political Scientists | James D. Morrow | 1994 | main |  | 
+
+@ research | International relations research | Write an original dissertation.
+needs: methods, foreign-policy, ipe
+topics: question; literature; design; sources; argument; publication
+hours: 350
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Guide to Methods for Students of Political Science | Stephen Van Evera | 1997 | next | MIT 17.428 | https://ocw.mit.edu/courses/17-428-american-foreign-policy-theory-and-method-fall-2004/pages/readings/

@@ -1,0 +1,3 @@
+// how long each drawing's movement takes to come to rest, and what asking costs
+import { readFileSync } from 'fs'; import { compileRig, isRig } from '../rig.js';
+for (const n of process.argv.slice(2)) for (const b of readFileSync(new URL(`./${n}.txt`, import.meta.url), 'utf8').split(/^# /m).slice(1)) { const m = /\nsketch\n([\s\S]+)/.exec(b); if (!m) continue; const r = compileRig(m[1].split(/\n>/)[0]); if (!r.settle) continue; const t0 = performance.now(), s = r.settle(), ms = performance.now() - t0; if (s > 4.5 || ms > 60) console.log(n, '|', b.split('\n')[0], '|', s, 's', Math.round(ms), 'ms'); }

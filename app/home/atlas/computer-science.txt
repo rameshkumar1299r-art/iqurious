@@ -1,0 +1,188 @@
+field: computer-science
+name: Computer Science
+group: Mathematics and computing
+about: Understand what can be computed, and build systems that compute it.
+near: mathematics, machine-learning, cybersecurity, electrical-engineering, robotics
+
+## School foundations | first programs and how computers work
+@ programming | Programming | Write, test and debug programs that solve real problems.
+topics: variables and control flow; functions; data structures; recursion; files; testing
+hours: 150
+* How to Design Programs | Matthias Felleisen, Robert Bruce Findler, Matthew Flatt, Shriram Krishnamurthi | 2nd ed. | main |  | https://htdp.org/
+* Think Python | Allen B. Downey | 2nd ed. | free |  | https://greenteapress.com/wp/think-python-2e/
+* The C Programming Language | Brian W. Kernighan, Dennis M. Ritchie | 2nd ed., 1988 | classic | Cambridge Computer Science Programming in C and C++ | https://www.cl.cam.ac.uk/teaching/2425/ProgC/
+
+@ how-computers-work | How Computers Work | Explain how bits become running programs.
+topics: binary; logic gates; processors; memory; software layers; the internet
+hours: 60
+* Code | Charles Petzold |  | main |  | 
+* The Elements of Computing Systems | Noam Nisan, Shimon Schocken |  | next |  | 
+
+## First year | the craft and the mathematics underneath
+@ program-design | Abstraction and Program Design | Structure large programs with good abstractions.
+needs: programming
+topics: higher-order functions; data abstraction; types; modularity; interpreters
+hours: 130
+* Structure and Interpretation of Computer Programs | Harold Abelson, Gerald Jay Sussman, Julie Sussman | 2nd ed., 1996 | main |  | 
+* OCaml from the Very Beginning | John Whitington |  | easier | Cambridge Computer Science Foundations of Computer Science | https://www.cl.cam.ac.uk/teaching/2425/FoundsCS/
+* Purely Functional Data Structures | Chris Okasaki | 1998 | next | Cambridge Computer Science Foundations of Computer Science | https://www.cl.cam.ac.uk/teaching/2425/FoundsCS/
+
+@ algorithms | Algorithms and Data Structures | Design efficient algorithms and prove their cost.
+needs: programming, mathematics/discrete-mathematics
+topics: asymptotic analysis; sorting; hashing; trees; graph algorithms; greedy methods; dynamic programming
+hours: 160
+* Introduction to Algorithms | Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein | 4th ed., 2022 | main | Cambridge Computer Science Algorithms | https://www.cl.cam.ac.uk/teaching/2425/Algorithm1/
+* Algorithms | Robert Sedgewick, Kevin Wayne | 4th ed., 2011 | easier | Cambridge Computer Science Algorithms | https://www.cl.cam.ac.uk/teaching/2425/Algorithm1/
+* Algorithm Design | Jon Kleinberg, Éva Tardos | 2006 | next | Cambridge Computer Science Algorithms | https://www.cl.cam.ac.uk/teaching/2425/Algorithm1/
+* Algorithms | Jeff Erickson |  | free |  | https://jeffe.cs.illinois.edu/teaching/algorithms/
+
+@ digital-logic | Digital Logic and Architecture | Design logic circuits and a simple processor.
+needs: how-computers-work
+topics: Boolean algebra; combinational circuits; sequential circuits; instruction sets; pipelining; caches
+hours: 120
+* Digital Design and Computer Architecture | David Money Harris, Sarah L. Harris | 2nd ed., 2013 | main | Cambridge Computer Science Digital Electronics | https://www.cl.cam.ac.uk/teaching/2425/DigElec/
+* Computer Organization and Design | David A. Patterson, John L. Hennessy |  | next |  | 
+* Contemporary Logic Design | Randy H. Katz, Gaetano Borriello | 2nd ed., 2004 | easier | MIT 6.111 | https://ocw.mit.edu/courses/6-111-introductory-digital-systems-laboratory-spring-2006/pages/syllabus/
+
+## Core undergraduate | systems and theory
+@ computer-systems | Computer Systems | Understand how code runs on real hardware.
+needs: programming, digital-logic
+topics: data representation; assembly; linking; memory hierarchy; processes; concurrency
+hours: 140
+* Computer Systems: A Programmer's Perspective | Randal E. Bryant, David R. O'Hallaron | 3rd ed., 2015 | main |  | 
+* Principles of Computer System Design | Jerome H. Saltzer, M. Frans Kaashoek | 2009 | next | MIT 6.033 | https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/pages/syllabus/
+
+@ operating-systems | Operating Systems | Explain how a kernel shares a machine safely.
+needs: computer-systems
+topics: processes; scheduling; virtual memory; synchronisation; file systems; virtualisation
+hours: 130
+* Operating System Concepts | Abraham Silberschatz, Peter B. Galvin, Greg Gagne | 10th ed., 2018 | main | Cambridge Computer Science Operating Systems | https://www.cl.cam.ac.uk/teaching/2425/OpSystems/
+* Operating Systems: Three Easy Pieces | Remzi H. Arpaci-Dusseau, Andrea C. Arpaci-Dusseau |  | free |  | https://pages.cs.wisc.edu/~remzi/OSTEP/
+* Operating Systems: Principles and Practice | Thomas Anderson, Michael Dahlin | 2nd ed., 2014 | easier | Cambridge Computer Science Operating Systems | https://www.cl.cam.ac.uk/teaching/2425/OpSystems/
+
+@ networks | Computer Networks | Trace data from an application down to the wire.
+needs: programming
+topics: layering; transport; routing; congestion control; sockets; application protocols
+hours: 100
+* Computer Networking: A Top-Down Approach | James F. Kurose, Keith W. Ross |  | main | Cambridge Computer Science Computer Networking | https://www.cl.cam.ac.uk/teaching/2425/CompNet/
+* Computer Networks: A Systems Approach | Larry L. Peterson, Bruce S. Davie |  | next | Cambridge Computer Science Computer Networking | https://www.cl.cam.ac.uk/teaching/2425/CompNet/
+* Computer Networks: A Systems Approach (online edition) | Larry L. Peterson, Bruce S. Davie |  | free |  | https://book.systemsapproach.org/
+
+@ databases | Databases | Model data and query it reliably.
+needs: programming, mathematics/discrete-mathematics
+topics: relational model; SQL; schema design; indexing; query processing; transactions
+hours: 90
+* Database System Concepts | Abraham Silberschatz, Henry F. Korth, S. Sudarshan | 7th ed., 2019 | main |  | 
+* Database Management Systems | Raghu Ramakrishnan, Johannes Gehrke | 3rd ed. | next | MIT 6.830 | https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/pages/syllabus/
+* Principles of Database Management | Wilfried Lemahieu, Seppe vanden Broucke, Bart Baesens | 2018 | easier | Cambridge Computer Science Databases | https://www.cl.cam.ac.uk/teaching/2425/Databases/
+
+@ computation-theory | Automata and Computability | Show what machines can and cannot decide.
+needs: mathematics/discrete-mathematics
+topics: finite automata; regular languages; grammars; Turing machines; decidability; reductions
+hours: 100
+* Introduction to the Theory of Computation | Michael Sipser | 3rd ed., 2012 | main | MIT 18.404J | https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/pages/syllabus/
+* Introduction to Automata Theory, Languages, and Computation | John E. Hopcroft, Rajeev Motwani, Jeffrey D. Ullman |  | next | Cambridge Computer Science Computation Theory | https://www.cl.cam.ac.uk/teaching/2425/CompTheory/
+* Automata and Computability | Dexter C. Kozen | 1997 | easier | Cambridge Maths Tripos II Automata and Formal Languages | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+@ logic-for-cs | Logic for Computer Science | Specify and verify behaviour with formal logic.
+needs: mathematics/discrete-mathematics
+topics: propositional and first-order logic; resolution; unification; SAT solving; temporal logic; model checking
+hours: 80
+* Logic in Computer Science | Michael Huth, Mark Ryan | 2nd ed., 2004 | main | Cambridge Computer Science Logic and Proof | https://www.cl.cam.ac.uk/teaching/2425/LogicProof/
+* Mathematical Logic for Computer Science | Mordechai Ben-Ari |  | next | Cambridge Computer Science Logic and Proof | https://www.cl.cam.ac.uk/teaching/2425/LogicProof/
+
+@ software-engineering | Software Engineering | Build maintainable software with a team.
+needs: programming
+topics: requirements; design; version control; testing; code review; continuous delivery
+hours: 100
+* Software Engineering at Google | Titus Winters, Tom Manshreck, Hyrum Wright | 2020 | main |  | 
+* The Pragmatic Programmer | David Thomas, Andrew Hunt | 20th anniversary ed., 2019 | easier |  | 
+* The Mythical Man-Month | Frederick P. Brooks Jr. |  | classic |  | 
+
+## Advanced undergraduate | deeper systems, theory and applications
+@ complexity | Computational Complexity | Classify problems by the resources they need.
+needs: computation-theory, algorithms
+topics: P and NP; completeness; space; hierarchy theorems; randomness; approximation
+hours: 110
+* Computational Complexity: A Modern Approach | Sanjeev Arora, Boaz Barak | 2009 | main | Cambridge Computer Science Complexity Theory | https://www.cl.cam.ac.uk/teaching/2425/Complexity/
+* Computational Complexity: A Conceptual Perspective | Oded Goldreich | 2008 | next | Cambridge Computer Science Complexity Theory | https://www.cl.cam.ac.uk/teaching/2425/Complexity/
+* The Nature of Computation | Cristopher Moore, Stephan Mertens | 2011 | easier | MIT 6.045J | https://ocw.mit.edu/courses/6-045j-automata-computability-and-complexity-spring-2011/pages/syllabus/
+
+@ advanced-algorithms | Advanced Algorithms | Use randomness, approximation and flows.
+needs: algorithms, statistics/probability
+topics: network flows; linear programming; randomised algorithms; approximation; hashing; streaming
+hours: 110
+* Randomized Algorithms | Rajeev Motwani, Prabhakar Raghavan | 1995 | main |  | 
+* Probability and Computing | Michael Mitzenmacher, Eli Upfal | 2005 | easier | Cambridge Computer Science Data Science | https://www.cl.cam.ac.uk/teaching/2425/DataSci/
+* The Design of Approximation Algorithms | David P. Williamson, David B. Shmoys | 2011 | next |  | 
+* The Art of Computer Programming | Donald E. Knuth |  | classic | Cambridge Computer Science Algorithms | https://www.cl.cam.ac.uk/teaching/2425/Algorithm1/
+
+@ compilers | Compilers | Translate a language into efficient machine code.
+needs: program-design, computation-theory
+topics: lexing; parsing; type checking; intermediate code; code generation; optimisation
+hours: 140
+* Compilers: Principles, Techniques, and Tools | Alfred V. Aho, Monica S. Lam, Ravi Sethi, Jeffrey D. Ullman | 2nd ed., 2006 | main | Cambridge Computer Science Compiler Construction | https://www.cl.cam.ac.uk/teaching/2425/CompConstr/
+* Modern Compiler Implementation in Java | Andrew W. Appel | 2nd ed., 2002 | next | MIT 6.035 | https://ocw.mit.edu/courses/6-035-computer-language-engineering-spring-2010/pages/syllabus/
+* Crafting Interpreters | Robert Nystrom | 2021 | free |  | https://craftinginterpreters.com/
+
+@ programming-languages | Programming Language Theory | Give programs precise meaning and prove type safety.
+needs: program-design, logic-for-cs
+topics: operational semantics; lambda calculus; type systems; polymorphism; inference; denotational semantics
+hours: 120
+* Types and Programming Languages | Benjamin C. Pierce | 2002 | main | Cambridge Computer Science Semantics of Programming Languages | https://www.cl.cam.ac.uk/teaching/2425/Semantics/
+* The Formal Semantics of Programming Languages | Glynn Winskel | 1993 | next | Cambridge Computer Science Semantics of Programming Languages | https://www.cl.cam.ac.uk/teaching/2425/Semantics/
+* Software Foundations | Benjamin C. Pierce and others |  | free |  | https://softwarefoundations.cis.upenn.edu/
+
+@ distributed-systems | Distributed Systems | Keep many machines consistent despite failures.
+needs: operating-systems, networks
+topics: clocks; replication; consensus; broadcast; transactions; fault tolerance
+hours: 100
+* Designing Data-Intensive Applications | Martin Kleppmann | 2017 | main | Cambridge Computer Science Concurrent and Distributed Systems | https://www.cl.cam.ac.uk/teaching/2425/ConcDisSys/
+* Distributed Systems | Maarten van Steen, Andrew S. Tanenbaum | 3rd ed., 2017 | free |  | https://www.distributed-systems.net/
+* Introduction to Reliable and Secure Distributed Programming | Christian Cachin, Rachid Guerraoui, Luís Rodrigues | 2nd ed., 2011 | next | Cambridge Computer Science Concurrent and Distributed Systems | https://www.cl.cam.ac.uk/teaching/2425/ConcDisSys/
+
+@ graphics | Computer Graphics | Turn 3D scenes into images.
+needs: programming, mathematics/linear-algebra
+topics: transformations; rasterisation; ray tracing; shading; textures; curves and meshes
+hours: 100
+* Fundamentals of Computer Graphics | Peter Shirley, Steve Marschner |  | main | Cambridge Computer Science Introduction to Graphics | https://www.cl.cam.ac.uk/teaching/2425/Graphics/
+* Computer Graphics: Principles and Practice | John F. Hughes, Andries van Dam and others | 3rd ed., 2013 | next | Cambridge Computer Science Further Graphics | https://www.cl.cam.ac.uk/teaching/2425/FGraphics/
+* Physically Based Rendering | Matt Pharr, Wenzel Jakob, Greg Humphreys |  | free |  | https://pbr-book.org/
+
+@ human-computer-interaction | Human-Computer Interaction | Design interfaces and test them with people.
+needs: programming
+topics: user research; prototyping; usability; accessibility; experiments with users
+hours: 60
+* The Design of Everyday Things | Don Norman | revised ed., 2013 | main |  | 
+* Interaction Design: Beyond Human-Computer Interaction | Helen Sharp, Jennifer Preece, Yvonne Rogers |  | next |  | 
+
+@ intro-ai | Artificial Intelligence | Build agents that search, reason and plan.
+needs: algorithms, statistics/probability
+topics: search; constraint satisfaction; games; logic; planning; probabilistic reasoning
+hours: 110
+* Artificial Intelligence: A Modern Approach | Stuart Russell, Peter Norvig |  | main | Cambridge Computer Science Artificial Intelligence | https://www.cl.cam.ac.uk/teaching/2425/ArtInt/
+* Artificial Intelligence: Foundations of Computational Agents | David L. Poole, Alan K. Mackworth | 2nd ed., 2017 | easier | Cambridge Computer Science Artificial Intelligence | https://www.cl.cam.ac.uk/teaching/2425/ArtInt/
+
+## Graduate and research | specialised areas at the edge
+@ advanced-systems | Advanced Systems and Architecture | Read, measure and design high-performance systems.
+needs: operating-systems, distributed-systems
+topics: parallelism; accelerators; memory models; storage; performance measurement; research papers
+hours: 150
+* Computer Architecture: A Quantitative Approach | John L. Hennessy, David A. Patterson |  | main |  | 
+* The Art of Multiprocessor Programming | Maurice Herlihy, Nir Shavit |  | next |  | 
+
+@ information-theory | Information and Coding Theory | Find the limits of compression and communication.
+needs: statistics/probability
+topics: entropy; source coding; channel capacity; error-correcting codes; rate distortion
+hours: 90
+* Elements of Information Theory | Thomas M. Cover, Joy A. Thomas | 2nd ed., 2006 | main | MIT 6.441 | https://ocw.mit.edu/courses/6-441-information-theory-spring-2010/pages/syllabus/
+* Information Theory, Inference, and Learning Algorithms | David J. C. MacKay | 2003 | free |  | https://www.inference.org.uk/itila/
+* Information Theory: A Tutorial Introduction | James V. Stone |  | easier | Cambridge Computer Science Information Theory | https://www.cl.cam.ac.uk/teaching/2425/InfoTheory/
+
+@ quantum-computing | Quantum Computing | Analyse algorithms that use superposition and entanglement.
+needs: mathematics/linear-algebra, complexity
+topics: qubits; circuits; Fourier transform; factoring; search; error correction
+hours: 110
+* Quantum Computation and Quantum Information | Michael A. Nielsen, Isaac L. Chuang |  | main | Cambridge Maths Tripos II Quantum Information and Computation | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Quantum Computer Science: An Introduction | N. David Mermin | 2007 | easier |  | 
+* Quantum Processes, Systems, and Information | Benjamin Schumacher, Michael Westmoreland | 2010 | next | Cambridge Maths Tripos II Quantum Information and Computation | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf

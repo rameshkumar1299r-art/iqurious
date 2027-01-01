@@ -1,0 +1,54 @@
+# Limit of a function
+> Here is one page of the book, about where a function is heading.
+page 42
++ chapter Chapter 2. Limits
++ title 2.1 Limit of a Function
++ Some questions are not about where a function is, but about where it is heading. Take $f(x) = x^2$ and let $x$ move toward 3 without ever arriving. Which value does $f(x)$ gather around?
++ Example: Choose inputs on both sides of 3, each one nearer than the last, and square them.
++ table f(x) = x^2 at 2, 2.5, 2.9, 2.99, 2.999 and 4, 3.5, 3.1, 3.01, 3.001
++ On the left the outputs climb; on the right they fall. As $x$ gets closer to 3, both columns settle near ___, and the gap can be made as small as anyone asks. In symbols,
++ $\lim_{x \to 3} x^2 =$ ___ .
++ figure x^2 from 0 to 4.4 at 3 / Both arms of the curve lead to the same height above 3.
++ Definition: We write $\lim_{x \to a} f(x) = L$ when $f(x)$ can be kept as close to $L$ as we please by keeping $x$ close enough to $a$, but not equal to $a$.
++ Theorem (two sides): The limit is $L$ exactly when the limit from the left and the limit from the right both exist and both equal $L$.
++ Note: The value $f(3)$ plays no part in this. A limit asks only about the neighbours of 3, so it can exist even where the function itself does not.
+> Some questions are not about where a function is, but about where it is heading.
++ read "Some questions are not about where a function is, but about where it is heading"
++ highlight "where it is heading"
+> Our function is x squared, and x moves toward 3 without ever arriving.
++ circle "3"
++ underline "without ever arriving"
++ note "ever arriving" : x is never 3 itself
+> Look closely at the little 2: it says multiply x by itself.
++ zoom "x^2"
+
+# Limit of a function, the table comes alive
+> The table has two halves: one comes from the left, the other from the right.
+page 42
++ lift table
+> Each number in the first column finds its place on the x axis, its partner goes up the side, and where they meet is a dot.
+> A point runs along and draws the curve through all of them.
++ curve
+> Now close in on 3 from both sides, and watch the outputs close in on one height.
++ limit 3
+> Back on the page, the blank is no longer a mystery: both columns settle near 9.
++ settle
++ read "both columns settle near"
++ fill 9
+> So the limit is 9.
++ fill 9
+
+# Limit of a function, walk the page
+> Before we go on, here is what matters on this page.
+page 42
++ walk
+> The first paragraph is the question itself: where is the function heading?
++ key 1 : the question: where is it heading?
+> The example and its table show the idea with numbers.
++ key 4 : both sides agree on 9
+> The definition is the sentence to remember.
++ key 7 : close to a gives close to L
+> The theorem matters in the next section, so it can wait.
++ skip 8 : used in 2.3, not yet
+> The note is worth one look: the value at 3 plays no part.
++ key 9 : f(3) does not matter

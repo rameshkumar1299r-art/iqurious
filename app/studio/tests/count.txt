@@ -1,0 +1,35 @@
+# Counting what an economy makes
+amounts 4 apples; 3 oranges
+
+# What it is worth
+amounts 4 apples at $0.50; 3 oranges at $1.00
+
+# On the farm
+amounts 12 cows; 5 sheep; 7 chickens; total
+
+# A bigger basket
+amounts 24 strawberries; 6 bananas; 2 watermelons; 9 pears; 13 cherries
+
+# Drawing a ball
+balls in a bag 5 red; 3 blue
+
+# More colours
+balls in a bag 12 red; 9 white; 14 green; 5 black
+
+# Stationery
+amounts 8 pencils at ₹12; 3 books at ₹250
+
+# Party
+amounts 5 cakes; 6 cookies; 7 candies; 3 pizzas; 4 balloons
+
+# Clothes
+amounts 3 shirts; 2 shoes; 6 socks; 2 hats
+
+# Vegetables
+amounts 6 tomatoes; 5 carrots; 4 potatoes; 3 lemons
+
+# Small things
+amounts 10 marbles; 4 spoons; 8 grapes
+
+# Unknown things
+amounts 5 widgets; 3 blue gadgets; total

@@ -1,0 +1,69 @@
+# How does a sunflower pack its seeds?
+
+sketch
+part head gold
+plot poly: x = 2.9 sqrt(k) cosd(137.508 k) + (.5 + .055 sqrt(k)) cosd(u), y = 2.9 sqrt(k) sind(137.508 k) + (.5 + .055 sqrt(k)) sind(u), u 0 to 360, steps 14, k 1 to 230
+put head at 0 0
+= Each seed turns 137.5° from the last: head
+
+# Why is there a bright curve in a teacup?
+
+sketch
+part cup grey
+plot curve w1.2: x = 30 cosd(u), y = 30 sind(u), u 0 to 360
+part light gold
+plot line w.35, fade = .7: x = 30 cosd(k) + u (30 cosd(k) - 30 cosd(3 k)) * -.5, y = 30 sind(k) - u (30 sind(3 k) + 30 sind(k)) * .5, u 0 to 1, steps 1, k -88 to 88 step 3
+part curve coral
+plot curve w1.4: x = 22.5 cosd(u) - 7.5 cosd(3 u), y = 22.5 sind(u) - 7.5 sind(3 u), u -90 to 90
+put cup at 0 0
+put light at 0 0
+put curve at 0 0
+= Reflected rays crowd along one curve: curve
+
+# What does a drum skin do when it is struck?
+
+sketch
+part skin
+surface: z = 26 cos(4 t) bessel(2, 5.136 r / 30) cosd(2 a), round 30, in dawn, turn 20
+put skin at 0 0
+= Opposite quarters move in turn: skin
+
+# How does air flow round a cylinder?
+
+sketch
+part flow blue
+streams: x' = 1 + 81 (y^2 - x^2) / (x^2 + y^2)^2, y' = -162 x y / (x^2 + y^2)^2, x -48 to 48, y -26 to 26, free 0 0 9, heat = speed from blue over teal to coral
+part body grey
+ball: 0 0 9
+put flow at 0 0
+put body at 0 0
+= The air squeezes and speeds up: flow
+
+# What shape is a Klein bottle?
+
+sketch
+part bottle
+surface: x = (20 + 7 cosd(u / 2) sind(v) - 7 sind(u / 2) sind(2 v)) cosd(u), y = (20 + 7 cosd(u / 2) sind(v) - 7 sind(u / 2) sind(2 v)) sind(u), z = 9 sind(u / 2) sind(v) + 9 cosd(u / 2) sind(2 v), u 0 to 360, v 0 to 360, heat = u / 360, in wheel, tilt 32, turn 12 t
+put bottle at 0 0
+= No inside, no outside: bottle
+
+# How do three gears of light draw a square wave?
+
+sketch
+let a = 60 t
+part w1 grey
+plot curve w.6: x = 14 cosd(u) - 24, y = 14 sind(u), u 0 to 360
+part w2 grey
+plot curve w.6: x = 14 cosd(a) - 24 + 4.67 cosd(u), y = 14 sind(a) + 4.67 sind(u), u 0 to 360
+part w3 grey
+plot curve w.6: x = 14 cosd(a) - 24 + 4.67 cosd(3 a) + 2.8 cosd(u), y = 14 sind(a) + 4.67 sind(3 a) + 2.8 sind(u), u 0 to 360
+part wave coral
+plot curve w1.2: x = 2 + u / 12, y = 14 sind(a - u) + 4.67 sind(3 (a - u)) + 2.8 sind(5 (a - u)), u 0 to 540
+part link blue
+plot line w.5: x = (14 cosd(a) - 24 + 4.67 cosd(3 a) + 2.8 cosd(5 a)) * (1 - u) + 2 u, y = 14 sind(a) + 4.67 sind(3 a) + 2.8 sind(5 a), u 0 to 1, steps 1
+put w1 at 0 0
+put w2 at 0 0
+put w3 at 0 0
+put wave at 0 0
+put link at 0 0
+= Circles on circles add up to a square wave: wave

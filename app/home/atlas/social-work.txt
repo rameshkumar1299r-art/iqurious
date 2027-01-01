@@ -1,0 +1,120 @@
+field: social-work
+name: Social Work
+group: Social sciences
+about: Help people and communities through crisis, poverty and exclusion.
+near: sociology, psychology, criminology, public-policy, education
+
+## First steps | values and society
+@ intro | Introduction to social work | Describe the role and its values.
+topics: history; values; roles; settings; rights; reflective practice
+hours: 60
+* Introduction to Social Work and Social Welfare | Karen K. Kirst-Ashman |  | main |  | 
+* Social Work: A Very Short Introduction | Sally Holland, Jonathan Scourfield | 2015 | easier |  | 
+
+@ social-welfare | Social welfare policy | Explain benefits and services.
+topics: welfare history; poverty; eligibility; services; advocacy
+hours: 60
+* The Reluctant Welfare State | Bruce S. Jansson |  | main |  | 
+* Social Policy for Social Welfare Practice in a Devolving World | Ira Colby |  | next |  | 
+
+## Core | knowledge for practice
+@ human-behaviour | Human behaviour | Understand development across life and setting.
+needs: intro, psychology/introduction
+topics: life span; family systems; environment; attachment; trauma; culture
+hours: 90
+* Dimensions of Human Behavior | Elizabeth D. Hutchison |  | main | UT Austin SW 327 | https://syllabi.socialwork.utexas.edu/wp-content/uploads/2023/08/SW-327-61665-Human-Behavior-and-the-Social-Envrionment-Fall-2023-Violante_BSW-2.pdf
+* Understanding Human Behavior and the Social Environment | Charles Zastrow, Karen K. Kirst-Ashman |  | next |  | 
+
+@ ethics | Ethics and law | Handle consent, confidentiality and risk.
+needs: intro
+topics: codes; confidentiality; duty to protect; boundaries; decision models
+hours: 50
+* Social Work Values and Ethics | Frederic G. Reamer |  | main |  | 
+* Social Work and the Law | Robert Johns |  | next |  | 
+
+@ communication | Interviewing skills | Listen, assess and respond helpfully.
+needs: intro
+topics: empathy; questioning; reflection; motivational interviewing; difficult talks
+hours: 80
+* The Skills of Helping Individuals, Families, Groups, and Communities | Lawrence Shulman |  | main |  | 
+* Motivational Interviewing | William R. Miller, Stephen Rollnick |  | next |  | 
+
+@ casework | Work with individuals and families | Assess needs and plan support.
+needs: communication, human-behaviour
+topics: engagement; assessment; planning; intervention; review; ending
+hours: 110
+* Direct Social Work Practice | Dean H. Hepworth, Ronald H. Rooney and others |  | main | UT Austin SW 383R | https://syllabi.socialwork.utexas.edu/wp-content/uploads/2024/08/SW-383R-61000-Social-Work-Practice-I-Fall-2024-Davis_MSSW-2.pdf
+* The Strengths Perspective in Social Work Practice | Dennis Saleebey |  | next |  | 
+
+@ group-work | Group work | Lead groups that help members.
+needs: communication
+topics: group stages; leadership; support and therapy groups; conflict; evaluation
+hours: 60
+* An Introduction to Group Work Practice | Ronald W. Toseland, Robert F. Rivas |  | main | UT Austin SW 333 | https://syllabi.socialwork.utexas.edu/wp-content/uploads/2020/06/SW-333-60395-Social-Work-Practice-with-Groups-Fall-2015-Streiker_BSW.pdf
+* Theory and Practice of Group Counseling | Gerald Corey | 10th ed., 2023 | next | UT Austin SW 393R | https://syllabi.socialwork.utexas.edu/wp-content/uploads/2024/08/SW-393R26-61180-Theories-and-Methods-of-Group-Intervention-Fall-2024-Kassler_MSSW-2.pdf
+* Theory and Practice of Group Psychotherapy | Irvin D. Yalom, Molyn Leszcz |  | next |  | 
+
+@ community | Community organising | Help communities act together.
+needs: intro
+topics: needs and assets; organising; power; coalitions; campaigns
+hours: 70
+* Rules for Radicals | Saul Alinsky | 1971 | classic | MIT 11.201 | https://ocw.mit.edu/courses/11-201-gateway-to-the-profession-of-planning-fall-2010/pages/readings/
+* Community Practice Skills | Dorothy N. Gamble, Marie Weil | 2010 | main |  | 
+
+## Fields of practice | where social workers serve
+@ child | Child and family welfare | Protect children and support families.
+needs: casework
+topics: maltreatment; safeguarding; assessment of risk; care placements; adoption
+hours: 80
+* Child Development for Child Care and Protection Workers | Brigid Daniel, Sally Wassell, Robbie Gilligan |  | main |  | 
+* Attachment and Loss | John Bowlby | 1969 | classic |  | 
+
+@ mental-health | Mental health practice | Support recovery from mental illness and addiction.
+needs: casework
+topics: diagnosis basics; recovery; crisis; suicide risk; addiction; rights
+hours: 90
+* Social Work Practice in Mental Health | Jacqueline Corcoran, Joseph Walsh |  | main |  | 
+* Trauma and Recovery | Judith Herman | 1992 | next |  | 
+
+@ health-ageing | Health, ageing and disability | Support patients, older people and carers.
+needs: casework
+topics: illness; discharge planning; ageing; disability rights; palliative care
+hours: 70
+* Handbook of Health Social Work | Sarah Gehlert, Teri Browne |  | main |  | 
+* Being Mortal | Atul Gawande | 2014 | easier |  | 
+
+@ justice | Forensic and youth justice work | Work with people in the justice system.
+needs: casework
+topics: courts; risk; desistance; victims; restorative practice
+hours: 60
+* Forensic Social Work | Tina Maschi, George Stuart Leibowitz |  | main |  | 
+* Changing Lenses | Howard Zehr | 1990 | next |  | 
+
+@ diversity | Anti-oppressive practice | Recognise bias and structural disadvantage.
+needs: human-behaviour
+topics: identity; power; racism; gender; caste; empowerment
+hours: 50
+* Anti-Discriminatory Practice | Neil Thompson |  | main |  | 
+* Anti-Oppressive Social Work Theory and Practice | Lena Dominelli | 2002 | next |  | 
+
+## Research | evidence and leadership
+@ research-methods | Social work research | Evaluate practice with evidence.
+needs: casework
+topics: design; measurement; single-case evaluation; surveys; qualitative work; ethics
+hours: 90
+* Research Methods for Social Work | Allen Rubin, Earl R. Babbie |  | main |  | 
+* Practice-Based Research in Social Work | Sarah-Jane Dodd, Irwin Epstein | 2012 | next |  | 
+
+@ management | Human service management | Run agencies that serve well.
+needs: casework
+topics: supervision; budgets; programme design; staff wellbeing; accountability
+hours: 60
+* Human Services as Complex Organizations | Yeheskel Hasenfeld |  | main |  | 
+* Supervision in Social Work | Alfred Kadushin, Daniel Harkness |  | next |  | 
+
+@ research | Advanced social work research | Complete an original study.
+needs: research-methods
+topics: question; participation; design; analysis; writing
+hours: 300
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Participatory Action Research | Alice McIntyre | 2008 | next |  | 

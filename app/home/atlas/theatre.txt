@@ -1,0 +1,110 @@
+field: theatre
+name: Theatre
+group: Arts and design
+about: Make and study performance, from script to audience.
+near: english-literature, classics, music, film-studies, creative-writing
+
+## First steps | what a school leaver needs
+@ introduction | Reading plays | Picture a performance from a script.
+topics: action; character; space; dialogue; genre
+hours: 60
+* The Wadsworth Anthology of Drama | W. B. Worthen (ed.) | | main | MIT 21L.005 | https://ocw.mit.edu/courses/21l-005-introduction-to-drama-fall-2016/pages/readings/
+* The Empty Space | Peter Brook | 1968 | easier | |
+
+@ acting-basics | Basic acting | Play a simple action truthfully in front of others.
+topics: relaxation; attention; objective; listening; ensemble
+hours: 120
+* An Actor Prepares | Konstantin Stanislavski | | classic | |
+* Respect for Acting | Uta Hagen | 1973 | main | |
+* Impro | Keith Johnstone | 1979 | easier | |
+
+## History and analysis | first year
+@ history | Theatre history | Place performance traditions in their societies.
+needs: introduction
+topics: Greek; Sanskrit; Noh; medieval; early modern; modern
+hours: 120
+* History of the Theatre | Oscar G. Brockett, Franklin J. Hildy | | main | |
+* The Natyashastra | Bharata, trans. Adya Rangacharya | | classic | |
+
+@ analysis | Script analysis | Break a play into actions a company can use.
+needs: introduction
+topics: given circumstances; structure; beats; images
+hours: 60
+* Backwards and Forwards | David Ball | 1983 | main | |
+* The Semiotics of Theatre and Drama | Keir Elam | | next | MIT 21L.005 | https://ocw.mit.edu/courses/21l-005-introduction-to-drama-fall-2016/pages/readings/
+
+@ modern-drama | Modern drama | Explain realism and the revolts against it.
+needs: history
+topics: realism; epic theatre; absurd; Black theatre; feminism
+hours: 90
+* Brecht on Theatre | Bertolt Brecht, ed. John Willett | | main | MIT 21L.005 | https://ocw.mit.edu/courses/21l-005-introduction-to-drama-fall-2016/pages/readings/
+* Endgame | Samuel Beckett | | classic | MIT 21M.710 | https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/pages/readings/
+* Mother Courage and Her Children | Bertolt Brecht | | classic | MIT 21M.710 | https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/pages/readings/
+* Cloud Nine | Caryl Churchill | | classic | MIT 21M.710 | https://ocw.mit.edu/courses/21m-710-script-analysis-fall-2011/pages/readings/
+
+## Craft | first and second year
+@ voice-movement | Voice and movement | Use breath, voice and body safely and clearly.
+needs: acting-basics
+topics: breath; resonance; articulation; physical presence
+hours: 150
+* Freeing the Natural Voice | Kristin Linklater | | main | |
+* The Moving Body | Jacques Lecoq | | next | |
+
+@ acting | Acting | Build a role with a chosen technique.
+needs: acting-basics, analysis
+topics: character; partner work; verse; rehearsal
+hours: 250
+* A Practical Handbook for the Actor | Melissa Bruder and others | 1986 | main | |
+* Sanford Meisner on Acting | Sanford Meisner, Dennis Longwell | 1987 | next | |
+
+@ directing | Directing | Lead a rehearsal from idea to performance.
+needs: analysis, acting-basics
+topics: concept; blocking; rhythm; working with actors
+hours: 150
+* A Sense of Direction | William Ball | 1984 | main | |
+* The Director's Craft | Katie Mitchell | 2009 | next | |
+
+@ stagecraft | Stagecraft | Build and run a safe production.
+needs: introduction
+topics: scenery; rigging; lighting; sound; stage management; safety
+hours: 100
+* Backstage Handbook | Paul Carter, George Chiang | 1994 | main | MIT 21M.606 | https://ocw.mit.edu/courses/21m-606-introduction-to-stagecraft-spring-2009/pages/syllabus/
+* Stage Management | Lawrence Stern | | next | |
+
+@ design | Design for performance | Design set, costume or light that serves the play.
+needs: analysis
+topics: research; rendering; models; costume; light
+hours: 150
+* The Dramatic Imagination | Robert Edmond Jones | 1941 | classic | |
+* Designing and Painting for the Theatre | Lynn Pecktal | 1975 | next | |
+* Scene Design and Stage Lighting | W. Oren Parker, R. Craig Wolf | | main | |
+
+@ asian | Asian performance | Compare Indian, Chinese, Japanese and Southeast Asian forms.
+needs: history
+topics: Kathakali; Noh; Kabuki; Chinese opera; puppetry
+hours: 70
+* The Cambridge Guide to Asian Theatre | James R. Brandon (ed.) | 1993 | main | |
+* Theatres of India: A Concise Companion | Ananda Lal (ed.) | 2009 | next | |
+
+## Theory | third year
+@ performance | Performance studies | Treat ritual, protest and daily life as performance.
+needs: history
+topics: ritual; play; performativity; audience; politics
+hours: 80
+* Performance Studies: An Introduction | Richard Schechner | | main | |
+* Theatre of the Oppressed | Augusto Boal | | classic | |
+
+@ devising | Devised and community theatre | Make original work with a company or community.
+needs: acting-basics, analysis
+topics: devising; improvisation; participation; applied theatre
+hours: 100
+* Devising Theatre: A Practical and Theoretical Handbook | Alison Oddey | 1994 | main | |
+* Games for Actors and Non-Actors | Augusto Boal | | next | |
+
+## Research | masters and doctoral start
+@ research | Theatre research | Study performance through archives or practice.
+needs: performance
+topics: historiography; practice as research; ethnography; writing
+hours: 300
+* Research Methods in Theatre and Performance | Baz Kershaw, Helen Nicholson (eds.) | 2011 | main | |
+* The Analysis of Performance Art | Anthony Howell | 1999 | next | |

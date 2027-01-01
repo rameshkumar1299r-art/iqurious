@@ -1,0 +1,134 @@
+field: anthropology
+name: Anthropology
+group: Social sciences
+about: Study humanity in all its variety, past and present.
+near: sociology, human-geography, history, development-studies, archaeology
+
+## First steps | the four fields
+@ intro | Introducing anthropology | Describe how the field studies humans.
+topics: culture; evolution; language; archaeology; fieldwork; relativism
+hours: 70
+* Small Places, Large Issues | Thomas Hylland Eriksen |  | main | LSE AN100 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN100.htm
+* Mirror for Humanity | Conrad Phillip Kottak |  | easier |  | 
+* Social and Cultural Anthropology: A Very Short Introduction | John Monaghan, Peter Just | 2000 | easier |  | 
+
+@ human-evolution | Human evolution | Explain where our species came from.
+topics: natural selection; primates; hominins; Homo sapiens; genetics; adaptation
+hours: 80
+* How Humans Evolved | Robert Boyd, Joan B. Silk |  | main |  | 
+* Principles of Human Evolution | Robert Foley, Roger Lewin |  | next |  | 
+
+## Core | the main subfields
+@ social | Social anthropology | Analyse kinship, exchange and belief.
+needs: intro
+topics: kinship; gift exchange; ritual; politics; economy; person and self
+hours: 100
+* Argonauts of the Western Pacific | Bronislaw Malinowski | 1922 | classic | LSE AN256 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN256.htm
+* The Gift | Marcel Mauss | 1925 | classic | LSE AN256 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN256.htm
+* Anthropology: Why It Matters | Tim Ingold | 2018 | easier | MIT 21A.501J | https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/pages/readings/
+* Cultural Anthropology: A Contemporary Perspective | Roger M. Keesing, Andrew J. Strathern |  | main |  | 
+
+@ archaeology | Archaeology | Read the past from material remains.
+needs: intro
+topics: survey and excavation; dating; environment; subsistence; social organisation; interpretation
+hours: 90
+* Archaeology: Theories, Methods, and Practice | Colin Renfrew, Paul Bahn |  | main | MIT 21A.501J | https://ocw.mit.edu/courses/21a-501j-art-craft-science-fall-2024/pages/readings/
+* In Small Things Forgotten | James Deetz |  | easier |  | 
+
+@ biological | Biological anthropology | Explain variation in living humans.
+needs: human-evolution
+topics: population genetics; growth; health; primate behaviour; skeletons; ethics of race science
+hours: 90
+* Human Biological Variation | James H. Mielke, Lyle W. Konigsberg, John H. Relethford |  | main |  | 
+* Human Osteology | Tim D. White, Michael T. Black, Pieter A. Folkens |  | next |  | 
+
+@ linguistic | Linguistic anthropology | Show how language shapes social life.
+needs: intro
+topics: language and thought; speech communities; performance; ideologies; endangered languages
+hours: 70
+* Linguistic Anthropology | Alessandro Duranti | 1997 | main | LSE AN393 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN393.htm
+* Living Language | Laura M. Ahearn |  | easier | LSE AN393 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN393.htm
+
+@ theory | Anthropological theory | Place arguments in their intellectual history.
+needs: social
+topics: evolutionism; functionalism; structuralism; interpretive; political economy; reflexive turn
+hours: 90
+* A History of Anthropology | Thomas Hylland Eriksen, Finn Sivert Nielsen |  | main |  | 
+* The Interpretation of Cultures | Clifford Geertz | 1973 | classic | MIT 21A.859J | https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/
+* Structural Anthropology | Claude Lévi-Strauss | 1958 | classic | MIT 21A.859J | https://ocw.mit.edu/courses/21a-859j-social-theory-and-analysis-spring-2021/pages/readings/
+* Writing Culture | James Clifford, George E. Marcus | 1986 | next | MIT 21A.112 | https://ocw.mit.edu/courses/21a-112-seminar-in-ethnography-and-fieldwork-spring-2008/pages/readings/
+
+@ ethnography | Ethnographic fieldwork | Learn from people by living alongside them.
+needs: social
+topics: access; participant observation; interviews; field notes; ethics; writing
+hours: 120
+* Ethnography: Principles in Practice | Martyn Hammersley, Paul Atkinson |  | main |  | 
+* Writing Ethnographic Fieldnotes | Robert M. Emerson, Rachel I. Fretz, Linda L. Shaw |  | next | MIT 11.233 | https://ocw.mit.edu/courses/11-233-research-design-for-policy-analysis-and-planning-fall-2007/pages/readings/
+
+## Themes | pick your interests
+@ economic | Economic anthropology | Compare how people make, share and owe.
+needs: social
+topics: gift and commodity; money; debt; labour; markets; globalisation
+hours: 70
+* Economic Anthropology | Chris Hann, Keith Hart | 2011 | main | LSE AN256 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN256.htm
+* Stone Age Economics | Marshall Sahlins | 1972 | classic | LSE AN256 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN256.htm
+* Debt: The First 5,000 Years | David Graeber | 2011 | easier | LSE AN256 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN256.htm
+
+@ political | Political anthropology | Study power with and without states.
+needs: social
+topics: bands to states; authority; violence; bureaucracy; resistance; colonialism
+hours: 70
+* Political Anthropology | Ted C. Lewellen |  | main |  | 
+* Weapons of the Weak | James C. Scott | 1985 | next |  | 
+
+@ religion | Anthropology of religion | Interpret ritual, myth and belief.
+needs: social
+topics: ritual; symbols; witchcraft; shamanism; conversion; secularism
+hours: 70
+* Purity and Danger | Mary Douglas | 1966 | classic | MIT 21A.212 | https://ocw.mit.edu/courses/21a-212-myth-ritual-and-symbolism-spring-2004/pages/readings/
+* The Ritual Process | Victor Turner | 1969 | next | MIT 21A.212 | https://ocw.mit.edu/courses/21a-212-myth-ritual-and-symbolism-spring-2004/pages/readings/
+* Magic, Witchcraft, and Religion | Pamela A. Moro, James E. Myers |  | main |  | 
+
+@ medical | Medical anthropology | Explain how culture shapes illness and care.
+needs: social
+topics: explanatory models; healers; global health; inequality and disease; body; ethics
+hours: 70
+* Culture, Health and Illness | Cecil G. Helman |  | main |  | 
+* Pathologies of Power | Paul Farmer | 2003 | next |  | 
+* The Spirit Catches You and You Fall Down | Anne Fadiman | 1997 | easier | MIT 21A.215 | https://ocw.mit.edu/courses/21a-215-disease-and-health-culture-society-and-ethics-spring-2012/pages/readings/
+
+@ development | Anthropology of development | Examine aid and change from below.
+needs: social
+topics: development discourse; projects; participation; environment; indigenous knowledge
+hours: 60
+* Encountering Development | Arturo Escobar | 1995 | main | LSE MC421 | https://www.lse.ac.uk/resources/calendar/courseGuides/MC/2026_MC421.htm
+* The Anti-Politics Machine | James Ferguson | 1990 | next | LSE AN336 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN336.htm
+
+@ south-asia | Anthropology of South Asia | Analyse caste, kinship and religion in the region.
+needs: social
+topics: caste; village; kinship; gender; religion; state
+hours: 60
+* Homo Hierarchicus | Louis Dumont | 1966 | classic | MIT 15.968 | https://ocw.mit.edu/courses/15-968-the-sociology-of-strategy-spring-2005/pages/readings/
+* The Remembered Village | M. N. Srinivas | 1976 | main | LSE AN404 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN404.htm
+
+@ visual-digital | Visual and digital anthropology | Study images and online worlds.
+needs: ethnography
+topics: film; photography; media; virtual worlds; platforms; ethics
+hours: 50
+* Doing Visual Ethnography | Sarah Pink |  | main | MIT 21A.348 | https://ocw.mit.edu/courses/21a-348-photography-and-truth-spring-2008/pages/readings/
+* Coming of Age in Second Life | Tom Boellstorff | 2008 | next | LSE AN395 | https://www.lse.ac.uk/resources/calendar/courseGuides/AN/2026_AN395.htm
+
+## Research | graduate anthropology
+@ methods-advanced | Advanced methods | Combine field, lab and archive evidence.
+needs: ethnography
+topics: multi-sited work; mixed methods; analysis; consent; data care
+hours: 120
+* Research Methods in Anthropology | H. Russell Bernard |  | main |  | 
+* Designing and Conducting Ethnographic Research | Margaret D. LeCompte, Jean J. Schensul |  | next |  | 
+
+@ research | Anthropological research | Write an original ethnography or study.
+needs: methods-advanced, theory
+topics: proposal; long fieldwork; analysis; writing; responsibility
+hours: 500
+* Tales of the Field | John Van Maanen |  | main | MIT 21A.112 | https://ocw.mit.edu/courses/21a-112-seminar-in-ethnography-and-fieldwork-spring-2008/pages/readings/
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | next | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm

@@ -1,0 +1,137 @@
+field: accounting
+name: Accounting
+group: Business
+about: Record, report and check what organisations own, owe and earn.
+near: finance, management, law, economics
+
+## First steps | the language of business
+@ bookkeeping | Bookkeeping | Record transactions and balance the books.
+topics: accounting equation; debits and credits; journals; ledgers; trial balance; adjustments
+hours: 60
+* Frank Wood's Business Accounting 1 | Alan Sangster, Lewis Gordon |  | main |  | 
+* Accounting Made Simple | Mike Piper |  | easier |  | 
+
+@ business-maths | Business numeracy | Work with percentages, interest and spreadsheets.
+topics: ratios; percentages; interest; spreadsheets; charts
+hours: 40
+* Business Mathematics | Gary Clendenen, Stanley A. Salzman |  | main |  | 
+* Essential Mathematics for Economics and Business | Teresa Bradley |  | next |  | 
+
+## First year | two views of the numbers
+@ financial | Financial accounting | Prepare and read financial statements.
+needs: bookkeeping
+topics: revenue; inventory; long-lived assets; liabilities; equity; cash flows
+hours: 130
+* Financial Accounting | Jerry J. Weygandt, Paul D. Kimmel, Donald E. Kieso |  | main |  | 
+* Financial Accounting | Robert Libby, Patricia A. Libby, Frank Hodge |  | next |  | 
+* Principles of Accounting, Volume 1: Financial Accounting | Mitchell Franklin, Patty Graybeal, Dixon Cooper | 2019 | free |  | 
+
+@ managerial | Management accounting | Use cost information to decide.
+needs: bookkeeping
+topics: cost behaviour; break-even; costing systems; budgeting; variances; relevant costs
+hours: 120
+* Managerial Accounting | Ray H. Garrison, Eric W. Noreen, Peter C. Brewer |  | main |  | 
+* Horngren's Cost Accounting | Srikant M. Datar, Madhav V. Rajan |  | next |  | 
+* Management and Cost Accounting | Colin Drury, Mike Tayles |  | easier |  | 
+
+@ business-law | Law for accountants | Know the legal setting of business.
+topics: contract; agency; company forms; directors; insolvency; ethics
+hours: 70
+* Business Law | James Marson, Katy Ferris |  | main |  | 
+* Smith and Keenan's Company Law | Charles Wild, Stuart Weinstein |  | next |  | 
+
+## Intermediate | the professional core
+@ intermediate | Intermediate accounting | Apply standards to harder transactions.
+needs: financial
+topics: conceptual framework; revenue recognition; leases; pensions; financial instruments; deferred tax
+hours: 200
+* Intermediate Accounting | Donald E. Kieso, Jerry J. Weygandt, Terry D. Warfield |  | main |  | 
+* Financial Accounting and Reporting | Barry Elliott, Jamie Elliott |  | next |  | 
+* Intermediate Accounting | J. David Spiceland, Mark W. Nelson, Wayne B. Thomas |  | easier |  | 
+
+@ advanced | Group accounting | Consolidate companies and foreign operations.
+needs: intermediate
+topics: business combinations; consolidation; associates; foreign currency; segment reporting; partnerships
+hours: 120
+* Advanced Accounting | Joe Ben Hoyle, Thomas F. Schaefer, Timothy S. Doupnik |  | main |  | 
+* Advanced Financial Accounting | Richard Lewis, David Pendrill |  | next | LSE AC331 | https://www.lse.ac.uk/resources/calendar/courseGuides/AC/2026_AC331.htm
+
+@ audit | Auditing | Gather evidence and give an opinion.
+needs: intermediate
+topics: assurance; risk assessment; internal control; evidence; sampling; reports; independence
+hours: 110
+* Auditing and Assurance Services | Alvin A. Arens, Randal J. Elder, Mark S. Beasley |  | main |  | 
+* Principles of External Auditing | Brenda Porter, Jon Simon, David Hatherly |  | next |  | 
+
+@ tax | Taxation | Compute and plan taxes within the law.
+needs: financial
+topics: income tax; corporate tax; capital gains; indirect taxes; planning and ethics
+hours: 110
+* South-Western Federal Taxation: Individual Income Taxes | James C. Young, Annette Nellen, William A. Raabe |  | main |  | 
+* Taxation: Finance Act | Alan Melville |  | easier |  | 
+* Students' Guide to Income Tax | Vinod K. Singhania, Monica Singhania |  | next |  | 
+
+@ ais | Accounting information systems | Design controls and use accounting data.
+needs: financial
+topics: business processes; databases; ERP; internal control; security; analytics
+hours: 80
+* Accounting Information Systems | Marshall B. Romney, Paul John Steinbart |  | main |  | 
+* Accounting Information Systems | James A. Hall |  | next |  | 
+
+@ finance | Corporate finance | Value investments and funding choices.
+needs: financial
+topics: time value; risk and return; capital budgeting; cost of capital; structure
+hours: 100
+* Principles of Corporate Finance | Richard A. Brealey, Stewart C. Myers, Franklin Allen |  | main | LSE FM210 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM210.htm
+* Corporate Finance | Jonathan Berk, Peter DeMarzo |  | next | LSE FM101 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM101.htm
+
+## Advanced | judgement and analysis
+@ analysis | Statement analysis | Read quality and value from accounts.
+needs: intermediate, finance
+topics: ratios; earnings quality; cash analysis; forecasting; valuation
+hours: 90
+* Financial Statement Analysis and Security Valuation | Stephen H. Penman |  | main | LSE AC331 | https://www.lse.ac.uk/resources/calendar/courseGuides/AC/2026_AC331.htm
+* Financial Shenanigans | Howard M. Schilit, Jeremy Perler, Yoni Engelhart |  | easier |  | 
+
+@ strategic-cost | Performance management | Link measures and control to strategy.
+needs: managerial
+topics: activity-based costing; balanced scorecard; transfer pricing; incentives; control systems
+hours: 80
+* Management Control Systems | Kenneth A. Merchant, Wim A. Van der Stede |  | main | LSE AC311 | https://www.lse.ac.uk/resources/calendar/courseGuides/AC/2026_AC311.htm
+* The Balanced Scorecard | Robert S. Kaplan, David P. Norton | 1996 | next | MIT 15.902 | https://ocw.mit.edu/courses/15-902-strategic-management-i-fall-2006/pages/readings/
+
+@ public-sector | Public and nonprofit accounting | Report funds and stewardship.
+needs: intermediate
+topics: fund accounting; budgets; grants; accrual reform; accountability
+hours: 50
+* Accounting for Governmental and Nonprofit Entities | Jacqueline L. Reck, Suzanne L. Lowensohn, Daniel G. Neely |  | main |  | 
+* Public Sector Accounting | Rowan Jones, Maurice Pendlebury |  | next |  | 
+
+@ forensic | Forensic accounting | Detect and investigate fraud.
+needs: audit
+topics: fraud triangle; schemes; evidence; interviewing; data tests; expert testimony
+hours: 70
+* Fraud Examination | W. Steve Albrecht, Chad O. Albrecht, Conan C. Albrecht, Mark F. Zimbelman |  | main |  | 
+* Principles of Fraud Examination | Joseph T. Wells |  | next |  | 
+
+@ sustainability | Sustainability reporting | Report environmental and social effects.
+needs: intermediate
+topics: standards; emissions; materiality; assurance; integrated reporting
+hours: 50
+* Accounting for Sustainability | Anthony Hopwood, Jeffrey Unerman, Jessica Fries | 2010 | main |  | 
+* Sustainability Accounting and Accountability | Jan Bebbington, Jeffrey Unerman, Brendan O'Dwyer |  | next |  | 
+
+## Research | accounting scholarship
+@ theory | Accounting theory | Explain why standards and reporting choices arise.
+needs: intermediate
+topics: measurement; information and markets; earnings management; contracts; standard setting
+hours: 100
+* Financial Accounting Theory | William R. Scott, Patricia C. O'Brien |  | main | LSE MG413E | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG413E.htm
+* Positive Accounting Theory | Ross L. Watts, Jerold L. Zimmerman | 1986 | classic | LSE AC207 | https://www.lse.ac.uk/resources/calendar/courseGuides/AC/2026_AC207.htm
+
+@ research | Accounting research | Test a question with data or cases.
+needs: theory, statistics/regression
+topics: capital market studies; audit research; cases; data; writing
+hours: 300
+* Empirical Research in Accounting: Tools and Methods | Ian D. Gow, Tongqing Ding |  | free |  | 
+* Accounting Research Methods | Malcolm Smith |  | main |  | 

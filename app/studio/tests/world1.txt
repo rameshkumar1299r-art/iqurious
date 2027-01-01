@@ -1,0 +1,37 @@
+# The Silk Road | silk went west
+> Traders left Venice for Constantinople and at last reached Xi'an.
+world Venice -> Constantinople -> Samarkand -> Xi'an
+
+# The whole world
+world Africa; Asia; Europe; North America; South America; Australia
+
+# Rome at its height
+world Roman Empire; Rome; Carthage; Alexandria
+
+# Across the Pacific
+world Tokyo -> Hawaii -> San Francisco
++ distance
+
+# Big countries
+world India (1.4 billion), China (1.4 billion), Indonesia
+
+# Da Gama goes round
+world Lisbon -> Cape of Good Hope -> Mombasa -> Calicut; Indian Ocean
+
+# The Nile
+world Nile; Cairo; Khartoum; Red Sea
+
+# Europe
+world France, Germany, Italy, Spain, Poland, Britain, Sweden, Ukraine
+
+# One city
+world Paris
+
+# Americas
+world USA, Canada, Mexico, Brazil, Argentina, Peru
+
+# Asia
+world Japan, Russia, Mongolia, Kazakhstan, Iran, Saudi Arabia, Turkey, Pakistan
+
+# Empire of the Mongols
+world Mongol Empire: 1279; Karakorum; Baghdad

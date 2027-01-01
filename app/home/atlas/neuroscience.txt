@@ -1,0 +1,138 @@
+field: neuroscience
+name: Neuroscience
+group: Natural sciences
+about: Explain how nervous systems produce behaviour and thought.
+near: psychology, biology, medicine, computer-science
+
+## Groundwork | before the brain courses
+
+@ foundations | Biology for Neuroscience | Use cell and molecular ideas to read about neurons.
+needs: biology/cell-biology
+topics: membranes; proteins; genes; signalling; electricity in cells
+hours: 50
+* Essential Cell Biology | Bruce Alberts and others | 5th ed. | main | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+* Campbell Biology | Lisa Urry, Michael Cain, Steven Wasserman and others | 12th ed. | easier |  | 
+
+@ introduction | Introduction to Neuroscience | Describe neurons, brain regions and systems.
+needs: foundations
+topics: neurons; action potential; synapses; senses; movement; memory
+hours: 130
+* Neuroscience: Exploring the Brain | Mark Bear, Barry Connors, Michael Paradiso |  | main | MIT 9.01 | https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/syllabus/
+* Neuroscience | Dale Purves and others |  | easier |  | 
+
+## Core | second year
+
+@ cellular | Cellular Neurophysiology | Model how ion channels make signals.
+needs: introduction, physics/electromagnetism
+topics: membrane potential; Hodgkin-Huxley; cable theory; synaptic transmission; channels
+hours: 110
+* From Neuron to Brain | John Nicholls and others | 5th ed. | main | MIT 7.29J | https://ocw.mit.edu/courses/7-29j-cellular-neurobiology-spring-2012/pages/syllabus/
+* Foundations of Cellular Neurophysiology | Daniel Johnston, Samuel Wu | 1995 | next |  | 
+* Ion Channels of Excitable Membranes | Bertil Hille | 3rd ed., 2001 | next |  | 
+
+@ systems | Systems Neuroscience | Follow sensory and motor pathways and their codes.
+needs: introduction
+topics: vision; hearing; touch; motor control; basal ganglia; cerebellum
+hours: 130
+* Neuroscience | Dale Purves and others |  | main |  | 
+* Principles of Neural Science | Eric Kandel and others | 6th ed., 2021 | next | MIT 7.29J | https://ocw.mit.edu/courses/7-29j-cellular-neurobiology-spring-2012/pages/syllabus/
+* Principles of Neurobiology | Liqun Luo | 2nd ed. | easier |  | 
+
+@ molecular | Molecular Neuroscience | Explain the molecules of synapses and plasticity.
+needs: introduction, biology/genetics
+topics: receptors; transporters; second messengers; gene expression; plasticity
+hours: 80
+* Principles of Neurobiology | Liqun Luo | 2nd ed. | main |  | 
+* Fundamental Neuroscience | Larry Squire and others | 3rd ed., 2008 | next | MIT 7.29J | https://ocw.mit.edu/courses/7-29j-cellular-neurobiology-spring-2012/pages/syllabus/
+
+@ anatomy | Neuroanatomy | Name structures and trace their connections.
+needs: introduction
+topics: spinal cord; brainstem; thalamus; cortex; blood supply
+hours: 70
+* Neuroanatomy through Clinical Cases | Hal Blumenfeld | 3rd ed., 2021 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Nolte's The Human Brain | Todd Vanderah, Douglas Gould | 7th ed., 2016 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Neuroanatomy: An Illustrated Colour Text | Alan Crossman, David Neary |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ behavioural | Behavioural Neuroscience | Link circuits and hormones to natural behaviour.
+needs: introduction
+topics: neuroethology; feeding; sleep; reproduction; stress; model animals
+hours: 90
+* Behavioral Neurobiology: An Integrative Approach | Günther Zupanc |  | main |  | 
+* Behavioral Neurobiology | Thomas Carew | 2000 | next |  | 
+* An Introduction to Behavioral Endocrinology | Randy Nelson |  | next |  | 
+
+## Advanced | third and fourth year
+
+@ development | Neural Development | Explain how circuits are built and refined.
+needs: molecular
+topics: induction; neurogenesis; migration; axon guidance; synapse formation; critical periods
+hours: 80
+* Development of the Nervous System | Dan Sanes, Thomas Reh, William Harris |  | main |  | 
+* Principles of Neurobiology | Liqun Luo | 2nd ed. | easier |  | 
+
+@ learning-memory | Learning and Memory | Connect synaptic change to remembering.
+needs: systems, molecular
+topics: conditioning; hippocampus; long-term potentiation; consolidation; skill memory
+hours: 70
+* Learning and Memory: From Brain to Behavior | Mark Gluck, Eduardo Mercado, Catherine Myers |  | main | MIT 9.03 | https://ocw.mit.edu/courses/9-03-neural-basis-of-learning-and-memory-fall-2007/pages/syllabus/
+* Memory: From Mind to Molecules | Larry Squire, Eric Kandel |  | easier |  | 
+
+@ neuropharmacology | Neuropharmacology | Predict how drugs change transmission and behaviour.
+needs: molecular
+topics: transmitter systems; receptors; psychiatric drugs; drugs of abuse; anaesthetics
+hours: 90
+* Psychopharmacology: Drugs, the Brain, and Behavior | Jerrold Meyer, Linda Quenzer |  | main |  | 
+* The Biochemical Basis of Neuropharmacology | Jack Cooper, Floyd Bloom, Robert Roth | 8th ed., 2002 | next | MIT 9.15 | https://ocw.mit.edu/courses/9-15-biochemistry-and-pharmacology-of-synaptic-transmission-fall-2007/pages/syllabus/
+* Molecular Neuropharmacology | Eric Nestler, Steven Hyman, David Holtzman, Robert Malenka |  | next |  | 
+
+@ cognitive | Cognitive Neuroscience | Relate attention, memory and language to brain systems.
+needs: systems, psychology/introduction
+topics: methods; perception; attention; memory; language; decisions
+hours: 100
+* Cognitive Neuroscience: The Biology of the Mind | Michael Gazzaniga, Richard Ivry, George Mangun |  | main |  | 
+* The Student's Guide to Cognitive Neuroscience | Jamie Ward |  | easier |  | 
+
+@ disorders | Brain Disorders | Explain mechanisms of neurological and psychiatric disease.
+needs: systems, molecular
+topics: neurodegeneration; stroke; epilepsy; schizophrenia; depression; addiction
+hours: 80
+* Neurobiology of Brain Disorders | Michael Zigmond and others |  | main |  | 
+* Principles of Neural Science | Eric Kandel and others | 6th ed., 2021 | easier | MIT 7.29J | https://ocw.mit.edu/courses/7-29j-cellular-neurobiology-spring-2012/pages/syllabus/
+
+@ sleep | Sleep and Rhythms | Explain circadian clocks and sleep states.
+needs: behavioural
+topics: clocks; sleep stages; regulation; memory and sleep; sleep disorders
+hours: 40
+* Principles and Practice of Sleep Medicine | Meir Kryger and others |  | main |  | 
+* Principles of Neural Science | Eric Kandel and others | 6th ed., 2021 | easier | MIT 7.29J | https://ocw.mit.edu/courses/7-29j-cellular-neurobiology-spring-2012/pages/syllabus/
+
+## Methods and theory | toward research
+
+@ data-analysis | Neural Data Analysis | Analyse spikes and brain signals with code.
+needs: systems, computer-science/programming, statistics/inference
+topics: spike trains; point processes; spectra; filtering; regression; model comparison
+hours: 110
+* Analysis of Neural Data | Robert Kass, Uri Eden, Emery Brown | 2014 | main |  | 
+* Analyzing Neural Time Series Data | Mike X Cohen | 2014 | easier |  | 
+
+@ imaging | Brain Imaging | Design and analyse functional imaging studies.
+needs: cognitive, statistics/regression
+topics: magnetic resonance physics; haemodynamic response; design; preprocessing; statistics
+hours: 90
+* Functional Magnetic Resonance Imaging | Scott Huettel, Allen Song, Gregory McCarthy |  | main |  | 
+* Handbook of Functional MRI Data Analysis | Russell Poldrack, Jeanette Mumford, Thomas Nichols | 2011 | next |  | 
+* An Introduction to the Event-Related Potential Technique | Steven Luck | 2nd ed., 2014 | next |  | 
+
+@ computational | Computational Neuroscience | Build mathematical models of neurons and circuits.
+needs: cellular, mathematics/differential-equations, mathematics/linear-algebra
+topics: neuron models; neural coding; networks; plasticity rules; reinforcement learning
+hours: 150
+* Theoretical Neuroscience | Peter Dayan, L. F. Abbott | 2001 | main |  | 
+* Neuronal Dynamics | Wulfram Gerstner, Werner Kistler, Richard Naud, Liam Paninski | 2014 | free |  | https://neuronaldynamics.epfl.ch/
+
+@ neural-networks | Neural Networks | Compare artificial networks with brain circuits.
+needs: computational, computer-science/programming
+topics: associative memory; perceptrons; backpropagation; representations; brain comparisons
+hours: 100
+* Deep Learning | Ian Goodfellow, Yoshua Bengio, Aaron Courville | 2016 | main |  | https://www.deeplearningbook.org/
+* Introduction to the Theory of Neural Computation | John Hertz, Anders Krogh, Richard Palmer | 1991 | classic |  | 

@@ -1,0 +1,119 @@
+field: development-studies
+name: Development Studies
+group: Social sciences
+about: Ask why some places are poor and what helps them change.
+near: economics, political-science, anthropology, human-geography, public-policy, international-relations
+
+## First steps | the big question
+@ intro | Introducing development | Compare meanings and measures of development.
+topics: poverty; inequality; human development; indicators; global goals
+hours: 60
+* Development as Freedom | Amartya Sen | 1999 | main | LSE DV407 | https://www.lse.ac.uk/resources/calendar/courseGuides/DV/2026_DV407.htm
+* Poor Economics | Abhijit V. Banerjee, Esther Duflo | 2011 | easier | LSE EC1P1 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC1P1.htm
+* Factfulness | Hans Rosling, Ola Rosling, Anna Rosling Rönnlund | 2018 | easier |  | 
+
+@ history | History of development | Trace colonial and postwar roots of global gaps.
+needs: intro
+topics: colonialism; independence; state-led plans; debt crisis; liberalisation; rise of Asia
+hours: 80
+* The History of Development | Gilbert Rist |  | main |  | 
+* How Europe Underdeveloped Africa | Walter Rodney | 1972 | classic |  | 
+* How Asia Works | Joe Studwell | 2013 | easier |  | 
+
+## Core | theories and disciplines
+@ theory | Development theory | Weigh modernisation, dependency and newer views.
+needs: intro
+topics: modernisation; dependency; world systems; neoliberalism; capabilities; post-development
+hours: 80
+* Theories of Development | Richard Peet, Elaine Hartwick |  | main |  | 
+* The Stages of Economic Growth | W. W. Rostow | 1960 | classic | MIT 11.S943 | https://ocw.mit.edu/courses/11-s943-development-planning-and-implementation-the-dialectic-of-theory-and-practice-fall-2017/pages/readings/
+* Encountering Development | Arturo Escobar | 1995 | next | LSE MC421 | https://www.lse.ac.uk/resources/calendar/courseGuides/MC/2026_MC421.htm
+
+@ economics | Economics of development | Use models and evidence on growth and poverty.
+needs: intro, economics/microeconomics
+topics: growth; poverty traps; agriculture; credit; human capital; trade
+hours: 100
+* Economic Development | Michael P. Todaro, Stephen C. Smith |  | main |  | 
+* Development Economics | Debraj Ray | 1998 | next | LSE EC307 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC307.htm
+
+@ politics | Politics of development | Explain how states and elites affect outcomes.
+needs: theory
+topics: state capacity; institutions; corruption; democracy; conflict
+hours: 80
+* Politics in the Developing World | Peter Burnell, Vicky Randall, Lise Rakner |  | main |  | 
+* Why Nations Fail | Daron Acemoglu, James A. Robinson | 2012 | easier | LSE EC241 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC241.htm
+* Embedded Autonomy | Peter Evans | 1995 | next | MIT 11.491J | https://ocw.mit.edu/courses/11-491j-economic-development-policy-analysis-and-industrialization-fall-2004/pages/readings/
+
+@ social | Social development | Examine gender, health, schooling and participation.
+needs: intro
+topics: gender; health; education; social protection; participation; caste and ethnicity
+hours: 80
+* Reversed Realities | Naila Kabeer | 1994 | main |  | 
+* Whose Reality Counts? | Robert Chambers | 1997 | next | MIT 11.005 | https://ocw.mit.edu/courses/11-005-introduction-to-international-development-spring-2015/pages/readings/
+* An Uncertain Glory | Jean Drèze, Amartya Sen | 2013 | next |  | 
+
+@ environment | Environment and sustainability | Balance livelihoods, climate and nature.
+needs: intro
+topics: livelihoods; commons; climate; energy; land; justice
+hours: 60
+* Governing the Commons | Elinor Ostrom | 1990 | main | MIT 11.601 | https://ocw.mit.edu/courses/11-601-introduction-to-environmental-policy-and-planning-fall-2016/pages/readings/
+* The Age of Sustainable Development | Jeffrey D. Sachs | 2015 | easier |  | 
+
+@ methods | Development research methods | Gather evidence in the field.
+needs: intro
+topics: surveys; participatory methods; interviews; indicators; ethics
+hours: 90
+* Doing Development Research | Vandana Desai, Robert B. Potter |  | main |  | 
+* Whose Reality Counts? | Robert Chambers | 1997 | next | MIT 11.005 | https://ocw.mit.edu/courses/11-005-introduction-to-international-development-spring-2015/pages/readings/
+
+## Practice | working in the sector
+@ aid | Aid and institutions | Judge what aid and lenders achieve.
+needs: theory
+topics: bilateral and multilateral aid; banks; NGOs; conditions; new donors
+hours: 60
+* The White Man's Burden | William Easterly | 2006 | main |  | 
+* The End of Poverty | Jeffrey D. Sachs | 2005 | next | MIT 11.005 | https://ocw.mit.edu/courses/11-005-introduction-to-international-development-spring-2015/pages/readings/
+* The Bottom Billion | Paul Collier | 2007 | easier | MIT 11.005 | https://ocw.mit.edu/courses/11-005-introduction-to-international-development-spring-2015/pages/readings/
+
+@ projects | Project design and evaluation | Plan, monitor and test a programme.
+needs: methods
+topics: theory of change; logframe; budgets; monitoring; evaluation; learning
+hours: 80
+* Impact Evaluation in Practice | Paul J. Gertler, Sebastian Martinez, Patrick Premand, Laura B. Rawlings, Christel M. J. Vermeersch | 2nd ed., 2016 | free | LSE HP426 | https://www.lse.ac.uk/resources/calendar/courseGuides/HP/2026_HP426.htm
+* Ten Steps to a Results-Based Monitoring and Evaluation System | Jody Zall Kusek, Ray C. Rist | 2004 | main |  | 
+
+@ humanitarian | Humanitarian action | Respond to disasters and displacement.
+needs: intro
+topics: principles; disaster cycle; refugees; standards; recovery
+hours: 50
+* The Sphere Handbook | Sphere Association | 2018 | free |  | 
+* At Risk | Ben Wisner, Piers Blaikie, Terry Cannon, Ian Davis | 2004 | main | LSE GY223 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY223.htm
+
+@ rural | Rural development | Understand farming households and rural change.
+needs: economics
+topics: agriculture; land reform; rural credit; nonfarm work; food security
+hours: 60
+* Rural Livelihoods and Diversity in Developing Countries | Frank Ellis | 2000 | main |  | 
+* Everybody Loves a Good Drought | P. Sainath | 1996 | easier |  | 
+
+@ indian-development | India's development | Analyse India's record since independence.
+needs: history
+topics: planning; green revolution; reforms; welfare programmes; regional gaps
+hours: 70
+* The Political Economy of Development in India | Pranab Bardhan |  | main |  | 
+* India's Long Road | Vijay Joshi | 2016 | next |  | 
+
+## Research | advanced study
+@ impact | Causal impact research | Design field experiments and quasi-experiments.
+needs: projects, economics/econometrics
+topics: randomisation; power; natural experiments; external validity; ethics
+hours: 120
+* Running Randomized Evaluations | Rachel Glennerster, Kudzai Takavarasha | 2013 | main | LSE HP428 | https://www.lse.ac.uk/resources/calendar/courseGuides/HP/2026_HP428.htm
+* Field Experiments: Design, Analysis, and Interpretation | Alan S. Gerber, Donald P. Green | 2012 | next | LSE GV249 | https://www.lse.ac.uk/resources/calendar/courseGuides/GV/2026_GV249.htm
+
+@ research | Development research | Produce an original study.
+needs: methods, politics, social
+topics: question; fieldwork; analysis; writing; engagement
+hours: 350
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Field Research in Political Science | Diana Kapiszewski, Lauren M. MacLean, Benjamin L. Read | 2015 | next |  | 

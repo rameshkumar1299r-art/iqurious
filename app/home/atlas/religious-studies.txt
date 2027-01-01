@@ -1,0 +1,116 @@
+field: religious-studies
+name: Religious studies
+group: Humanities
+about: Compare religions as human practices, without judging whose is true.
+near: theology, philosophy, history, sociology, anthropology, south-asian-studies
+
+## First steps | what a school leaver needs
+@ introduction | World religions | Describe the main traditions fairly and accurately.
+topics: Hindu; Buddhist; Jain; Sikh; Jewish; Christian; Muslim; Chinese traditions
+hours: 90
+* The World's Religions | Huston Smith | | main | |
+* Religious Literacy | Stephen Prothero | 2007 | easier | |
+
+@ concepts | Studying religion | Question the word religion and the ways scholars use it.
+needs: introduction
+topics: definitions; insider and outsider; comparison; secularism; ritual; myth
+hours: 70
+* Religion: The Basics | Malory Nye | 2nd ed., 2008 | main | |
+* Introducing Religion | Daniel L. Pals (ed.) | 2009 | next | |
+
+## Theories and methods | first year
+@ theories | Theories of religion | Apply and criticise classic explanations.
+needs: concepts
+topics: Durkheim; Weber; Freud; Marx; Eliade; Geertz
+hours: 100
+* Eight Theories of Religion | Daniel L. Pals | 2nd ed., 2006 | main | |
+* The Elementary Forms of Religious Life | Émile Durkheim | | classic | MIT 21A.00 | https://ocw.mit.edu/courses/21a-00-introduction-to-anthropology-spring-2022/pages/readings/
+* The Protestant Ethic and the Spirit of Capitalism | Max Weber | | classic | |
+
+@ anthropology | Ritual and everyday religion | Study religion through what people do.
+needs: concepts
+topics: ritual; magic; sacrifice; pilgrimage; fieldwork; material religion
+hours: 80
+* Magic, Science and Religion and Other Essays | Bronislaw Malinowski | | classic | |
+* The Myth of Disenchantment | Jason A. Josephson-Storm | 2017 | next | MIT 21A.520 | https://ocw.mit.edu/courses/21a-520-magic-science-and-religion-fall-2021/pages/readings/
+* Ritual: Perspectives and Dimensions | Catherine Bell | | main | |
+
+## Traditions | second year
+@ hinduism | Hindu traditions | Follow their texts and practices from the Vedas on.
+needs: introduction
+topics: Vedas; Upanishads; epics; bhakti; temple; reform movements
+hours: 110
+* An Introduction to Hinduism | Gavin Flood | 1996 | main | |
+* The Rig Veda | trans. Wendy Doniger | | classic | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+
+@ buddhism | Buddhism | Trace doctrine and practice across Asia.
+needs: introduction
+topics: the Buddha; monastic order; Theravada; Mahayana; Vajrayana; modern forms
+hours: 100
+* An Introduction to Buddhism | Peter Harvey | 2nd ed., 2013 | main | |
+* What the Buddha Taught | Walpola Rahula | | easier | |
+
+@ sikhism-jainism | Jain and Sikh traditions | Explain their teachings, communities and histories.
+needs: introduction
+topics: Mahavira; non-violence; Gurus; Guru Granth Sahib; diaspora
+hours: 60
+* The Jains | Paul Dundas | 2nd ed., 2002 | main | |
+* Sikhism: A Very Short Introduction | Eleanor Nesbitt | | next | |
+
+@ judaism | Judaism | Trace Jewish life from ancient Israel to today.
+needs: introduction
+topics: Bible; rabbis; law; festivals; diaspora; modern movements
+hours: 90
+* The Jewish Study Bible | Adele Berlin, Marc Zvi Brettler (eds.) | 2004 | main | Yale RLST 145 | https://oyc.yale.edu/religious-studies/rlst-145
+* Under Crescent and Cross | Mark R. Cohen | 1994 | next | MIT 21H.914 | https://ocw.mit.edu/courses/21h-914-jewish-history-from-biblical-to-modern-times-fall-2007/pages/readings/
+
+@ christianity | Christianity | Explain its origins and varieties historically.
+needs: introduction
+topics: Jesus movement; canon; churches; Reformation; global spread
+hours: 90
+* The New Testament: A Historical Introduction | Bart D. Ehrman | 4th ed., 2007 | main | Yale RLST 152 | https://oyc.yale.edu/religious-studies/rlst-152
+* A History of Christianity | Diarmaid MacCulloch | 2009 | next | |
+
+@ islam | Islam | Describe revelation, law, piety and history.
+needs: introduction
+topics: Muhammad; Quran; hadith; law; Sufism; Sunni and Shia; modern Islam
+hours: 100
+* The Formation of Islam | Jonathan P. Berkey | 2003 | main | Yale HIST 210 | https://oyc.yale.edu/history/hist-210
+* Islam: The Straight Path | John L. Esposito | | easier | |
+
+@ chinese-japanese | East Asian religions | Explain how Confucian, Daoist, Buddhist and local practice mix.
+needs: introduction
+topics: ancestor rites; Confucianism; Daoism; Shinto; popular religion
+hours: 80
+* China: A Religious State | John Lagerwey | 2010 | main | MIT 21H.152 | https://ocw.mit.edu/courses/21h-152-modern-china-spring-2022/pages/readings/
+* Shinto: A Short History | Inoue Nobutaka (ed.) | 2003 | next | |
+
+## Themes | third year
+@ sociology | Religion and society | Test claims about secularisation, nation and politics.
+needs: theories, sociology/intro
+topics: secularisation; fundamentalism; nationalism; public religion; new movements
+hours: 80
+* Public Religions in the Modern World | José Casanova | 1994 | main | |
+* A Secular Age | Charles Taylor | 2007 | next | |
+
+@ science | Religion and science | Get past the story of simple warfare between them.
+needs: concepts
+topics: Galileo; Darwin; magic; disenchantment; ethics
+hours: 60
+* Science and Religion: Some Historical Perspectives | John Hedley Brooke | 1991 | main | |
+* The Myth of Disenchantment | Jason A. Josephson-Storm | 2017 | next | MIT 21A.520 | https://ocw.mit.edu/courses/21a-520-magic-science-and-religion-fall-2021/pages/readings/
+
+@ gender | Religion and gender | Show how gender works within religious life.
+needs: theories
+topics: authority; texts; body; reform; feminist readings
+hours: 60
+* Women and Gender in Islam | Leila Ahmed | 1992 | main | |
+* Beyond God the Father | Mary Daly | 1973 | classic | |
+
+## Research | masters and doctoral start
+@ research | Research on religion | Design ethical research with texts or living people.
+needs: theories, anthropology
+topics: languages; fieldwork; reflexivity; comparison; writing
+hours: 300
+* The Routledge Handbook of Research Methods in the Study of Religion | Michael Stausberg, Steven Engler (eds.) | 2011 | main | |
+* Imagining Religion | Jonathan Z. Smith | 1982 | next | |

@@ -1,0 +1,115 @@
+field: theology
+name: Theology
+group: Humanities
+about: Study what a tradition says about God, from its own texts.
+near: religious-studies, philosophy, classics, history
+
+## First steps | what a school leaver needs
+@ introduction | Introduction to theology | State the main questions and the ways people answer them.
+topics: what theology is; scripture; tradition; reason; God; the human person
+hours: 70
+* Christian Theology: An Introduction | Alister E. McGrath | | main | |
+* Theology: A Very Short Introduction | David F. Ford | | easier | |
+
+@ bible-overview | Reading the Bible | Find your way through both testaments as literature and scripture.
+topics: canon; narrative; law; prophets; wisdom; gospels; letters
+hours: 80
+* The New Oxford Annotated Bible with Apocrypha | Bruce M. Metzger, Roland E. Murphy (eds.) | | main | MIT 21L.458 | https://ocw.mit.edu/courses/21l-458-the-bible-spring-2007/pages/readings/
+* The Jewish Study Bible | Adele Berlin, Marc Zvi Brettler (eds.) | 2004 | next | Yale RLST 145 | https://oyc.yale.edu/religious-studies/rlst-145
+
+## Sources and languages | first year
+@ hebrew-bible | Hebrew Bible | Read its books in their ancient setting with critical methods.
+needs: bible-overview
+topics: Pentateuch sources; history; prophecy; wisdom; exile; ancient Near East
+hours: 130
+* The Jewish Study Bible | Adele Berlin, Marc Zvi Brettler (eds.) | 2004 | main | Yale RLST 145 | https://oyc.yale.edu/religious-studies/rlst-145
+* The Ancient Near East: An Anthology of Texts and Pictures | James B. Pritchard (ed.) | 1958 | classic | Yale RLST 145 | https://oyc.yale.edu/religious-studies/rlst-145
+
+@ new-testament | New Testament | Analyse the earliest Christian writings historically.
+needs: bible-overview
+topics: Greco-Roman world; Judaism; gospels; Paul; canon; early communities
+hours: 130
+* The New Testament: A Historical Introduction to the Early Christian Writings | Bart D. Ehrman | 4th ed., 2007 | main | Yale RLST 152 | https://oyc.yale.edu/religious-studies/rlst-152
+* An Introduction to the New Testament | Raymond E. Brown | 1997 | next | |
+
+@ biblical-hebrew | Biblical Hebrew | Read simple biblical prose.
+topics: alphabet; nouns; verb stems; syntax; vocabulary
+hours: 220
+* Basics of Biblical Hebrew Grammar | Gary D. Pratico, Miles V. Van Pelt | | main | |
+* A Grammar of Biblical Hebrew | Paul Joüon, T. Muraoka | | next | |
+
+@ nt-greek | New Testament Greek | Read the Greek New Testament with a lexicon.
+topics: alphabet; cases; verbs; participles; vocabulary
+hours: 220
+* Basics of Biblical Greek Grammar | William D. Mounce | | main | |
+* Greek Grammar Beyond the Basics | Daniel B. Wallace | 1996 | next | |
+
+## History and doctrine | second year
+@ early-church | Early Christian thought | Follow the doctrinal arguments to Chalcedon and Augustine.
+needs: new-testament
+topics: apologists; Trinity; Christology; councils; Augustine; monasticism
+hours: 110
+* Early Christian Doctrines | J. N. D. Kelly | | main | |
+* Confessions | Augustine, ed. James J. O'Donnell | 1992 | classic | Yale HIST 210 | https://oyc.yale.edu/history/hist-210
+* Augustine of Hippo | Peter Brown | 1967 | next | |
+
+@ reformation | Medieval and Reformation theology | Explain the quarrels over grace, authority and sacrament.
+needs: early-church
+topics: scholasticism; Aquinas; Luther; Calvin; Trent
+hours: 110
+* Reformation Thought: An Introduction | Alister E. McGrath | | main | |
+* Institutes of the Christian Religion | John Calvin | | classic | |
+* Summa Theologiae: A Concise Translation | Thomas Aquinas, ed. Timothy McDermott | | classic | |
+
+@ systematic | Systematic theology | Argue a doctrine coherently and answer objections.
+needs: introduction, early-church
+topics: God; creation; Christ; salvation; Church; last things
+hours: 130
+* Systematic Theology | Katherine Sonderegger | 2015 | next | |
+* The Christian Theology Reader | Alister E. McGrath (ed.) | | main | |
+
+@ philosophical | Philosophy of religion | Weigh arguments for and against belief.
+needs: philosophy/introduction
+topics: proofs; evil; religious experience; faith and reason; divine attributes; language about God
+hours: 90
+* Philosophy of Religion: An Introduction | William L. Rowe | | main | |
+* Natural Theology | William Paley | 2008 reprint | classic | MIT 24.00 | https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/pages/readings/
+* Dialogues Concerning Natural Religion | David Hume | | classic | |
+
+@ ethics | Theological ethics | Reason about conduct from a tradition's sources.
+needs: introduction, philosophy/ethics
+topics: natural law; virtue; scripture and ethics; war; wealth; bioethics
+hours: 90
+* The Peaceable Kingdom | Stanley Hauerwas | 1983 | main | |
+* After Virtue | Alasdair MacIntyre | 1981 | next | |
+
+## Wider conversations | third year
+@ jewish | Jewish thought | Trace Jewish history and thought from scripture to modernity.
+needs: bible-overview
+topics: rabbinic Judaism; medieval life; Maimonides; mysticism; emancipation; modern thought
+hours: 100
+* Under Crescent and Cross: The Jews in the Middle Ages | Mark R. Cohen | 1994 | main | MIT 21H.914 | https://ocw.mit.edu/courses/21h-914-jewish-history-from-biblical-to-modern-times-fall-2007/pages/readings/
+* The Five Books of Moses | Robert Alter | 2004 | classic | MIT 21H.914 | https://ocw.mit.edu/courses/21h-914-jewish-history-from-biblical-to-modern-times-fall-2007/pages/readings/
+* The Guide of the Perplexed | Moses Maimonides | | classic | |
+
+@ islamic | Islamic theology | Explain kalam and its main schools.
+needs: introduction
+topics: revelation; God's unity; free will; Mutazila; Ashari; modern debates
+hours: 90
+* The Cambridge Companion to Classical Islamic Theology | Tim Winter (ed.) | 2008 | main | |
+* Introduction to Islamic Theology and Law | Ignaz Goldziher | | classic | |
+
+@ modern | Modern theology | Read theologians answering Enlightenment, suffering and injustice.
+needs: systematic, reformation
+topics: Schleiermacher; Barth; Bonhoeffer; liberation; feminist theology; public theology
+hours: 110
+* The Modern Theologians | David F. Ford, Rachel Muers (eds.) | 3rd ed., 2005 | main | |
+* A Theology of Liberation | Gustavo Gutiérrez | | classic | |
+
+## Research | masters and doctoral start
+@ research | Theological research | Write original work with sound use of sources.
+needs: modern
+topics: exegesis; languages; historiography; argument; bibliography
+hours: 300
+* The Oxford Handbook of Systematic Theology | John Webster, Kathryn Tanner, Iain Torrance (eds.) | 2007 | main | |
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams | 4th ed., 2016 | next | |

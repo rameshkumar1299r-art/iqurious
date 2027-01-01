@@ -1,0 +1,141 @@
+field: public-health
+name: Public Health
+group: Medicine and health
+about: Prevent disease and improve the health of whole populations.
+near: medicine, nursing, nutrition, statistics, economics, climate-science
+
+## Groundwork | school to first year
+
+@ intro-ph | Introduction to Public Health | Explain what keeps populations healthy and who acts.
+topics: history; determinants; prevention levels; health systems; surveillance; ethics
+hours: 40
+* Global Health 101 | Richard Skolnik |  | main | UNE OPUB 1040 | https://syllabi.une.edu/?p=50260
+* The Strategy of Preventive Medicine | Geoffrey Rose | 1992 | classic |  | 
+
+@ health-science | Biology of Disease | Describe how major diseases arise and spread.
+needs: intro-ph
+topics: cells; immunity; infection; chronic disease; transmission; risk factors
+hours: 70
+* Understanding Pathophysiology | Sue Huether, Kathryn McCance |  | main |  | 
+* Campbell Biology | Lisa Urry, Michael Cain, Steven Wasserman and others | 12th ed. | easier |  | 
+
+## Core sciences | master's year one
+
+@ epidemiology | Epidemiology | Measure disease and judge evidence about causes.
+needs: intro-ph, statistics/probability
+topics: rates; study designs; bias; confounding; causation; screening
+hours: 110
+* Gordis Epidemiology | David Celentano, Moyses Szklo | 6th ed. | main | Minnesota PubH 3350 | https://www.sph.umn.edu/sph-2018/wp-content/uploads/syllabi/2018/spring/pubh-3350.pdf
+* Essentials of Epidemiology in Public Health | Ann Aschengrau, George Seage | 4th ed. | easier | Minnesota PubH 6320 | https://www.sph.umn.edu/sph-2018/wp-content/uploads/syllabi/2019/spring/pubh-6320.pdf
+* Epidemiology: An Introduction | Kenneth Rothman | 2nd ed., 2012 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ biostatistics | Biostatistics | Analyse health data and report uncertainty.
+needs: statistics/inference
+topics: descriptive methods; tests; confidence intervals; categorical data; regression; survival
+hours: 110
+* Principles of Biostatistics | Marcello Pagano, Kimberlee Gauvreau |  | main |  | 
+* Jekel's Epidemiology, Biostatistics, Preventive Medicine, and Public Health | Joann Elmore, Dorothea Wild, Heidi Nelson, David Katz | 5th ed. | easier | Loma Linda MS4 | https://medicine.llu.edu/sites/medicine.llu.edu/files/2026-04/clinical-clerkships-required-textbooks-2025_26-ac.pdf
+
+@ environment-health | Environmental Health | Assess health risks from air, water and places.
+needs: intro-ph
+topics: exposure; toxicology; air; water; food; climate
+hours: 70
+* Environmental Health: From Global to Local | Howard Frumkin | 3rd ed., 2016 | main | Rutgers PHCO 0503 | https://sph.rutgers.edu/sites/default/files/2023-04/PHCO0503OnlineSummer2022.pdf
+* Casarett and Doull's Toxicology: The Basic Science of Poisons | Curtis Klaassen |  | next |  | 
+
+@ behaviour-health | Health Behaviour | Explain and change behaviour that affects health.
+needs: intro-ph, psychology/introduction
+topics: theories; motivation; communication; communities; interventions; evaluation
+hours: 70
+* Health Behavior: Theory, Research, and Practice | Karen Glanz, Barbara Rimer, K. Viswanath | 5th ed., 2015 | main | UNC HBEH 730 | https://sph.unc.edu/wp-content/uploads/sites/112/2016/09/HB_sy_hbeh730_fall2016.pdf
+* Predicting and Changing Health Behaviour | Mark Conner, Paul Norman |  | next |  | 
+
+@ health-policy | Health Policy and Systems | Compare how health care is organised and paid.
+needs: intro-ph
+topics: financing; providers; insurance; quality; access; reform
+hours: 70
+* Delivering Health Care in America | Leiyu Shi, Douglas Singh |  | main |  | 
+* Getting Health Reform Right | Marc Roberts, William Hsiao, Peter Berman, Michael Reich | 2004 | next |  | 
+
+## Intermediate | master's concentrations
+
+@ social-epi | Social Determinants | Trace how social conditions shape health.
+needs: epidemiology
+topics: income; work; discrimination; networks; neighbourhoods; equity
+hours: 60
+* Social Determinants of Health | Michael Marmot, Richard Wilkinson |  | main |  | 
+* Social Epidemiology | Lisa Berkman, Ichiro Kawachi, Maria Glymour |  | next |  | 
+
+@ infectious | Infectious Disease Control | Investigate outbreaks and plan their control.
+needs: epidemiology, health-science
+topics: outbreak investigation; vaccines; surveillance; isolation; vector control; preparedness
+hours: 70
+* Control of Communicable Diseases Manual | David Heymann |  | main |  | 
+* Gordis Epidemiology | David Celentano, Moyses Szklo | 6th ed. | easier | Minnesota PubH 3350 | https://www.sph.umn.edu/sph-2018/wp-content/uploads/syllabi/2018/spring/pubh-3350.pdf
+
+@ global-health | Global Health | Compare disease burdens and responses across countries.
+needs: epidemiology, health-policy
+topics: burden measures; maternal child health; infections; noncommunicable disease; aid; systems
+hours: 60
+* Global Health 101 | Richard Skolnik |  | main | UNE OPUB 1040 | https://syllabi.une.edu/?p=50260
+* Getting Health Reform Right | Marc Roberts, William Hsiao, Peter Berman, Michael Reich | 2004 | next |  | 
+
+@ nutrition-epi | Nutritional Epidemiology | Judge evidence linking diet and disease.
+needs: epidemiology, biostatistics
+topics: diet assessment; measurement error; energy adjustment; biomarkers; study design; guidelines
+hours: 60
+* Nutritional Epidemiology | Walter Willett | 3rd ed., 2013 | main |  | 
+* Principles of Nutritional Assessment | Rosalind Gibson |  | next |  | 
+
+@ occupational | Occupational Health | Recognise and reduce hazards at work.
+needs: environment-health
+topics: chemical hazards; noise; ergonomics; infections; surveillance; regulation
+hours: 60
+* Occupational and Environmental Health | Barry Levy, David Wegman |  | main |  | 
+* Environmental Health: From Global to Local | Howard Frumkin | 3rd ed., 2016 | easier | Rutgers PHCO 0503 | https://sph.rutgers.edu/sites/default/files/2023-04/PHCO0503OnlineSummer2022.pdf
+
+@ programmes | Planning and Evaluation | Design health programmes and test whether they work.
+needs: behaviour-health
+topics: needs assessment; logic models; budgets; implementation; process evaluation; outcomes
+hours: 70
+* Evaluation: A Systematic Approach | Peter Rossi, Mark Lipsey, Gary Henry |  | main |  | 
+* Designing and Managing Programs | Peter Kettner, Robert Moroney, Lawrence Martin |  | easier |  | 
+
+## Advanced | specialist skills
+
+@ health-economics | Health Economics | Weigh costs against health gained.
+needs: health-policy, economics/microeconomics
+topics: demand; insurance; markets; cost effectiveness; regulation; equity
+hours: 70
+* The Economics of Health and Health Care | Sherman Folland, Allen Goodman, Miron Stano |  | main |  | 
+* Methods for the Economic Evaluation of Health Care Programmes | Michael Drummond, Mark Sculpher and others | 4th ed., 2015 | next |  | 
+
+@ qualitative | Qualitative Methods | Study experiences through interviews and observation.
+needs: intro-ph
+topics: sampling; interviews; focus groups; coding; rigour; ethics
+hours: 60
+* Qualitative Research and Evaluation Methods | Michael Quinn Patton |  | main |  | 
+* Qualitative Methods for Health Research | Judith Green, Nicki Thorogood |  | easier |  | 
+
+@ law-ethics | Public Health Law | Balance collective protection with individual rights.
+needs: health-policy
+topics: powers; duties; privacy; regulation; litigation; emergencies
+hours: 40
+* Public Health Law: Power, Duty, Restraint | Lawrence Gostin, Lindsay Wiley |  | main |  | 
+* The Strategy of Preventive Medicine | Geoffrey Rose | 1992 | classic |  | 
+
+## Research | doctoral
+
+@ advanced-epi | Advanced Epidemiology | Design and defend complex observational studies.
+needs: epidemiology, biostatistics, statistics/regression
+topics: causal models; effect modification; matching; time varying exposure; meta analysis; sensitivity
+hours: 110
+* Modern Epidemiology | Timothy Lash, Tyler VanderWeele, Sebastien Haneuse, Kenneth Rothman | 4th ed., 2021 | main |  | 
+* Causal Inference: What If | Miguel Hernán, James Robins | 2020 | free |  | https://miguelhernan.org/whatifbook
+
+@ disease-models | Infectious Disease Modelling | Build transmission models to guide decisions.
+needs: infectious, mathematics/differential-equations
+topics: compartment models; reproduction number; herd immunity; stochasticity; contact structure; fitting
+hours: 80
+* An Introduction to Infectious Disease Modelling | Emilia Vynnycky, Richard White | 2010 | main |  | 
+* Mathematical Models in Biology | Leah Edelstein-Keshet |  | easier |  | 

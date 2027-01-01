@@ -1,0 +1,123 @@
+# Why does a gyroscope not fall?
+
+sketch
+let p = 40 t
+tilt 18
+turn 30
+part stand steel
+strand: x = 0, y = 0, z = u, u -22 to 0, r 3 , cone
+part axle grey
+strand: x = 26 u cosd(p), y = 26 u sind(p), z = 6 u, u 0 to 1, r .7
+part wheel gold
+strand: x = 18 cosd(p) - 10 cosd(u) sind(p) - 2 sind(u) cosd(p), y = 18 sind(p) + 10 cosd(u) cosd(p) - 2 sind(u) sind(p), z = 4 + 10 sind(u), u 0 to 360, r 1.3
+strand: x = 18 cosd(p) - 10 v cosd(60 k + 300 t) sind(p) - 2 v sind(60 k + 300 t) cosd(p), y = 18 sind(p) + 10 v cosd(60 k + 300 t) cosd(p) - 2 v sind(60 k + 300 t) sind(p), z = 4 + 10 v sind(60 k + 300 t), v 0 to 1, r .4, k 0 to 5
+put stand at 0 0
+put axle at 0 0
+put wheel at 0 0
+= The wheel spins: wheel
+= The axle swings round, not down: axle
+
+# How does a Fourier series build a square wave?
+
+sketch
+let n = floor(clamp(1 + t, 1, 7))
+part goal grey
+plot curve grey w1: x = u, y = -12 sign(sin(u / 6)), u -36 to 36
+part sum blue
+plot curve blue w1.8: x = u, y = -15.3 sum(j, 1, n, sin((2 j - 1) u / 6) / (2 j - 1)), u -36 to 36
+put goal at 0 0
+put sum at 0 0
+= A jump: goal
+= Waves added one by one: sum
+
+# How does a planimeter of vectors make a curl?
+
+sketch
+part field blue
+plot arrow blue w.9: x = 8 i - 1.1 j u * 3, y = 8 j + 1.1 i u * 3, u 0 to 1, i -4 to 4, j -2 to 2
+part paddle coral
+plot curve coral w2: x = 5 u cosd(90 k + 40 t), y = 5 u sind(90 k + 40 t), u 0 to 1, k 0 to 3
+put field at 0 0
+put paddle at 0 0
+= The field turns: field
+= So the paddle turns: paddle
+
+# How does a hash table find a key in one step?
+
+sketch
+let h(k) = (7 k + 3) % 8
+part slots grey
+plot poly grey w.8: x = 20 + [0, 12, 12, 0, 0][4 u], y = 6 k - 24 + [0, 0, 5, 5, 0][4 u], u 0 to 1, k 0 to 7
+part keys gold
+plot dots gold r1.6: x = -24, y = 9 k - 18, k 0 to 4
+part ways blue
+plot curve blue w1.1: x = -21 + 40 u, y = 9 k - 18 + (6 h(k) - 21.5 - 9 k + 18) (3 u^2 - 2 u^3), u 0 to clamp(t - .6 k, 0, 1), k 0 to 4
+put slots at 0 0
+put keys at 0 0
+put ways at 0 0
+= Each key: keys
+= One sum gives its slot: ways
+
+# Why does a spinning skater speed up?
+
+sketch
+let r = 16 - 11 ease((t - 2) / 2)
+let a = 60 t + 420 max(0, t - 3)
+tilt 24
+turn 20
+part body blue
+strand: x = 0, y = 0, z = u, u -14 to 14, r = 3 + cos(u / 5)
+part arms coral
+strand: x = u r cosd(a), y = u r sind(a), z = 6, u -1 to 1, r .9
+orb: x = (2 k - 1) r cosd(a), y = (2 k - 1) r sind(a), z = 6, r 2.4, k 0 to 1
+put body at 0 0
+put arms at 0 0
+= Pull the masses in: arms
+
+# How does a Galton board make a bell curve?
+
+sketch
+part pins grey
+plot dots grey r.7: x = 4 (k - j / 2), y = 4 j - 26, j 0 to 7, k 0 to j
+part bell blue
+plot curve blue w1.8: x = u, y = 26 - 18 exp(-(u / 8)^2), u -20 to 20
+part bars gold
+plot poly gold: x = 4 k - 16 + [-1.7, 1.7, 1.7, -1.7][3 u], y = 26 - [0, 0, 1, 1][3 u] * 18 exp(-((4 k - 16) / 8)^2) clamp(t / 4, 0, 1), u 0 to 1, k 0 to 8
+put pins at 0 0
+put bars at 0 0
+put bell at 0 0
+= Left or right at every pin: pins
+= Most end near the middle: bell
+
+# How does a lens bend light by slowing it?
+
+sketch
+part glass teal
+plot poly teal: x = [1, -1][floor(u)] * 6 * (1 - (([-18, 18][floor(u)] + [36, -36][floor(u)] (u - floor(u))) / 18)^2), y = [-18, 18][floor(u)] + [36, -36][floor(u)] (u - floor(u)), u 0 to 1.999
+part fronts blue
+plot curve blue w1.1: x = -34 + 6 k + 5 (t % 1.2), y = 34 u - 17, u 0 to 1, k 0 to 4
+part after blue
+plot curve blue w1.1: x = 32 - (26 - 5 k - 4.2 (t % 1.2)) cosd(38 u), y = (26 - 5 k - 4.2 (t % 1.2)) sind(38 u), u -1 to 1, k 0 to 4
+put glass at 0 0
+put fronts at 0 0
+put after at 0 0
+= Flat waves arrive: fronts
+= The thick middle holds them back: glass
+= So they close in: after
+
+# How does an epicycloid gear draw a heart?
+
+sketch
+let a = 80 t
+part base grey
+plot curve grey w1.4: x = 9 cosd(u), y = 9 sind(u), u 0 to 360
+part wheel blue
+plot curve blue w1.4: x = 18 cosd(a) + 9 cosd(u), y = 18 sind(a) + 9 sind(u), u 0 to 360
+plot curve blue w1: x = 18 cosd(a) - 9 u cosd(2 a), y = 18 sind(a) - 9 u sind(2 a), u 0 to 1
+part trace coral
+plot curve coral w2.2: x = 18 cosd(u) - 9 cosd(2 u), y = 18 sind(u) - 9 sind(2 u), u 0 to min(a, 360)
+put base at 0 0
+put trace at 0 0
+put wheel at 0 0
+= A wheel rolls round its twin: wheel
+= One point on it leaves this: trace

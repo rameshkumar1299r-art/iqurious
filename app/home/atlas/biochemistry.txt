@@ -1,0 +1,138 @@
+field: biochemistry
+name: Biochemistry
+group: Natural sciences
+about: Explain life through the chemistry of its molecules.
+near: chemistry, biology, pharmacology, medicine, nutrition
+
+## Groundwork | school to first year
+
+@ foundations | Chemistry of Life | Recognise biomolecules and the forces between them.
+needs: chemistry/general-chemistry
+topics: water; acids and buffers; amino acids; sugars; lipids; nucleotides
+hours: 90
+* Fundamentals of Biochemistry | Donald Voet, Judith Voet, Charlotte Pratt | 4th ed. | main | MIT 5.07 | https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/pages/syllabus/
+* Chemistry: A Molecular Approach | Nivaldo Tro |  | easier |  | 
+
+@ cells | Cells for Biochemists | Place reactions in their cellular compartments.
+needs: biology/cell-biology
+topics: organelles; membranes; protein synthesis; traffic; methods
+hours: 40
+* Essential Cell Biology | Bruce Alberts and others | 5th ed. | main | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+* Molecular Biology of the Cell | Bruce Alberts and others | 7th ed. | next | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+
+## Core biochemistry | second year
+
+@ proteins | Protein Structure and Function | Relate folding and binding to function.
+needs: foundations, chemistry/organic-chemistry
+topics: structure levels; folding; binding; haemoglobin; motor proteins; purification
+hours: 100
+* Biochemistry | Jeremy Berg, John Tymoczko, Gregory Gatto, Lubert Stryer | 8th ed., 2015 | main | MIT 7.05 | https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/syllabus/
+* Protein Structure and Function | Gregory Petsko, Dagmar Ringe |  | next | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+* Introduction to Protein Structure | Carl Branden, John Tooze | 2nd ed., 1999 | next |  | 
+
+@ enzymes | Enzymes | Measure kinetics and deduce catalytic mechanisms.
+needs: proteins
+topics: catalysis; steady-state kinetics; inhibition; allostery; cofactors
+hours: 90
+* Fundamentals of Enzyme Kinetics | Athel Cornish-Bowden | 4th ed. | main |  | 
+* Structure and Mechanism in Protein Science | Alan Fersht | 1999 | next |  | 
+* Enzyme Kinetics and Mechanism | Paul Cook, W. W. Cleland | 2007 | next |  | 
+
+@ metabolism | Metabolism | Trace how cells get energy and building blocks.
+needs: enzymes
+topics: glycolysis; citric acid cycle; fats; nitrogen; photosynthesis; regulation
+hours: 140
+* Lehninger Principles of Biochemistry | David Nelson, Michael Cox | 8th ed., 2021 | main |  | 
+* Metabolism at a Glance | J. G. Salway | 4th ed., 2017 | easier | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+* Biochemistry | Jeremy Berg, John Tymoczko, Gregory Gatto, Lubert Stryer | 8th ed., 2015 | easier | MIT 7.05 | https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/syllabus/
+
+@ molecular-biology | Nucleic Acid Biochemistry | Explain copying and expression of genes.
+needs: proteins, biology/genetics
+topics: DNA structure; replication; repair; transcription; RNA processing; translation
+hours: 120
+* Molecular Biology of the Gene | James Watson, Tania Baker and others | 7th ed., 2013 | main | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+* Nucleic Acids in Chemistry and Biology | G. Michael Blackburn and others |  | next |  | 
+* Lewin's Genes | Jocelyn Krebs, Elliott Goldstein, Stephen Kilpatrick |  | easier |  | 
+
+@ techniques | Biochemical Methods | Purify and analyse molecules in the laboratory.
+needs: foundations
+topics: centrifugation; chromatography; electrophoresis; spectroscopy; antibodies; cloning
+hours: 100
+* Principles and Techniques of Biochemistry and Molecular Biology | Keith Wilson, John Walker |  | main |  | 
+* Molecular Cloning: A Laboratory Manual | Michael Green, Joseph Sambrook | 4th ed., 2012 | next |  | 
+
+@ physical-biochemistry | Physical Biochemistry | Apply thermodynamics and kinetics to macromolecules.
+needs: foundations, chemistry/physical-thermo
+topics: free energy; binding; hydrodynamics; optical methods; statistical models
+hours: 120
+* The Molecules of Life | John Kuriyan, Boyana Konforti, David Wemmer | 2012 | main |  | 
+* Principles of Physical Biochemistry | Kensal van Holde, W. Curtis Johnson, P. Shing Ho |  | easier |  | 
+* Biophysical Chemistry | Charles Cantor, Paul Schimmel | 1980 | classic |  | 
+
+## Advanced biochemistry | third and fourth year
+
+@ bioenergetics | Bioenergetics | Explain how gradients drive ATP synthesis.
+needs: metabolism
+topics: chemiosmosis; respiratory chain; ATP synthase; transporters; chloroplasts
+hours: 70
+* Bioenergetics | David Nicholls, Stuart Ferguson | 4th ed., 2013 | main |  | 
+* Lehninger Principles of Biochemistry | David Nelson, Michael Cox | 8th ed., 2021 | easier |  | 
+
+@ integration | Metabolic Regulation | Explain fuel use across organs in health and disease.
+needs: metabolism
+topics: fed and fasted states; exercise; hormones; diabetes; obesity
+hours: 70
+* Human Metabolism: A Regulatory Perspective | Keith Frayn, Rhys Evans |  | main |  | 
+* Metabolism at a Glance | J. G. Salway | 4th ed., 2017 | easier | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+
+@ signalling | Cell Signalling | Trace signals from receptor to response.
+needs: proteins, cells
+topics: receptors; G proteins; kinases; second messengers; feedback
+hours: 90
+* Cell Signaling | Wendell Lim, Bruce Mayer, Tony Pawson | 2014 | main |  | 
+* Signal Transduction | Bastien Gomperts, IJsbrand Kramer, Peter Tatham |  | next |  | 
+
+@ membranes | Membrane Biochemistry | Describe lipid bilayers and the proteins in them.
+needs: proteins, cells
+topics: lipids; bilayer physics; membrane proteins; transport; fusion
+hours: 60
+* Membrane Structural Biology | Mary Luckey |  | main |  | 
+* Lipids: Biochemistry, Biotechnology and Health | Michael Gurr, John Harwood, Keith Frayn and others |  | next |  | 
+
+## Research methods | toward original work
+
+@ structural-methods | Structural Methods | Determine molecular structures experimentally.
+needs: proteins, physical-biochemistry
+topics: X-ray crystallography; NMR; cryo-electron microscopy; refinement; validation
+hours: 120
+* Biomolecular Crystallography | Bernhard Rupp | 2009 | main |  | 
+* Protein NMR Spectroscopy | John Cavanagh and others | 2nd ed. | next |  | 
+
+@ proteomics | Proteomics | Identify and quantify proteins at scale.
+needs: proteins, techniques
+topics: separation; mass spectrometry; sequencing peptides; modifications; quantification
+hours: 60
+* Protein Sequencing and Identification Using Tandem Mass Spectrometry | Michael Kinter, Nicholas Sherman |  | main |  | 
+* Principles and Techniques of Biochemistry and Molecular Biology | Keith Wilson, John Walker |  | easier |  | 
+
+@ glycobiology | Carbohydrates and Lipids | Explain what sugars and lipids do beyond fuel.
+needs: metabolism, cells
+topics: glycan synthesis; glycoproteins; recognition; lipid metabolism; disease
+hours: 70
+* Essentials of Glycobiology | Ajit Varki and others | 4th ed., 2022 | main |  | 
+* Lipids: Biochemistry, Biotechnology and Health | Michael Gurr, John Harwood, Keith Frayn and others |  | next |  | 
+
+@ enzyme-chemistry | Mechanistic Enzymology | Write arrow mechanisms for enzyme reactions.
+needs: enzymes
+topics: acid-base catalysis; covalent catalysis; coenzymes; metals; inhibitors
+hours: 80
+* Introduction to Enzyme and Coenzyme Chemistry | T. D. H. Bugg | 3rd ed. | main |  | 
+* Enzymatic Reaction Mechanisms | Christopher Walsh |  | next |  | 
+* Structure and Mechanism in Protein Science | Alan Fersht | 1999 | classic |  | 
+
+@ biotechnology | Molecular Biotechnology | Engineer cells to make useful products.
+needs: molecular-biology, techniques
+topics: cloning; expression hosts; protein engineering; genome editing; bioprocessing
+hours: 80
+* Molecular Biotechnology | Bernard Glick, Cheryl Patten |  | main |  | 
+* Molecular Cloning: A Laboratory Manual | Michael Green, Joseph Sambrook | 4th ed., 2012 | next |  | 

@@ -1,0 +1,141 @@
+field: nursing
+name: Nursing
+group: Medicine and health
+about: Care for people through illness, recovery and every stage of life.
+near: medicine, public-health, pharmacology, nutrition, psychology
+
+## Groundwork | school to pre-nursing
+
+@ anatomy | Anatomy and Physiology | Describe how a healthy body is built and works.
+needs: biology/cell-biology
+topics: tissues; support and movement; heart and lungs; nerves; digestion; kidneys and reproduction
+hours: 150
+* Human Anatomy and Physiology | Elaine Marieb, Katja Hoehn | 6th ed., 2017 | main | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+* Ross and Wilson Anatomy and Physiology in Health and Illness | Anne Waugh, Allison Grant |  | easier |  | 
+
+@ terminology | Terms and Calculations | Read clinical language and calculate doses safely.
+topics: word roots; abbreviations; units; ratios; drip rates; safety checks
+hours: 40
+* Calculation of Drug Dosages | Sheila Ogden, Linda Fluharty |  | main |  | 
+* Fundamentals of Nursing | Patricia Potter, Anne Perry, Patricia Stockert | 11th ed., 2023 | easier | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+
+@ microbiology | Microbiology and Infection | Break the chain that spreads infection.
+needs: biology/cell-biology
+topics: microbes; transmission; asepsis; immunity; resistance; isolation
+hours: 60
+* Microbiology: An Introduction | Gerard Tortora, Berdell Funke, Christine Case |  | main |  | 
+* Fundamentals of Nursing | Patricia Potter, Anne Perry, Patricia Stockert | 11th ed., 2023 | easier | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+
+## First clinical year | fundamentals
+
+@ fundamentals | Fundamentals of Nursing | Give safe basic care using the nursing process.
+needs: anatomy
+topics: nursing process; communication; hygiene; mobility; vital signs; documentation
+hours: 200
+* Fundamentals of Nursing | Patricia Potter, Anne Perry, Patricia Stockert | 11th ed., 2023 | main | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+* Fundamentals of Nursing: The Art and Science of Person-Centered Care | Carol Taylor, Pamela Lynn, Jennifer Bartlett |  | easier |  | 
+* Concepts for Nursing Practice | Jean Giddens | 4th ed., 2025 | next | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+
+@ assessment | Health Assessment | Examine patients and recognise abnormal findings.
+needs: anatomy, terminology
+topics: history; general survey; chest; abdomen; neurological checks; recording
+hours: 90
+* Physical Examination and Health Assessment | Carolyn Jarvis |  | main |  | 
+* Bates' Guide to Physical Examination and History Taking | Lynn Bickley, Peter Szilagyi |  | next |  | 
+
+@ pathophysiology | Pathophysiology | Explain what goes wrong in common diseases.
+needs: anatomy
+topics: cell injury; inflammation; circulation; breathing; metabolism; cancer
+hours: 100
+* Understanding Pathophysiology | Sue Huether, Kathryn McCance |  | main |  | 
+* Robbins and Cotran Pathologic Basis of Disease | Vinay Kumar, Abul Abbas, Jon Aster | 10th ed., 2021 | next | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+
+@ pharmacology | Nursing Pharmacology | Give medicines safely and watch for effects.
+needs: pathophysiology, terminology
+topics: drug rights; kinetics; pain drugs; cardiac drugs; antibiotics; patient teaching
+hours: 100
+* Pharmacology: A Patient-Centered Nursing Process Approach | Linda McCuistion and others | 11th ed., 2023 | main | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+* Rang and Dale's Pharmacology | James Ritter, Rod Flower, Graeme Henderson and others | 9th ed., 2019 | next | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+
+## Clinical rotations | middle years
+
+@ adult | Medical Surgical Nursing | Plan care for adults with illness or surgery.
+needs: fundamentals, assessment, pharmacology
+topics: perioperative care; heart; breathing; diabetes; kidneys; orthopaedics
+hours: 300
+* Medical-Surgical Nursing: Concepts for Interprofessional Collaborative Care | Donna Ignatavicius and others | 11th ed. | main | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+* Lewis's Medical-Surgical Nursing | Mariann Harding and others |  | easier | Valencia-UNM NURS 130 | https://valencia.unm.edu/academics/syllabi-by-course/spring2018/sp2018/sp18_nurs_130_501_cains.pdf
+
+@ mental-health | Mental Health Nursing | Support people with mental illness therapeutically.
+needs: fundamentals, psychology/introduction
+topics: therapeutic relationship; anxiety; mood; psychosis; substance use; crisis
+hours: 120
+* Varcarolis' Foundations of Psychiatric-Mental Health Nursing | Margaret Halter | 9th ed., 2022 | main | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+* Psychiatric Mental Health Nursing: Concepts of Care in Evidence-Based Practice | Mary Townsend, Karyn Morgan |  | easier |  | 
+
+@ maternity | Maternity Nursing | Care for mothers and newborns around birth.
+needs: fundamentals
+topics: pregnancy; labour; birth; postnatal care; newborn; complications
+hours: 120
+* Maternal Child Nursing Care | Shannon Perry, Marilyn Hockenberry, Deitra Lowdermilk and others | 7th ed., 2023 | main | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+* Maternity and Women's Health Care | Deitra Lowdermilk and others |  | next |  | 
+
+@ paediatric | Paediatric Nursing | Adapt care to children and their families.
+needs: fundamentals
+topics: growth; development; assessment; common illness; family care; safeguarding
+hours: 100
+* Maternal Child Nursing Care | Shannon Perry, Marilyn Hockenberry, Deitra Lowdermilk and others | 7th ed., 2023 | main | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+* Wong's Nursing Care of Infants and Children | Marilyn Hockenberry, David Wilson |  | next |  | 
+
+@ older | Older Adult Nursing | Keep older people safe, independent and respected.
+needs: fundamentals
+topics: ageing; falls; delirium; dementia; medicines; end of life
+hours: 60
+* Ebersole and Hess' Toward Healthy Aging | Theris Touhy, Kathleen Jett |  | main |  | 
+* Concepts for Nursing Practice | Jean Giddens | 4th ed., 2025 | easier | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+
+## Senior year | broader practice
+
+@ community | Community Health Nursing | Promote health in homes and communities.
+needs: adult, public-health/intro-ph
+topics: assessment; prevention; home visits; vulnerable groups; disasters; advocacy
+hours: 80
+* Public Health Nursing | Marcia Stanhope, Jeanette Lancaster |  | main |  | 
+* Global Health 101 | Richard Skolnik |  | easier | UNE OPUB 1040 | https://syllabi.une.edu/?p=50260
+
+@ critical | Critical Care Nursing | Monitor and support unstable patients.
+needs: adult
+topics: haemodynamics; ventilation; shock; sepsis; rhythms; multi organ failure
+hours: 100
+* Critical Care Nursing: Diagnosis and Management | Linda Urden, Kathleen Stacy, Mary Lough |  | main |  | 
+* Marino's The ICU Book | Paul Marino | 4th ed., 2014 | next |  | 
+
+@ leadership | Leadership and Management | Delegate, prioritise and improve ward care.
+needs: adult
+topics: delegation; priorities; teams; quality improvement; staffing; conflict
+hours: 50
+* Leadership Roles and Management Functions in Nursing | Bessie Marquis, Carol Huston |  | main |  | 
+* Saunders Comprehensive Review for the NCLEX-PN Examination | Linda Silvestri | 9th ed., 2025 | problems | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+
+@ ethics | Nursing Ethics and Law | Reason through dilemmas and protect patient rights.
+needs: fundamentals
+topics: consent; confidentiality; autonomy; advocacy; professional boundaries; accountability
+hours: 40
+* Nursing Ethics | Janie Butts, Karen Rich |  | main |  | 
+* Fundamentals of Nursing | Patricia Potter, Anne Perry, Patricia Stockert | 11th ed., 2023 | easier | Owens nursing NRP 121 | https://www.owens.edu/wp-content/uploads/2026/08/OCC_SNHP_NRP_121-XXX_Total_General_Syllabus.pdf
+
+## Advanced and research | graduate
+
+@ research | Evidence Based Practice | Appraise studies and apply them to care.
+needs: adult, statistics/inference
+topics: questions; searching; study designs; appraisal; implementation; audit
+hours: 80
+* Nursing Research: Generating and Assessing Evidence for Nursing Practice | Denise Polit, Cheryl Beck |  | main |  | 
+* Epidemiology: An Introduction | Kenneth Rothman | 2nd ed., 2012 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ emergency | Emergency Nursing | Triage and stabilise patients who arrive urgently.
+needs: critical
+topics: triage; resuscitation; trauma; poisoning; paediatric emergencies; handover
+hours: 80
+* Sheehy's Emergency Nursing | Emergency Nurses Association |  | main |  | 
+* Marino's The ICU Book | Paul Marino | 4th ed., 2014 | next |  | 

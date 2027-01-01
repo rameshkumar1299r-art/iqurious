@@ -1,0 +1,107 @@
+field: human-geography
+name: Human Geography
+group: Social sciences
+about: Understand how people shape places and places shape people.
+near: sociology, anthropology, urban-planning, development-studies, economics
+
+## First steps | thinking about place
+@ intro | Introducing human geography | Read maps and explain patterns across space.
+topics: space and place; scale; maps; population; culture; globalisation
+hours: 60
+* Introducing Human Geographies | Paul Cloke, Philip Crang, Mark Goodwin |  | main |  | 
+* Human Geography: People, Place, and Culture | Erin H. Fouberg, Alexander B. Murphy |  | easier |  | 
+* Geography: A Very Short Introduction | John A. Matthews, David T. Herbert | 2008 | easier |  | 
+
+@ physical-basics | Earth and environment | Know the physical setting of human life.
+topics: climate; landforms; water; soils; ecosystems; hazards
+hours: 70
+* Geosystems | Robert W. Christopherson, Ginger H. Birkeland |  | main |  | 
+* Fundamentals of the Physical Environment | Peter Smithson, Ken Addison, Ken Atkinson |  | next | LSE GY120 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY120.htm
+
+@ cartography | Maps and GIS | Make and analyse honest maps.
+needs: intro
+topics: projections; data layers; spatial queries; thematic mapping; remote sensing
+hours: 80
+* Geographic Information Science and Systems | Paul A. Longley, Michael F. Goodchild, David J. Maguire, David W. Rhind |  | main |  | 
+* How to Lie with Maps | Mark Monmonier |  | easier | MIT 11.205 | https://ocw.mit.edu/courses/11-205-introduction-to-spatial-analysis-fall-2019/pages/readings/
+
+## Core | the main branches
+@ population | Population and migration | Explain growth, ageing and movement.
+needs: intro
+topics: fertility; mortality; demographic transition; migration; refugees; policy
+hours: 70
+* Population: An Introduction to Concepts and Issues | John R. Weeks |  | main |  | 
+* The Age of Migration | Hein de Haas, Stephen Castles, Mark J. Miller |  | next |  | 
+
+@ economic | Economic geography | Explain why activity clusters where it does.
+needs: intro
+topics: location; agglomeration; global production; uneven development; finance; labour
+hours: 80
+* Economic Geography: A Contemporary Introduction | Neil M. Coe, Philip F. Kelly, Henry W. C. Yeung |  | main |  | 
+* Global Shift | Peter Dicken |  | next | LSE GY100 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY100.htm
+
+@ urban | Urban geography | Explain the form and life of cities.
+needs: intro
+topics: urbanisation; land use models; segregation; gentrification; global cities; informality
+hours: 70
+* Urban Geography: A Global Perspective | Michael Pacione |  | main |  | 
+* Planet of Slums | Mike Davis | 2006 | easier | LSE GY206 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY206.htm
+
+@ cultural | Cultural geography | Read landscapes and identities.
+needs: intro
+topics: landscape; identity; representation; bodies; everyday space
+hours: 60
+* Cultural Geography | Mike Crang | 1998 | main |  | 
+* Space and Place | Yi-Fu Tuan | 1977 | classic |  | 
+
+@ political | Political geography | Explain borders, territory and geopolitics.
+needs: intro
+topics: territory; boundaries; nationalism; geopolitics; electoral geography
+hours: 60
+* Political Geography | Colin Flint, Peter J. Taylor |  | main | LSE GY204 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY204.htm
+* Territory: An Introduction | David Delaney |  | next |  | 
+
+@ development | Geographies of development | Compare development paths across regions.
+needs: economic
+topics: measuring development; theories; aid and debt; rural change; gender
+hours: 60
+* Geographies of Development | Robert B. Potter, Tony Binns, Jennifer A. Elliott, Etienne Nel, David W. Smith |  | main |  | 
+* Theories of Development | Richard Peet, Elaine Hartwick |  | next |  | 
+
+@ environment-society | Environment and society | Analyse resource conflicts and sustainability.
+needs: intro, physical-basics
+topics: political ecology; resources; climate adaptation; hazards; conservation; justice
+hours: 70
+* Environment and Society | Paul Robbins, John Hintz, Sarah A. Moore |  | main |  | 
+* Political Ecology: A Critical Introduction | Paul Robbins |  | next | LSE GY328 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY328.htm
+
+## Methods and theory | how geographers know
+@ methods | Geographical methods | Gather field, survey and text evidence.
+needs: intro
+topics: fieldwork; sampling; interviews; archives; analysis; ethics
+hours: 90
+* Key Methods in Geography | Nicholas Clifford, Meghan Cope, Thomas Gillespie, Shaun French |  | main | LSE GY140 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY140.htm
+* How to Do Your Dissertation in Geography and Related Disciplines | Tony Parsons, Peter G. Knight |  | easier | LSE GY246 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY246.htm
+
+@ spatial-analysis | Spatial analysis | Test for patterns in space.
+needs: cartography, statistics/regression
+topics: point patterns; autocorrelation; interpolation; spatial regression; networks
+hours: 100
+* Geographic Information Analysis | David O'Sullivan, David J. Unwin |  | main |  | 
+* Geocomputation with R | Robin Lovelace, Jakub Nowosad, Jannes Muenchow |  | free | LSE GY476 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY476.htm
+
+@ thought | Geographical thought | Trace arguments about what geography is.
+needs: intro
+topics: regional tradition; spatial science; Marxist; humanistic; feminist; post-structural
+hours: 70
+* Geography and Geographers | Ron Johnston, James D. Sidaway |  | main |  | 
+* Social Justice and the City | David Harvey | 1973 | classic | LSE GY144 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY144.htm
+* For Space | Doreen Massey | 2005 | next |  | 
+
+## Research | graduate study
+@ research | Geographical research | Carry out an original study of place and space.
+needs: methods, thought
+topics: question; literature; design; fieldwork; analysis; writing
+hours: 350
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Qualitative Research Methods in Human Geography | Iain Hay |  | next | LSE GY140 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY140.htm

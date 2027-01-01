@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#fff"><canvas id="c" width="1800" height="1500" style="width:900px"></canvas><script type="module">
+import { math, draw } from '../lib/type.js'; import { pen } from '../lib/pen.js'; import * as F from '../lib/fonts.js';
+await (F.ready ? (typeof F.ready === 'function' ? F.ready() : F.ready) : document.fonts.ready); const warm = math('xabcdefgB2\\lambda\\theta', 90); const g = c.getContext('2d'); draw(g, warm, 0, -500); await document.fonts.ready; await new Promise(r => setTimeout(r, 800));
+const S = ['x','a','b','e','f','g','k','y','t','d','2','3','4','5','8','0','B','R','i','\\lambda','\\theta','\\phi','\\Delta','\\pi','\\Sigma','\\infty','\\partial','M']; const T0 = performance.now(); let nul = [];
+S.forEach((s, i) => { const L = math(s, 100), a = L.atoms.find(q => q.font), x = 30 + (i % 4) * 445, y = 130 + (i / 4 | 0) * 200; if (!a || !pen(a)) nul.push(s); [.2, .4, .6, .75, 1].forEach((v, k) => draw(g, L, x + k * 84, y, { reveal: v })); });
+document.title = 'null: ' + nul.join(' ') + ' ms ' + Math.round(performance.now() - T0);
+</script>

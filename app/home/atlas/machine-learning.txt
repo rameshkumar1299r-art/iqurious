@@ -1,0 +1,126 @@
+field: machine-learning
+name: Machine Learning
+group: Mathematics and computing
+about: Build programs that improve from data, and know when they fail.
+near: statistics, computer-science, mathematics, robotics, operations-research
+
+## School foundations | enough mathematics and code to start
+@ ml-math | Mathematics for Learning | Use vectors, derivatives and probability on data.
+needs: mathematics/calculus, mathematics/linear-algebra
+topics: vector geometry; matrix decompositions; gradients; probability basics; optimisation basics
+hours: 90
+* Mathematics for Machine Learning | Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong | 2020 | main |  | https://mml-book.github.io/
+* Linear Algebra and Learning from Data | Gilbert Strang | 2019 | next |  | 
+
+@ scientific-python | Data Programming | Load data, train a model and measure it.
+needs: computer-science/programming
+topics: arrays; data frames; plotting; pipelines; train and test splits
+hours: 60
+* Python for Data Analysis | Wes McKinney | 3rd ed., 2022 | main |  | 
+* Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow | Aurélien Géron | 3rd ed., 2022 | next |  | 
+
+## First year | the basic ideas of learning from data
+@ intro-ml | Introduction to Machine Learning | Train and honestly evaluate the standard models.
+needs: ml-math, scientific-python, statistics/probability
+topics: regression; classification; overfitting; cross-validation; trees; clustering
+hours: 110
+* An Introduction to Statistical Learning | Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani | 2023 | main | Cambridge Maths Tripos II Statistical Modelling | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Machine Learning | Tom M. Mitchell | 1997 | classic | Cambridge Computer Science Machine Learning and Bayesian Inference | https://www.cl.cam.ac.uk/teaching/2425/MLBayInfer/
+* An Introduction to Statistical Learning (authors' free copy) | Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani |  | free |  | https://www.statlearning.com/
+
+## Core undergraduate | the main model families
+@ pattern-recognition | Probabilistic Machine Learning | Derive learning algorithms from probability.
+needs: intro-ml, statistics/inference
+topics: Bayesian regression; linear classifiers; kernels; mixture models; EM; approximate inference
+hours: 150
+* Pattern Recognition and Machine Learning | Christopher M. Bishop | 2006 | main | Cambridge Computer Science Machine Learning and Bayesian Inference | https://www.cl.cam.ac.uk/teaching/2425/MLBayInfer/
+* Probabilistic Machine Learning: An Introduction | Kevin P. Murphy | 2022 | free |  | https://probml.github.io/pml-book/
+* The Elements of Statistical Learning | Trevor Hastie, Robert Tibshirani, Jerome Friedman | 2nd ed., 2009 | next | MIT 15.097 | https://ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/pages/syllabus/
+* Pattern Classification | Richard O. Duda, Peter E. Hart, David G. Stork | 2nd ed., 2000 | classic | MIT 6.867 | https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/pages/syllabus/
+
+@ ml-optimisation | Optimisation for Learning | Train models reliably with gradient methods.
+needs: ml-math, mathematics/multivariable-calculus
+topics: convexity; gradient descent; stochastic methods; momentum; regularisation; duality
+hours: 80
+* Convex Optimization | Stephen Boyd, Lieven Vandenberghe | 2004 | main | Cambridge Maths Tripos IB Optimisation | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Optimization for Data Analysis | Stephen J. Wright, Benjamin Recht | 2022 | next |  | 
+* Algorithms for Optimization | Mykel J. Kochenderfer, Tim A. Wheeler | 2019 | easier |  | 
+
+@ deep-learning | Deep Learning | Build and debug neural networks.
+needs: intro-ml, ml-optimisation
+topics: backpropagation; initialisation; convolutions; recurrence; attention; regularisation
+hours: 140
+* Deep Learning | Ian Goodfellow, Yoshua Bengio, Aaron Courville | 2016 | main |  | https://www.deeplearningbook.org/
+* Dive into Deep Learning | Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola |  | free |  | https://d2l.ai/
+* Neural Networks for Pattern Recognition | Christopher M. Bishop | 1995 | classic | MIT 6.867 | https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/pages/syllabus/
+* Understanding Deep Learning | Simon J. D. Prince | 2023 | easier |  | 
+
+@ ml-engineering | Machine Learning Systems | Ship models and keep them working in use.
+needs: intro-ml, computer-science/programming
+topics: data pipelines; reproducibility; deployment; monitoring; drift; testing
+hours: 60
+* Designing Machine Learning Systems | Chip Huyen | 2022 | main |  | 
+* Machine Learning Engineering | Andriy Burkov | 2020 | easier |  | 
+
+## Advanced undergraduate | domains and theory
+@ computer-vision | Computer Vision | Recover information from images and video.
+needs: deep-learning
+topics: image formation; filtering; features; geometry; detection; segmentation
+hours: 110
+* Computer Vision: Algorithms and Applications | Richard Szeliski | 2nd ed., 2022 | main |  | https://szeliski.org/Book/
+* Multiple View Geometry in Computer Vision | Richard Hartley, Andrew Zisserman | 2nd ed., 2004 | next |  | 
+* Computer Vision: A Modern Approach | David A. Forsyth, Jean Ponce | 2nd ed. | easier |  | 
+
+@ natural-language | Natural Language Processing | Model text and speech, including large language models.
+needs: deep-learning
+topics: tokenisation; language models; embeddings; transformers; parsing; evaluation
+hours: 110
+* Speech and Language Processing | Dan Jurafsky, James H. Martin | 3rd ed. draft | main | Cambridge Computer Science Natural Language Processing | https://www.cl.cam.ac.uk/teaching/2425/NLP/
+* Speech and Language Processing (authors' free draft) | Dan Jurafsky, James H. Martin | 3rd ed. draft | free |  | https://web.stanford.edu/~jurafsky/slp3/
+* Foundations of Statistical Natural Language Processing | Christopher D. Manning, Hinrich Schütze | 1999 | classic |  | 
+
+@ graphical-models | Probabilistic Graphical Models | Represent and reason about many dependent variables.
+needs: pattern-recognition
+topics: Bayesian networks; Markov random fields; exact inference; sampling; variational methods; structure learning
+hours: 120
+* Probabilistic Graphical Models | Daphne Koller, Nir Friedman | 2009 | main |  | 
+* Bayesian Reasoning and Machine Learning | David Barber | 2012 | easier | Cambridge Computer Science Machine Learning and Bayesian Inference | https://www.cl.cam.ac.uk/teaching/2425/MLBayInfer/
+
+@ reinforcement-learning | Reinforcement Learning | Learn to act from rewards.
+needs: intro-ml, statistics/probability
+topics: Markov decision processes; dynamic programming; temporal difference; policy gradients; exploration
+hours: 100
+* Reinforcement Learning: An Introduction | Richard S. Sutton, Andrew G. Barto | 2nd ed., 2018 | main |  | http://incompleteideas.net/book/the-book-2nd.html
+* Algorithms for Reinforcement Learning | Csaba Szepesvári | 2010 | next |  | 
+* Dynamic Programming and Optimal Control | Dimitri P. Bertsekas |  | next | MIT 6.231 | https://ocw.mit.edu/courses/6-231-dynamic-programming-and-stochastic-control-fall-2015/pages/syllabus/
+
+@ learning-theory | Learning Theory | Prove when learning from samples is possible.
+needs: intro-ml, mathematics/real-analysis
+topics: PAC learning; VC dimension; Rademacher complexity; convex learning; online learning
+hours: 120
+* Understanding Machine Learning: From Theory to Algorithms | Shai Shalev-Shwartz, Shai Ben-David | 2014 | main | Cambridge Maths Tripos II Mathematics of Machine Learning | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+* Foundations of Machine Learning | Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar | 2nd ed., 2018 | next |  | 
+* A Probabilistic Theory of Pattern Recognition | Luc Devroye, László Györfi, Gábor Lugosi | 1996 | classic | Cambridge Maths Tripos II Mathematics of Machine Learning | https://www.maths.cam.ac.uk/undergrad/files/schedules.pdf
+
+## Graduate and research | open problems and responsible use
+@ generative-models | Generative Models | Build and evaluate models that create data.
+needs: deep-learning, graphical-models
+topics: autoencoders; flows; adversarial training; diffusion; autoregressive models; evaluation
+hours: 110
+* Probabilistic Machine Learning: Advanced Topics | Kevin P. Murphy | 2023 | main |  | 
+* Deep Generative Modeling | Jakub M. Tomczak |  | next |  | 
+
+@ kernel-methods | Kernels and Gaussian Processes | Use similarity functions with uncertainty.
+needs: pattern-recognition
+topics: reproducing kernels; support vector machines; Gaussian process regression; approximation; model selection
+hours: 80
+* Gaussian Processes for Machine Learning | Carl Edward Rasmussen, Christopher K. I. Williams | 2006 | main |  | https://gaussianprocess.org/gpml/
+* An Introduction to Support Vector Machines | Nello Cristianini, John Shawe-Taylor | 2000 | easier | MIT 15.097 | https://ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/pages/syllabus/
+* Learning with Kernels | Bernhard Schölkopf, Alexander J. Smola | 2002 | next |  | 
+
+@ responsible-ml | Fairness, Interpretability and Safety | Find and reduce the harm a model can do.
+needs: intro-ml
+topics: bias; fairness criteria; explanations; robustness; privacy; oversight
+hours: 60
+* Fairness and Machine Learning | Solon Barocas, Moritz Hardt, Arvind Narayanan | 2023 | main |  | https://fairmlbook.org/
+* Interpretable Machine Learning | Christoph Molnar |  | free |  | https://christophm.github.io/interpretable-ml-book/

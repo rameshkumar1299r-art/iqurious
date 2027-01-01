@@ -1,0 +1,109 @@
+field: gender-studies
+name: Gender studies
+group: Humanities
+about: How ideas of sex and gender shape lives, work and power.
+near: sociology, history, philosophy, cultural-studies, english-literature, anthropology
+
+## First steps | what a school leaver needs
+@ introduction | Sex and gender | Separate the key ideas and see gender in daily life.
+topics: sex and gender; socialisation; identity; inequality; intersectionality
+hours: 60
+* Gender: In World Perspective | Raewyn Connell, Rebecca Pearse | 3rd ed., 2015 | main | |
+* We Should All Be Feminists | Chimamanda Ngozi Adichie | 2014 | easier | |
+
+@ history | Histories of feminism | Trace movements for rights across countries.
+topics: suffrage; labour; anticolonial movements; second wave; global activism
+hours: 80
+* Feminism in Our Time: The Essential Writings | Miriam Schneir (ed.) | 1994 | main | MIT WGS.101 | https://ocw.mit.edu/courses/wgs-101-introduction-to-womens-and-gender-studies-spring-2023/pages/syllabus/
+* Why They Marched | Susan Ware | 2019 | next | MIT 21H.983J | https://ocw.mit.edu/courses/21h-983j-gender-historical-perspectives-fall-2020/pages/syllabus/
+* A Vindication of the Rights of Woman | Mary Wollstonecraft | 1792 | classic | |
+
+## Theory and method | first and second year
+@ theory | Feminist theory | Compare liberal, socialist, radical, Black and postcolonial feminisms.
+needs: introduction
+topics: equality and difference; patriarchy; standpoint; intersectionality; decolonial critique
+hours: 110
+* Feminist Theory: From Margin to Center | bell hooks | 1984 | main | |
+* The Second Sex | Simone de Beauvoir | 1949 | classic | |
+* The Subjection of Women | John Stuart Mill | 1869 | classic | Yale SOCY 151 | https://oyc.yale.edu/sociology/socy-151
+
+@ queer | Sexuality and queer theory | Question how categories of sexuality are made.
+needs: theory
+topics: history of sexuality; performativity; heteronormativity; trans studies
+hours: 90
+* The History of Sexuality, Volume 1 | Michel Foucault | | classic | |
+* Gender Trouble | Judith Butler | 1990 | next | |
+* Powers of Desire: The Politics of Sexuality | Ann Snitow, Christine Stansell, Sharon Thompson (eds.) | 1983 | main | MIT 21A.231J | https://ocw.mit.edu/courses/21a-231j-gender-sexuality-and-society-spring-2006/pages/readings/
+
+@ methods | Feminist research methods | Gather and read evidence reflexively and ethically.
+needs: theory
+topics: standpoint; interviews; archives; statistics; reflexivity; ethics
+hours: 70
+* Feminist Research Practice: A Primer | Sharlene Nagy Hesse-Biber (ed.) | | main | |
+* Decolonizing Methodologies | Linda Tuhiwai Smith | 1999 | next | |
+
+## Themes | second and third year
+@ work | Work and family | Explain paid and unpaid labour and care.
+needs: introduction
+topics: division of labour; care; wages; household technology; welfare
+hours: 70
+* More Work for Mother | Ruth Schwartz Cowan | 1983 | main | MIT 21A.500J | https://ocw.mit.edu/courses/21a-500j-technology-and-culture-spring-2014/pages/readings/
+* The Second Shift | Arlie Hochschild | 1989 | next | |
+
+@ kinship | Gender, kinship and culture | Compare how societies arrange family and gender.
+needs: introduction
+topics: kinship; marriage; reproduction; fieldwork
+hours: 70
+* Rethinking the Family: Some Feminist Questions | Barrie Thorne, Marilyn Yalom (eds.) | 1982 | main | MIT 21A.231J | https://ocw.mit.edu/courses/21a-231j-gender-sexuality-and-society-spring-2006/pages/readings/
+* Writing Women's Worlds | Lila Abu-Lughod | 1993 | next | |
+
+@ south | Gender in South Asia and beyond | Read gender through colonialism, caste and nation.
+needs: theory
+topics: reform; law; caste; nationalism; movements
+hours: 80
+* Women in Modern India | Geraldine Forbes | 1996 | main | MIT 21H.575J | https://ocw.mit.edu/courses/21h-575j-women-in-south-asia-from-1800-to-present-fall-2006/pages/readings/
+* Recasting Women | Kumkum Sangari, Sudesh Vaid (eds.) | 1989 | next | MIT 21H.575J | https://ocw.mit.edu/courses/21h-575j-women-in-south-asia-from-1800-to-present-fall-2006/pages/readings/
+* Under Western Eyes | Chandra Talpade Mohanty | 1984 | classic | |
+
+@ religion | Gender and religion | Study authority, texts and reform.
+needs: theory
+topics: scripture; authority; body; reform
+hours: 50
+* Women and Gender in Islam | Leila Ahmed | 1992 | main | |
+* The Laws of Manu | trans. Wendy Doniger | | classic | MIT 21H.575J | https://ocw.mit.edu/courses/21h-575j-women-in-south-asia-from-1800-to-present-fall-2006/pages/readings/
+
+@ science | Gender, science and technology | Show how bias enters research and design.
+needs: introduction
+topics: biology of sex; bias; design; data; medicine
+hours: 60
+* Sexing the Body | Anne Fausto-Sterling | 2000 | main | |
+* Invisible Women | Caroline Criado Perez | 2019 | easier | |
+
+@ media | Gender in media and literature | Analyse how texts and screens frame gender.
+needs: introduction
+topics: the gaze; representation; authorship; popular culture
+hours: 60
+* Ways of Seeing | John Berger | 1972 | main | MIT 4.602 | https://ocw.mit.edu/courses/4-602-modern-art-and-mass-culture-spring-2012/pages/readings/
+* The Madwoman in the Attic | Sandra M. Gilbert, Susan Gubar | 1979 | next | |
+
+@ masculinity | Masculinities | Analyse how manhood is made and ranked.
+needs: theory
+topics: hegemony; violence; work; fathering
+hours: 40
+* Masculinities | R. W. Connell | 2nd ed., 2005 | main | |
+* The Will to Change | bell hooks | 2004 | next | |
+
+@ policy | Gender, law and development | Judge laws and programmes by their effects.
+needs: theory
+topics: rights; violence; development; representation; budgets
+hours: 70
+* Development as Freedom | Amartya Sen | 1999 | next | |
+* Reversed Realities: Gender Hierarchies in Development Thought | Naila Kabeer | 1994 | main | |
+
+## Research | masters and doctoral start
+@ research | Research in gender studies | Design a study that answers a clear question.
+needs: methods
+topics: literature review; method; theory; writing
+hours: 300
+* The Oxford Handbook of Feminist Theory | Lisa Disch, Mary Hawkesworth (eds.) | 2016 | main | |
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams | 4th ed., 2016 | next | |

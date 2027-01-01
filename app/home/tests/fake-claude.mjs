@@ -1,0 +1,5 @@
+/* a pretend Claude for tests: a board score when asked for pictures, a short answer otherwise */
+export async function reply(p, hand, stop) {
+  const n = (p.match(/^\d+ .+/gm) || []).length, book = /You choose pictures/.test(p), talk = !book && /\nPassage|SCENES|scene names|board/i.test(p) && !/^You are a warm/.test(p), all = talk ? `# A line has one slope | written by the test\n> Start with a straight line.\ngraph y=2x+1 from -2 to 3\n> Its slope is two everywhere.\n= y = 2x + 1\n\n# Counting | second board\n> Four apples and three oranges cost five dollars.\namounts 4 apples at $0.50; 3 oranges at $1.00\n` : book ? `# Pretend board | written by the test\n1 graph y=x^2 from -2 to 3\n2 = y = x^2\n\n# Second board | still pretend\n${Math.min(n, 5)} flow one -> two -> three\n` : `This is the **pretend** Claude. You asked about:\n\n- the open page\n- a formula, \\(x^2 + 1\\)\n\nIt answers in small pieces, as the real one does.`;
+  let t = ''; for (const x of all.match(/[\s\S]{1,14}/g)) { if (stop.aborted) throw new Error('stopped'); await new Promise(r => setTimeout(r, 15)); t += x; hand(x); } return t;
+}

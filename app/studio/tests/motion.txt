@@ -1,0 +1,65 @@
+# Why can nobody forecast the weather far ahead?
+
+sketch
+motion air: x' = 10 (y - x), y' = x (28 - z) - y, z' = x y - 2.667 z, start 1 1 20, for 40
+part storm
+strand coral: x = air.x(u), y = air.y(u), z = air.z(u) - 25, u 0 to 40, r .22, tilt 12, turn 20 + 8 t, heat = u / 40, from blue over violet to coral
+orb gold: r 1.1, x = air.x(mod(2 t, 40)), y = air.y(mod(2 t, 40)), z = air.z(mod(2 t, 40)) - 25
+put storm at 0 0
+= Never the same path twice: storm
+
+# Why do rabbits and foxes rise and fall?
+
+sketch
+motion wood: rabbits' = 1.1 rabbits - .4 rabbits foxes, foxes' = .1 rabbits foxes - .4 foxes, start 10 5, for 40
+let now = min(40, 4 t)
+part axes
+plot curve grey w.6: x = -44, y = 22 - u, u 0 to 48
+plot curve grey w.6: x = u - 44, y = 22, u 0 to 90
+part rabbits green
+plot curve w1.4: x = 2.2 u - 44, y = 22 - 3 wood.rabbits(u), u 0 to now
+part foxes coral
+plot curve w1.4: x = 2.2 u - 44, y = 22 - 3 wood.foxes(u), u 0 to now
+put axes at 0 0
+put rabbits at 0 0
+put foxes at 0 0
+= Rabbits grow first: rabbits
+= Foxes follow: foxes
+
+# How does a double pendulum swing?
+
+sketch
+motion arms: a'' = (-9.8 * 3 sin(a) - 9.8 sin(a - 2 b) - 2 sin(a - b) (b'^2 + a'^2 cos(a - b))) / (3 - cos(2 a - 2 b)), b'' = (2 sin(a - b) (2 a'^2 + 19.6 cos(a) + b'^2 cos(a - b))) / (3 - cos(2 a - 2 b)), start 2.2 0 2.4 0, for 30
+let s = mod(t, 30)
+let p = 18 sin(arms.a(s))
+let q = 18 cos(arms.a(s))
+part trail coral
+plot curve w.7: x = 18 sin(arms.a(u)) + 18 sin(arms.b(u)), y = 18 cos(arms.a(u)) + 18 cos(arms.b(u)), u max(0, s - 3) to s
+part rods grey
+plot curve w1.6: x = p u, y = q u, u 0 to 1, steps 4
+plot curve w1.6: x = p + 18 u sin(arms.b(s)), y = q + 18 u cos(arms.b(s)), u 0 to 1, steps 4
+part bobs blue
+ball grey: 0 0 1.4
+plot poly: x = p + 2.6 cosd(u), y = q + 2.6 sind(u), u 0 to 360
+plot poly: x = p + 18 sin(arms.b(s)) + 2.6 cosd(u), y = q + 18 cos(arms.b(s)) + 2.6 sind(u), u 0 to 360
+put trail at 0 0
+put rods at 0 0
+put bobs at 0 0
+= Two arms, one wild path: trail
+
+# Why is a planet's path an ellipse?
+
+sketch
+motion sky: x'' = -4000 x / (x^2 + y^2)^1.5, y'' = -4000 y / (x^2 + y^2)^1.5, start 30 0 0 9, for 60
+part path grey
+plot curve w.8: x = sky.x(u), y = -sky.y(u), u 0 to 60, steps 900
+part sun gold
+ball: 0 0 4
+part planet blue
+ball: 0 0 2
+put path at 0 0
+put sun at 0 0
+put planet at 0 0
+drive planet.x = sky.x(mod(4 t, 60))
+drive planet.y = -sky.y(mod(4 t, 60))
+= Fast when near, slow when far: path

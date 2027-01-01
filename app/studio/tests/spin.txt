@@ -1,0 +1,47 @@
+# Discs
+solid y=sqrt(x) from 0 to 4
+> Slice it.
++ discs
+
+# Washers
+solid y=sqrt(x); y=x/2
+> Slice it.
++ washers
+
+# Below the axis
+solid y=x^2/2 from 0 to 2 about y=-1
+
+# Tubes
+solid y=2x-x^2 from 0 to 2 about y axis
+> Slice it.
++ tubes
+
+# One slice
+solid y=2+sin(x) from 0 to 2pi
+> Slice it.
++ slice 2
+
+# Sphere
+solid sphere 2
+
+# Cone
+solid cone 2 3
+
+# Cylinder
+solid cylinder 1 3
+
+# Sideways
+solid x=y^2/2 from 0 to 2 about y axis
+> Slice it.
++ discs
+
+# Far axis
+solid y=x; y=x^2 about x=2
+> Slice it.
++ tubes
+
+# Horn
+solid y=1/x from 1 to 6
+
+# Plain
+solid y=sqrt(x) from 0 to 4

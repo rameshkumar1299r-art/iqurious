@@ -1,0 +1,125 @@
+field: classics
+name: Classics
+group: Humanities
+about: Read Greece and Rome in their own languages and remains.
+near: history, archaeology, philosophy, english-literature, theology, art-history
+
+## First steps | what a school leaver needs
+@ classical-world | The classical world | Place Greek and Roman people, texts and events in order.
+topics: Bronze Age to late antiquity; myth; city-state; empire; literature; reception
+hours: 70
+* Classics: A Very Short Introduction | Mary Beard, John Henderson | | main | |
+* The Oxford Classical Dictionary | Simon Hornblower, Antony Spawforth, Esther Eidinow (eds.) | 4th ed., 2012 | next | |
+
+@ myth | Greek and Roman myth | Tell the major myths and say how sources differ.
+topics: creation; Olympians; heroes; Troy; Thebes; interpretation
+hours: 60
+* Classical Mythology | Mark P. O. Morford, Robert J. Lenardon | | main | |
+* Theogony and Works and Days | Hesiod, trans. M. L. West | | classic | |
+* Metamorphoses | Ovid | | classic | |
+
+## Languages | first and second year
+@ latin | Beginning Latin | Read simple Latin prose with a dictionary.
+topics: cases; verbs; subjunctive; indirect speech; participles; vocabulary
+hours: 250
+* Wheelock's Latin | Frederic M. Wheelock, Richard A. LaFleur | 7th ed. | main | |
+* Reading Latin | Peter V. Jones, Keith C. Sidwell | | easier | |
+
+@ greek | Beginning Greek | Read simple Attic prose with a dictionary.
+topics: alphabet; accents; cases; tenses and aspect; participles; moods
+hours: 280
+* Athenaze | Maurice Balme, Gilbert Lawall | | main | |
+* Reading Greek | Joint Association of Classical Teachers | 2nd ed. | next | |
+
+@ latin-texts | Latin literature | Translate and discuss Virgil, Cicero and Livy.
+needs: latin
+topics: epic; oratory; history; lyric; metre; commentary use
+hours: 200
+* Allen and Greenough's New Latin Grammar | J. B. Greenough, G. L. Kittredge and others (eds.) | | main | |
+* Latin Literature: A History | Gian Biagio Conte | 1994 | next | |
+* The Early History of Rome | Livy, trans. Aubrey de Sélincourt | | classic | MIT 21L.455 | https://ocw.mit.edu/courses/21l-455-classical-literature-the-golden-age-of-augustan-rome-fall-2004/pages/readings/
+
+@ greek-texts | Greek literature | Translate and discuss Homer, tragedy and prose.
+needs: greek
+topics: Homeric dialect; tragedy; comedy; historians; Plato; metre
+hours: 220
+* Greek Grammar | Herbert Weir Smyth | | next | |
+* The Iliad | Homer, trans. Robert Fagles | 1990 | main | MIT 21H.301 | https://ocw.mit.edu/courses/21h-301-the-ancient-world-greece-fall-2004/pages/readings/
+* A Guide to Hellenistic Literature | Kathryn Gutzwiller | 2007 | next | |
+
+## History and culture | second year
+@ archaic-greece | Archaic and classical Greece | Explain the Greek cities from Homer to the Persian wars and after.
+needs: classical-world
+topics: polis; colonisation; tyranny; Sparta; Athens; Persia
+hours: 110
+* Histories | Herodotus, trans. Aubrey de Sélincourt | 1996 | main | MIT 21H.301 | https://ocw.mit.edu/courses/21h-301-the-ancient-world-greece-fall-2004/pages/readings/
+* The Athenian Constitution | Aristotle, trans. P. J. Rhodes | 1984 | classic | MIT 21H.301 | https://ocw.mit.edu/courses/21h-301-the-ancient-world-greece-fall-2004/pages/readings/
+* Greece in the Making 1200-479 BC | Robin Osborne | 2nd ed. | next | |
+
+@ athens | Athens in the age of Pericles | Read drama and documents as evidence for democracy.
+needs: classical-world
+topics: democracy; empire; festivals; tragedy; comedy; war
+hours: 90
+* The Birds and Other Plays | Aristophanes, trans. Stephen Halliwell | | classic | MIT 21H.237 | https://ocw.mit.edu/courses/21h-237-the-city-of-athens-in-the-age-of-pericles-fall-2014/pages/readings/
+* Antigone, Oedipus the King, and Electra | Sophocles, trans. H. D. F. Kitto | | main | MIT 21H.237 | https://ocw.mit.edu/courses/21h-237-the-city-of-athens-in-the-age-of-pericles-fall-2014/pages/readings/
+* The Athenian Democracy in the Age of Demosthenes | Mogens Herman Hansen | | next | |
+
+@ roman-republic | Fall of the Roman Republic | Argue why the Republic broke down, from the sources.
+needs: classical-world
+topics: Gracchi; army and land; Marius and Sulla; Cicero; Caesar; civil war
+hours: 100
+* The Roman Revolution | Ronald Syme | 1939 | main | |
+* The Fall of the Roman Republic and Related Essays | P. A. Brunt | | next | MIT 21H.331 | https://ocw.mit.edu/courses/21h-331-julius-caesar-and-the-fall-of-the-roman-republic-spring-2016/pages/readings/
+* Political Speeches | Cicero, trans. D. H. Berry | 2009 | classic | MIT 21H.331 | https://ocw.mit.edu/courses/21h-331-julius-caesar-and-the-fall-of-the-roman-republic-spring-2016/pages/readings/
+
+@ augustan | Augustan Rome | Connect literature and politics under the first emperor.
+needs: roman-republic
+topics: Augustus; Virgil; Horace; Ovid; Livy; building programme
+hours: 90
+* The Roman History: The Reign of Augustus | Cassius Dio, trans. Ian Scott-Kilvert | 1987 | classic | MIT 21L.455 | https://ocw.mit.edu/courses/21l-455-classical-literature-the-golden-age-of-augustan-rome-fall-2004/pages/readings/
+* The Love Poems | Ovid, trans. A. D. Melville | 1990 | main | MIT 21L.455 | https://ocw.mit.edu/courses/21l-455-classical-literature-the-golden-age-of-augustan-rome-fall-2004/pages/readings/
+* The Power of Images in the Age of Augustus | Paul Zanker | 1988 | next | |
+
+@ ancient-thought | Ancient thought | Follow Greek and Roman arguments on reality and the good life.
+needs: classical-world, philosophy/introduction
+topics: Presocratics; Plato; Aristotle; Stoics; Epicureans; Sceptics
+hours: 90
+* Ancient Philosophy: A Very Short Introduction | Julia Annas | 2000 | main | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* The Hellenistic Philosophers | A. A. Long, D. N. Sedley | 1987 | next | |
+
+@ classical-art | Classical art and architecture | Date and interpret sculpture, pottery and buildings.
+needs: classical-world
+topics: pottery; sculpture; temples; Roman building; painting; display
+hours: 90
+* Greek Art | John Boardman | | main | |
+* Roman Architecture | Frank Sear | | next | |
+
+## Advanced | final year and masters
+@ philology | Textual criticism | Explain how ancient texts survived and choose between readings.
+needs: latin-texts, greek-texts
+topics: manuscripts; transmission; stemma; apparatus; emendation; papyri
+hours: 90
+* Scribes and Scholars | L. D. Reynolds, N. G. Wilson | 4th ed., 2013 | main | |
+* Textual Criticism and Editorial Technique | Martin L. West | 1973 | next | |
+
+@ epigraphy | Inscriptions and papyri | Read documents cut in stone or written on papyrus.
+needs: greek-texts, latin-texts
+topics: letter forms; formulae; restoration; dating; decrees; private letters
+hours: 100
+* Latin Inscriptions | Lawrence Keppie | | main | |
+* The Study of Greek Inscriptions | A. G. Woodhead | | next | |
+
+@ reception | Classical reception | Show how later ages remade antiquity.
+needs: myth
+topics: Renaissance; translation; empire; theatre; film; race and the classics
+hours: 70
+* Reception Studies | Lorna Hardwick | 2003 | main | |
+* Redeeming the Text | Charles Martindale | 1993 | next | |
+
+## Research | doctoral start
+@ research | Classical research | Frame a problem across texts and material evidence.
+needs: philology
+topics: bibliography; commentaries; languages of scholarship; theory; writing
+hours: 300
+* The Oxford Handbook of Hellenic Studies | George Boys-Stones, Barbara Graziosi, Phiroze Vasunia (eds.) | 2009 | main | |
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams | 4th ed., 2016 | next | |

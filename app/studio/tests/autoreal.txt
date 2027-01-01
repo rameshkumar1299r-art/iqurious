@@ -1,0 +1,139 @@
+# Exponential functions
+exponential function
+
+
+# Cubic function
+polynomials
+
+
+# Quotient rules
+quotient rule
+
+
+# Mathematical induction
+proof by induction
+
+
+# Trigonometric functions
+trigonometric functions
+
+
+# Row space
+row space
+
+
+# Right triangle
+triangle 3 4 5
+
+
+# Meeting line
+flow Vector is in two orthogonal subspaces -> It must be zero
+
+
+# The idea
+flow T' is orthogonal to the nullspace -> It must be in the row space
+
+
+# Row space
+flow Nullspace and row space are perpendicular -> This difference must be the zero vector
+
+
+# Rank
+linear dependence
+
+
+# Span
+span
+
+
+# The idea
+flow There are no free variables -> Solution is unique
+
+
+# Central banks
+central bank
+
+
+# Examples
+tree Examples: Federal Reserve; Bank of England; Bank of Japan
+
+
+# Functions of Money Money
+tree Functions of Money Money: Store of value; Unit of account; Medium of exchange
+
+
+# The idea
+flow I work today and earn $100 -> I can hold the money
+
+
+# The idea
+stage If the seller is convinced that the weight and purity of the gold are right, the buyer and seller make the exchange
+
+
+# The idea
+stage Because the owner lost his money by accident rather than through negli- gence, everyone agreed that his claim to the fei remained valid
+
+
+# Money supply
+money supply
+
+
+# Money market
+liquidity preference
+
+
+# Is-lm model
+is-lm model
+
+
+# Aggregate demand curve
+aggregate demand
+
+
+# Inflation and unemployment
+phillips curve
+
+
+# Inclined plane
+incline 30
++ friction
+
+
+# Aggregate supply
+aggregate supply
+
+
+# Sticky prices
+ad-as model
+
+
+# Competitive firms
+perfect competition
+
+
+# Business cycle
+business cycle
+
+
+# Cartesian products
+cartesian product
+
+
+# The idea
+flow = p ∈ A × C -> Y ∈ C
+
+
+# Set theory
+sets
+
+
+# The idea
+graph y=x - x - 2
+= y = x - x - 2
+= A = { 1
+
+
+# Ordered pairs
+
+
+# Ordered pairs

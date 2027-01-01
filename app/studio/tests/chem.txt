@@ -1,0 +1,60 @@
+# Lewis structures
+lewis H2O, CO2, NH3
+# One ion
+lewis SO4^2-
+# Four molecules
+lewis N2, O2, HCN, NO3-
+# Shapes of molecules
+vsepr CO2, BF3, CH4, NH3, H2O
+# Bigger shapes
+vsepr PCl5, SF6, SF4, ClF3, XeF4, BrF5
+# sp3
+hybrid sp3
+# sp2
+hybrid sp2
+# sp
+hybrid sp
+# Oxygen is magnetic
+modiagram O2
+# Helium does not pair
+modiagram He2
+# Nitrogen
+modiagram N2
+# Electronegativity
+ptrend electronegativity
+# Ionisation energy
+ptrend ionisation
+# Atomic radius
+ptrend radius
+# Limiting reagent
+stoich 2H2 + O2 -> 2H2O; 10 g H2; 40 g O2
+# Ammonia
+stoich N2 + 3H2 -> 2NH3; 28 g N2; 3 g H2
+# Gibbs energy
+gibbs dH -92; dS -199
+# Melting ice
+gibbs dH 6; dS 22
+# Enzyme speed
+michaelis 100 5
+# Competitive
+michaelis 100 5; competitive
+# Non-competitive
+michaelis 100 5; non-competitive
+# Reaction orders
+rateorder
+# Mass spectrum
+massspec ethanol
+# Acetone
+massspec acetone
+# Infrared
+irspectrum ethanol
+# Acid
+irspectrum acetic acid
+# Gel
+gel
+# Hardy-Weinberg
+hardyweinberg 0.7
+# Rare gene
+hardyweinberg 0.9
+# Genetic drift
+drift 20; 200

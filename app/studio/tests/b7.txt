@@ -1,0 +1,120 @@
+# tangent line to x^2 at 1
+> This is the idea, in one picture.
+tangent line to x^2 at 1
+
+# simultaneous equations x + y = 5, x - y = 1
+> This is the idea, in one picture.
+simultaneous equations x + y = 5, x - y = 1
+
+# matrix 1 2; 3 4 times 5 6; 7 8
+> This is the idea, in one picture.
+matrix 1 2; 3 4 times 5 6; 7 8
+
+# vectors (3,1) and (1,2) added
+> This is the idea, in one picture.
+vectors (3,1) and (1,2) added
+
+# modular arithmetic 17 mod 5
+> This is the idea, in one picture.
+modular arithmetic 17 mod 5
+
+# two resistors in series
+> This is the idea, in one picture.
+two resistors in series
+
+# two resistors in parallel 4 and 6
+> This is the idea, in one picture.
+two resistors in parallel 4 and 6
+
+# block on a 30 degree slope
+> This is the idea, in one picture.
+block on a 30 degree slope
+
+# free body diagram of a box on a table
+> This is the idea, in one picture.
+free body diagram of a box on a table
+
+# projectile at 45 degrees with speed 20
+> This is the idea, in one picture.
+projectile at 45 degrees with speed 20
+
+# refraction from air to water
+> This is the idea, in one picture.
+refraction from air to water
+
+# linear search 7 in 3 9 7 1
+> This is the idea, in one picture.
+linear search 7 in 3 9 7 1
+
+# binary search tree insert 5 3 8
+> This is the idea, in one picture.
+binary search tree insert 5 3 8
+
+# queue enqueue 1 2 3
+> This is the idea, in one picture.
+queue enqueue 1 2 3
+
+# array 4 8 15 16
+> This is the idea, in one picture.
+array 4 8 15 16
+
+# convert 25 to binary
+> This is the idea, in one picture.
+convert 25 to binary
+
+# dynamic programming fibonacci
+> This is the idea, in one picture.
+dynamic programming fibonacci
+
+# finite automaton for even number of 0s
+> This is the idea, in one picture.
+finite automaton for even number of 0s
+
+# transformer attention
+> This is the idea, in one picture.
+transformer attention
+
+# object with class dog
+> This is the idea, in one picture.
+object with class dog
+
+# chainboxes 4 8 15; both ways; insert 10 after 8
+> This is the idea, in one picture.
+chainboxes 4 8 15; both ways; insert 10 after 8
+
+# stepgraph
+> This is the idea, in one picture.
+stepgraph
+
+# quadratic formula
+> This is the idea, in one picture.
+quadratic formula
+
+# improper integral
+> This is the idea, in one picture.
+improper integral
+
+# first law of thermodynamics
+> This is the idea, in one picture.
+first law of thermodynamics
+
+# singular matrix
+> This is the idea, in one picture.
+singular matrix
+
+# logarithm
+> This is the idea, in one picture.
+logarithm
+
+# inverse function
+> This is the idea, in one picture.
+inverse function
+
+# binomial theorem
+> This is the idea, in one picture.
+binomial theorem
+
+# greens theorem
+> This is the idea, in one picture.
+greens theorem
+

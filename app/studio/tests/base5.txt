@@ -1,0 +1,139 @@
+# Projectile at 45 degrees with speed 20
+> We look at this one.
+projectile at 45 degrees with speed 20
+
+# Pendulum of length 2
+> We look at this one.
+pendulum of length 2
+
+# Spring with a mass
+> We look at this one.
+spring with a mass
+
+# Free body diagram of a box on a table
+> We look at this one.
+free body diagram of a box on a table
+
+# Block on a 30 degree slope
+> We look at this one.
+block on a 30 degree slope
+
+# Ohm's law V = 12 R = 4
+> We look at this one.
+ohm's law V = 12 R = 4
+
+# Two resistors in series
+> We look at this one.
+two resistors in series
+
+# Two resistors in parallel 4 and 6
+> We look at this one.
+two resistors in parallel 4 and 6
+
+# Convex lens
+> We look at this one.
+convex lens
+
+# Concave mirror
+> We look at this one.
+concave mirror
+
+# Refraction from air to water
+> We look at this one.
+refraction from air to water
+
+# Total internal reflection
+> We look at this one.
+total internal reflection
+
+# Double slit
+> We look at this one.
+double slit
+
+# Photoelectric effect
+> We look at this one.
+photoelectric effect
+
+# Standing wave on a string
+> We look at this one.
+standing wave on a string
+
+# Sound wave
+> We look at this one.
+sound wave
+
+# Magnetic field of a bar magnet
+> We look at this one.
+magnetic field of a bar magnet
+
+# Electric field of two charges
+> We look at this one.
+electric field of two charges
+
+# Electromagnetic induction
+> We look at this one.
+electromagnetic induction
+
+# Transformer
+> We look at this one.
+transformer
+
+# Heat engine
+> We look at this one.
+heat engine
+
+# Carnot cycle
+> We look at this one.
+carnot cycle
+
+# Ideal gas
+> We look at this one.
+ideal gas
+
+# Pv diagram
+> We look at this one.
+pv diagram
+
+# Phase diagram of water
+> We look at this one.
+phase diagram of water
+
+# Half life
+> We look at this one.
+half life
+
+# Bohr model of hydrogen
+> We look at this one.
+bohr model of hydrogen
+
+# Energy levels
+> We look at this one.
+energy levels
+
+# Doppler effect
+> We look at this one.
+doppler effect
+
+# Buoyancy
+> We look at this one.
+buoyancy
+
+# Lever
+> We look at this one.
+lever
+
+# Pulley
+> We look at this one.
+pulley
+
+# Torque
+> We look at this one.
+torque
+
+# Elastic collision
+> We look at this one.
+elastic collision
+
+# Work done by a force
+> We look at this one.
+work done by a force

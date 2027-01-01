@@ -1,0 +1,47 @@
+# Two moves | one matrix
+> First shear, then turn.
+twomoves 1 1; 0 1 then 0 -1; 1 0
+
+# Null space | and column space
+> Some inputs are sent to zero.
+nullspace 1 2 3; 2 4 6; 1 0 1
+
+# Rank one | a whole plane is lost
+> Every column is on one line.
+nullspace 1 2 1; 2 4 2; 1 2 1
+
+# Change of basis | same arrow
+> Measure the arrow with new rulers.
+changeofbasis (2,1) (-1,1) (3,3)
+
+# Powers | through eigen directions
+> Apply the matrix again and again.
+matrixpower 0.8 0.3; 0.2 0.7 (1,0)
+
+# A turning matrix | has no real eigenvector
+> It turns every line.
+matrixpower 0.8 -0.6; 0.6 0.8 (1,0)
+
+# Bayes | as areas
+> Split the square by who is ill.
+areabayes 10% 90% 20%
+
+# Binomial | turns normal
+> Add more and more tries.
+binomialnormal 0.3 120
+
+# Sample means | pile into a bell
+> Take a sample and average it.
+samplemeans 25
+
+# Two ways | to be wrong
+> A test can raise a false alarm or miss.
+typeierror 2.5 5%
+
+# What r | looks like
+> The clouds tighten as r grows.
+correlations -0.9 0 0.6 0.95
+
+# A shear | cannot be diagonalised
+> Only one direction stays.
+matrixpower 1 0.5; 0 1 (0,1)

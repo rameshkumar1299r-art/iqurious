@@ -1,0 +1,160 @@
+field: dentistry
+name: Dentistry
+group: Medicine and health
+about: Prevent, diagnose and treat disease of the teeth, mouth and jaws.
+near: medicine, pharmacology, public-health, biochemistry, nursing
+
+## Groundwork | school to first year
+
+@ science | Cell and Molecular Basis | Explain the cell and genetic science behind dental study.
+needs: biology/cell-biology, chemistry/general-chemistry
+topics: proteins; metabolism; cell signalling; genetics; inheritance; craniofacial syndromes
+hours: 90
+* Thompson & Thompson Genetics and Genomics in Medicine | Ronald Cohn, Stephen Scherer, Ada Hamosh |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Essential Cell Biology | Bruce Alberts and others | 5th ed. | easier | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+
+@ dental-anatomy | Dental Anatomy | Recognise every tooth and how they meet.
+topics: tooth notation; crown form; root form; eruption; occlusion; wax carving
+hours: 80
+* Wheeler's Dental Anatomy, Physiology, and Occlusion | Stanley Nelson |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Netter's Head and Neck Anatomy for Dentistry | Neil Norton |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+## Preclinical sciences | first and second year
+
+@ head-neck | Head and Neck Anatomy | Locate the nerves, vessels and muscles of the face.
+needs: science
+topics: skull; muscles of mastication; cranial nerves; blood supply; salivary glands; fascial spaces
+hours: 120
+* Netter's Head and Neck Anatomy for Dentistry | Neil Norton |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* The Anatomical Basis of Dentistry | Bernard Liebgott |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Atlas of Human Anatomy | Frank Netter |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ oral-histology | Oral Histology and Embryology | Describe how oral tissues form and look.
+needs: science
+topics: histology basics; face development; tooth development; enamel; dentine; periodontium
+hours: 80
+* Ten Cate's Oral Histology | Antonio Nanci |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Color Atlas and Text of Histology | Leslie Gartner, James Hiatt |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Langman's Medical Embryology | T. W. Sadler |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ physiology | Body Physiology | Explain the systems that affect dental treatment.
+needs: science
+topics: heart; lungs; kidneys; blood; endocrine control; saliva
+hours: 100
+* Physiology | Linda Costanzo | 8th ed., 2026 | main | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+* Guyton and Hall Textbook of Medical Physiology | John E. Hall, Michael Hall | 14th ed., 2021 | next | NC State vet course books | https://www.lib.ncsu.edu/node/56186
+
+@ microbiology | Oral Microbiology | Explain how oral microbes cause disease.
+needs: science
+topics: bacteria; viruses; fungi; biofilm; immunity; infection control
+hours: 70
+* Essentials of Microbiology for Dental Students | Jeremy Bagg and others |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Microbiology: An Introduction | Gerard Tortora, Berdell Funke, Christine Case |  | easier |  | 
+
+@ pathology | General and Oral Pathology | Recognise diseases of tissues, mouth and jaws.
+needs: head-neck, oral-histology
+topics: inflammation; neoplasia; mucosal lesions; cysts; jaw tumours; salivary disease
+hours: 110
+* Oral and Maxillofacial Pathology | Brad Neville, Douglas Damm, Carl Allen, Angela Chi |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Robbins and Cotran Pathologic Basis of Disease | Vinay Kumar, Abul Abbas, Jon Aster | 10th ed., 2021 | easier | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+
+@ pharmacology | Dental Pharmacology | Prescribe and anaesthetise safely in dentistry.
+needs: physiology
+topics: kinetics; analgesics; antibiotics; sedatives; local anaesthetics; interactions
+hours: 70
+* Pharmacology and Therapeutics for Dentistry | Frank Dowd, Bart Johnson, Angelo Mariotti | 8th ed. | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Handbook of Local Anesthesia | Stanley Malamed |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+## Clinical foundations | second and third year
+
+@ materials | Dental Materials | Choose materials for their strength and safety.
+needs: science
+topics: properties; polymers; composites; cements; ceramics; alloys
+hours: 60
+* Craig's Restorative Dental Materials | Ronald Sakaguchi, John Powers |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Sturdevant's Art and Science of Operative Dentistry | Harald Heymann, Edward Swift, André Ritter |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ operative | Operative Dentistry | Remove decay and restore teeth.
+needs: dental-anatomy, materials
+topics: caries; cavity design; isolation; composite; amalgam; indirect restorations
+hours: 200
+* Sturdevant's Art and Science of Operative Dentistry | Harald Heymann, Edward Swift, André Ritter |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Summitt's Fundamentals of Operative Dentistry | Thomas Hilton and others |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Dental Caries: The Disease and its Clinical Management | Ole Fejerskov, Bente Nyvad, Edwina Kidd |  | next |  | 
+
+@ radiology | Oral Radiology | Take and interpret dental images safely.
+needs: head-neck
+topics: radiation physics; protection; intraoral views; panoramic; normal anatomy; lesions
+hours: 70
+* Oral Radiology: Principles and Interpretation | Stuart White, Michael Pharoah |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Oral and Maxillofacial Pathology | Brad Neville, Douglas Damm, Carl Allen, Angela Chi |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ periodontics | Periodontics | Diagnose and control gum and bone disease.
+needs: microbiology, oral-histology
+topics: examination; classification; plaque control; instrumentation; surgery; maintenance
+hours: 100
+* Carranza's Clinical Periodontology | Michael Newman, Henry Takei, Fermin Carranza and others |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Ten Cate's Oral Histology | Antonio Nanci |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ anaesthesia | Local Anaesthesia | Numb the mouth safely and manage complications.
+needs: head-neck, pharmacology
+topics: agents; armamentarium; upper blocks; lower blocks; complications; emergencies
+hours: 40
+* Handbook of Local Anesthesia | Stanley Malamed |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Netter's Head and Neck Anatomy for Dentistry | Neil Norton |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+## Clinical practice | third and fourth year
+
+@ endodontics | Endodontics | Diagnose pulp disease and treat root canals.
+needs: operative, radiology, anaesthesia
+topics: diagnosis; access; cleaning; filling; retreatment; trauma
+hours: 100
+* Endodontics: Principles and Practice | Mahmoud Torabinejad, Ashraf Fouad, Shahrokh Shabahang |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Cohen's Pathways of the Pulp | Louis Berman, Kenneth Hargreaves |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ prosthodontics | Prosthodontics | Replace missing teeth with crowns, bridges and dentures.
+needs: operative
+topics: preparation; impressions; crowns; bridges; partial dentures; complete dentures
+hours: 200
+* Contemporary Fixed Prosthodontics | Stephen Rosenstiel, Martin Land, Junhei Fujimoto |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Fundamentals of Fixed Prosthodontics | Herbert Shillingburg and others |  | easier | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* McCracken's Removable Partial Prosthodontics | Alan Carr, David Brown |  | next |  | 
+* Prosthodontic Treatment for Edentulous Patients | George Zarb, John Hobkirk, Steven Eckert, Rhonda Jacob |  | next |  | 
+
+@ oral-surgery | Oral Surgery | Extract teeth and manage minor surgical problems.
+needs: anaesthesia, pathology
+topics: assessment; extraction; impacted teeth; infections; trauma; biopsy
+hours: 90
+* Contemporary Oral and Maxillofacial Surgery | James Hupp, Edward Ellis, Myron Tucker |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Little and Falace's Dental Management of the Medically Compromised Patient | James Little, Craig Miller, Nelson Rhodus |  | next |  | 
+
+@ paediatric | Paediatric Dentistry and Orthodontics | Guide children's teeth and bite as they grow.
+needs: operative
+topics: behaviour guidance; prevention; pulp therapy; growth; malocclusion; appliances
+hours: 100
+* McDonald and Avery's Dentistry for the Child and Adolescent | Jeffrey Dean |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Contemporary Orthodontics | William Proffit, Henry Fields, Brent Larson, David Sarver |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ oral-medicine | Oral Medicine | Manage mouth disease and medically complex patients.
+needs: pathology, pharmacology
+topics: history taking; mucosal disease; orofacial pain; jaw joint disorders; systemic disease; emergencies
+hours: 70
+* Burket's Oral Medicine | Michael Glick |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Little and Falace's Dental Management of the Medically Compromised Patient | James Little, Craig Miller, Nelson Rhodus |  | easier |  | 
+* Management of Temporomandibular Disorders and Occlusion | Jeffrey Okeson |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+## Advanced and research | graduate
+
+@ implants | Implant Dentistry | Plan and restore dental implants.
+needs: prosthodontics, oral-surgery, periodontics
+topics: assessment; bone; imaging; placement; restoration; complications
+hours: 80
+* Misch's Contemporary Implant Dentistry | Randolph Resnik |  | main | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+* Carranza's Clinical Periodontology | Michael Newman, Henry Takei, Fermin Carranza and others |  | next | ATSU Dentistry | https://www.atsu.edu/pdf/ASDOH_Book_List_2026-2027_docx.pdf
+
+@ dental-public | Dental Public Health | Improve oral health across communities.
+needs: operative, public-health/epidemiology
+topics: oral epidemiology; prevention; fluoride; inequalities; services; evidence
+hours: 50
+* Essential Dental Public Health | Blánaid Daly, Paul Batchelor, Elizabeth Treasure, Richard Watt |  | main |  | 
+* Dental Caries: The Disease and its Clinical Management | Ole Fejerskov, Bente Nyvad, Edwina Kidd |  | next |  | 

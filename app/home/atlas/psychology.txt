@@ -1,0 +1,213 @@
+field: psychology
+name: Psychology
+group: Social sciences
+about: Study mind and behaviour with careful evidence.
+near: neuroscience, biology, medicine, public-health
+
+## Getting started | what a school leaver needs
+
+@ introduction | Introduction to Psychology | Describe the main questions, methods and findings.
+topics: methods; brain; perception; learning and memory; development; social behaviour; disorders
+hours: 100
+* Psychology | Henry Gleitman, Alan Fridlund, Daniel Reisberg | 6th ed., 2004 | main | MIT 9.00 | https://ocw.mit.edu/courses/9-00-introduction-to-psychology-fall-2004/pages/syllabus/
+* Introducing Psychology: Brain, Person, Group | Stephen Kosslyn, Robin Rosenberg | 4th ed., 2010 | easier | MIT 9.00SC | https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/syllabus/syllabus/
+* Psychology 2e (OpenStax) | Rose Spielman, William Jenkins, Marilyn Lovett | 2020 | free |  | https://openstax.org/details/books/psychology-2e
+* Psychology | David Myers, C. Nathan DeWall |  | easier |  | 
+
+## First year | methods and numbers
+
+@ research-methods | Research Methods | Design a study that can answer its question.
+needs: introduction
+topics: hypotheses; measurement; experiments; correlation; ethics; reporting
+hours: 90
+* Research Methods in Psychology | John Shaughnessy, Eugene Zechmeister, Jeanne Zechmeister |  | main |  | 
+* Research Methods | Donald McBurney, Theresa White | 6th ed., 2004 | easier | MIT 9.63 | https://ocw.mit.edu/courses/9-63-laboratory-in-visual-cognition-fall-2009/pages/syllabus/
+
+@ statistics | Statistics for Psychology | Analyse study data and report effect sizes.
+needs: introduction
+topics: describing data; sampling; t tests; analysis of variance; regression; power
+hours: 120
+* Statistical Methods for Psychology | David Howell |  | main |  | 
+* Statistics for the Behavioral Sciences | Frederick Gravetter, Larry Wallnau |  | easier |  | 
+* Discovering Statistics Using IBM SPSS Statistics | Andy Field |  | next |  | 
+
+@ biological | Biological Psychology | Link behaviour to neurons, hormones and genes.
+needs: introduction
+topics: neurons; neurotransmitters; brain anatomy; sleep; motivation; drugs
+hours: 100
+* Biological Psychology | James Kalat |  | main |  | 
+* Physiology of Behavior | Neil Carlson, Melissa Birkett |  | next |  | 
+* Neuroscience: Exploring the Brain | Mark Bear, Barry Connors, Michael Paradiso |  | next | MIT 9.01 | https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/syllabus/
+
+## Core areas | second year
+
+@ cognitive | Cognitive Psychology | Explain attention, memory, reasoning and decisions.
+needs: introduction, research-methods
+topics: attention; working memory; long-term memory; concepts; reasoning; decisions
+hours: 110
+* Cognition: Exploring the Science of the Mind | Daniel Reisberg |  | main | MIT 9.65 | https://ocw.mit.edu/courses/9-65-cognitive-processes-spring-2004/pages/syllabus/
+* Cognitive Psychology | E. Bruce Goldstein |  | easier |  | 
+* Thinking, Fast and Slow | Daniel Kahneman | 2011 | easier |  | 
+
+@ perception | Sensation and Perception | Explain how senses build a picture of the world.
+needs: introduction
+topics: psychophysics; vision; hearing; touch; chemical senses
+hours: 90
+* Sensation and Perception | Jeremy Wolfe and others |  | main | MIT 9.63 | https://ocw.mit.edu/courses/9-63-laboratory-in-visual-cognition-fall-2009/pages/syllabus/
+* Sensation and Perception | E. Bruce Goldstein |  | easier |  | 
+
+@ learning | Learning and Behaviour | Use conditioning and memory principles to change behaviour.
+needs: introduction
+topics: habituation; classical conditioning; operant conditioning; skill learning; memory systems
+hours: 80
+* The Principles of Learning and Behavior | Michael Domjan |  | main |  | 
+* Learning and Memory: From Brain to Behavior | Mark Gluck, Eduardo Mercado, Catherine Myers |  | next | MIT 9.03 | https://ocw.mit.edu/courses/9-03-neural-basis-of-learning-and-memory-fall-2007/pages/syllabus/
+
+@ developmental | Developmental Psychology | Trace how thinking and relationships grow.
+needs: introduction
+topics: prenatal development; cognition; language; attachment; adolescence; ageing
+hours: 100
+* How Children Develop | Robert Siegler, Jenny Saffran, Elizabeth Gershoff | 7th ed., 2024 | main | Rochester BCSC 170 | https://www2.bcs.rochester.edu/courses/crsinf/170/index.html
+* Development Through the Lifespan | Laura Berk |  | next |  | 
+
+@ social | Social Psychology | Explain how other people shape thought and action.
+needs: introduction
+topics: social cognition; attitudes; conformity; groups; prejudice; relationships
+hours: 100
+* Social Psychology | Elliot Aronson, Timothy Wilson, Samuel Sommers, Elizabeth Page-Gould | 11th ed., 2022 | main | Florida SOP3004 | https://psych.ufl.edu/wp-content/uploads/sites/75/SOP3004_2E50_Spring2026.pdf
+* The Social Animal | Elliot Aronson |  | classic |  | 
+* Influence: Science and Practice | Robert Cialdini |  | easier |  | 
+
+@ personality | Personality | Describe and measure how people differ.
+needs: introduction
+topics: traits; assessment; genes and environment; motives; self
+hours: 80
+* The Personality Puzzle | David Funder |  | main |  | 
+* Larsen's Human Embryology | Gary Schoenwolf, Steven Bleyl, Philip Brauer, Philippa Francis-West | 6th ed., 2021 | next | Oxford, St Hilda's | https://www.st-hildas.ox.ac.uk/asset/medicine-letter-and-reading-list-2026.pdf
+
+## Specialised study | third year
+
+@ cognitive-neuroscience | Cognitive Neuroscience | Relate mental functions to brain systems.
+needs: biological, cognitive
+topics: imaging methods; lesions; attention; memory; language; executive control
+hours: 110
+* Cognitive Neuroscience: The Biology of the Mind | Michael Gazzaniga, Richard Ivry, George Mangun |  | main |  | 
+* Neuroscience: Exploring the Brain | Mark Bear, Barry Connors, Michael Paradiso |  | easier | MIT 9.01 | https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/pages/syllabus/
+
+@ neuropsychology | Neuropsychology | Read brain damage as evidence about the mind.
+needs: biological
+topics: cortical lobes; amnesia; aphasia; neglect; assessment
+hours: 80
+* Fundamentals of Human Neuropsychology | Bryan Kolb, Ian Whishaw |  | main |  | 
+* Cognitive Neuroscience: The Biology of the Mind | Michael Gazzaniga, Richard Ivry, George Mangun |  | next |  | 
+
+@ memory | Human Memory | Explain how we store, lose and distort memories.
+needs: cognitive
+topics: working memory; episodic memory; semantic memory; forgetting; false memory
+hours: 70
+* Memory | Alan Baddeley, Michael Eysenck, Michael Anderson |  | main |  | 
+* Learning and Memory: From Brain to Behavior | Mark Gluck, Eduardo Mercado, Catherine Myers |  | next | MIT 9.03 | https://ocw.mit.edu/courses/9-03-neural-basis-of-learning-and-memory-fall-2007/pages/syllabus/
+
+@ language | Psychology of Language | Explain how people understand and produce language.
+needs: cognitive
+topics: speech perception; word recognition; sentences; production; acquisition; bilingualism
+hours: 80
+* Introduction to Psycholinguistics | Matthew Traxler |  | main |  | 
+* The Psychology of Language | Trevor Harley |  | next |  | 
+
+@ emotion | Motivation and Emotion | Explain what drives and moves people.
+needs: introduction, biological
+topics: drives; goals; emotion theories; expression; regulation
+hours: 70
+* Understanding Emotions | Dacher Keltner, Keith Oatley, Jennifer Jenkins |  | main |  | 
+* Understanding Motivation and Emotion | Johnmarshall Reeve |  | easier |  | 
+
+@ evolutionary | Evolutionary Psychology | Test adaptive explanations of behaviour.
+needs: introduction
+topics: selection; mating; kinship; cooperation; conflict
+hours: 60
+* Evolutionary Psychology: The New Science of the Mind | David Buss |  | main |  | 
+* Animal Behavior | Dustin Rubenstein, John Alcock |  | easier |  | 
+
+@ cultural | Cultural Psychology | Check which findings hold across cultures.
+needs: social
+topics: culture and self; cognition; emotion; morality; research bias
+hours: 60
+* Cultural Psychology | Steven Heine |  | main |  | 
+* Psychology | David Myers, C. Nathan DeWall |  | easier |  | 
+
+@ psychometrics | Psychological Measurement | Build a test and judge its reliability and validity.
+needs: statistics
+topics: reliability; validity; item analysis; factor analysis; test bias
+hours: 90
+* Psychometrics: An Introduction | R. Michael Furr, Verne Bacharach |  | main |  | 
+* Psychological Testing | Anne Anastasi, Susana Urbina | 7th ed., 1997 | classic |  | 
+
+## Applied and clinical | putting it to use
+
+@ abnormal | Abnormal Psychology | Recognise disorders and weigh explanations for them.
+needs: introduction, biological
+topics: classification; anxiety; mood disorders; psychosis; personality disorders; neurodevelopment
+hours: 110
+* Abnormal Psychology | Jill Hooley, James Butcher, Matthew Nock, Susan Mineka | 17th ed. | main | Columbia UN2620 | https://psychology.columbia.edu/sites/default/files/content/UN2620%20X19.pdf
+* Abnormal Psychology: An Integrative Approach | David Barlow, V. Mark Durand, Stefan Hofmann |  | easier |  | 
+* Abnormal Psychology | Ronald Comer |  | easier |  | 
+* Diagnostic and Statistical Manual of Mental Disorders | American Psychiatric Association | 5th ed. text revision, 2022 | next |  | 
+
+@ clinical | Clinical Psychology | Assess a client and formulate the problem.
+needs: abnormal, psychometrics
+topics: interviewing; assessment; formulation; evidence-based treatment; ethics
+hours: 90
+* Clinical Psychology | Timothy Trull, Mitchell Prinstein |  | main |  | 
+* Diagnostic and Statistical Manual of Mental Disorders | American Psychiatric Association | 5th ed. text revision, 2022 | next |  | 
+
+@ psychotherapy | Psychotherapy and Counselling | Compare therapies and their evidence.
+needs: abnormal
+topics: psychodynamic; humanistic; behavioural; cognitive behaviour therapy; outcomes
+hours: 100
+* Theory and Practice of Counseling and Psychotherapy | Gerald Corey |  | main |  | 
+* Cognitive Behavior Therapy: Basics and Beyond | Judith Beck | 3rd ed., 2020 | next |  | 
+
+@ health | Health Psychology | Explain how behaviour and stress affect health.
+needs: introduction
+topics: stress; health behaviour; pain; chronic illness; adherence
+hours: 70
+* Health Psychology | Shelley Taylor |  | main |  | 
+* Understanding Motivation and Emotion | Johnmarshall Reeve |  | easier |  | 
+
+@ organisational | Work Psychology | Select, train and support people at work.
+needs: social, statistics
+topics: job analysis; selection; performance; motivation; leadership; wellbeing
+hours: 80
+* Industrial and Organizational Psychology: Research and Practice | Paul Spector |  | main |  | 
+* Thinking, Fast and Slow | Daniel Kahneman | 2011 | easier |  | 
+
+@ educational | Educational Psychology | Apply learning research to teaching.
+needs: developmental, learning
+topics: development; motivation; instruction; assessment; learning differences
+hours: 80
+* Educational Psychology | Anita Woolfolk |  | main |  | 
+* Memory | Alan Baddeley, Michael Eysenck, Michael Anderson |  | easier |  | 
+
+@ forensic | Forensic Psychology | Apply psychology to crime, courts and witnesses.
+needs: social, cognitive
+topics: eyewitness memory; interviewing; risk assessment; juries; offender treatment
+hours: 60
+* Introduction to Forensic Psychology | Curt Bartol, Anne Bartol |  | main |  | 
+* Abnormal Psychology | Jill Hooley, James Butcher, Matthew Nock, Susan Mineka | 17th ed. | easier | Columbia UN2620 | https://psychology.columbia.edu/sites/default/files/content/UN2620%20X19.pdf
+
+## Research | doing new work
+
+@ advanced-statistics | Statistical Modelling | Fit multilevel and Bayesian models to real data.
+needs: statistics, statistics/regression
+topics: regression; multilevel models; Bayesian inference; causal thinking; model checking
+hours: 140
+* Statistical Rethinking | Richard McElreath | 2nd ed., 2020 | main |  | 
+* Data Analysis Using Regression and Multilevel/Hierarchical Models | Andrew Gelman, Jennifer Hill | 2007 | next |  | 
+
+@ open-science | Replication and Open Science | Judge and run research that will replicate.
+needs: research-methods, statistics
+topics: replication crisis; preregistration; questionable practices; meta-analysis; data sharing
+hours: 50
+* The Seven Deadly Sins of Psychology | Chris Chambers | 2017 | main |  | 
+* Science Fictions | Stuart Ritchie | 2020 | easier |  | 

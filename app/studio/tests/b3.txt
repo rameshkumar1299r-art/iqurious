@@ -1,0 +1,143 @@
+# Freefall 4
+> We look at this one.
+freefall 4
+
+# Firstlaw
+> We look at this one.
+firstlaw
+
+# Thirdlaw 40 kg; 80 kg
+> We look at this one.
+thirdlaw 40 kg; 80 kg
+
+# Workdone 20 N; 5 m; 30°
+> We look at this one.
+workdone 20 N; 5 m; 30°
+
+# Workdone 20 N; 5 m
+> We look at this one.
+workdone 20 N; 5 m
+
+# Impulse 1000 kg; 20 m/s
+> We look at this one.
+impulse 1000 kg; 20 m/s
+
+# Balancepoint 2 at 0; 1 at 3; 3 at 5
+> We look at this one.
+balancepoint 2 at 0; 1 at 3; 3 at 5
+
+# Rollingrace
+> We look at this one.
+rollingrace
+
+# Spinup
+> We look at this one.
+spinup
+
+# Damped 0.12
+> We look at this one.
+damped 0.12
+
+# Superpose 10; 12
+> We look at this one.
+superpose 10; 12
+
+# Superpose out of step
+> We look at this one.
+superpose out of step
+
+# Emwave
+> We look at this one.
+emwave
+
+# Polariser 45
+> We look at this one.
+polariser 45
+
+# Loudness
+> We look at this one.
+loudness
+
+# Quantumwell 3
+> We look at this one.
+quantumwell 3
+
+# Tunnelling
+> We look at this one.
+tunnelling
+
+# Uncertainty
+> We look at this one.
+uncertainty
+
+# Spectrallines hydrogen; helium; sodium
+> We look at this one.
+spectrallines hydrogen; helium; sodium
+
+# Spectrallines hydrogen absorption
+> We look at this one.
+spectrallines hydrogen absorption
+
+# Blackbody 3500 4500 5800
+> We look at this one.
+blackbody 3500 4500 5800
+
+# Standardmodel
+> We look at this one.
+standardmodel
+
+# Bindingcurve
+> We look at this one.
+bindingcurve
+
+# Radiationtypes
+> We look at this one.
+radiationtypes
+
+# Spacetime
+> We look at this one.
+spacetime
+
+# Gravitationalwave
+> We look at this one.
+gravitationalwave
+
+# Expansion
+> We look at this one.
+expansion
+
+# Lengthcontraction 0.8
+> We look at this one.
+lengthcontraction 0.8
+
+# Massenergy 1 g
+> We look at this one.
+massenergy 1 g
+
+# Entropy 40
+> We look at this one.
+entropy 40
+
+# Heatingcurve
+> We look at this one.
+heatingcurve
+
+# Pvgraph 300
+> We look at this one.
+pvgraph 300
+
+# Coulomb 2 -3
+> We look at this one.
+coulomb 2 -3
+
+# Gauss
+> We look at this one.
+gauss
+
+# Alternating 50
+> We look at this one.
+alternating 50
+
+# Superconductor
+> We look at this one.
+superconductor

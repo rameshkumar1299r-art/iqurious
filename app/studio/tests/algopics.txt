@@ -1,0 +1,40 @@
+# Picture
+sortrace
+# Picture
+astar
+# Picture
+spanning
+# Picture
+backprop
+# Picture
+paging 8300
+# Picture
+paging 12700
+# Picture
+tcp 1000 5000; send 200; lost
+# Picture
+dbjoin left
+# Picture
+dbjoin
+# Picture
+fulladder 1011 0110
+# Picture
+involute 18 30
+# Picture
+opamp 1k 10k 0.5 V
+# Picture
+opamp non-inverting 2k 10k 3 V
+# Picture
+truss 4; 10
+# Picture
+valley 0.01
+# Picture
+astar
+# Picture
+sortrace
+# Picture
+spanning
+# Picture
+regexmatch (a|b)*abb; aababb
+# Picture
+regexmatch a(b|c)*d+; abcbd

@@ -1,0 +1,203 @@
+field: chemistry
+name: Chemistry
+group: Natural sciences
+about: Learn what matter is made of and how it changes.
+near: physics, biochemistry, pharmacology, earth-science
+
+## School chemistry | the groundwork
+
+@ school-chemistry | School Chemistry | Balance equations and explain basic reactions.
+topics: atoms and elements; bonding; the mole; acids and bases; reaction types
+hours: 120
+* Chemistry 2e (OpenStax) | Paul Flowers, Klaus Theopold, Richard Langley, William Robinson | 2019 | free |  | https://openstax.org/details/books/chemistry-2e
+* Chemistry | Raymond Chang |  | easier |  | 
+* Chemistry | Steven Zumdahl, Susan Zumdahl |  | main |  | 
+
+## First year | general principles
+
+@ general-chemistry | General Chemistry | Explain structure, equilibrium and reaction rates.
+needs: school-chemistry
+topics: atomic structure; bonding; thermochemistry; equilibrium; kinetics; electrochemistry
+hours: 180
+* Chemical Principles: The Quest for Insight | Peter Atkins, Loretta Jones | 5th ed., 2010 | main | MIT 5.111 | https://ocw.mit.edu/courses/5-111sc-principles-of-chemical-science-fall-2014/pages/syllabus/
+* Chemistry: A Molecular Approach | Nivaldo Tro |  | easier |  | 
+* Chemistry | Steven Zumdahl, Susan Zumdahl |  | easier |  | 
+* Chemistry 2e (OpenStax) | Paul Flowers, Klaus Theopold, Richard Langley, William Robinson | 2019 | free |  | https://openstax.org/details/books/chemistry-2e
+
+@ organic-chemistry | Organic Chemistry | Predict reactions of carbon compounds through mechanisms.
+needs: general-chemistry
+topics: structure and shape; stereochemistry; substitution and elimination; carbonyl chemistry; aromatics; spectra
+hours: 250
+* Organic Chemistry | Jonathan Clayden, Nick Greeves, Stuart Warren | 2nd ed., 2012 | main | MIT 5.13 | https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/syllabus/
+* Organic Chemistry | L. G. Wade |  | easier | MIT 5.13 | https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/syllabus/
+* Fundamentals of Organic Chemistry | John McMurry |  | easier | MIT 5.13 | https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/syllabus/
+
+@ lab-techniques | Laboratory Techniques | Make, purify and identify compounds safely.
+needs: general-chemistry
+topics: safety; weighing and titration; extraction; recrystallisation; distillation; chromatography
+hours: 100
+* Laboratory Techniques in Organic Chemistry | Jerry Mohrig and others |  | main |  | 
+* The Organic Chem Lab Survival Manual | James Zubrick |  | easier |  | 
+
+## Second year | the four branches
+
+@ physical-thermo | Chemical Thermodynamics | Predict which way a reaction goes.
+needs: general-chemistry, mathematics/multivariable-calculus
+topics: laws of thermodynamics; free energy; chemical potential; phase equilibria; solutions
+hours: 120
+* Atkins' Physical Chemistry | Peter Atkins, Julio de Paula, James Keeler | 11th ed., 2018 | main | MIT 5.61 | https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/pages/syllabus/
+* Physical Chemistry | Robert Silbey, Robert Alberty, Moungi Bawendi | 4th ed., 2004 | next | MIT 5.60 | https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/pages/syllabus/
+* Physical Chemistry: A Molecular Approach | Donald McQuarrie, John Simon | 1997 | next |  | 
+
+@ kinetics | Kinetics and Dynamics | Deduce mechanisms from rate measurements.
+needs: general-chemistry, mathematics/differential-equations
+topics: rate laws; mechanisms; collision theory; transition state theory; catalysis
+hours: 80
+* Chemical Kinetics and Reaction Dynamics | Paul Houston | 2001 | main | MIT 5.60 | https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/pages/syllabus/
+* Atkins' Physical Chemistry | Peter Atkins, Julio de Paula, James Keeler | 11th ed., 2018 | easier | MIT 5.61 | https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/pages/syllabus/
+
+@ quantum-chemistry | Quantum Chemistry | Explain bonding and spectra with wave functions.
+needs: general-chemistry, mathematics/linear-algebra, mathematics/differential-equations
+topics: postulates; model systems; hydrogen atom; many-electron atoms; molecular orbitals
+hours: 130
+* Quantum Chemistry | Donald McQuarrie | 2nd ed., 2007 | main | MIT 5.61 | https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/pages/syllabus/
+* Molecular Quantum Mechanics | Peter Atkins, Ronald Friedman |  | next |  | 
+
+@ statistical-thermo | Statistical Thermodynamics | Calculate bulk properties from molecules.
+needs: physical-thermo, quantum-chemistry
+topics: distributions; partition functions; ideal gases; equilibrium constants; liquids
+hours: 90
+* Physical Chemistry: A Molecular Approach | Donald McQuarrie, John Simon | 1997 | main |  | 
+* Atkins' Physical Chemistry | Peter Atkins, Julio de Paula, James Keeler | 11th ed., 2018 | easier | MIT 5.61 | https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/pages/syllabus/
+
+@ inorganic-chemistry | Inorganic Chemistry | Explain trends and complexes across the periodic table.
+needs: general-chemistry
+topics: periodic trends; symmetry; solids; main group; transition metal complexes; ligand fields
+hours: 140
+* Inorganic Chemistry | Catherine Housecroft, Alan Sharpe |  | main |  | 
+* Inorganic Chemistry | Mark Weller, Tina Overton, Jonathan Rourke, Fraser Armstrong |  | easier |  | 
+
+@ analytical-chemistry | Analytical Chemistry | Measure how much of something is present, with error.
+needs: general-chemistry
+topics: statistics of measurement; equilibria; titrations; electroanalysis; separations
+hours: 110
+* Quantitative Chemical Analysis | Daniel Harris |  | main |  | 
+* Fundamentals of Analytical Chemistry | Douglas Skoog, Donald West, F. James Holler, Stanley Crouch |  | easier |  | 
+
+@ spectroscopy | Structure Determination | Solve a structure from its spectra.
+needs: organic-chemistry
+topics: mass spectrometry; infrared; ultraviolet; proton NMR; carbon NMR
+hours: 70
+* Introduction to Spectroscopy | Donald Pavia, Gary Lampman, George Kriz, James Vyvyan |  | main |  | 
+* Spectrometric Identification of Organic Compounds | Robert Silverstein, Francis Webster, David Kiemle |  | next |  | 
+
+@ instrumental | Instrumental Analysis | Choose and run the right instrument.
+needs: analytical-chemistry
+topics: atomic spectroscopy; molecular spectroscopy; chromatography; mass spectrometry; signal and noise
+hours: 100
+* Principles of Instrumental Analysis | Douglas Skoog, F. James Holler, Stanley Crouch |  | main |  | 
+* Quantitative Chemical Analysis | Daniel Harris |  | easier |  | 
+
+@ biological-chemistry | Biological Chemistry | Explain proteins, enzymes and metabolism chemically.
+needs: organic-chemistry
+topics: amino acids; protein structure; enzyme catalysis; sugars and lipids; metabolism; nucleic acids
+hours: 130
+* Fundamentals of Biochemistry | Donald Voet, Judith Voet, Charlotte Pratt | 4th ed. | main | MIT 5.07 | https://ocw.mit.edu/courses/5-07sc-biological-chemistry-i-fall-2013/pages/syllabus/
+* Biochemistry | Jeremy Berg, John Tymoczko, Gregory Gatto, Lubert Stryer | 8th ed., 2015 | next | MIT 7.05 | https://ocw.mit.edu/courses/7-05-general-biochemistry-spring-2020/pages/syllabus/
+
+## Third and fourth year | advanced chemistry
+
+@ physical-organic | Physical Organic Chemistry | Test mechanisms with evidence.
+needs: organic-chemistry, kinetics
+topics: orbital theory; thermochemistry; isotope effects; linear free energy; pericyclic reactions
+hours: 140
+* Modern Physical Organic Chemistry | Eric Anslyn, Dennis Dougherty | 2006 | main |  | 
+* Advanced Organic Chemistry | Francis Carey, Richard Sundberg | 5th ed., 2007 | next |  | 
+
+@ synthesis | Organic Synthesis | Plan a route to a target molecule.
+needs: organic-chemistry, spectroscopy
+topics: disconnections; protecting groups; carbon-carbon bonds; selectivity; total synthesis
+hours: 130
+* Organic Synthesis: The Disconnection Approach | Stuart Warren, Paul Wyatt | 2nd ed., 2008 | main |  | 
+* Advanced Organic Chemistry | Francis Carey, Richard Sundberg | 5th ed., 2007 | next |  | 
+* The Logic of Chemical Synthesis | E. J. Corey, Xue-Min Cheng | 1989 | classic |  | 
+
+@ molecular-symmetry | Symmetry and Group Theory | Use symmetry to predict orbitals and spectra.
+needs: inorganic-chemistry, mathematics/linear-algebra
+topics: point groups; character tables; molecular orbitals; vibrations; selection rules
+hours: 70
+* Chemical Applications of Group Theory | F. Albert Cotton | 3rd ed., 1990 | main |  | 
+* Inorganic Chemistry | Catherine Housecroft, Alan Sharpe |  | easier |  | 
+
+@ organometallics | Organometallic Chemistry | Follow catalytic cycles on metal centres.
+needs: inorganic-chemistry, organic-chemistry
+topics: electron counting; ligands; oxidative addition; insertion; cross-coupling; polymerisation catalysts
+hours: 90
+* The Organometallic Chemistry of the Transition Metals | Robert Crabtree |  | main |  | 
+* Organotransition Metal Chemistry | John Hartwig | 2010 | next |  | 
+
+@ molecular-spectroscopy | Molecular Spectroscopy | Read energy levels from light absorbed and emitted.
+needs: quantum-chemistry
+topics: rotation; vibration; Raman; electronic spectra; magnetic resonance
+hours: 80
+* Fundamentals of Molecular Spectroscopy | Colin Banwell, Elaine McCash |  | main |  | 
+* Modern Spectroscopy | J. Michael Hollas |  | next |  | 
+
+@ solid-state-chem | Solid State and Materials | Link crystal structure to material properties.
+needs: inorganic-chemistry
+topics: crystal structures; diffraction; defects; phase diagrams; conductivity and magnetism
+hours: 80
+* Solid State Chemistry: An Introduction | Lesley Smart, Elaine Moore |  | main |  | 
+* West's Respiratory Physiology: The Essentials | John West, Andrew Luks | 11th ed., 2021 | next | Mount Sinai MD | https://libguides.mssm.edu/MDmaterials
+
+@ polymers | Polymer Chemistry | Make and characterise long-chain molecules.
+needs: organic-chemistry, physical-thermo
+topics: step growth; chain growth; molar mass; solution behaviour; mechanical properties
+hours: 90
+* Introduction to Polymers | Robert Young, Peter Lovell | 3rd ed. | main |  | 
+* Principles of Polymerization | George Odian | 4th ed., 2004 | next |  | 
+
+@ electrochemistry | Electrochemistry | Analyse reactions at electrodes, batteries and cells.
+needs: physical-thermo, kinetics
+topics: electrode potentials; kinetics at electrodes; mass transport; voltammetry; batteries
+hours: 80
+* Electrochemical Methods | Allen Bard, Larry Faulkner |  | main |  | 
+* Atkins' Physical Chemistry | Peter Atkins, Julio de Paula, James Keeler | 11th ed., 2018 | easier | MIT 5.61 | https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/pages/syllabus/
+
+@ soft-matter | Surfaces and Colloids | Explain forces between molecules, particles and membranes.
+needs: physical-thermo
+topics: intermolecular forces; surface tension; adsorption; colloids; self-assembly
+hours: 80
+* Intermolecular and Surface Forces | Jacob Israelachvili | 3rd ed., 2011 | main |  | 
+* Atkins' Physical Chemistry | Peter Atkins, Julio de Paula, James Keeler | 11th ed., 2018 | easier | MIT 5.61 | https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2017/pages/syllabus/
+
+@ computational-chem | Computational Chemistry | Predict molecular properties by computer.
+needs: quantum-chemistry, computer-science/programming
+topics: force fields; Hartree-Fock; electron correlation; density functional theory; molecular dynamics
+hours: 100
+* Introduction to Computational Chemistry | Frank Jensen |  | main |  | 
+* Modern Quantum Chemistry | Attila Szabo, Neil Ostlund |  | next |  | 
+* Molecular Modelling: Principles and Applications | Andrew Leach | 2nd ed., 2001 | next | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+
+## Applied and research | where chemistry is used
+
+@ medicinal-chemistry | Medicinal Chemistry | Design molecules that act as drugs.
+needs: organic-chemistry, biological-chemistry
+topics: drug targets; structure-activity; metabolism; pharmacokinetics; lead optimisation
+hours: 90
+* An Introduction to Medicinal Chemistry | Graham Patrick |  | main |  | 
+* Organic Chemistry | Jonathan Clayden, Nick Greeves, Stuart Warren | 2nd ed., 2012 | easier | MIT 5.13 | https://ocw.mit.edu/courses/5-13-organic-chemistry-ii-fall-2006/pages/syllabus/
+
+@ bioinorganic | Bioinorganic Chemistry | Explain what metals do in living systems.
+needs: inorganic-chemistry, biological-chemistry
+topics: metal transport; storage; oxygen carriers; metalloenzymes; electron transfer
+hours: 70
+* Principles of Bioinorganic Chemistry | Stephen Lippard, Jeremy Berg | 1994 | main |  | 
+* Inorganic Chemistry | Mark Weller, Tina Overton, Jonathan Rourke, Fraser Armstrong |  | easier |  | 
+
+@ environmental-chem | Environmental Chemistry | Trace pollutants through air, water and soil.
+needs: general-chemistry, organic-chemistry
+topics: atmosphere; ozone; water chemistry; soils; toxic substances
+hours: 80
+* Environmental Chemistry | Colin Baird, Michael Cann |  | main |  | 
+* Environmental Chemistry | Stanley Manahan |  | next |  | 

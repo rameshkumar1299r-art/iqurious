@@ -1,0 +1,85 @@
+# What happens when a wave meets two gaps?
+
+sketch
+part tank blue
+cells: u'' = 500 lap(u), hold u = sin(9 t) where x < -44, wall = abs(x + 14) < .8 && abs(abs(y) - 7) > 1.8, x -46 to 46, y -28 to 28, in ocean
+put tank at 0 0
+= Straight waves come in: tank -36 -20
+= Round waves leave each gap: tank 20 0
+
+# How does heat walk through a plate?
+
+sketch
+part plate coral
+cells: u' = 60 lap(u), start u = 0, hold u = 1 where x < -38, x -40 to 40, y -20 to 20, in heat, contours 6
+put plate at 0 0
+= Heat flows from hot to cold: plate
+
+# Where do a leopard's spots come from?
+
+sketch
+part skin gold
+cells: a' = .16 lap(a) - a b^2 + .035 (1 - a), b' = .08 lap(b) + a b^2 - .1 b, start a = 1 - .5 (noise(x / 4, y / 4) > .3), start b = .3 (noise(x / 4, y / 4) > .3), heat = b, x -80 to 80, y -50 to 50, grid 160, pace 500, from cream over gold to brown
+put skin at 0 0
+= Two chemicals, one rule, spots by themselves: skin
+
+# Can four rules make life?
+
+sketch
+part world leaf
+cells: life next = near(life) == 3 || (life && near(life) == 2), start life = rand(col, row) < .28, x -48 to 48, y -30 to 30, grid 96, every .12, from cream to leaf
+put world at 0 0
+= Three neighbours give birth: world
+
+# How does a particle pass through a wall?
+
+sketch
+part wave violet
+cells: p' = -9 lap(q) + 48 (abs(x) < .5) q, q' = 9 lap(p) - 48 (abs(x) < .5) p, start p = exp(-((x + 20)^2 + y^2) / 50) cos(2 x), start q = exp(-((x + 20)^2 + y^2) / 50) sin(2 x), heat = sqrt(p^2 + q^2), edge open, grid 300, pace .22, x -46 to 46, y -20 to 20, in night
+part wall glass
+box: -.5 -20 1 40
+put wave at 0 0
+put wall at 0 0
+= The wave comes to a thin wall: wall
+= A small part gets through: wave 20 0
+
+# How does an illness run through a town?
+
+sketch
+part town coral
+cells: s next = s == 0 ? luck < .18 near(ill) : s == 1 ? (luck2 < .12 ? 2 : 1) : 2, ill next = s == 1, start s = hypot(x, y) < 2, start ill = hypot(x, y) < 2, x -45 to 45, y -28 to 28, grid 110, every .1, heat = s, range 0 to 2, from cream over coral to blue, edge shut
+put town at 0 0
+= The sick pass it on: town
+
+# How do oil and water part?
+
+sketch
+part mix blue
+cells: m = u^3 - u - 1.2 lap(u), u' = lap(m), start u = .3 noise(x / 1.5, y / 1.5), x -60 to 60, y -36 to 36, grid 120, pace 25, range -1 to 1, from blue over cream to gold
+put mix at 0 0
+= Like gathers with like: mix
+
+# Why does a drum ring in fixed shapes?
+
+sketch
+knob rate 2 to 14 at 4.4 then 10.1 "Shaking"
+part drum gold
+cells: u'' = 260 lap(u) - .8 u' + 60 sin(run(rate)) exp(-((x - 6)^2 + (y - 3)^2) / 8), hold u = 0 where r > 25.5, edge shut, round 26, from blue over cream to coral
+put drum at 0 0
+= Only some notes stand still: drum
+
+# How does a forest fire spread with the wind?
+
+sketch
+part wood leaf
+cells: s next = s == 1 ? 2 : s == 0 && luck < .48 side(hot) + .3 left(hot) ? 1 : s, hot next = s == 1, start s = hypot(x + 30, y) < 2 ? 1 : rand(col, row) < .12 ? 3 : 0, start hot = hypot(x + 30, y) < 2, x -45 to 45, y -28 to 28, grid 120, every .045, heat = s == 1 || hot ? .667 : s == 0 ? 0 : s == 2 ? 1 : .333, range 0 to 1, from leaf over cream over coral to ink, edge shut
+put wood at 0 0
+= The fire eats what stands beside it: wood
+
+# How does smoke drift?
+
+sketch
+part air grey
+cells: u' = 1.2 lap(u) + flow(u, 9 + 3 sin(y / 5), 4 sin(x / 7 - 2 t)), hold u = 1 where hypot(x + 38, y) < 2, x -46 to 46, y -24 to 24, from white over cream to ink, range 0 to 1, edge open
+put air at 0 0
+= The wind carries it, and it thins: air

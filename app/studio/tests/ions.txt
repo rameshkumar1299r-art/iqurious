@@ -1,0 +1,36 @@
+# Making chlorine | permanganate and acid
+atoms 2KMnO4 + 16HCl -> 2KCl + 2MnCl2 + 8H2O + 5Cl2
+
+# Rust-free cell | charge balances too
+balance Fe2+ + MnO4- + H+ -> Fe3+ + Mn2+ + H2O
+- charge is the same on both sides
+
+# Burning hydrogen | every atom kept
+atoms 2H2 + O2 -> 2H2O
+
+# Burning propane | every atom kept
+atoms C3H8 + 5O2 -> 3CO2 + 4H2O
+
+# Not balanced yet | oxygen is lost
+atoms H2 + O2 -> H2O
+
+# Copper and acid | real numbers
+atoms 3Cu + 8HNO3 -> 3Cu(NO3)2 + 2NO + 4H2O
+
+# Salts and ions | whole ions kept apart
+molecule CaCO3, NaOH, Na2SO4
+
+# Ions | right number of oxygens
+molecule MnO4^-, SO4^2-, NH4^+
+
+# Acids | double bonds shown
+molecule H2SO4, HNO3, H3PO4
+
+# Fuels | zigzag chains
+molecule C3H8, C4H10, C8H18
+
+# Dichromate and more | two centres share an oxygen
+molecule K2Cr2O7, Mg(OH)2, SO3
+
+# Everyday ones | unchanged
+molecule H2O, CO2, C2H6O

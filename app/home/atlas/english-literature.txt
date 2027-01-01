@@ -1,0 +1,219 @@
+field: english-literature
+name: English literature
+group: Humanities
+about: Read closely what English has made, and say how it works.
+near: world-literature, creative-writing, linguistics, theatre, history, film-studies, cultural-studies
+
+## First steps | what a school leaver needs
+@ reading-poetry | Reading poetry | Hear a poem's form and explain what it does.
+topics: voice; image; metre; sound; stanza forms; ambiguity; close reading essays
+hours: 80
+* The Norton Anthology of Poetry | Margaret Ferguson, Mary Jo Salter, Jon Stallworthy (eds.) | 5th ed., 2005 | main | MIT 21L.004 | https://ocw.mit.edu/courses/21l-004-reading-poetry-spring-2018/pages/readings/
+* How to Read a Poem | Terry Eagleton | 2007 | easier | |
+* The Ode Less Travelled | Stephen Fry | 2005 | problems | |
+
+@ reading-fiction | Reading fiction | Analyse who tells a story, how, and why it matters.
+topics: narrator; point of view; plot; character; time; setting; irony
+hours: 90
+* How Fiction Works | James Wood | 2008 | main | |
+* Frankenstein | Mary Shelley | | classic | MIT 21L.003 | https://ocw.mit.edu/courses/21l-003-introduction-to-fiction-fall-2003/pages/readings/
+* Northanger Abbey | Jane Austen | | classic | MIT 21L.003 | https://ocw.mit.edu/courses/21l-003-introduction-to-fiction-fall-2003/pages/readings/
+* The Awakening | Kate Chopin | | classic | MIT 21L.003 | https://ocw.mit.edu/courses/21l-003-introduction-to-fiction-fall-2003/pages/readings/
+
+@ reading-drama | Reading drama | Read a script as something to be staged.
+topics: dialogue; dramatic structure; genre; stage space; performance; audience
+hours: 80
+* The Wadsworth Anthology of Drama, Brief Edition | W. B. Worthen (ed.) | 6th ed., 2010 | main | MIT 21L.005 | https://ocw.mit.edu/courses/21l-005-introduction-to-drama-fall-2016/pages/readings/
+* The Semiotics of Theatre and Drama | Keir Elam | 2nd ed., 2002 | next | MIT 21L.005 | https://ocw.mit.edu/courses/21l-005-introduction-to-drama-fall-2016/pages/readings/
+
+## Foundations | first year
+@ criticism | Critical writing | Build an essay that argues from the words on the page.
+needs: reading-poetry, reading-fiction
+topics: thesis; evidence; quotation; context; secondary sources; revision
+hours: 60
+* How to Read Literature | Terry Eagleton | 2013 | main | |
+* A Glossary of Literary Terms | M. H. Abrams, Geoffrey Galt Harpham | | next | |
+* The Elements of Style | William Strunk Jr., E. B. White | | easier | MIT 21L.004 | https://ocw.mit.edu/courses/21l-004-reading-poetry-spring-2009/pages/readings/
+
+@ classical-background | Classical and biblical roots | Recognise the stories later writers keep reusing.
+topics: Homer; Greek tragedy; Virgil; Ovid; Genesis; the Gospels; Augustine
+hours: 110
+* The Odyssey | Homer, trans. Emily Wilson | 2017 | main | |
+* Metamorphoses | Ovid | | classic | |
+* The Bible: Authorized King James Version with Apocrypha | Robert Carroll, Stephen Prickett (eds.) | 1997 | next | |
+
+@ old-english | Old English | Read Anglo-Saxon verse in the original.
+needs: reading-poetry
+topics: pronunciation; grammar; riddles; elegies; Beowulf; manuscripts
+hours: 150
+* A Guide to Old English | Bruce Mitchell, Fred C. Robinson | 8th ed., 2011 | main | MIT 21L.601 | https://ocw.mit.edu/courses/21l-601j-old-english-and-beowulf-spring-2023/pages/readings/
+* Beowulf | trans. Seamus Heaney | 2001 | easier | MIT 21L.601 | https://ocw.mit.edu/courses/21l-601j-old-english-and-beowulf-spring-2023/pages/readings/
+* Introduction to Old English | Peter S. Baker | | next | MIT 21L.601 | https://ocw.mit.edu/courses/21l-601j-old-english-and-beowulf-spring-2023/pages/readings/
+
+@ medieval | Middle English and Chaucer | Read Chaucer aloud and place him in his world.
+needs: reading-poetry
+topics: Middle English; Chaucer; romance; dream vision; Gawain poet; women's writing
+hours: 130
+* The Riverside Chaucer | Larry D. Benson (ed.) | 3rd ed., 1987 | main | |
+* Troilus and Criseyde | Geoffrey Chaucer, ed. Barry Windeatt | 1998 | classic | MIT 21L.460 | https://ocw.mit.edu/courses/21l-460-medieval-literature-dante-boccaccio-chaucer-spring-2005/pages/readings/
+* Sir Gawain and the Green Knight | trans. Simon Armitage | 2007 | easier | |
+
+## Periods | second year
+@ renaissance | Renaissance poetry and prose | Explain how Tudor and Stuart writers used form.
+needs: reading-poetry, classical-background
+topics: sonnet; Sidney; Spenser; Marlowe; Donne; travel and conquest
+hours: 120
+* The Norton Anthology of English Literature, Volume B | Stephen Greenblatt (general ed.) | | main | |
+* Dr. Faustus | Christopher Marlowe | | classic | MIT 21L.463 | https://ocw.mit.edu/courses/21l-463-renaissance-literature-fall-2008/pages/readings/
+* The Faerie Queene | Edmund Spenser | | next | |
+
+@ shakespeare | Shakespeare | Interpret the plays on page, stage and screen.
+needs: reading-drama
+topics: comedies; histories; tragedies; late plays; verse; texts and editing; performance
+hours: 140
+* The Norton Shakespeare | Stephen Greenblatt and others (eds.) | 3rd ed., 2016 | main | |
+* King Lear (Arden Third Series) | William Shakespeare, ed. R. A. Foakes | 1997 | classic | MIT 21L.009 | https://ocw.mit.edu/courses/21l-009-shakespeare-spring-2004/pages/readings/
+* The Tempest: A Case Study in Critical Controversy | William Shakespeare, ed. Gerald Graff, James Phelan | 2000 | next | MIT 21L.009 | https://ocw.mit.edu/courses/21l-009-shakespeare-spring-2004/pages/readings/
+* Shakespeare After All | Marjorie Garber | 2004 | easier | |
+
+@ milton | Milton and the seventeenth century | Read Paradise Lost and argue about its politics.
+needs: renaissance
+topics: Lycidas; Areopagitica; Paradise Lost; Samson; republicanism; theology
+hours: 100
+* Complete Poems and Major Prose | John Milton, ed. Merritt Y. Hughes | 1957 | main | Yale ENGL 220 | https://oyc.yale.edu/english/engl-220
+* Paradise Lost | John Milton, ed. Alastair Fowler | 2nd ed. | next | |
+
+@ eighteenth-century | Eighteenth century | Follow satire, sensibility and the self from Dryden to Blake.
+needs: reading-poetry, reading-fiction
+topics: satire; Pope; Swift; Johnson and Boswell; women poets; sensibility
+hours: 110
+* London Journal 1762-1763 | James Boswell, ed. Frederick A. Pottle | | classic | MIT 21L.470 | https://ocw.mit.edu/courses/21l-470-eighteenth-century-literature-versions-of-the-self-in-18th-c-britain-spring-2003/pages/readings/
+* The Norton Anthology of English Literature, Volume C | Stephen Greenblatt (general ed.) | | main | |
+* Songs of Innocence and of Experience | William Blake | | classic | MIT 21L.470 | https://ocw.mit.edu/courses/21l-470-eighteenth-century-literature-versions-of-the-self-in-18th-c-britain-spring-2003/pages/readings/
+
+@ novel | Rise of the English novel | Trace the novel from Defoe to George Eliot.
+needs: reading-fiction
+topics: realism; letters and memoir; courtship; Gothic; social problem; serial form
+hours: 130
+* The Rise of the Novel | Ian Watt | 1957 | main | |
+* Evelina | Frances Burney | | classic | MIT 21L.471 | https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/pages/readings/
+* Pride and Prejudice | Jane Austen | | classic | MIT 21L.471 | https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/pages/readings/
+* Adam Bede | George Eliot | | classic | MIT 21L.471 | https://ocw.mit.edu/courses/21l-471-major-english-novels-spring-2009/pages/readings/
+
+@ romantic | Romantic literature | Explain what Romantic writers meant by imagination and nature.
+needs: reading-poetry
+topics: Wordsworth; Coleridge; Byron; Shelley; Keats; Mary Shelley; revolution
+hours: 110
+* Complete Poems | John Keats, ed. Jack Stillinger | 1982 | main | MIT 21L.476 | https://ocw.mit.edu/courses/21l-476-romantic-poetry-spring-2005/pages/readings/
+* Frankenstein | Mary Shelley, ed. Marilyn Butler | 1998 | classic | MIT 21L.476 | https://ocw.mit.edu/courses/21l-476-romantic-poetry-spring-2005/pages/readings/
+* Selected Poems | Lord Byron | 2000 | next | MIT 21L.476 | https://ocw.mit.edu/courses/21l-476-romantic-poetry-spring-2005/pages/readings/
+* Romanticism: An Anthology | Duncan Wu (ed.) | | easier | |
+
+@ victorian | Victorian literature | Read poems and novels against industry, empire and doubt.
+needs: reading-fiction, reading-poetry
+topics: Dickens; Gaskell; Tennyson; Browning; social reform; science and faith; empire
+hours: 130
+* Bleak House | Charles Dickens | | main | MIT 21L.481 | https://ocw.mit.edu/courses/21l-481-victorian-literature-and-culture-spring-2003/pages/readings/
+* Selected Poems | Alfred Tennyson | | classic | MIT 21L.481 | https://ocw.mit.edu/courses/21l-481-victorian-literature-and-culture-spring-2003/pages/readings/
+* Mary Barton | Elizabeth Gaskell | | classic | MIT 21L.481 | https://ocw.mit.edu/courses/21l-481-victorian-literature-and-culture-spring-2003/pages/readings/
+* London Labour and the London Poor | Henry Mayhew | | next | MIT 21L.481 | https://ocw.mit.edu/courses/21l-481-victorian-literature-and-culture-spring-2003/pages/readings/
+
+@ modernism | Modernist fiction | Explain how novelists broke the old ways of telling.
+needs: novel
+topics: Hardy; Conrad; Ford; Joyce; Woolf; Forster; stream of consciousness
+hours: 110
+* A Portrait of the Artist as a Young Man | James Joyce | Viking Critical Library | main | MIT 21L.485 | https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/syllabus/
+* The Good Soldier | Ford Madox Ford | | classic | MIT 21L.485 | https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/syllabus/
+* Mrs Dalloway | Virginia Woolf | | classic | |
+* A Passage to India | E. M. Forster | | classic | MIT 21L.485 | https://ocw.mit.edu/courses/21l-485-modern-fiction-fall-2015/pages/syllabus/
+
+@ modern-poetry | Modern poetry | Read Yeats, Eliot and their heirs with confidence.
+needs: reading-poetry
+topics: Frost; Yeats; Pound; Eliot; Stevens; Moore; Bishop; Auden
+hours: 110
+* The Norton Anthology of Modern and Contemporary Poetry, Volume 1 | Jahan Ramazani, Richard Ellmann, Robert O'Clair (eds.) | | main | Yale ENGL 310 | https://oyc.yale.edu/english/engl-310
+* The Waste Land | T. S. Eliot | | classic | MIT 21L.002 | https://ocw.mit.edu/courses/21l-002-foundations-of-western-culture-the-making-of-the-modern-world-spring-2010/pages/readings/
+* The Complete Poems 1927-1979 | Elizabeth Bishop | 1983 | next | Yale ENGL 310 | https://oyc.yale.edu/english/engl-310
+
+@ modern-drama | Modern drama | Trace theatre from Ibsen to Churchill.
+needs: reading-drama
+topics: naturalism; Shaw; Brecht; Beckett; Pinter; Churchill; political theatre
+hours: 90
+* Theory of the Modern Drama | Peter Szondi | 1987 | main | |
+* Happy Days | Samuel Beckett | | classic | MIT 21L.486 | https://ocw.mit.edu/courses/21l-486-modern-drama-spring-2006/pages/readings/
+* Copenhagen | Michael Frayn | | classic | MIT 21L.486 | https://ocw.mit.edu/courses/21l-486-modern-drama-spring-2006/pages/readings/
+* M. Butterfly | David Henry Hwang | | classic | MIT 21L.486 | https://ocw.mit.edu/courses/21l-486-modern-drama-spring-2006/pages/readings/
+
+## Traditions | third year
+@ american-early | American literature | Trace American writing from settlement to the Civil War and beyond.
+needs: reading-fiction
+topics: Puritan writing; slave narrative; Emerson; Hawthorne; Melville; Whitman; Dickinson
+hours: 130
+* The Norton Anthology of American Literature, Shorter Edition | Nina Baym and others (eds.) | 7th ed. | main | MIT 21L.006 | https://ocw.mit.edu/courses/21l-006-american-literature-spring-2013/pages/readings/
+* Moby-Dick | Herman Melville | | classic | |
+
+@ american-modern | American fiction 1920-1960 | Compare Fitzgerald, Hemingway and Faulkner.
+needs: american-early
+topics: the lost generation; style; the South; race; narrative experiment
+hours: 100
+* The Sound and the Fury | William Faulkner | | main | Yale AMST 246 | https://oyc.yale.edu/american-studies/amst-246
+* The Great Gatsby | F. Scott Fitzgerald | | classic | Yale AMST 246 | https://oyc.yale.edu/american-studies/amst-246
+* In Our Time | Ernest Hemingway | | classic | Yale AMST 246 | https://oyc.yale.edu/american-studies/amst-246
+
+@ contemporary | Fiction since 1945 | Judge recent novels before the verdict is in.
+needs: modernism
+topics: postwar realism; postmodernism; memory; identity; history
+hours: 110
+* Lolita | Vladimir Nabokov | | classic | Yale ENGL 291 | https://oyc.yale.edu/english/engl-291
+* The Bluest Eye | Toni Morrison | | main | Yale ENGL 291 | https://oyc.yale.edu/english/engl-291
+* The Crying of Lot 49 | Thomas Pynchon | | classic | Yale ENGL 291 | https://oyc.yale.edu/english/engl-291
+* Housekeeping | Marilynne Robinson | | next | Yale ENGL 291 | https://oyc.yale.edu/english/engl-291
+
+@ postcolonial | Postcolonial literature | Read English writing from Africa, Asia and the Caribbean.
+needs: reading-fiction
+topics: empire; language choice; Achebe; Rushdie; Rhys; diaspora; nation
+hours: 110
+* The Empire Writes Back | Bill Ashcroft, Gareth Griffiths, Helen Tiffin | 1989 | main | |
+* Things Fall Apart | Chinua Achebe | 1958 | classic | |
+* Midnight's Children | Salman Rushdie | 1981 | classic | |
+* Wide Sargasso Sea | Jean Rhys | 1966 | easier | |
+
+@ gender-writing | Women's writing | Show how gender shaped who wrote and how.
+needs: criticism
+topics: authorship; the canon; domesticity; Woolf; feminist criticism; race
+hours: 80
+* The Norton Anthology of Literature by Women | Sandra M. Gilbert, Susan Gubar (eds.) | | main | |
+* A Room of One's Own | Virginia Woolf | | classic | |
+* The Madwoman in the Attic | Sandra M. Gilbert, Susan Gubar | 1979 | next | |
+
+## Advanced | final year and masters
+@ theory | Literary theory | Use and question the main theories of reading.
+needs: criticism
+topics: formalism; structuralism; deconstruction; psychoanalysis; Marxism; feminism; postcolonial theory
+hours: 130
+* The Critical Tradition | David H. Richter (ed.) | 3rd ed., 2006 | main | Yale ENGL 300 | https://oyc.yale.edu/english/engl-300
+* Literary Theory: An Introduction | Terry Eagleton | | easier | |
+* On Deconstruction | Jonathan Culler | | next | MIT 21L.451 | https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/pages/readings/
+* Writing and Difference | Jacques Derrida | | classic | MIT 21L.451 | https://ocw.mit.edu/courses/21l-451-introduction-to-literary-theory-fall-2014/pages/readings/
+
+@ book-history | Book history and editing | Explain how a text reached its readers and edit one.
+needs: criticism
+topics: manuscripts; printing; copy text; variants; publishing; reading habits
+hours: 90
+* A New Introduction to Bibliography | Philip Gaskell | 1972 | main | |
+* The Book History Reader | David Finkelstein, Alistair McCleery (eds.) | | next | |
+
+@ literary-history | Literary history and the canon | Question how periods and canons get made.
+needs: theory
+topics: periodisation; canon; reception; world English; digital methods
+hours: 80
+* Mimesis | Erich Auerbach, trans. Willard R. Trask | 1953 | main | |
+* Distant Reading | Franco Moretti | 2013 | next | |
+
+## Research | dissertation and doctoral start
+@ research | Research in literature | Find an open question and argue a long original answer.
+needs: theory, book-history
+topics: question; bibliography; archives; argument; chapter design; publishing
+hours: 300
+* The MLA Handbook | Modern Language Association | 9th ed., 2021 | main | |
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams | 4th ed., 2016 | next | |

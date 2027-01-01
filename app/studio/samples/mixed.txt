@@ -1,0 +1,20 @@
+# The pendulum
+A pendulum is a weight that hangs from a fixed point and swings freely. When it is pulled aside, gravity pulls it back toward the middle. The time for one full swing is called the period. Surprisingly, the period does not depend on the weight. For small swings, T = 2 pi sqrt(L/g). A longer pendulum therefore swings more slowly.
+
+# Slope of a curve
+Consider the curve y = x^2 from -2 to 3. At any point the curve has a tangent line. The tangent at x = 1 has slope 2. The derivative of x^2 is 2x. Where the slope is zero, the curve reaches its minimum.
+
+# Supply and demand
+The demand curve shows how much people will buy at each price. As the price rises, the quantity demanded falls. When demand increases, sellers can charge more, so the price climbs. Prices act as signals.
+
+# The First World War
+In 1914, war broke out in Europe. In 1916, the Battle of the Somme began. In 1917, the United States entered the war. In 1918, the armistice was signed. More than 16 million people died. The old empires collapsed, so new nations appeared.
+
+# Cells
+Animal cells contain a nucleus, mitochondria, ribosomes and a membrane. The nucleus holds the genetic instructions. Plants make their own food, whereas animals eat other living things. About 60 percent of the human body is water.
+
+# Burning hydrogen
+Hydrogen burns in oxygen to make water: 2H2 + O2 -> 2H2O. No atoms are lost in the reaction. The activation energy is the energy needed to start the reaction. A catalyst lowers this barrier.
+
+# On habits
+Habits are quiet. We do not notice them until they are strong. If you repeat an action every day, it becomes automatic. The world population grew from 1.6 billion in 1900 to 6.1 billion in 2000. One in ten people is left-handed.

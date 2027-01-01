@@ -1,0 +1,28 @@
+# Improper integral
+improper integral
+
+# Graph y=1/x from 1 to 6
+graph y=1/x from 1 to 6
++ area 1 to 6
+
+# Area under x^2
+graph y=x^2 from -1 to 3
++ area 0 to 2
+
+# singular matrix
+singular matrix
+
+# quadratic formula
+quadratic formula
+
+# er diagram
+er diagram
+
+# p vs np
+p vs np
+
+# greens theorem
+greens theorem
+
+# free body diagram of a box on a table
+free body diagram of a box on a table

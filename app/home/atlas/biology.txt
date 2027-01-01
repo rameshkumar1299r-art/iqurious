@@ -1,0 +1,212 @@
+field: biology
+name: Biology
+group: Natural sciences
+about: Understand how living things work, reproduce and change.
+near: biochemistry, chemistry, ecology, neuroscience, medicine
+
+## School biology | the groundwork
+
+@ school-biology | School Biology | Describe cells, inheritance, bodies and ecosystems.
+topics: cells; inheritance; human body; plants; evolution; ecosystems
+hours: 150
+* Biology 2e (OpenStax) | Mary Ann Clark, Matthew Douglas, Jung Choi | 2018 | free |  | https://openstax.org/details/books/biology-2e
+* Campbell Biology | Lisa Urry, Michael Cain, Steven Wasserman and others | 12th ed. | main |  | 
+
+## First year | the whole of life in outline
+
+@ general-biology | General Biology | Connect molecules, cells, organisms and populations.
+needs: school-biology, chemistry/general-chemistry
+topics: biomolecules; cells; metabolism; inheritance; evolution; diversity
+hours: 200
+* Life: The Science of Biology | David Sadava, David Hillis and others | 11th ed. | main | MIT 7.016 | https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/pages/syllabus/
+* Campbell Biology | Lisa Urry, Michael Cain, Steven Wasserman and others | 12th ed. | easier |  | 
+* Biological Science | Scott Freeman and others |  | next | MIT 7.012 | https://ocw.mit.edu/courses/7-012-introduction-to-biology-fall-2004/pages/syllabus/
+* Biology 2e (OpenStax) | Mary Ann Clark, Matthew Douglas, Jung Choi | 2018 | free |  | https://openstax.org/details/books/biology-2e
+
+@ lab-methods | Laboratory Methods | Run core experiments and keep trustworthy records.
+needs: general-biology
+topics: microscopy; solutions and buffers; electrophoresis; PCR and cloning; controls
+hours: 80
+* Principles and Techniques of Biochemistry and Molecular Biology | Keith Wilson, John Walker |  | main |  | 
+* Molecular Cloning: A Laboratory Manual | Michael Green, Joseph Sambrook | 4th ed., 2012 | next |  | 
+
+@ biostatistics | Biological Data | Design a study and test what the data show.
+needs: general-biology
+topics: study design; distributions; estimation; hypothesis tests; regression
+hours: 100
+* The Analysis of Biological Data | Michael Whitlock, Dolph Schluter |  | main |  | 
+* Biometry | Robert Sokal, F. James Rohlf |  | next |  | 
+
+## Core biology | cells, genes and evolution
+
+@ cell-biology | Cell Biology | Explain how cells are built, signal and divide.
+needs: general-biology, chemistry/general-chemistry
+topics: membranes; organelles; protein traffic; cytoskeleton; signalling; cell cycle
+hours: 170
+* Essential Cell Biology | Bruce Alberts and others | 5th ed. | main | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+* Molecular Biology of the Cell | Bruce Alberts and others | 7th ed. | next | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+* Molecular Cell Biology | Harvey Lodish and others |  | next | MIT HST.035 | https://ocw.mit.edu/courses/hst-035-principle-and-practice-of-human-pathology-spring-2003/pages/syllabus/
+
+@ genetics | Genetics | Predict inheritance and map genes.
+needs: general-biology
+topics: Mendelian ratios; linkage; mutation; bacterial genetics; gene regulation; quantitative traits
+hours: 140
+* An Introduction to Genetic Analysis | Anthony Griffiths and others |  | main | MIT 7.03 | https://ocw.mit.edu/courses/7-03-genetics-fall-2004/pages/syllabus/
+* Genetics: From Genes to Genomes | Leland Hartwell, Michael Goldberg, Janice Fischer |  | easier |  | 
+
+@ molecular-biology | Molecular Biology | Follow information from DNA to RNA to protein.
+needs: genetics, cell-biology
+topics: DNA structure; replication; repair; transcription; translation; regulation
+hours: 150
+* Molecular Biology of the Gene | James Watson, Tania Baker and others | 7th ed., 2013 | main | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+* Lewin's Genes | Jocelyn Krebs, Elliott Goldstein, Stephen Kilpatrick |  | next |  | 
+
+@ evolution | Evolution | Explain adaptation and the history of life.
+needs: genetics
+topics: natural selection; drift; speciation; phylogeny; life histories
+hours: 100
+* Evolution: An Introduction | Stephen Stearns, Rolf Hoekstra | 2nd ed., 2005 | main | Yale EEB 122 | https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122
+* Evolution | Douglas Futuyma, Mark Kirkpatrick | 4th ed. | next |  | 
+* On the Origin of Species | Charles Darwin | 1859 | classic |  | 
+
+@ microbiology | Microbiology | Describe bacteria, archaea and their metabolism.
+needs: cell-biology
+topics: structure; growth; metabolism; microbial genetics; microbes and disease
+hours: 130
+* Brock Biology of Microorganisms | Michael Madigan, John Martinko and others |  | main | MIT 20.106J | https://ocw.mit.edu/courses/20-106j-systems-microbiology-fall-2006/pages/syllabus/
+* Prescott's Microbiology | Joanne Willey, Kathleen Sandman, Dorothy Wood |  | easier |  | 
+
+@ physiology | Animal Physiology | Explain how organs keep an animal alive.
+needs: cell-biology, physics/thermodynamics
+topics: nerves and muscle; circulation; breathing; water balance; hormones; temperature
+hours: 140
+* Animal Physiology | Richard Hill, Gordon Wyse, Margaret Anderson |  | main |  | 
+* Eckert Animal Physiology | David Randall, Warren Burggren, Kathleen French |  | next |  | 
+
+@ plant-biology | Plant Biology | Describe plant form, life cycles and diversity.
+needs: general-biology
+topics: cells and tissues; roots, stems and leaves; reproduction; life cycles; diversity
+hours: 100
+* Biology of Plants | Ray Evert, Susan Eichhorn | 8th ed. | main |  | 
+* Campbell Biology | Lisa Urry, Michael Cain, Steven Wasserman and others | 12th ed. | easier |  | 
+
+@ zoology | Animal Diversity | Recognise the major animal groups and their body plans.
+needs: general-biology
+topics: body plans; invertebrate phyla; vertebrates; development patterns; classification
+hours: 110
+* Integrated Principles of Zoology | Cleveland Hickman and others |  | main |  | 
+* Invertebrates | Richard Brusca, Wendy Moore, Stephen Shuster |  | next |  | 
+* Vertebrate Life | F. Harvey Pough, Christine Janis |  | next |  | 
+
+@ ecology-intro | Ecology | Explain how populations and communities change.
+needs: general-biology
+topics: environment; populations; competition; predation; communities; ecosystems
+hours: 100
+* Elements of Ecology | Thomas Smith, Robert Leo Smith |  | main |  | 
+* Ecology: From Individuals to Ecosystems | Michael Begon, Colin Townsend, John Harper |  | next |  | 
+
+## Advanced topics | third and fourth year
+
+@ developmental | Developmental Biology | Explain how one cell becomes a body.
+needs: molecular-biology
+topics: fertilisation; axis formation; cell fate; morphogenesis; stem cells
+hours: 130
+* Developmental Biology | Scott Gilbert, Michael Barresi |  | main | MIT 7.22 | https://ocw.mit.edu/courses/7-22-developmental-biology-fall-2005/pages/syllabus/
+* Principles of Development | Lewis Wolpert, Cheryll Tickle, Alfonso Martinez Arias |  | easier |  | 
+
+@ immunology | Immunology | Explain how the body recognises and fights invaders.
+needs: cell-biology, molecular-biology
+topics: innate immunity; antibodies; T cells; antigen presentation; vaccines; autoimmunity
+hours: 130
+* Janeway's Immunobiology | Kenneth Murphy, Casey Weaver | 10th ed., 2022 | main | NC State VET 911 | https://www.lib.ncsu.edu/node/56186
+* The Immune System | Peter Parham | 5th ed., 2021 | easier | NC State VET 911 | https://www.lib.ncsu.edu/node/56186
+* Cellular and Molecular Immunology | Abul Abbas, Andrew Lichtman, Shiv Pillai | 10th ed., 2022 | next | MIT HST.176 | https://ocw.mit.edu/courses/hst-176-cellular-and-molecular-immunology-fall-2005/pages/syllabus/
+
+@ virology | Virology | Describe how viruses replicate and cause disease.
+needs: molecular-biology, microbiology
+topics: virus structure; entry; genome replication; assembly; pathogenesis; antivirals
+hours: 90
+* Principles of Virology | Jane Flint, Vincent Racaniello, Glenn Rall and others |  | main |  | 
+* Brock Biology of Microorganisms | Michael Madigan, John Martinko and others |  | easier | MIT 20.106J | https://ocw.mit.edu/courses/20-106j-systems-microbiology-fall-2006/pages/syllabus/
+
+@ neurobiology | Neurobiology | Explain how neurons signal and form circuits.
+needs: cell-biology
+topics: membrane potential; action potential; synapses; sensory systems; plasticity
+hours: 110
+* From Neuron to Brain | John Nicholls and others | 5th ed. | main | MIT 7.29J | https://ocw.mit.edu/courses/7-29j-cellular-neurobiology-spring-2012/pages/syllabus/
+* Animal Physiology | Richard Hill, Gordon Wyse, Margaret Anderson |  | easier |  | 
+
+@ plant-physiology | Plant Physiology | Explain photosynthesis, transport and plant hormones.
+needs: plant-biology, cell-biology
+topics: water transport; mineral nutrition; photosynthesis; hormones; responses to stress
+hours: 110
+* Plant Physiology and Development | Lincoln Taiz, Eduardo Zeiger, Ian Møller, Angus Murphy |  | main |  | 
+* Biology of Plants | Ray Evert, Susan Eichhorn | 8th ed. | easier |  | 
+
+@ animal-behaviour | Animal Behaviour | Explain behaviour by its causes and evolutionary payoffs.
+needs: evolution
+topics: foraging; signalling; mating systems; cooperation; social life
+hours: 80
+* An Introduction to Behavioural Ecology | Nicholas Davies, John Krebs, Stuart West |  | main | Yale EEB 122 | https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122
+* Animal Behavior | Dustin Rubenstein, John Alcock |  | easier |  | 
+* An Introduction to Behavioural Ecology | John Krebs, Nicholas Davies | 3rd ed., 1993 | classic | Yale EEB 122 | https://oyc.yale.edu/ecology-and-evolutionary-biology/eeb-122
+
+@ population-genetics | Population Genetics | Model how gene frequencies change.
+needs: genetics, evolution, mathematics/calculus, statistics/probability
+topics: Hardy-Weinberg; selection; drift; mutation; coalescent; molecular evolution
+hours: 110
+* Principles of Population Genetics | Daniel Hartl, Andrew Clark |  | main |  | 
+* Evolutionary Dynamics | Martin Nowak | 2006 | next | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+
+@ genomics | Genomics | Read, assemble and interpret whole genomes.
+needs: molecular-biology
+topics: sequencing; assembly; annotation; variation; functional genomics
+hours: 90
+* Genomes | T. A. Brown |  | main |  | 
+* Human Molecular Genetics | Tom Strachan, Andrew Read |  | next | MIT HST.161 | https://ocw.mit.edu/courses/hst-161-molecular-biology-and-genetics-in-modern-medicine-fall-2007/pages/syllabus/
+
+@ human-genetics | Human Genetics | Trace inherited disease to its molecular cause.
+needs: molecular-biology
+topics: pedigrees; mapping; variants; cancer genetics; genetic testing
+hours: 100
+* Human Molecular Genetics | Tom Strachan, Andrew Read |  | main | MIT HST.161 | https://ocw.mit.edu/courses/hst-161-molecular-biology-and-genetics-in-modern-medicine-fall-2007/pages/syllabus/
+* Genetics: From Genes to Genomes | Leland Hartwell, Michael Goldberg, Janice Fischer |  | easier |  | 
+
+@ cancer-biology | Cancer Biology | Explain how normal cells turn into tumours.
+needs: molecular-biology
+topics: oncogenes; tumour suppressors; cell cycle control; metastasis; therapy
+hours: 90
+* The Biology of Cancer | Robert Weinberg |  | main |  | 
+* Molecular Biology of the Cell | Bruce Alberts and others | 7th ed. | easier | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+
+@ structural-biology | Structural Biology | Relate protein shape to what it does.
+needs: molecular-biology, chemistry/organic-chemistry
+topics: protein folding; structural motifs; enzymes; X-ray crystallography; cryo-electron microscopy
+hours: 100
+* Protein Structure and Function | Gregory Petsko, Dagmar Ringe |  | main | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+* Introduction to Protein Structure | Carl Branden, John Tooze | 2nd ed., 1999 | easier |  | 
+
+## Quantitative and research | toward original work
+
+@ bioinformatics | Bioinformatics | Compare sequences and build trees with code.
+needs: molecular-biology, computer-science/programming, biostatistics
+topics: alignment; database search; hidden Markov models; phylogenetics; gene expression
+hours: 130
+* Understanding Bioinformatics | Marketa Zvelebil, Jeremy Baum | 2007 | main | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+* Bioinformatics Algorithms | Phillip Compeau, Pavel Pevzner |  | easier |  | 
+* Biological Sequence Analysis | Richard Durbin, Sean Eddy, Anders Krogh, Graeme Mitchison | 1998 | next | MIT 7.91J | https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/pages/syllabus/
+
+@ systems-biology | Systems Biology | Model gene and signalling circuits.
+needs: molecular-biology, mathematics/differential-equations
+topics: network motifs; feedback; oscillators; robustness; noise
+hours: 100
+* An Introduction to Systems Biology | Uri Alon |  | main | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/
+* Mathematical Models in Biology | Leah Edelstein-Keshet |  | easier |  | 
+
+@ mathematical-biology | Mathematical Biology | Use equations to model populations, disease and pattern.
+needs: ecology-intro, mathematics/differential-equations
+topics: population models; epidemics; reaction kinetics; diffusion; pattern formation
+hours: 130
+* Mathematical Models in Biology | Leah Edelstein-Keshet |  | main |  | 
+* Mathematical Biology | J. D. Murray | 3rd ed. | next |  | 
+* Evolutionary Dynamics | Martin Nowak | 2006 | next | MIT 8.591J | https://ocw.mit.edu/courses/8-591j-systems-biology-fall-2014/pages/syllabus/

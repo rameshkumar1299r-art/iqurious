@@ -1,0 +1,78 @@
+# How many sides does a Möbius strip have?
+
+sketch
+part strip
+surface: x = (24 + v cosd(u / 2)) cosd(u), y = (24 + v cosd(u / 2)) sind(u), z = v sind(u / 2), u 0 to 360, v -8 to 8, turn 20 + 12 t, tilt 32, heat = u / 360 in rainbow
+put strip at 0 0
+= One side, one edge: strip
+
+# What shape is a doughnut to a mathematician?
+
+sketch
+part ring
+surface: x = (22 + 9 cosd(v)) cosd(u), y = (22 + 9 cosd(v)) sind(u), z = 9 sind(v), u 0 to 360, v 0 to 360, turn 8 t, tilt 38, from coral over cream to blue
+put ring at 0 0
+= A circle carried round a circle: ring
+
+# Why does a seashell curl?
+
+sketch
+part shell
+surface: x = 1.09^(u / 30) (9 + 8.4 cosd(v)) cosd(u) / 4.2, y = 1.09^(u / 30) (9 + 8.4 cosd(v)) sind(u) / 4.2, z = 1.09^(u / 30) (8.4 sind(v) - 15) / 4.2, u -900 to 900, v 0 to 360, steps 80, turn 200 + 8 t, tilt 12, heat = .5 + .5 sind(6 u) from peach over cream to rust, plain
+put shell at 0 0
+= Each turn is the same shape, larger: shell
+
+# What does an electron cloud look like?
+
+sketch
+part cloud
+surface: x = 34 abs(3 cosd(v)^2 - 1) / 2 sind(v) cosd(u), y = 34 abs(3 cosd(v)^2 - 1) / 2 sind(v) sind(u), z = 34 abs(3 cosd(v)^2 - 1) / 2 cosd(v), u 0 to 360, v 0 to 180, steps 72, turn 14 t, tilt 18, heat = 3 cosd(v)^2 - 1 > 0 from blue to coral
+put cloud at 0 0
+= Two lobes and a belt: cloud
+
+# How does a star bend space?
+
+sketch
+part space
+surface: z = -260 / (11 + hypot(x, y)), round 40, tilt 30, turn 6 t, in ocean
+orb gold: r 5, z = -15
+orb blue: r 1.8, x = 24 cosd(60 t), y = 24 sind(60 t), z = -5.6
+put space at 0 0
+= Mass makes a well, and the planet rolls round it: space
+
+# What is a helicoid?
+
+sketch
+part ramp
+surface: x = 3 cosd(u), y = 3 sind(u), z = v, u 0 to 360, v -30 to 30, plain, tilt 24, turn 20 t, from grey to white
+surface: x = v cosd(u), y = v sind(u), z = u / 18, u -540 to 540, v 3 to 18, in science
+put ramp at 0 0
+= A ramp wound round a post: ramp
+
+# How is DNA put together?
+
+sketch
+part dna
+strand blue: x = 11 cosd(9 u), y = 11 sind(9 u), z = u, u -34 to 34, r 1.3, tilt 8, turn 30 t
+strand coral: x = 11 cosd(9 u + 150), y = 11 sind(9 u + 150), z = u, u -34 to 34, r 1.3
+strand gold: x = 11 cosd(9 k) (1 - u) + 11 cosd(9 k + 150) u, y = 11 sind(9 k) (1 - u) + 11 sind(9 k + 150) u, z = k, u 0 to 1, r .55, k -32 to 32 step 4
+put dna at 0 0
+= Two strands, joined by pairs: dna
+
+# What is a trefoil knot?
+
+sketch
+part knot
+strand violet: x = 9 (sind(u) + 2 sind(2 u)), y = 9 (cosd(u) - 2 cosd(2 u)), z = -9 sind(3 u), u 0 to 360, r 3.4, turn 16 t, tilt 60
+put knot at 0 0
+= One loop that cannot be untied: knot
+
+# How does a charge move in a magnetic field?
+
+sketch
+part field
+strand sky: x = u, y = 14 j, z = 11 k, u -42 to 42, r .35, j -1 to 1, k -1 to 1, tilt 22, turn 24
+strand coral: x = u / 12, y = 8 cosd(u), z = 8 sind(u), u -480 to 480, r .5
+orb coral: r 2.4, x = mod(200 t, 960) / 12 - 40, y = 8 cosd(mod(200 t, 960) - 480), z = 8 sind(mod(200 t, 960) - 480)
+put field at 0 0
+= It winds round the field lines: field

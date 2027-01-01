@@ -1,0 +1,19 @@
+# Money one
+stat $100 billion | increase in government purchases
+# Money two
+- Pay $5 now and $10 later, or $3 a week.
+"It cost $40."
+# Money three
+flow Save $5 -> Earn $1,000 -> Spend $20
+# Money four
+table Item | Cost; Tea | $2; Book | $15.50
+# Money five
+bars Tea $2; Book $15; Bag $40
+# Still maths
+- The line $y = 2x + 1$ has slope $2$ and meets $5$ and $x$.
+# Mixed
+- With $20 you can buy $x$ books, from $3 to $9.
+# Compared
+compare Rent $900, water $40 | Buy $1,200, no rent
+# Years
+timeline 1914 War; 1929 Crash costs $30 billion; 1945 Peace

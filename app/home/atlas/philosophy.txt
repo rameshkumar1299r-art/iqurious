@@ -1,0 +1,278 @@
+field: philosophy
+name: Philosophy
+group: Humanities
+about: Ask what is true, good and real, and argue for the answers.
+near: mathematics, linguistics, religious-studies, classics, history-of-science, theology
+
+## First steps | what a school leaver needs
+@ introduction | Introduction to philosophy | Spot an argument, state it fairly and test it.
+topics: what philosophy is; arguments and objections; knowledge; mind and self; free will; right and wrong
+hours: 90
+* The Problems of Philosophy | Bertrand Russell | 2nd ed., 2001 | main | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* What Does It All Mean? | Thomas Nagel | 1987 | easier | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* The Norton Introduction to Philosophy | Gideon Rosen, Alex Byrne, Joshua Cohen, Seana Shiffrin | 2nd ed., 2018 | next | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* Think | Simon Blackburn | 2001 | easier | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+
+@ critical-thinking | Critical thinking | Judge everyday reasoning and name its faults.
+topics: premises and conclusions; validity and strength; fallacies; evidence; thought experiments; writing an argument
+hours: 60
+* A Rulebook for Arguments | Anthony Weston | | main | |
+* The Philosopher's Toolkit | Julian Baggini, Peter S. Fosl | | next | |
+
+## Core tools | first year
+@ logic | Formal logic | Translate, prove and find countermodels in first-order logic.
+needs: introduction
+topics: validity; truth tables; natural deduction; quantifiers; identity; interpretations; soundness and completeness
+hours: 130
+* forall x: Cambridge | P. D. Magnus, Tim Button | | main | Cambridge Philosophy Tripos Part IA logic | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* The Logic Book | Merrie Bergmann, James Moor, Jack Nelson | 5th ed., 2008 | next | MIT 24.241 | https://ocw.mit.edu/courses/24-241-logic-i-fall-2009/pages/readings/
+* An Introduction to Formal Logic | Peter Smith | | easier | |
+* Logic | Wilfrid Hodges | 2nd ed., 2001 | easier | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+
+@ ethics | Ethics | Weigh the main theories of what we ought to do.
+needs: introduction
+topics: consequences; duty; virtue; moral relativism; applied cases; moral responsibility
+hours: 110
+* The Elements of Moral Philosophy | James Rachels, Stuart Rachels | | main | |
+* Being Good | Simon Blackburn | 2002 | easier | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* Utilitarianism | John Stuart Mill | | classic | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* Nicomachean Ethics | Aristotle, trans. Terence Irwin | 2000 | classic | Yale PHIL 181 | https://oyc.yale.edu/philosophy/phil-181
+* Disputed Moral Issues: A Reader | Mark Timmons (ed.) | 2006 | problems | MIT 24.02 | https://ocw.mit.edu/courses/24-02-moral-problems-and-the-good-life-fall-2008/pages/readings/
+
+@ epistemology | Epistemology | Say what knowledge needs and answer the sceptic.
+needs: introduction
+topics: justification; Gettier cases; scepticism; closure; contextualism; testimony; induction
+hours: 110
+* Epistemology: A Contemporary Introduction | Robert Audi | | main | |
+* Knowledge: A Very Short Introduction | Jennifer Nagel | 2014 | easier | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* Contemporary Debates in Epistemology | Matthias Steup, John Turri, Ernest Sosa (eds.) | 2nd ed., 2013 | next | MIT 24.211 | https://ocw.mit.edu/courses/24-211-theory-of-knowledge-spring-2014/pages/readings/
+* Knowledge: Readings in Contemporary Epistemology | Sven Bernecker, Fred Dretske (eds.) | 2000 | next | MIT 24.211 | https://ocw.mit.edu/courses/24-211-theory-of-knowledge-spring-2014/pages/readings/
+
+@ metaphysics | Metaphysics | Argue about identity, time, causation and what exists.
+needs: introduction, logic
+topics: existence; universals; persons over time; time; causation; possibility; free will
+hours: 120
+* Riddles of Existence | Earl Conee, Theodore Sider | 2014 | main | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* Metaphysics: A Contemporary Introduction | Michael J. Loux | | next | |
+* Free Will: An Introduction | Helen Beebee | 2013 | easier | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* Naming and Necessity | Saul A. Kripke | 1980 | classic | |
+
+@ ancient | Ancient philosophy | Read Plato and Aristotle closely and reconstruct their arguments.
+needs: introduction
+topics: Presocratics; Socrates; Plato on knowledge; the Republic; Aristotle on nature; Hellenistic schools
+hours: 130
+* Readings in Ancient Greek Philosophy from Thales to Aristotle | S. Marc Cohen, Patricia Curd, C. D. C. Reeve (eds.) | 1995 | main | MIT 24.200 | https://ocw.mit.edu/courses/24-200-ancient-philosophy-fall-2004/pages/readings/
+* Ancient Philosophy: A Very Short Introduction | Julia Annas | 2000 | easier | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* The Blackwell Guide to Ancient Philosophy | Christopher Shields (ed.) | 2003 | next | MIT 24.200 | https://ocw.mit.edu/courses/24-200-ancient-philosophy-fall-2004/pages/readings/
+* Republic | Plato, trans. G. M. A. Grube, C. D. C. Reeve | 1992 | classic | Yale PHIL 181 | https://oyc.yale.edu/philosophy/phil-181
+
+@ early-modern | Early modern philosophy | Trace the quarrel over reason and experience from Descartes to Hume.
+needs: introduction
+topics: Descartes; Elisabeth and Cavendish; Spinoza; Leibniz; Locke; Berkeley; Hume
+hours: 130
+* Discourse on Method and Meditations on First Philosophy | René Descartes, trans. Donald A. Cress | 4th ed., 1999 | main | MIT 24.01 | https://ocw.mit.edu/courses/24-01-classics-of-western-philosophy-spring-2016/pages/readings/
+* An Enquiry Concerning Human Understanding | David Hume | 2nd Hackett ed., 2012 | classic | MIT 24.01 | https://ocw.mit.edu/courses/24-01-classics-of-western-philosophy-spring-2016/pages/readings/
+* Three Dialogues Between Hylas and Philonous | George Berkeley | | classic | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* Women Philosophers of the Early Modern Period | Margaret Atherton (ed.) | | next | MIT 24.01 | https://ocw.mit.edu/courses/24-01-classics-of-western-philosophy-spring-2016/pages/readings/
+
+## Branches | second year
+@ mind | Philosophy of mind | Set out and test the main accounts of what a mind is.
+needs: introduction
+topics: dualism; behaviourism; identity theory; functionalism; machine thought; intentionality; consciousness
+hours: 110
+* Philosophy of Mind: Classical and Contemporary Readings | David J. Chalmers (ed.) | 2002 | main | MIT 24.09 | https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/readings/
+* Mind: A Brief Introduction | John R. Searle | 2005 | easier | MIT 24.09 | https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/readings/
+* The Mechanical Mind | Tim Crane | 3rd ed., 2015 | next | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* The Concept of Mind | Gilbert Ryle | 1949 | classic | MIT 24.09 | https://ocw.mit.edu/courses/24-09-minds-and-machines-fall-2011/pages/readings/
+
+@ language | Philosophy of language | Explain how words refer and sentences mean.
+needs: logic
+topics: sense and reference; descriptions; names; meaning and use; speech acts; implicature
+hours: 110
+* Philosophy of Language: A Contemporary Introduction | William G. Lycan | 2nd ed., 2008 | main | MIT 24.251 | https://ocw.mit.edu/courses/24-251-introduction-to-philosophy-of-language-fall-2011/pages/syllabus/
+* The Philosophy of Language | A. P. Martinich (ed.) | 5th ed., 2006 | next | MIT 24.251 | https://ocw.mit.edu/courses/24-251-introduction-to-philosophy-of-language-fall-2011/pages/syllabus/
+* An Introduction to the Philosophy of Language | Michael Morris | 2007 | easier | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* How to Do Things with Words | J. L. Austin | | classic | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+
+@ science | Philosophy of science | Say what makes a theory scientific and why to trust it.
+needs: introduction
+topics: induction; falsification; confirmation; explanation; paradigms; realism; laws
+hours: 100
+* What Is This Thing Called Science? | Alan Chalmers | 4th ed., 2013 | main | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* Philosophy of Science | Alexander Bird | 2003 | next | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* The Structure of Scientific Revolutions | Thomas S. Kuhn | | classic | |
+
+@ political | Political philosophy | Argue about justice, liberty, authority and equality.
+needs: ethics
+topics: state of nature; social contract; liberty; justice as fairness; property; democracy; feminism
+hours: 120
+* An Introduction to Political Philosophy | Jonathan Wolff | 3rd ed., 2016 | main | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+* Leviathan | Thomas Hobbes | | classic | Yale PLSC 114 | https://oyc.yale.edu/political-science/plsc-114
+* Second Treatise of Government | John Locke | | classic | Yale PLSC 114 | https://oyc.yale.edu/political-science/plsc-114
+* Anarchy, State, and Utopia | Robert Nozick | | next | MIT 24.04J | https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/readings/
+* On Liberty | John Stuart Mill | | classic | MIT 24.04J | https://ocw.mit.edu/courses/24-04j-justice-spring-2012/pages/readings/
+
+@ medieval | Medieval philosophy | Follow the arguments on God, universals and the soul.
+needs: ancient
+topics: Augustine; Boethius; Anselm; Ibn Sina; Aquinas; Scotus; Ockham
+hours: 100
+* Medieval Philosophy: An Historical and Philosophical Introduction | John Marenbon | 2007 | main | |
+* Philosophy in the Middle Ages | Arthur Hyman, James J. Walsh, Thomas Williams (eds.) | | next | |
+* The Consolation of Philosophy | Boethius | | classic | Yale PHIL 181 | https://oyc.yale.edu/philosophy/phil-181
+
+@ aesthetics | Aesthetics | Defend a view on beauty, art and interpretation.
+needs: introduction
+topics: taste; definition of art; representation; expression; fiction; art and morality
+hours: 90
+* Philosophy of the Arts: An Introduction to Aesthetics | Gordon Graham | | main | |
+* Aesthetics and the Philosophy of Art: The Analytic Tradition | Peter Lamarque, Stein Haugom Olsen (eds.) | | next | |
+* Of the Standard of Taste | David Hume | | classic | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+
+## Great figures and traditions | third year
+@ kant | Kant | Reconstruct Kant's account of knowledge and duty.
+needs: early-modern, ethics
+topics: synthetic a priori; space and time; categories; transcendental idealism; the moral law; autonomy
+hours: 150
+* Grounding for the Metaphysics of Morals | Immanuel Kant, trans. James W. Ellington | 3rd ed. | main | MIT 24.01 | https://ocw.mit.edu/courses/24-01-classics-of-western-philosophy-spring-2016/pages/readings/
+* Critique of Pure Reason | Immanuel Kant, trans. Paul Guyer, Allen W. Wood | 1998 | classic | |
+* Kant's Transcendental Idealism | Henry E. Allison | 2nd ed., 2004 | next | |
+* Kant: A Very Short Introduction | Roger Scruton | | easier | |
+
+@ nineteenth-century | Nineteenth-century thought | Explain Hegel, Mill, Marx, Kierkegaard and Nietzsche against each other.
+needs: kant
+topics: German idealism; Hegel on history; Mill; Marx on labour; Kierkegaard; Nietzsche on morality
+hours: 130
+* German Philosophy 1760-1860: The Legacy of Idealism | Terry Pinkard | 2002 | main | |
+* The Marx-Engels Reader | Robert C. Tucker (ed.) | 2nd ed., 1978 | classic | MIT 24.01 | https://ocw.mit.edu/courses/24-01-classics-of-western-philosophy-fall-2025/pages/readings/
+* On the Genealogy of Morality | Friedrich Nietzsche | | classic | |
+* Phenomenology of Spirit | G. W. F. Hegel, trans. A. V. Miller | 1977 | next | |
+
+@ phenomenology | Phenomenology and existentialism | Describe experience from the inside as these thinkers do.
+needs: early-modern
+topics: Husserl; Heidegger; Sartre; Beauvoir; Merleau-Ponty; embodiment; authenticity
+hours: 130
+* Introduction to Phenomenology | Dermot Moran | 2000 | main | |
+* Being and Time | Martin Heidegger, trans. John Macquarrie, Edward Robinson | 1962 | classic | |
+* The Second Sex | Simone de Beauvoir | | classic | MIT 24.01 | https://ocw.mit.edu/courses/24-01-classics-of-western-philosophy-fall-2025/pages/readings/
+* At the Existentialist Café | Sarah Bakewell | 2016 | easier | |
+
+@ analytic-history | Rise of analytic thought | Read Frege, Russell and Wittgenstein in their own setting.
+needs: logic, language
+topics: logicism; on denoting; sense and reference; the Tractatus; logical positivism; ordinary language
+hours: 100
+* The Frege Reader | Michael Beaney (ed.) | 1997 | main | |
+* Tractatus Logico-Philosophicus | Ludwig Wittgenstein | | classic | |
+* Language, Truth and Logic | A. J. Ayer | | easier | |
+
+@ indian | Indian philosophy | Set out the Indian schools' views on self and knowledge.
+needs: introduction
+topics: Upanishads; Nyaya; Samkhya and Yoga; Buddhist no-self; Madhyamaka; Jain many-sidedness; Vedanta
+hours: 120
+* Classical Indian Philosophy: A History of Philosophy Without Any Gaps | Peter Adamson, Jonardon Ganeri | 2020 | main | |
+* An Introduction to Indian Philosophy | Satischandra Chatterjee, Dhirendramohan Datta | | easier | |
+* A Source Book in Indian Philosophy | Sarvepalli Radhakrishnan, Charles A. Moore (eds.) | 1957 | classic | |
+* Indian Philosophy: An Introduction to Hindu and Buddhist Thought | Richard King | | next | |
+
+@ chinese | Chinese philosophy | Compare Confucian, Mohist, Daoist and later Chinese arguments.
+needs: introduction
+topics: Confucius; Mozi; Mencius; Xunzi; Laozi and Zhuangzi; Han Feizi; Neo-Confucianism
+hours: 110
+* Readings in Classical Chinese Philosophy | Philip J. Ivanhoe, Bryan W. Van Norden (eds.) | 2nd ed. | main | |
+* Introduction to Classical Chinese Philosophy | Bryan W. Van Norden | 2011 | easier | |
+* A Source Book in Chinese Philosophy | Wing-tsit Chan | 1963 | classic | |
+* Disputers of the Tao | A. C. Graham | 1989 | next | |
+
+@ islamic | Islamic philosophy | Trace falsafa and its debate with theology.
+needs: ancient
+topics: translation movement; al-Kindi; al-Farabi; Ibn Sina; al-Ghazali; Ibn Rushd; later schools
+hours: 100
+* The Cambridge Companion to Arabic Philosophy | Peter Adamson, Richard C. Taylor (eds.) | 2005 | main | |
+* Philosophy in the Islamic World | Peter Adamson | 2016 | easier | |
+* Hayy Ibn Yaqzan | Ibn Tufayl | | classic | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+
+@ african | African philosophy | Weigh debates on personhood, tradition and method in African thought.
+needs: introduction, ethics
+topics: ethnophilosophy debate; personhood; communitarianism; language and translation; Ubuntu; decolonising
+hours: 80
+* Philosophy and an African Culture | Kwasi Wiredu | 1980 | main | |
+* African Philosophy: Myth and Reality | Paulin J. Hountondji | | classic | |
+* A Companion to African Philosophy | Kwasi Wiredu (ed.) | 2004 | next | |
+
+## Advanced | final year and masters
+@ metaethics | Metaethics | Ask whether moral claims can be true.
+needs: ethics, language
+topics: the open question; expressivism; error theory; realism; reasons; relativism
+hours: 100
+* The Moral Problem | Michael Smith | 1994 | main | MIT 24.230 | https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/readings/
+* Ethics: Inventing Right and Wrong | J. L. Mackie | 1977 | classic | MIT 24.230 | https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/readings/
+* Taking Morality Seriously | David Enoch | | next | MIT 24.230 | https://ocw.mit.edu/courses/24-230-meta-ethics-fall-2015/pages/readings/
+
+@ applied-ethics | Applied ethics | Take a real medical or social case and argue it through.
+needs: ethics
+topics: life and death; consent; enhancement; future people; poverty; animals; technology
+hours: 90
+* A Companion to Bioethics | Helga Kuhse, Peter Singer (eds.) | 2nd ed. | main | MIT 24.06J | https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/readings/
+* Practical Ethics | Peter Singer | | easier | |
+* Reasons and Persons | Derek Parfit | | next | MIT 24.06J | https://ocw.mit.edu/courses/24-06j-bioethics-spring-2009/pages/readings/
+
+@ law | Philosophy of law | Explain what law is and when it binds.
+needs: political
+topics: natural law; positivism; Hart and Dworkin; authority; punishment; rights
+hours: 90
+* Philosophy of Law | Joel Feinberg, Jules Coleman (eds.) | 8th ed., 2007 | main | MIT 24.235J | https://ocw.mit.edu/courses/24-235j-philosophy-of-law-spring-2012/pages/readings/
+* The Concept of Law | H. L. A. Hart | 2nd ed. | classic | MIT 24.235J | https://ocw.mit.edu/courses/24-235j-philosophy-of-law-spring-2012/pages/readings/
+* Law's Empire | Ronald Dworkin | 1986 | next | MIT 24.235J | https://ocw.mit.edu/courses/24-235j-philosophy-of-law-spring-2012/pages/readings/
+
+@ modal-logic | Modal logic | Reason formally about necessity, knowledge and obligation.
+needs: logic
+topics: possible worlds; K, T, S4, S5; completeness; canonical models; quantified modal logic; conditionals
+hours: 120
+* A New Introduction to Modal Logic | G. E. Hughes, M. J. Cresswell | 1996 | main | MIT 24.244 | https://ocw.mit.edu/courses/24-244-modal-logic-spring-2015/pages/readings/
+* An Introduction to Non-Classical Logic | Graham Priest | 2nd ed., 2008 | next | |
+* Logic for Philosophy | Theodore Sider | 2010 | easier | |
+
+@ mathematical-logic | Metalogic and computability | Prove completeness, compactness and Gödel's limits.
+needs: logic
+topics: completeness; compactness; Turing machines; undecidability; incompleteness; second-order logic
+hours: 150
+* Computability and Logic | George S. Boolos, John P. Burgess, Richard C. Jeffrey | 5th ed., 2007 | main | |
+* An Introduction to Gödel's Theorems | Peter Smith | | easier | |
+* A Mathematical Introduction to Logic | Herbert B. Enderton | 2nd ed., 2001 | next | |
+
+@ paradoxes | Paradox and infinity | Work through paradoxes and say which premise fails.
+needs: logic
+topics: the liar; sorites; infinite sizes; time travel; Newcomb's problem; incompleteness
+hours: 90
+* On the Brink of Paradox | Agustín Rayo | 2019 | main | MIT 24.118 | https://ocw.mit.edu/courses/24-118-paradox-and-infinity-spring-2019/pages/readings/
+* Paradoxes | R. M. Sainsbury | 3rd ed., 2009 | easier | Cambridge Philosophy preliminary reading | https://www.phil.cam.ac.uk/prosp-students/Reading_list_for_prospective_students
+
+@ decision | Decision and game theory | Model rational choice and test its axioms.
+needs: logic, statistics/inference
+topics: expected utility; Savage and Jeffrey; causal decision theory; games; bargaining; social choice
+hours: 110
+* Choices: An Introduction to Decision Theory | Michael D. Resnik | 1987 | main | MIT 24.222 | https://ocw.mit.edu/courses/24-222-decisions-games-and-rational-choice-spring-2008/pages/readings/
+* The Logic of Decision | Richard C. Jeffrey | 2nd ed., 1990 | next | MIT 24.222 | https://ocw.mit.edu/courses/24-222-decisions-games-and-rational-choice-spring-2008/pages/readings/
+* The Strategy of Conflict | Thomas C. Schelling | | classic | MIT 24.222 | https://ocw.mit.edu/courses/24-222-decisions-games-and-rational-choice-spring-2008/pages/readings/
+
+@ maths-philosophy | Philosophy of mathematics | Ask what numbers are and how proofs give knowledge.
+needs: logic, epistemology
+topics: Platonism; logicism; formalism; intuitionism; structuralism; indispensability
+hours: 90
+* Thinking about Mathematics | Stewart Shapiro | 2000 | main | |
+* Philosophy of Mathematics: Selected Readings | Paul Benacerraf, Hilary Putnam (eds.) | 2nd ed., 1983 | classic | |
+
+@ physics-philosophy | Philosophy of physics | Say what space, time and quantum theory tell us exists.
+needs: science
+topics: absolute space; relativity; measurement problem; nonlocality; many worlds; probability
+hours: 120
+* Quantum Mechanics and Experience | David Z. Albert | 1992 | main | MIT 24.111 | https://ocw.mit.edu/courses/24-111-philosophy-of-quantum-mechanics-spring-2005/pages/readings/
+* Quantum Non-Locality and Relativity | Tim Maudlin | 2002 | next | MIT 24.111 | https://ocw.mit.edu/courses/24-111-philosophy-of-quantum-mechanics-spring-2005/pages/readings/
+* The Structure and Interpretation of Quantum Mechanics | R. I. G. Hughes | 1989 | next | MIT 24.111 | https://ocw.mit.edu/courses/24-111-philosophy-of-quantum-mechanics-spring-2005/pages/readings/
+
+## Research | doctoral start
+@ research | Research methods | Pose a sharp question and write a publishable paper.
+needs: logic, epistemology
+topics: finding a gap; reading the literature; reconstructing arguments; counterexamples; revision; peer review
+hours: 200
+* Philosophical Devices | David Papineau | 2012 | main | |
+* The Philosophy of Philosophy | Timothy Williamson | 2007 | next | |

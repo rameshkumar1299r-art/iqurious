@@ -1,0 +1,123 @@
+field: urban-planning
+name: Urban Planning
+group: Social sciences
+about: Shape towns and regions so that people can live well in them.
+near: human-geography, public-policy, economics, architecture, civil-engineering
+
+## First steps | looking at cities
+@ intro | Introduction to cities | Describe how cities work and why planning exists.
+topics: urban history; land use; services; growth; public interest
+hours: 60
+* The Death and Life of Great American Cities | Jane Jacobs | 1961 | main | MIT 11.301J | https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/readings/
+* Cities of Tomorrow | Peter Hall |  | next | MIT 11.123 | https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/pages/readings/
+* Triumph of the City | Edward Glaeser | 2011 | easier | LSE GY457 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY457.htm
+
+@ history | Planning history and theory | Explain planning ideas and their critics.
+needs: intro
+topics: garden city; modernism; rational planning; advocacy; communicative planning; justice
+hours: 80
+* Readings in Planning Theory | Susan S. Fainstein, James DeFilippis |  | main | MIT 11.123 | https://ocw.mit.edu/courses/11-123-big-plans-and-mega-urban-landscapes-spring-2014/pages/readings/
+* Garden Cities of To-morrow | Ebenezer Howard | 1902 | classic | MIT 11.001J | https://ocw.mit.edu/courses/11-001j-introduction-to-urban-design-and-development-spring-2006/pages/readings/
+* The City in History | Lewis Mumford | 1961 | classic | MIT 11.489 | https://ocw.mit.edu/courses/11-489-the-growth-and-spatial-structure-of-cities-fall-2005/pages/readings/
+
+## Core tools | what every planner uses
+@ methods | Planning analysis | Forecast population, jobs and land need.
+needs: intro
+topics: census data; projections; economic base; surveys; mapping
+hours: 90
+* Research Methods in Urban and Regional Planning | Xinhao Wang, Rainer vom Hofe |  | main |  | 
+* Urban and Regional Planning Analysis | Richard E. Klosterman and others |  | next |  | 
+
+@ gis | GIS for planners | Map and analyse urban data.
+needs: methods
+topics: layers; suitability; network analysis; visualisation; remote sensing
+hours: 70
+* GIS Fundamentals | Paul Bolstad |  | main |  | 
+* Getting to Know ArcGIS Pro | Michael Law, Amy Collins |  | easier |  | 
+
+@ law | Planning law | Use zoning and permits lawfully.
+needs: intro
+topics: zoning; development control; compulsory purchase; property rights; appeals
+hours: 60
+* Town and Country Planning in the UK | Barry Cullingworth, Vincent Nadin and others |  | main |  | 
+* Land Use Planning and Development Regulation Law | Julian Conrad Juergensmeyer, Thomas E. Roberts |  | next |  | 
+
+@ land-use | Land use planning | Prepare a plan for a town or district.
+needs: methods, law
+topics: goals; land inventory; plan making; participation; implementation
+hours: 100
+* Urban Land Use Planning | Philip R. Berke, David R. Godschalk, Edward J. Kaiser |  | main |  | 
+* The Practice of Local Government Planning | Charles J. Hoch, Linda C. Dalton, Frank S. So |  | classic |  | 
+
+@ economics | Urban economics | Explain land prices and location.
+needs: intro, economics/microeconomics
+topics: rent; agglomeration; housing markets; externalities; local finance
+hours: 80
+* Urban Economics | Arthur O'Sullivan |  | main | LSE GY447 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY447.htm
+* Order without Design | Alain Bertaud | 2018 | next |  | 
+
+@ design | Urban design | Design streets and places at human scale.
+needs: intro
+topics: form and blocks; streets; public space; walkability; density
+hours: 90
+* Public Places Urban Spaces | Matthew Carmona |  | main |  | 
+* The Image of the City | Kevin Lynch | 1960 | classic | MIT 11.301J | https://ocw.mit.edu/courses/11-301j-introduction-to-urban-design-and-development-fall-2016/pages/readings/
+* Cities for People | Jan Gehl | 2010 | easier |  | 
+
+## Sectors | the systems of a city
+@ transport | Transport planning | Plan movement of people and goods.
+needs: methods
+topics: demand modelling; accessibility; public transport; cycling and walking; parking
+hours: 90
+* Modelling Transport | Juan de Dios Ortúzar, Luis G. Willumsen |  | main |  | 
+* The High Cost of Free Parking | Donald Shoup | 2005 | next | MIT 11.360 | https://ocw.mit.edu/courses/11-360-community-growth-and-land-use-planning-fall-2010/pages/readings/
+
+@ housing | Housing | Increase decent affordable homes.
+needs: economics
+topics: affordability; social housing; informal settlements; finance; supply rules
+hours: 60
+* Housing Economics and Public Policy | Tony O'Sullivan, Kenneth Gibb |  | main |  | 
+* Freedom to Build | John F. C. Turner, Robert Fichter | 1972 | classic |  | 
+
+@ environment | Environmental planning | Reduce harm and risk from development.
+needs: land-use
+topics: impact assessment; water; green space; hazards; climate adaptation
+hours: 70
+* Design with Nature | Ian L. McHarg | 1969 | classic |  | 
+* Introduction to Environmental Impact Assessment | John Glasson, Riki Therivel |  | main |  | 
+
+@ infrastructure | Services and infrastructure | Provide water, waste and energy.
+needs: land-use
+topics: water supply; sanitation; drainage; solid waste; financing
+hours: 60
+* Infrastructure Planning Handbook | Alvin S. Goodman, Makarand Hastak | 2006 | main |  | 
+* Water and Wastewater Engineering | Mackenzie L. Davis |  | next |  | 
+
+@ regional | Regional planning | Coordinate growth across many places.
+needs: economics
+topics: regional development; new towns; metropolitan government; rural links
+hours: 60
+* Urban and Regional Planning | Peter Hall, Mark Tewdwr-Jones |  | main | MIT 11.S943 | https://ocw.mit.edu/courses/11-s943-development-planning-and-implementation-the-dialectic-of-theory-and-practice-fall-2017/pages/readings/
+* The Regional City | Peter Calthorpe, William Fulton | 2001 | easier | MIT 11.001J | https://ocw.mit.edu/courses/11-001j-introduction-to-urban-design-and-development-spring-2006/pages/readings/
+
+@ indian-planning | Planning in India | Apply planning institutions and plans in Indian cities.
+needs: land-use
+topics: master plans; local bodies; 74th amendment; slums; urban missions
+hours: 60
+* Handbook of Urbanization in India | K. C. Sivaramakrishnan, Amitabh Kundu, B. N. Singh |  | main |  | 
+* Re-visioning Indian Cities | K. C. Sivaramakrishnan | 2011 | next |  | 
+
+## Research and practice | studio to thesis
+@ studio | Planning studio | Produce a plan with real stakeholders.
+needs: land-use, design, transport
+topics: site analysis; engagement; options; drawings; presentation
+hours: 180
+* The Urban Design Handbook | Urban Design Associates |  | main |  | 
+* Planning in the Face of Conflict | John Forester | 2013 | next |  | 
+
+@ research | Planning research | Study an urban problem rigorously.
+needs: history, methods
+topics: question; cases; data; analysis; writing
+hours: 300
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Making Social Science Matter | Bent Flyvbjerg | 2001 | next | LSE GY452 | https://www.lse.ac.uk/resources/calendar/courseGuides/GY/2026_GY452.htm

@@ -1,0 +1,170 @@
+field: finance
+name: Finance
+group: Business
+about: Decide how money is raised, invested and protected against risk.
+near: economics, accounting, actuarial-science, management, statistics
+
+## Foundations | before the first finance course
+@ personal-finance | Money basics | Budget, borrow and save sensibly.
+topics: budgeting; compound interest; loans; inflation; insurance; index funds; taxes on savings
+hours: 40
+* Personal Finance | Jack R. Kapoor, Les R. Dlabay, Robert J. Hughes |  | main |  | 
+* A Random Walk Down Wall Street | Burton G. Malkiel |  | easier | MIT 15.401 | https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/readings/
+* The Little Book of Common Sense Investing | John C. Bogle |  | easier |  | 
+
+@ accounting-basics | Reading accounts | Read a balance sheet and income statement.
+topics: assets and liabilities; double entry; income statement; balance sheet; cash flow statement; ratios
+hours: 70
+* Financial Accounting | Jerry J. Weygandt, Paul D. Kimmel, Donald E. Kieso |  | main |  | 
+* Accounting Made Simple | Mike Piper |  | easier |  | 
+
+@ quant-basics | Finance mathematics | Discount cash flows and summarise risk with numbers.
+topics: present value; annuities; yields; averages and variance; correlation; spreadsheets
+hours: 60
+* Mathematics for Finance | Marek Capiński, Tomasz Zastawniak |  | main |  | 
+* An Introduction to the Mathematics of Money | David Lovelock, Marilou Mendel, A. Larry Wright | 2007 | easier |  | 
+
+## Core | the standard first finance degree
+@ corporate-finance | Corporate finance | Value projects and choose how a firm is funded.
+needs: accounting-basics, quant-basics
+topics: net present value; risk and return; cost of capital; capital budgeting; capital structure; payout policy
+hours: 150
+* Principles of Corporate Finance | Richard A. Brealey, Stewart C. Myers, Franklin Allen |  | main | LSE FM210 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM210.htm
+* Corporate Finance | Jonathan Berk, Peter DeMarzo |  | next | LSE FM101 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM101.htm
+* Fundamentals of Corporate Finance | Stephen A. Ross, Randolph W. Westerfield, Bradford D. Jordan |  | easier |  | 
+
+@ investments | Investments | Build and judge portfolios of securities.
+needs: quant-basics, statistics/probability
+topics: diversification; mean-variance choice; CAPM; factor models; efficiency; bonds; performance measurement
+hours: 130
+* Investments | Zvi Bodie, Alex Kane, Alan J. Marcus |  | main | LSE FM310 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM310.htm
+* Modern Portfolio Theory and Investment Analysis | Edwin J. Elton, Martin J. Gruber, Stephen J. Brown, William N. Goetzmann |  | next | LSE FM406 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM406.htm
+* A Random Walk Down Wall Street | Burton G. Malkiel |  | easier | MIT 15.401 | https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/pages/readings/
+
+@ markets-institutions | Markets and institutions | Explain how banks, markets and regulators fit together.
+needs: accounting-basics, economics/macroeconomics
+topics: money markets; bond and stock markets; banks; central banks; insurers and funds; crises; regulation
+hours: 90
+* Financial Markets and Institutions | Frederic S. Mishkin, Stanley G. Eakins |  | main |  | 
+* The Economics of Money, Banking, and Financial Markets | Frederic S. Mishkin |  | next |  | 
+
+@ valuation | Valuation | Estimate what a business is worth and defend it.
+needs: corporate-finance
+topics: free cash flow; discount rates; terminal value; multiples; real options; forecasting; common mistakes
+hours: 100
+* Valuation: Measuring and Managing the Value of Companies | Tim Koller, Marc Goedhart, David Wessels |  | main |  | 
+* Investment Valuation | Aswath Damodaran |  | next |  | 
+* The Little Book of Valuation | Aswath Damodaran | 2011 | easier |  | 
+
+@ statements-analysis | Financial statement analysis | Judge a company's health from its reports.
+needs: accounting-basics, corporate-finance
+topics: profitability; liquidity and solvency; earnings quality; forecasting statements; credit analysis
+hours: 90
+* Financial Statement Analysis and Security Valuation | Stephen H. Penman |  | main | LSE AC331 | https://www.lse.ac.uk/resources/calendar/courseGuides/AC/2026_AC331.htm
+* Business Analysis and Valuation | Krishna G. Palepu, Paul M. Healy |  | next | LSE AC332 | https://www.lse.ac.uk/resources/calendar/courseGuides/AC/2026_AC332.htm
+* Financial Statement Analysis | K. R. Subramanyam |  | easier |  | 
+
+## Specialisation | the later undergraduate and MBA years
+@ derivatives | Derivatives | Price and use futures, swaps and options.
+needs: investments
+topics: forwards and futures; hedging; swaps; options; binomial trees; Black-Scholes; Greeks
+hours: 140
+* Options, Futures, and Other Derivatives | John C. Hull |  | main | LSE FM322 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM322.htm
+* Derivatives Markets | Robert L. McDonald |  | next | LSE FM408 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM408.htm
+* Fundamentals of Futures and Options Markets | John C. Hull |  | easier |  | 
+
+@ fixed-income | Fixed income | Price bonds and manage interest rate risk.
+needs: investments
+topics: yield curve; duration and convexity; term structure models; credit spreads; securitisation; swaps
+hours: 100
+* Fixed Income Securities | Bruce Tuckman, Angel Serrat |  | main | LSE FM413 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM413.htm
+* Fixed Income Securities: Valuation, Risk, and Risk Management | Pietro Veronesi | 2010 | next | LSE FM405 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM405.htm
+* Bond Markets, Analysis, and Strategies | Frank J. Fabozzi |  | easier |  | 
+
+@ risk-management | Risk management | Measure and limit financial risk.
+needs: derivatives
+topics: value at risk; expected shortfall; volatility models; credit risk; liquidity; operational risk; Basel rules
+hours: 100
+* Risk Management and Financial Institutions | John C. Hull |  | main | LSE FM402 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM402.htm
+* Value at Risk | Philippe Jorion | 3rd ed., 2007 | next | LSE FM402 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM402.htm
+* Quantitative Risk Management | Alexander J. McNeil, Rüdiger Frey, Paul Embrechts |  | next | LSE FM321 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM321.htm
+
+@ international-finance | International finance | Handle currency exposure in firms and portfolios.
+needs: corporate-finance, markets-institutions
+topics: exchange rates; parity conditions; hedging exposure; international capital budgeting; global investing
+hours: 80
+* International Financial Management | Cheol S. Eun, Bruce G. Resnick |  | main | LSE FM472 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM472.htm
+* Multinational Business Finance | David K. Eiteman, Arthur I. Stonehill, Michael H. Moffett |  | easier |  | 
+* International Financial Management | Geert Bekaert, Robert J. Hodrick |  | next | LSE FM472 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM472.htm
+
+@ behavioral-finance | Behavioural finance | Explain mispricing and investor mistakes.
+needs: investments
+topics: limits to arbitrage; overconfidence; momentum; bubbles; investor behaviour; corporate biases
+hours: 60
+* Behavioral Finance | Lucy F. Ackert, Richard Deaves | 2010 | main |  | 
+* Inefficient Markets | Andrei Shleifer | 2000 | next | LSE FM301 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM301.htm
+* Irrational Exuberance | Robert J. Shiller |  | easier |  | 
+
+@ private-equity | Venture and buyouts | Structure and value deals in private firms.
+needs: valuation
+topics: fund structure; venture valuation; term sheets; leveraged buyouts; exits; governance
+hours: 80
+* Venture Capital and the Finance of Innovation | Andrew Metrick, Ayako Yasuda |  | main | MIT 15.431 | https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/pages/syllabus/
+* Venture Capital and Private Equity: A Casebook | Josh Lerner, Felda Hardymon, Ann Leamon |  | next | LSE FM410 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM410.htm
+* Investment Banking | Joshua Rosenbaum, Joshua Pearl |  | easier |  | 
+
+@ mergers | Mergers and restructuring | Judge whether a deal creates value.
+needs: valuation
+topics: motives; synergy; payment method; takeover defences; due diligence; distress and bankruptcy
+hours: 70
+* Mergers, Acquisitions, and Corporate Restructurings | Patrick A. Gaughan |  | main |  | 
+* Takeovers, Restructuring, and Corporate Governance | J. Fred Weston, Mark L. Mitchell, J. Harold Mulherin |  | next |  | 
+
+## Quantitative finance | the mathematical route
+@ financial-econometrics | Financial econometrics | Model returns and volatility from data.
+needs: investments, statistics/regression
+topics: return properties; predictability; event studies; volatility clustering; GARCH; high-frequency data
+hours: 110
+* Analysis of Financial Time Series | Ruey S. Tsay | 3rd ed., 2010 | main | LSE FM321 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM321.htm
+* The Econometrics of Financial Markets | John Y. Campbell, Andrew W. Lo, A. Craig MacKinlay | 1997 | next | LSE FM437 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM437.htm
+* Asset Price Dynamics, Volatility, and Prediction | Stephen J. Taylor | 2005 | next |  | 
+
+@ stochastic-finance | Stochastic calculus for finance | Price derivatives in continuous time.
+needs: derivatives, mathematics/multivariable-calculus, statistics/probability
+topics: martingales; Brownian motion; Itô calculus; risk-neutral pricing; change of measure; interest rate models
+hours: 160
+* Stochastic Calculus for Finance II | Steven E. Shreve | 2004 | main |  | 
+* Stochastic Calculus for Finance I | Steven E. Shreve | 2004 | easier |  | 
+* Arbitrage Theory in Continuous Time | Tomas Björk |  | next |  | 
+
+@ computational-finance | Computational finance | Price and test strategies with code.
+needs: derivatives, computer-science/programming
+topics: Monte Carlo; finite differences; calibration; backtesting; portfolio optimisation
+hours: 110
+* Monte Carlo Methods in Financial Engineering | Paul Glasserman | 2003 | main | MIT 15.450 | https://ocw.mit.edu/courses/15-450-analytics-of-finance-fall-2010/pages/readings/
+* Python for Finance | Yves Hilpisch |  | easier |  | 
+* Tools for Computational Finance | Rüdiger U. Seydel |  | next |  | 
+
+## Research | doctoral finance
+@ asset-pricing | Asset pricing theory | Derive and test models of expected returns.
+needs: stochastic-finance, financial-econometrics
+topics: stochastic discount factor; consumption models; factor tests; return predictability; term structure; equilibrium with frictions
+hours: 180
+* Asset Pricing | John H. Cochrane | 2005 | main | MIT 14.453 | https://ocw.mit.edu/courses/14-453-macroeconomic-theory-iii-fall-2006/pages/readings/
+* Dynamic Asset Pricing Theory | Darrell Duffie | 3rd ed., 2001 | next | MIT 15.070J | https://ocw.mit.edu/courses/15-070j-advanced-stochastic-processes-fall-2013/pages/readings/
+* Financial Decisions and Markets | John Y. Campbell | 2018 | next |  | 
+
+@ corporate-theory | Corporate finance theory | Model conflicts between managers, owners and lenders.
+needs: corporate-finance, economics/game-theory
+topics: agency; asymmetric information; security design; control rights; liquidity; banking theory
+hours: 140
+* The Theory of Corporate Finance | Jean Tirole | 2006 | main | LSE FM200 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM200.htm
+* Contract Theory | Patrick Bolton, Mathias Dewatripont | 2005 | next | LSE EC319 | https://www.lse.ac.uk/resources/calendar/courseGuides/EC/2026_EC319.htm
+
+@ microstructure | Market microstructure | Explain how trading rules shape prices and liquidity.
+needs: asset-pricing
+topics: order books; dealers; informed trading; spreads; price impact; fragmentation
+hours: 90
+* Market Liquidity | Thierry Foucault, Marco Pagano, Ailsa Röell |  | main |  | 
+* Trading and Exchanges | Larry Harris | 2003 | easier |  | 
+* Market Microstructure Theory | Maureen O'Hara | 1995 | classic |  | 

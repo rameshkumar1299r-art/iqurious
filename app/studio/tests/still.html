@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><title>one sculpture as a clear picture, for tools/still.mjs</title><pre id=out></pre><script type=module>
+import { fetchClay, drawClay } from '../clay3.js';
+const P = new URLSearchParams(location.search), S = 1000, q = fetchClay(P.get('name')); await q.p; const c = document.createElement('canvas'); c.width = c.height = S; c.getContext('2d').drawImage(drawClay(q, { w: S, h: S, yaw: 0, pitch: 0, r: +P.get('r'), mid: P.get('mid').split('/').map(Number) }), 0, 0, S, S, 0, 0, S, S); document.getElementById('out').textContent = c.toDataURL('image/webp', .88);
+</script>

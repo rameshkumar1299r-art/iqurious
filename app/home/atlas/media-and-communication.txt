@@ -1,0 +1,118 @@
+field: media-and-communication
+name: Media and Communication
+group: Social sciences
+about: Study how messages are made, spread and understood.
+near: sociology, political-science, marketing, psychology
+
+## First steps | communicating and noticing media
+@ intro | Introducing communication | Explain basic models of how messages travel.
+topics: models; signs; audiences; mass and interpersonal; media history
+hours: 60
+* Introduction to Communication Studies | John Fiske |  | main |  | 
+* Media and Society | David Croteau, William Hoynes |  | easier |  | 
+* Understanding Media | Marshall McLuhan | 1964 | classic | LSE MC418 | https://www.lse.ac.uk/resources/calendar/courseGuides/MC/2026_MC418.htm
+
+@ writing | Writing for media | Report and write clearly and accurately.
+topics: news values; leads; sources; verification; editing; ethics
+hours: 80
+* News Reporting and Writing | The Missouri Group |  | main |  | 
+* The Associated Press Stylebook | The Associated Press |  | next |  | 
+* On Writing Well | William Zinsser |  | easier | MIT 21W.036 | https://ocw.mit.edu/courses/21w-036-science-writing-and-new-media-writing-and-the-environment-spring-2022/pages/readings/
+
+## Core | theory and craft
+@ theory | Communication theory | Apply theories of effects, meaning and audiences.
+needs: intro
+topics: effects research; agenda setting; framing; cultivation; uses and gratifications; critical theory
+hours: 90
+* McQuail's Media and Mass Communication Theory | Denis McQuail, Mark Deuze |  | main |  | 
+* A First Look at Communication Theory | Em Griffin, Andrew Ledbetter, Glenn Sparks |  | easier |  | 
+
+@ cultural-studies | Media and culture | Analyse representation and ideology.
+needs: intro
+topics: semiotics; representation; gender and race; audiences; popular culture
+hours: 80
+* Representation | Stuart Hall, Jessica Evans, Sean Nixon |  | main | LSE MC407 | https://www.lse.ac.uk/resources/calendar/courseGuides/MC/2026_MC407.htm
+* Ways of Seeing | John Berger | 1972 | easier |  | 
+* Mythologies | Roland Barthes | 1957 | classic | MIT 21G.049 | https://ocw.mit.edu/courses/21g-049-french-photography-spring-2017/pages/readings/
+
+@ journalism | Journalism | Report in the public interest.
+needs: writing
+topics: interviewing; investigations; law and ethics; data; broadcast; verification
+hours: 120
+* The Elements of Journalism | Bill Kovach, Tom Rosenstiel |  | main |  | 
+* The New Precision Journalism | Philip Meyer |  | next |  | 
+
+@ law-ethics | Media law and ethics | Publish without breaking law or trust.
+needs: writing
+topics: free expression; defamation; privacy; copyright; codes; platforms
+hours: 60
+* McNae's Essential Law for Journalists | Mark Hanna, Mike Dodd |  | main |  | 
+* Media Ethics: Cases and Moral Reasoning | Clifford G. Christians and others |  | next |  | 
+
+@ visual | Visual and film studies | Analyse and compose images and film.
+needs: intro
+topics: shot; editing; sound; narrative; genre; photography
+hours: 90
+* Film Art: An Introduction | David Bordwell, Kristin Thompson, Jeff Smith |  | main |  | 
+* In the Blink of an Eye | Walter Murch |  | easier |  | 
+* What Is Cinema? | André Bazin |  | classic | MIT 21G.052 | https://ocw.mit.edu/courses/21g-052-french-film-classics-spring-2015/pages/readings/
+
+@ public-relations | Strategic communication | Plan campaigns and manage reputation.
+needs: theory
+topics: publics; objectives; messages; channels; crisis; measurement
+hours: 70
+* Cutlip and Center's Effective Public Relations | Glen M. Broom, Bey-Ling Sha |  | main |  | 
+* Public Communication Campaigns | Ronald E. Rice, Charles K. Atkin |  | next |  | 
+
+@ interpersonal | Interpersonal and group communication | Listen, speak and work in groups.
+needs: intro
+topics: perception; nonverbal; conflict; persuasion; public speaking; groups
+hours: 60
+* The Art of Public Speaking | Stephen E. Lucas |  | main |  | 
+* Influence | Robert B. Cialdini |  | easier | MIT 15.031J | https://ocw.mit.edu/courses/15-031j-energy-decisions-markets-and-policies-spring-2012/pages/readings/
+
+## Media systems | institutions and technology
+@ political-comm | Political communication | Explain how media shape politics.
+needs: theory
+topics: framing; campaigns; public sphere; propaganda; polarisation; misinformation
+hours: 70
+* Comparing Media Systems | Daniel C. Hallin, Paolo Mancini | 2004 | main |  | 
+* Public Opinion | Walter Lippmann | 1922 | classic |  | 
+* The Structural Transformation of the Public Sphere | Jürgen Habermas | 1962 | next | MIT 11.329 | https://ocw.mit.edu/courses/11-329-social-theory-and-the-city-fall-2005/pages/readings/
+
+@ media-industries | Media economics | Understand how media firms earn and compete.
+needs: intro
+topics: ownership; advertising; subscriptions; platforms; concentration; public service
+hours: 60
+* Media Economics | Gillian Doyle |  | main |  | 
+* The Media Monopoly | Ben H. Bagdikian |  | classic |  | 
+
+@ digital | Digital media | Analyse networks, platforms and data.
+needs: theory
+topics: platforms; algorithms; participation; surveillance; moderation; creators
+hours: 70
+* The Platform Society | José van Dijck, Thomas Poell, Martijn de Waal | 2018 | main | LSE MC418 | https://www.lse.ac.uk/resources/calendar/courseGuides/MC/2026_MC418.htm
+* The Wealth of Networks | Yochai Benkler | 2006 | free | MIT CMS.360 | https://ocw.mit.edu/courses/cms-360-introduction-to-civic-media-fall-2012/pages/readings/
+* Custodians of the Internet | Tarleton Gillespie | 2018 | next | LSE MC434 | https://www.lse.ac.uk/resources/calendar/courseGuides/MC/2026_MC434.htm
+
+@ indian-media | Media in India | Describe India's press, broadcasting and digital media.
+needs: intro
+topics: press history; broadcasting; language press; cinema; regulation; digital spread
+hours: 50
+* India's Newspaper Revolution | Robin Jeffrey |  | main |  | 
+* Politics after Television | Arvind Rajagopal | 2001 | next |  | 
+
+## Research | studying media
+@ methods | Communication research | Analyse content, audiences and texts.
+needs: theory
+topics: content analysis; surveys; experiments; discourse; interviews; computational text
+hours: 100
+* Mass Media Research | Roger D. Wimmer, Joseph R. Dominick |  | main |  | 
+* Content Analysis | Klaus Krippendorff |  | next |  | 
+
+@ research | Media research | Complete an original study.
+needs: methods
+topics: question; literature; design; analysis; writing
+hours: 300
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams |  | main | LSE MG470 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG470.htm
+* Text as Data | Justin Grimmer, Margaret E. Roberts, Brandon M. Stewart | 2022 | next |  | 

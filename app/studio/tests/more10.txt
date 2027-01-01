@@ -1,0 +1,44 @@
+# A jam from nothing
+traffic 22
+
+# Life
+life gun
+
+# Pulsar
+life pulsar
+
+# Birds
+flock
+
+# Foxes and rabbits
+predatorprey rabbits; foxes
+
+# Chaos
+chaos
+
+# Double pendulum
+doublependulum
+
+# Shortest way
+dijkstra A B 4; A C 2; C B 1; B D 5; C D 8; D E 3; B E 9; from A to E
+
+# Mars turns back
+retrograde
+
+# Newton's cannon
+newtoncannon
+
+# Gyroscope
+gyroscope
+
+# Turning disc
+coriolis
+
+# Who matters
+pagerank Home News; News Home; Blog Home; Blog News; Shop Home; Home Shop
+
+# Trefoil
+knot trefoil
+
+# Figure eight
+knot figure8

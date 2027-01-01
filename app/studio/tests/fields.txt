@@ -1,0 +1,55 @@
+# What is a saddle point?
+
+sketch
+part hill
+surface: z = (x^2 - y^2) / 60, x -30 to 30, y -30 to 30, turn 30 + 5 t, contours 8
+put hill at 0 0
+= Up one way, down the other: hill
+
+# How does heat spread through a plate?
+
+sketch
+part plate
+colours: heat = 1 / (1 + .12 t) exp(-((x + 14)^2 + y^2) / (60 (1 + .12 t))) + .8 / (1 + .12 t) exp(-((x - 18)^2 + (y - 8)^2) / (60 (1 + .12 t))) in heat, x -45 to 45, y -28 to 28, contours 6
+put plate at 0 0
+= Two hot spots, cooling as they spread: plate
+
+# What does the field of two charges look like?
+
+sketch
+part sky2
+colours: heat = .5 + .5 tanh(6 / hypot(x + 15, y) - 6 / hypot(x - 15, y)) from blue over cream to coral, x -45 to 45, y -28 to 28, contours 13, steps 160
+part plus coral
+ball: -15 0 3.4
+part minus blue
+ball: 15 0 3.4
+put sky2 at 0 0
+put plus at 0 0
+put minus at 0 0
+= Lines of equal voltage: sky2
+= Positive: plus
+= Negative: minus
+
+# Where is the electron in a 3d orbital?
+
+sketch
+part cloud
+colours: heat = 2.6 (((x^2 - y^2) / 90) exp(-hypot(x, y) / 7))^2 in night, x -36 to 36, y -36 to 36, steps 140
+put cloud at 0 0
+= Four bright lobes: cloud
+
+# What happens when two ripples meet?
+
+sketch
+part pond
+surface: z = 3 sin(.9 hypot(x + 14, y) - 4 t) / (1 + .06 hypot(x + 14, y)) + 3 sin(.9 hypot(x - 14, y) - 4 t) / (1 + .06 hypot(x - 14, y)), x -40 to 40, y -30 to 30, in ocean, plain, steps 80, tilt 40
+put pond at 0 0
+= Crests add, crest and trough cancel: pond
+
+# What is a normal distribution in two directions?
+
+sketch
+part bell
+surface: z = 30 exp(-(x^2 + y^2) / 200), round 34, in science, contours 6, tilt 28
+put bell at 0 0
+= Most results land near the middle: bell

@@ -1,0 +1,53 @@
+# Distance
+segment (1,1) (5,4)
+
+# Curl
+curl
+
+# Divergence theorem
+divergence theorem
+
+# Energy levels
+energy levels
+
+# Travelling salesman
+travelling salesman
+
+# Entropy
+entropy
+
+# Pixels
+pixelgrid 16
+
+# P and NP
+pnpmap
+
+# Hydrogen
+atom hydrogen
+
+# Roots
+argand roots of unity 5
+
+# Lenz
+induction
+
+# Process
+processstates
+
+# Key
+rsa 3 11 7 4
+
+# Stress
+stresscurve
+
+# Poisson
+distribution poisson 4
+
+# Walk
+walkpath 4 3
+
+# System
+implicit x+y=5; x-y=1
+
+# Sine
+righttriangle 3 4

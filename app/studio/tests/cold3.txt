@@ -1,0 +1,194 @@
+# What is a light wave made of?
+
+sketch
+part wave
+tilt 22
+turn 28
+strand coral: x = u, y = 0, z = 12 sin(u / 5 - 3 t), u -40 to 40, r .5
+strand blue: x = u, y = 12 sin(u / 5 - 3 t), z = 0, u -40 to 40, r .5
+strand coral: x = 4 k, y = 0, z = u sin(4 k / 5 - 3 t), u 0 to 12, r .2, k -10 to 10
+strand blue: x = 4 k, y = u sin(4 k / 5 - 3 t), z = 0, u 0 to 12, r .2, k -10 to 10
+strand grey: x = u, y = 0, z = 0, u -44 to 44, r .25
+put wave at 0 0
+= Two fields at right angles: wave
+
+# Where do the primes sit on a spiral?
+
+sketch
+part ulam navy
+dots w.6: x = 1.1 sqrt(u) cos(sqrt(u) 6.2832), y = 1.1 sqrt(u) sin(sqrt(u) 6.2832), u 1 to 900, heat = product(k, 2, floor(sqrt(u)), mod(u, k) > 0), from silver to coral
+put ulam at 0 0
+= Primes fall on curves: ulam
+
+# Why does a bell curve appear?
+
+sketch
+part balls blue
+let n = floor(min(400, 90 t))
+dots w1.2: x = 5 (series(k, 1, 12, rand(u + 1000 k) > .5) - 6), y = 24 - 40 rand(u), u 0 to 400
+part bars teal
+plot poly: x = 5 (k - 6) - 2 + 4 (u > 1 && u < 3), y = u < 2 && u > 0 ? 24 : 24 - 160 choose(12, k) / 4096 min(1, t / 4), u 0 to 4, k 0 to 12
+part bell coral
+plot curve: x = u, y = 24 - 160 * .2303 exp(-(u / 5)^2 / 6), u -36 to 36
+put bars at 0 0
+put balls at 0 0
+put bell at 0 0
+= Middle sums are common: bars
+= The smooth limit: bell
+
+# How does a lens make an image?
+
+sketch
+part lens glass
+plot poly: x = u < 1 ? 60 - sqrt(3600 - (36 u - 18)^2) - 2.8 : sqrt(3600 - (54 - 36 u)^2) - 60 + 2.8, y = u < 1 ? 36 u - 18 : 54 - 36 u, u 0 to 2
+part rays gold
+plot curve: x = u, y = u < 0 ? mix(-10, k, (u + 40) / 40) : k + (10 - k) u / 26.67, u -40 to clamp(-40 + 25 t, -40, 40), k -14 to 14 step 4
+part axis grey
+line: -44 0, 44 0
+part thing coral
+arrow: -40 0, -40 -10
+part image coral
+arrow: 26.67 0, 26.67 10
+put axis at 0 0
+put lens at 0 0
+put rays at 0 0
+put thing at 0 0
+put image at 0 0
+= Every ray meets again: image
+
+# How does an engine turn heat into work?
+
+sketch
+part loop
+plot poly orange: x = u < 1 ? mix(10, 20, u) : u < 2 ? mix(20, 40, u - 1) : u < 3 ? mix(40, 20, u - 2) : mix(20, 10, u - 3), y = -(u < 1 ? 400 / mix(10, 20, u) : u < 2 ? 20 (20 / mix(20, 40, u - 1))^1.667 : u < 3 ? 252 / mix(40, 20, u - 2) : 12.6 (20 / mix(20, 10, u - 3))^1.667), u 0 to 4
+put loop at 0 0
+= The area is the work: loop
+
+# How do a chain's links find their curve?
+
+sketch
+part chain steel
+plot curve w1: x = 14 asinh(u / 14), y = -14 cosh(asinh(u / 14)), u -40 to 40
+put chain at 0 0
+= Every link pulls along the curve: chain
+
+# Which way does the current swing in a tuned circuit?
+
+sketch
+part volts blue
+motion c: q'' = -36 q - .8 q' + 30 sin(w u), start 0 0, w 3 to 9 step 1.5, for 12
+plot curve w.5: x = -40 + 6.6 u, y = -5 c.q(u) + 12 (w - 6) / 1.5, u 0 to clamp(2 t, 0, 12), heat = abs(w - 6) < .1 from grey to coral
+put volts at 0 0
+= Only one pace builds up: volts
+
+# How is a knot tied?
+
+sketch
+part knot
+tilt 24
+turn 20 t
+strand coral: x = 9 (sind(u) + 2 sind(2 u)), y = 9 (cosd(u) - 2 cosd(2 u)), z = -9 sind(3 u), u 0 to 360, r 3
+put knot at 0 0
+= Three crossings, no loose end: knot
+
+# How does a plane stay up?
+
+sketch
+part air blue
+streams blue: x' = 1 + 60 (y^2 - x^2) / (x^2 + y^2)^2 - 5 y / (x^2 + y^2), y' = -120 x y / (x^2 + y^2)^2 + 5 x / (x^2 + y^2), x -44 to 44, y -26 to 26, free 0 0 8, heat = speed, in heat
+part wing steel
+circle: 0 0 7.7
+put air at 0 0
+put wing at 0 0
+= Fast above, slow below: air
+
+# Why do planets trace loops in our sky?
+
+sketch
+part paths
+plot curve coral: x = 24 cos(.53 u) - 16 cos(u), y = 24 sin(.53 u) - 16 sin(u), u 0 to clamp(3 t, 0, 24)
+part earth blue
+circle: 0 0 3
+put paths at 0 0
+put earth at 0 0
+= Mars seen from Earth: paths
+= We are the still point: earth
+
+# What does a Fourier transform pick out?
+
+sketch
+part wound violet
+let f = 1 + .12 t
+plot curve w.5: x = 26 (.55 + .45 cos(3 u)) cos(f u), y = 26 (.55 + .45 cos(3 u)) sin(f u), u 0 to 44, steps 1200
+part mass coral
+circle: 0 0 1.6
+put wound at 0 0
+put mass at 0 0
+drive mass x = integral(s, 0, 44, 26 (.55 + .45 cos(3 s)) cos(f s)) / 44
+drive mass y = integral(s, 0, 44, 26 (.55 + .45 cos(3 s)) sin(f s)) / 44
+= The wave wound on a circle: wound
+= Its centre jumps at the right pace: mass
+
+# How does a gyroscope refuse to fall?
+
+sketch
+part top
+tilt 20
+turn 0
+let a = 40 t
+orb gold: x = 0, y = 0, z = 0, r 1.6
+strand steel: x = 24 u cosd(a), y = 24 u sind(a), z = 6 u, u 0 to 1, r .8
+strand coral: x = 24 cosd(a) - 10 cosd(u) sind(a) - 2.4 sind(u) cosd(a), y = 24 sind(a) + 10 cosd(u) cosd(a) - 2.4 sind(u) sind(a), z = 6 + 9.7 sind(u), u 0 to 360, r 1.4
+strand grey: x = 24 cosd(u), y = 24 sind(u), z = 6, u 0 to 360, r .2
+strand steel: x = 0, y = 0, z = u, u -26 to 0, r 1
+put top at 0 0
+= It turns sideways instead: top
+
+# How do two species chase each other?
+
+sketch
+part swirl
+motion w: r' = 1.1 r - .4 r f, f' = .1 r f - .4 f, start (4 + 2 k) 2, k 0 to 3, for 30
+plot curve: x = 4 w.r(u) - 40, y = 18 - 5 w.f(u), u 0 to clamp(2 t, .1, 16), heat = k / 3 from blue to coral
+put swirl at 0 0
+= Round and round, never settling: swirl
+
+# What does an electric dipole look like?
+
+sketch
+part map
+colours: heat = .5 + .5 tanh(3 / hypot(x - 14, y) - 3 / hypot(x + 14, y)), x -44 to 44, y -26 to 26, from blue over white to coral, contours 14
+part lines black
+streams black: x' = (x - 14) / hypot(x - 14, y)^3 - (x + 14) / hypot(x + 14, y)^3, y' = y / hypot(x - 14, y)^3 - y / hypot(x + 14, y)^3, x -44 to 44, y -26 to 26, 18 from 14 0 3, free 14 0 3, free -14 0 3
+part plus red
+circle: 0 0 3
+part minus blue
+circle: 0 0 3
+put map at 0 0
+put lines at 0 0
+put plus at 14 0
+put minus at -14 0
+= Out of plus, into minus: plus
+= Every line ends here: minus
+
+# How does gradient descent find the bottom?
+
+sketch
+part hill
+tilt 38
+turn 20
+surface: z = .012 x^2 + .03 y^2 + 2 sin(x / 5), x -30 to 30, y -24 to 24, in dawn, contours 8
+motion g: x next = x - 1.2 (.024 x + .4 cos(x / 5)), y next = y - 1.2 * .06 y, start 27 -22, for 80
+orb coral: x = g.x(floor(min(6 t, 80))), y = g.y(floor(min(6 t, 80))), z = .012 g.x(floor(min(6 t, 80)))^2 + .03 g.y(floor(min(6 t, 80)))^2 + 2 sin(g.x(floor(min(6 t, 80))) / 5) + 1.4, r 1.6
+put hill at 0 0
+= Step downhill, again and again: hill
+
+# How does a Mobius strip have one side?
+
+sketch
+part strip
+tilt 30
+turn 16 t
+surface: x = (22 + v cosd(u / 2)) cosd(u), y = (22 + v cosd(u / 2)) sind(u), z = v sind(u / 2), u 0 to 360, v -8 to 8, heat = u / 360, in rainbow
+put strip at 0 0
+= Walk round once and you are underneath: strip

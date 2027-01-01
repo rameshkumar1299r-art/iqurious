@@ -1,0 +1,108 @@
+field: architecture
+name: Architecture
+group: Arts and design
+about: Design places that stand up, work well and mean something.
+near: design, art-history, visual-art, civil-engineering, history
+
+## First steps | what a school leaver needs
+@ drawing | Architectural drawing | Communicate a space in sketch, plan and section.
+topics: sketching; orthographic; perspective; scale; models
+hours: 150
+* Architectural Graphics | Francis D. K. Ching | | main | |
+* Design Drawing | Francis D. K. Ching, Steven P. Juroszek | | next | |
+
+@ elements | Form, space and order | Analyse how buildings organise space.
+topics: point; plane; volume; proportion; circulation; light
+hours: 80
+* Architecture: Form, Space, and Order | Francis D. K. Ching | | main | |
+* Experiencing Architecture | Steen Eiler Rasmussen | 1959 | easier | |
+
+## History and ideas | first and second year
+@ history | Global architectural history | Place major buildings in time, place and society.
+needs: elements
+topics: ancient; Asia; Americas; Europe; Islamic; colonial; modern
+hours: 140
+* A Global History of Architecture | Francis D. K. Ching, Mark Jarzombek, Vikramaditya Prakash | 2nd ed., 2010 | main | MIT 4.605 | https://ocw.mit.edu/courses/4-605-introduction-to-the-history-and-theory-of-architecture-spring-2012/pages/readings/
+* A World History of Architecture | Michael Fazio, Marian Moffett, Lawrence Wodehouse | | next | |
+
+@ modern | Modern architecture | Explain modern movements and their critics.
+needs: history
+topics: industry; modernism; housing; postmodernism; global south
+hours: 90
+* Modern Architecture: A Critical History | Kenneth Frampton | | main | |
+* Modern Architecture Since 1900 | William J. R. Curtis | | next | |
+
+@ islamic | Islamic and South Asian | Read mosques, palaces and cities of Islamic Asia.
+needs: history
+topics: mosque; tomb; garden; Mughal cities; ornament
+hours: 70
+* The Art and Architecture of Islam 1250-1800 | Sheila S. Blair, Jonathan M. Bloom | 1994 | main | MIT 4.614 | https://ocw.mit.edu/courses/4-614-religious-architecture-and-islamic-cultures-fall-2002/pages/readings/
+* Architecture of Mughal India | Catherine B. Asher | 1992 | next | MIT 4.614 | https://ocw.mit.edu/courses/4-614-religious-architecture-and-islamic-cultures-fall-2002/pages/readings/
+
+@ theory | Architectural theory | Argue about what buildings should do and mean.
+needs: history
+topics: tectonics; phenomenology; meaning; politics; critique
+hours: 80
+* The Dynamics of Architectural Form | Rudolf Arnheim | 2nd ed., 2009 | main | MIT 4.607 | https://ocw.mit.edu/courses/4-607-thinking-about-architecture-in-history-and-at-present-fall-2009/pages/readings/
+* Architecture and Disjunction | Bernard Tschumi | | next | MIT 4.607 | https://ocw.mit.edu/courses/4-607-thinking-about-architecture-in-history-and-at-present-fall-2009/pages/readings/
+* Ten Books on Architecture | Vitruvius | | classic | |
+
+## Technology | first to third year
+@ structures | Structures | Trace loads and size simple members.
+needs: elements
+topics: forces; equilibrium; stress; beams; columns; trusses
+hours: 120
+* Statics and Strength of Materials for Architecture and Building Construction | Barry Onouye, Kevin Kane | | main | |
+* Structures, or Why Things Don't Fall Down | J. E. Gordon | 1978 | easier | |
+
+@ materials | Materials and construction | Choose materials and details that last.
+needs: elements
+topics: timber; masonry; steel; concrete; envelope; codes
+hours: 120
+* Fundamentals of Building Construction | Edward Allen, Joseph Iano | | main | |
+* Building Construction Illustrated | Francis D. K. Ching | | easier | |
+
+@ environment | Climate and services | Keep people comfortable with little energy.
+needs: materials
+topics: sun; ventilation; heat; water; acoustics; daylight
+hours: 100
+* Sun, Wind, and Light | G. Z. Brown, Mark DeKay | | main | |
+* Heating, Cooling, Lighting | Norbert Lechner | | next | |
+
+## Design and city | second to fourth year
+@ studio | Design studio | Take a brief to a resolved building proposal.
+needs: drawing, elements, materials
+topics: site; programme; concept; iteration; presentation
+hours: 800
+* A Pattern Language | Christopher Alexander, Sara Ishikawa, Murray Silverstein | 1977 | main | |
+* The Eyes of the Skin | Juhani Pallasmaa | | next | |
+
+@ urban | Urban design | Judge streets and neighbourhoods by how people use them.
+needs: history
+topics: public space; density; transport; planning; community
+hours: 80
+* The Death and Life of Great American Cities | Jane Jacobs | 1961 | classic | |
+* The Image of the City | Kevin Lynch | 1960 | main | |
+* Rabat: Urban Apartheid in Morocco | Janet L. Abu-Lughod | 1980 | next | MIT 4.645 | https://ocw.mit.edu/courses/4-645-selected-topics-in-architecture-architecture-from-1750-to-the-present-fall-2004/pages/readings/
+
+@ digital | Digital design and fabrication | Model, test and make parts with software and machines.
+needs: drawing
+topics: modelling; BIM; parametric design; CNC; printing
+hours: 120
+* Elements of Parametric Design | Robert Woodbury | 2010 | main | |
+* BIM Handbook | Rafael Sacks, Charles Eastman, Ghang Lee, Paul Teicholz | 3rd ed., 2018 | next | |
+
+@ practice | Professional practice | Understand contracts, ethics and delivery.
+needs: studio
+topics: client; contract; costs; liability; ethics
+hours: 60
+* The Architect's Handbook of Professional Practice | American Institute of Architects | | main | |
+* The Favored Circle | Garry Stevens | 1998 | next | |
+
+## Research | masters and doctoral start
+@ research | Architectural research | Investigate a question by study, test or design.
+needs: theory, studio
+topics: method; precedent; field study; simulation; writing
+hours: 300
+* Architectural Research Methods | Linda N. Groat, David Wang | 2nd ed., 2013 | main | |
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams | 4th ed., 2016 | next | |

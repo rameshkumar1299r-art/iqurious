@@ -1,0 +1,23 @@
+# Apollo 11 | moving
+> The rocket leaves the ground. Look at what happens next, slowly and closely.
+film Apollo 11
+
+# Volcano | moving
+> Lava pours down the slope. Look at what happens next, slowly and closely.
+film Volcano
+
+# Steam locomotive | moving
+> The wheels turn as steam pushes the pistons. Look at what happens next, slowly and closely.
+film Steam locomotive
+
+# Double pendulum | moving
+> Two arms swing without a pattern. Look at what happens next, slowly and closely.
+film Double pendulum
+
+# Mitosis | moving
+> One cell becomes two. Look at what happens next, slowly and closely.
+film Mitosis
+
+# Tokyo | moving
+> Crowds cross the street. Look at what happens next, slowly and closely.
+film Tokyo

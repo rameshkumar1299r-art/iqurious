@@ -1,0 +1,3 @@
+// Measures a finished frame with the same rules the guard uses. Used by the contact sheet, for every drawing.
+import { recorder, faultsOf, wordsOf, GUARD, space } from './guard.js';
+export function watch(x) { const R = recorder(x, false); GUARD.tap = R; return () => { GUARD.tap = null; space({ z: 1, M: { W: 1920, H: 1080, X0: 96, X1: 1824, Y0: 236, Y1: 968 } }); const k = x.canvas.width / 1920, small = wordsOf(R, k).filter(w => w.t.length > 2 && !/IQurious/i.test(w.t) && Math.max(...w.P.map(b => b[3] - b[1])) < 13 * k).map(w => `tiny "${w.t.slice(0, 24)}"`); return [...new Set([...faultsOf(R, k).map(f => f.say), ...small])]; }; }

@@ -1,0 +1,255 @@
+field: history
+name: History
+group: Humanities
+about: Work out what happened, and why, from the traces people left.
+near: classics, archaeology, south-asian-studies, history-of-science, economics, sociology, political-science
+
+## First steps | what a school leaver needs
+@ modern-world | The modern world | Narrate the last six centuries and link the continents.
+topics: empires around 1400; oceanic trade; revolutions; industry; world wars; decolonisation; globalisation
+hours: 100
+* Worlds Together, Worlds Apart, Volume 2 | Robert Tignor and others | 4th ed., 2013 | main | MIT 21H.009 | https://ocw.mit.edu/courses/21h-009-the-world-1400-present-spring-2014/pages/readings/
+* The Birth of the Modern World, 1780-1914 | C. A. Bayly | 2004 | next | |
+* A Little History of the World | E. H. Gombrich | | easier | |
+
+@ reading-past | Thinking historically | Say how historians know things and where they disagree.
+topics: sources; chronology; causation; interpretation; bias; counterfactuals
+hours: 40
+* The Landscape of History | John Lewis Gaddis | 2004 | main | MIT 21H.390 | https://ocw.mit.edu/courses/21h-390-theories-and-methods-in-the-study-of-history-fall-2022/pages/readings/
+* History: A Very Short Introduction | John H. Arnold | 2000 | easier | |
+* What is History? | E. H. Carr | 1961 | classic | |
+
+## Surveys and methods | first year
+@ methods | Historical methods | Question a primary source and build an argument from it.
+needs: reading-past
+topics: archives; source criticism; historiography; theory; oral history; referencing; essay writing
+hours: 90
+* The Pursuit of History | John Tosh | | main | |
+* The Historian's Craft | Marc Bloch | | classic | |
+* In Defence of History | Richard J. Evans | 1997 | next | |
+
+@ ancient-near-east | Ancient Near East | Trace the first states from Sumer to Persia.
+topics: cities and writing; Mesopotamia; Egypt; Hittites; Assyria; Persia
+hours: 90
+* A History of the Ancient Near East | Marc Van De Mieroop | 3rd ed., 2016 | main | |
+* A History of Ancient Egypt | Marc Van De Mieroop | | next | |
+
+@ greece | Greek history | Follow the Greek city-states from the Bronze Age to Alexander.
+topics: Bronze Age; the polis; Persian wars; Athenian democracy; Peloponnesian War; Macedon
+hours: 110
+* Ancient Greece: A Political, Social, and Cultural History | Sarah B. Pomeroy, Stanley M. Burstein, Walter Donlan, Jennifer Tolbert Roberts | 1999 | main | Yale CLCV 205 | https://oyc.yale.edu/classics/clcv-205
+* The Histories | Herodotus | | classic | Yale CLCV 205 | https://oyc.yale.edu/classics/clcv-205
+* The Peloponnesian War | Thucydides | | classic | Yale CLCV 205 | https://oyc.yale.edu/classics/clcv-205
+
+@ rome | Roman history | Explain how Rome rose, ruled and changed.
+topics: early Rome; the Republic; conquest; civil wars; the Principate; provinces; late empire
+hours: 110
+* The Romans: From Village to Empire | Mary T. Boatwright, Daniel J. Gargola, Noel Lenski, Richard J. A. Talbert | | main | MIT 21H.132 | https://ocw.mit.edu/courses/21h-132-the-ancient-world-rome-spring-2017/pages/readings/
+* The Rise of Rome: Books 1-5 | Livy, trans. T. J. Luce | 2009 | classic | MIT 21H.132 | https://ocw.mit.edu/courses/21h-132-the-ancient-world-rome-spring-2017/pages/readings/
+* SPQR | Mary Beard | 2015 | easier | |
+
+@ medieval | Early medieval Europe | Trace Europe from the late Roman world to the year 1000.
+needs: methods
+topics: late antiquity; successor kingdoms; Byzantium; rise of Islam; Carolingians; Vikings
+hours: 110
+* The Inheritance of Rome | Chris Wickham | 2009 | main | Yale HIST 210 | https://oyc.yale.edu/history/hist-210
+* The World of Late Antiquity | Peter Brown | 1971 | classic | Yale HIST 210 | https://oyc.yale.edu/history/hist-210
+* The Making of Europe | Robert Bartlett | 1993 | next | |
+
+@ high-medieval | High and late middle ages | Explain the Church, kingdoms and crises of 1000 to 1450.
+needs: medieval
+topics: feudal society; papacy and empire; crusades; towns; universities; Black Death
+hours: 100
+* Europe in the High Middle Ages | William Chester Jordan | 2001 | main | |
+* Montaillou | Emmanuel Le Roy Ladurie | | next | MIT 21H.311 | https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/readings/
+* The Crusades | Christopher Tyerman | | easier | |
+
+@ early-modern | Early modern Europe | Weigh the Renaissance, Reformation and the rise of states.
+needs: methods
+topics: Renaissance; printing; Reformation; religious war; state building; Scientific Revolution
+hours: 110
+* The Foundations of Early Modern Europe, 1460-1559 | Eugene F. Rice Jr, Anthony Grafton | 2nd ed., 1994 | main | MIT 21H.311 | https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/readings/
+* The Cheese and the Worms | Carlo Ginzburg | | classic | MIT 21H.141 | https://ocw.mit.edu/courses/21h-141-renaissance-to-revolution-europe-1300-1800-spring-2015/pages/readings/
+* Early Modern Europe, 1450-1789 | Merry E. Wiesner-Hanks | | easier | |
+
+## Regions of the world | second year
+@ modern-europe | Modern Europe | Connect revolution, industry, nations and total war.
+needs: modern-world, methods
+topics: absolutism; French Revolution; industrial change; 1848; nationalism; world wars
+hours: 130
+* A History of Modern Europe | John Merriman | 2nd ed., 2004 | main | Yale HIST 202 | https://oyc.yale.edu/history/hist-202
+* Ordinary Men | Christopher R. Browning | | next | Yale HIST 202 | https://oyc.yale.edu/history/hist-202
+* The Age of Revolution | Eric Hobsbawm | 1962 | classic | |
+
+@ britain | Early modern England | Explain society and politics from the Tudors to 1714.
+needs: early-modern
+topics: households and rank; Tudor state; English Reformation; civil war; poverty; empire
+hours: 100
+* English Society, 1580-1680 | Keith Wrightson | 1982 | main | Yale HIST 251 | https://oyc.yale.edu/history/hist-251
+* A Monarchy Transformed: Britain, 1603-1714 | Mark Kishlansky | 1996 | next | Yale HIST 251 | https://oyc.yale.edu/history/hist-251
+* English Reformations | Christopher Haigh | 1993 | next | Yale HIST 251 | https://oyc.yale.edu/history/hist-251
+
+@ russia | Russia and the Soviet Union | Follow Russian power from Peter to the Soviet collapse.
+needs: modern-world
+topics: Petrine reforms; serfdom; revolution of 1917; Stalinism; Cold War; 1991
+hours: 110
+* Russia's Empires | Valerie A. Kivelson, Ronald Grigor Suny | 2016 | main | MIT 21H.244J | https://ocw.mit.edu/courses/21h-244j-imperial-and-revolutionary-russia-culture-and-politics-1700-1917-fall-2019/pages/readings/
+* The Russian Revolution | Sheila Fitzpatrick | 3rd ed., 2008 | next | MIT 21H.245J | https://ocw.mit.edu/courses/21h-245j-soviet-and-post-soviet-politics-and-society-1917-to-the-present-spring-2016/pages/readings/
+* The Rise and Fall of the Soviet Union, 1917-1991 | Richard Sakwa (ed.) | 1999 | problems | MIT 21H.245J | https://ocw.mit.edu/courses/21h-245j-soviet-and-post-soviet-politics-and-society-1917-to-the-present-spring-2016/pages/readings/
+
+@ us-early | United States to 1865 | Explain colonies, revolution, slavery and civil war.
+needs: methods
+topics: colonial societies; independence; constitution; market revolution; slavery; Civil War
+hours: 110
+* Inventing America, Volume 1 | Pauline Maier, Merritt Roe Smith, Alexander Keyssar, Daniel J. Kevles | 2nd ed. | main | MIT 21H.101 | https://ocw.mit.edu/courses/21h-101-american-history-to-1865-fall-2010/pages/readings/
+* Battle Cry of Freedom | James M. McPherson | 1988 | next | Yale HIST 119 | https://oyc.yale.edu/history/hist-119
+* The Federalist Papers | Alexander Hamilton, James Madison, John Jay | | classic | Yale HIST 116 | https://oyc.yale.edu/history/hist-116
+
+@ us-modern | United States since 1865 | Trace Reconstruction, industry, reform and world power.
+needs: modern-world
+topics: Reconstruction; Gilded Age; immigration; New Deal; civil rights; Cold War
+hours: 100
+* Give Me Liberty! | Eric Foner | | main | |
+* A Short History of Reconstruction | Eric Foner | updated ed., 2015 | next | MIT 21H.102 | https://ocw.mit.edu/courses/21h-102-american-history-since-1865-spring-2018/pages/readings/
+* The Incorporation of America | Alan Trachtenberg | | next | MIT 21H.102 | https://ocw.mit.edu/courses/21h-102-american-history-since-1865-spring-2018/pages/readings/
+
+@ latin-america | Latin America | Explain independence, revolution, dictatorship and democracy.
+needs: modern-world
+topics: colonial legacy; independence; export economies; Mexican Revolution; Cold War; democracy
+hours: 100
+* Modern Latin America | Thomas E. Skidmore, Peter H. Smith | 6th ed., 2004 | main | MIT 21H.802 | https://ocw.mit.edu/courses/21h-802-modern-latin-america-1808-present-revolution-dictatorship-democracy-spring-2005/pages/readings/
+* The Underdogs | Mariano Azuela | | classic | MIT 21H.802 | https://ocw.mit.edu/courses/21h-802-modern-latin-america-1808-present-revolution-dictatorship-democracy-spring-2005/pages/readings/
+* Born in Blood and Fire | John Charles Chasteen | | easier | |
+
+@ africa | African history | Follow African societies through trade, conquest and independence.
+needs: modern-world
+topics: early states; Atlantic and Indian Ocean trade; colonial conquest; resistance; independence; apartheid
+hours: 110
+* History of Africa | Kevin Shillington | 3rd ed., 2012 | main | MIT 21H.165 | https://ocw.mit.edu/courses/21h-165-modern-african-history-spring-2019/pages/readings/
+* Africa in World History | Erik Gilbert, Jonathan T. Reynolds | | easier | |
+* Africans: The History of a Continent | John Iliffe | | next | |
+
+@ middle-east | Modern Middle East | Explain reform, mandates, nationalism and conflict since 1800.
+needs: modern-world
+topics: Ottoman reform; mandates; nationalism; oil; Palestine and Israel; Iran; Islamism
+hours: 100
+* A History of the Modern Middle East | William L. Cleveland, Martin Bunton | 5th ed., 2012 | main | MIT 21H.161 | https://ocw.mit.edu/courses/21h-161-the-middle-east-in-the-20th-century-fall-2015/pages/readings/
+* The Modern Middle East: A History | James L. Gelvin | 3rd ed., 2011 | next | MIT 21H.161 | https://ocw.mit.edu/courses/21h-161-the-middle-east-in-the-20th-century-fall-2015/pages/readings/
+* A History of the Arab Peoples | Albert Hourani | 1991 | classic | |
+
+@ china-early | Imperial China | Trace Chinese states and thought to 1600.
+topics: Shang and Zhou; Qin and Han; Tang; Song; Mongols; Ming
+hours: 100
+* Cambridge Illustrated History of China | Patricia Buckley Ebrey | 1996 | main | MIT 21H.151 | https://ocw.mit.edu/courses/21h-151-dynastic-china-fall-2024/pages/readings/
+* Sources of Chinese Tradition, Volume 1 | William Theodore de Bary, Irene Bloom (eds.) | 2nd ed. | classic | MIT 21H.151 | https://ocw.mit.edu/courses/21h-151-dynastic-china-fall-2024/pages/readings/
+* Early China: A Social and Cultural History | Li Feng | 2013 | next | MIT 21H.151 | https://ocw.mit.edu/courses/21h-151-dynastic-china-fall-2024/pages/readings/
+
+@ china-modern | Modern China | Explain Qing decline, revolution and reform.
+needs: modern-world
+topics: Qing order; Opium Wars; 1911; Republic and war; Mao era; reform era
+hours: 100
+* The Search for Modern China | Jonathan D. Spence | 3rd ed., 2012 | main | MIT 21H.152 | https://ocw.mit.edu/courses/21h-152-modern-china-spring-2022/pages/readings/
+* The Search for Modern China: A Documentary Collection | Pei-kai Cheng, Michael Lestz, Janet Chen | 3rd ed., 2013 | problems | MIT 21H.152 | https://ocw.mit.edu/courses/21h-152-modern-china-spring-2022/pages/readings/
+
+@ japan | Modern Japan | Follow Japan from Tokugawa rule to the present.
+needs: modern-world
+topics: Tokugawa order; Meiji; empire; Pacific War; occupation; high growth
+hours: 80
+* A Modern History of Japan | Andrew Gordon | 3rd ed., 2013 | main | MIT 21H.155 | https://ocw.mit.edu/courses/21h-155-modern-japan-1868-to-present-spring-2017/pages/readings/
+* Japan at War: An Oral History | Haruko Taya Cook, Theodore F. Cook | 1992 | next | MIT 21H.155 | https://ocw.mit.edu/courses/21h-155-modern-japan-1868-to-present-spring-2017/pages/readings/
+
+@ south-asia-early | Early South Asia | Trace the subcontinent from the Indus cities to the sultanates.
+topics: Indus cities; Vedic age; Mauryas; Guptas; Chola seas; Delhi Sultanate
+hours: 110
+* A History of Ancient and Early Medieval India | Upinder Singh | 2008 | main | |
+* Early India: From the Origins to AD 1300 | Romila Thapar | 2002 | next | |
+* India in the Persianate Age: 1000-1765 | Richard M. Eaton | 2019 | next | |
+
+@ south-asia-modern | Modern South Asia | Explain Mughal decline, colonial rule, partition and after.
+needs: modern-world
+topics: Mughals; Company rule; 1857; nationalism; partition; India, Pakistan and Bangladesh
+hours: 120
+* Modern South Asia: History, Culture, Political Economy | Sugata Bose, Ayesha Jalal | 1998 | main | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+* Hind Swaraj and Other Writings | M. K. Gandhi, ed. Anthony J. Parel | 1997 | classic | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+* From Plassey to Partition | Sekhar Bandyopadhyay | 2004 | next | |
+
+## Themes | third year
+@ economic | Economic history | Use evidence and economics to explain growth and divergence.
+needs: modern-world
+topics: agrarian economies; trade; energy; industrialisation; divergence; living standards
+hours: 100
+* Global Economic History: A Very Short Introduction | Robert C. Allen | 2011 | main | MIT 21H.383 | https://ocw.mit.edu/courses/21h-383-technology-and-the-global-economy-1000-2000-fall-2016/pages/readings/
+* The Great Divergence | Kenneth Pomeranz | 2000 | next | |
+* The Lever of Riches | Joel Mokyr | | next | MIT 21H.383 | https://ocw.mit.edu/courses/21h-383-technology-and-the-global-economy-1000-2000-fall-2016/pages/readings/
+
+@ empire | Empire and colonialism | Compare how empires ruled and how people resisted.
+needs: modern-world, methods
+topics: conquest; colonial states; economy; race; resistance; decolonisation
+hours: 100
+* Empires in World History | Jane Burbank, Frederick Cooper | 2010 | main | |
+* Late Victorian Holocausts | Mike Davis | | next | MIT 21H.443 | https://ocw.mit.edu/courses/21h-443-european-imperialism-in-the-19th-and-20th-centuries-spring-2006/pages/readings/
+* The Wretched of the Earth | Frantz Fanon | | classic | MIT 21H.443 | https://ocw.mit.edu/courses/21h-443-european-imperialism-in-the-19th-and-20th-centuries-spring-2006/pages/readings/
+
+@ social-cultural | Social and cultural history | Recover ordinary lives and the meanings people gave them.
+needs: methods
+topics: class; family; popular belief; microhistory; memory; material life
+hours: 90
+* The Making of the English Working Class | E. P. Thompson | 1963 | main | |
+* The Return of Martin Guerre | Natalie Zemon Davis | 1983 | easier | MIT 21H.311 | https://ocw.mit.edu/courses/21h-311-the-renaissance-1300-1600-fall-2004/pages/readings/
+* The Great Cat Massacre | Robert Darnton | 1984 | next | |
+
+@ gender | Gender history | Show how ideas of gender shaped law, work and power.
+needs: methods
+topics: women's history; masculinity; family; colonialism; law; movements
+hours: 90
+* Women in Modern India | Geraldine H. Forbes | 1996 | main | MIT 21H.575J | https://ocw.mit.edu/courses/21h-575j-women-in-south-asia-from-1800-to-present-fall-2006/pages/readings/
+* Gender in History: Global Perspectives | Merry E. Wiesner-Hanks | | next | |
+* Recasting Women | Kumkum Sangari, Sudesh Vaid (eds.) | 1990 | next | MIT 21H.575J | https://ocw.mit.edu/courses/21h-575j-women-in-south-asia-from-1800-to-present-fall-2006/pages/readings/
+
+@ environment | Environmental history | Put land, climate and disease into historical explanation.
+needs: modern-world
+topics: land use; colonial exchange; industry and pollution; conservation; disease; climate
+hours: 90
+* Changes in the Land | William Cronon | 2003 | main | MIT 21H.421 | https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/readings/
+* Silent Spring | Rachel Carson | 1962 | classic | MIT 21H.421 | https://ocw.mit.edu/courses/21h-421-introduction-to-environmental-history-spring-2011/pages/readings/
+* Ecological Imperialism | Alfred W. Crosby | 1986 | next | |
+
+@ medicine | Epidemics and medicine | Explain how disease and medicine shaped societies.
+needs: modern-world
+topics: plague; smallpox; cholera; germ theory; malaria; public health
+hours: 80
+* Epidemics and Society | Frank M. Snowden | 2019 | main | |
+* Snow on Cholera | John Snow | 1936 reprint | classic | Yale HIST 234 | https://oyc.yale.edu/history/hist-234
+* The Conquest of Malaria | Frank M. Snowden | 2006 | next | Yale HIST 234 | https://oyc.yale.edu/history/hist-234
+
+@ intellectual | History of ideas | Read texts as acts made in their own moment.
+needs: early-modern
+topics: context and meaning; Enlightenment; political languages; concepts; reception; print
+hours: 90
+* The Enlightenment: A Very Short Introduction | John Robertson | 2015 | main | |
+* Visions of Politics, Volume 1: Regarding Method | Quentin Skinner | 2002 | next | |
+* The Forbidden Best-Sellers of Pre-Revolutionary France | Robert Darnton | 1995 | next | |
+
+@ genocide | Nazi Germany and the Holocaust | Explain how a dictatorship organised genocide.
+needs: modern-europe
+topics: Weimar; seizure of power; racial policy; war; the camps; memory
+hours: 100
+* The Third Reich in Power | Richard J. Evans | 2005 | main | |
+* The Nazi Seizure of Power | William Sheridan Allen | | next | MIT 21H.447 | https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/readings/
+* Survival in Auschwitz | Primo Levi | | classic | MIT 21H.447 | https://ocw.mit.edu/courses/21h-447-nazi-germany-and-the-holocaust-fall-2004/pages/readings/
+
+## Advanced and research | final year onwards
+@ historiography | Historiography and theory | Judge rival schools of history and defend your own practice.
+needs: methods, social-cultural
+topics: Rankean tradition; Annales; Marxism; subaltern studies; cultural turn; global history
+hours: 110
+* Discipline and Punish | Michel Foucault | 1995 | classic | MIT 21H.390 | https://ocw.mit.edu/courses/21h-390-theories-and-methods-in-the-study-of-history-fall-2022/pages/readings/
+* History in Practice | Ludmilla Jordanova | | main | |
+* Provincializing Europe | Dipesh Chakrabarty | 2000 | next | |
+
+@ dissertation | Research and dissertation | Find sources, frame a question and write original history.
+needs: historiography
+topics: question; literature review; archive work; argument; drafting; citation
+hours: 300
+* The Craft of Research | Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams | 4th ed., 2016 | main | |
+* The Allure of the Archives | Arlette Farge | | next | |

@@ -1,0 +1,159 @@
+# Volume of a cone r 3 h 4
+> We look at this one.
+volume of a cone r 3 h 4
+
+# Volume of a sphere radius 3
+> We look at this one.
+volume of a sphere radius 3
+
+# Volume of a box 4 by 2 by 3
+> We look at this one.
+volume of a box 4 by 2 by 3
+
+# Volume of a pyramid 4 h 6
+> We look at this one.
+volume of a pyramid 4 h 6
+
+# Cube with side 3
+> We look at this one.
+cube with side 3
+
+# Fraction 2/3 x 3/4
+> We look at this one.
+fraction 2/3 x 3/4
+
+# Fraction 1/2 divided by 1/4
+> We look at this one.
+fraction 1/2 divided by 1/4
+
+# Fraction 5/4
+> We look at this one.
+fraction 5/4
+
+# Long division 157 / 12
+> We look at this one.
+long division 157 / 12
+
+# Subtract 502 - 178
+> We look at this one.
+subtract 502 - 178
+
+# Add 487 + 256
+> We look at this one.
+add 487 + 256
+
+# Roll one die
+> We look at this one.
+roll one die
+
+# Min heap 1 3 5 7 9
+> We look at this one.
+min heap 1 3 5 7 9
+
+# Dfs from A
+> We look at this one.
+dfs from A
+
+# Function machine 2x + 3
+> We look at this one.
+function machine 2x + 3
+
+# Taylor series of e^x
+> We look at this one.
+taylor series of e^x
+
+# Right angle
+> We look at this one.
+right angle
+
+# Angle 130 degrees
+> We look at this one.
+angle 130 degrees
+
+# Angle 250 degrees
+> We look at this one.
+angle 250 degrees
+
+# Area of a triangle base 6 height 4
+> We look at this one.
+area of a triangle base 6 height 4
+
+# Graph of y = x^2 - 4
+> We look at this one.
+graph of y = x^2 - 4
+
+# Plot sin x and cos x
+> We look at this one.
+plot sin x and cos x
+
+# Tangent line to x^2 at 1
+> We look at this one.
+tangent line to x^2 at 1
+
+# Area under x^2 from 0 to 2
+> We look at this one.
+area under x^2 from 0 to 2
+
+# Integral of 2x from 1 to 3
+> We look at this one.
+integral of 2x from 1 to 3
+
+# Matrix 1 2; 3 4 times 5 6; 7 8
+> We look at this one.
+matrix 1 2; 3 4 times 5 6; 7 8
+
+# Vectors (3,1) and (1,2) added
+> We look at this one.
+vectors (3,1) and (1,2) added
+
+# Dot product of (3,4) and (4,3)
+> We look at this one.
+dot product of (3,4) and (4,3)
+
+# Determinant of 2 1; 1 3
+> We look at this one.
+determinant of 2 1; 1 3
+
+# Eigenvectors of 2 1; 1 2
+> We look at this one.
+eigenvectors of 2 1; 1 2
+
+# Solve 2x + 3 = 11
+> We look at this one.
+solve 2x + 3 = 11
+
+# Solve x^2 - 5x + 6 = 0
+> We look at this one.
+solve x^2 - 5x + 6 = 0
+
+# Simultaneous equations x + y = 5, x - y = 1
+> We look at this one.
+simultaneous equations x + y = 5, x - y = 1
+
+# Normal distribution mean 100 sd 15
+> We look at this one.
+normal distribution mean 100 sd 15
+
+# Binomial n 10 p 0.5
+> We look at this one.
+binomial n 10 p 0.5
+
+# Probability tree of two coins
+> We look at this one.
+probability tree of two coins
+
+# Mean median mode of 2 3 3 5 7
+> We look at this one.
+mean median mode of 2 3 3 5 7
+
+# Circle with radius 5
+> We look at this one.
+circle with radius 5
+
+# Complex number 3 + 4i
+> We look at this one.
+complex number 3 + 4i
+
+# Modular arithmetic 17 mod 5
+> We look at this one.
+modular arithmetic 17 mod 5

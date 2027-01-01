@@ -1,0 +1,20 @@
+# Two signs never touch | brackets
+= 4 + -3 = 1
+= 5 - -2 = 7
+evaluate 2*(-5) - (-4)
+
+# A line | one is not written
+graph x + 1y = 3
+
+# Roots | worked out
+sqrt(8) + sqrt(2)
+
+# Opening the helix | a copying fork
+dna ATGCCGTAAGCT
++ unzip
+
+# A circle | radius three
+graph 1x^2 + 1y^2 = 9
+
+# Tidy first | then subtract
+solve 4 + -3 + x = 5

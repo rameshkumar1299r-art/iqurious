@@ -1,0 +1,152 @@
+field: management
+name: Management
+group: Business
+about: Organise people, money and work to reach shared goals.
+near: marketing, finance, accounting, entrepreneurship, economics, psychology
+
+## First steps | how organisations run
+@ intro | Introduction to management | Describe what managers do.
+topics: planning; organising; leading; controlling; history of management; ethics
+hours: 60
+* Management | Stephen P. Robbins, Mary Coulter |  | main |  | 
+* The Practice of Management | Peter F. Drucker | 1954 | classic |  | 
+* Principles of Management | David S. Bright, Anastasia H. Cortes and others | 2019 | free |  | 
+
+@ quant | Business statistics | Use data to support decisions.
+topics: description; probability; sampling; tests; regression; forecasting
+hours: 90
+* Statistics for Business and Economics | David R. Anderson, Dennis J. Sweeney, Thomas A. Williams |  | main | LSE MG4E7 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG4E7.htm
+* Naked Statistics | Charles Wheelan | 2013 | easier |  | 
+
+## Core | the standard MBA or BBA subjects
+@ organisational-behaviour | Organisational behaviour | Explain how people behave at work.
+needs: intro
+topics: personality; motivation; teams; leadership; power; culture; change
+hours: 100
+* Organizational Behavior | Stephen P. Robbins, Timothy A. Judge |  | main | LSE MG434 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG434.htm
+* Images of Organization | Gareth Morgan |  | next |  | 
+
+@ accounting | Accounting for managers | Read and use financial information.
+needs: intro
+topics: statements; ratios; costs; budgets; control
+hours: 90
+* Accounting: Text and Cases | Robert N. Anthony, David F. Hawkins, Kenneth A. Merchant |  | main | MIT 11.437 | https://ocw.mit.edu/courses/11-437-financing-economic-development-fall-2016/pages/readings/
+* Managerial Accounting | Ray H. Garrison, Eric W. Noreen, Peter C. Brewer |  | next |  | 
+
+@ economics | Managerial economics | Use demand, cost and competition in decisions.
+needs: intro, economics/microeconomics
+topics: demand estimation; costs; pricing; market structure; incentives
+hours: 80
+* Managerial Economics and Business Strategy | Michael R. Baye, Jeffrey T. Prince |  | main |  | 
+* Economics of Strategy | David Besanko, David Dranove, Mark Shanley, Scott Schaefer |  | next | LSE MG301 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG301.htm
+
+@ finance | Corporate finance | Choose investments and funding.
+needs: accounting
+topics: present value; risk; capital budgeting; capital structure; dividends
+hours: 110
+* Principles of Corporate Finance | Richard A. Brealey, Stewart C. Myers, Franklin Allen |  | main | LSE FM210 | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM210.htm
+* Analysis for Financial Management | Robert C. Higgins |  | easier | LSE FM475E | https://www.lse.ac.uk/resources/calendar/courseGuides/FM/2026_FM475E.htm
+
+@ marketing | Marketing management | Find customers and create value for them.
+needs: intro
+topics: segmentation; positioning; product; price; channels; promotion
+hours: 90
+* Marketing Management | Philip Kotler, Kevin Lane Keller, Alexander Chernev |  | main | LSE MG212 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG212.htm
+* Principles of Marketing | Philip Kotler, Gary Armstrong |  | easier | LSE MG212 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG212.htm
+
+@ operations | Operations management | Design and improve processes.
+needs: quant
+topics: process analysis; capacity; inventory; quality; lean; scheduling
+hours: 90
+* Matching Supply with Demand | Gérard Cachon, Christian Terwiesch |  | main |  | 
+* The Goal | Eliyahu M. Goldratt, Jeff Cox |  | easier | LSE MG401 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG401.htm
+* Operations Management | Jay Heizer, Barry Render, Chuck Munson |  | next |  | 
+
+@ hr | Human resource management | Hire, develop and reward people.
+needs: organisational-behaviour
+topics: recruitment; selection; training; appraisal; pay; employee relations
+hours: 70
+* Human Resource Management | Gary Dessler |  | main |  | 
+* Strategic Human Resource Management | Jeffrey A. Mello |  | next |  | 
+
+@ information-systems | Information systems | Use technology to run and change a firm.
+needs: intro
+topics: data; enterprise systems; platforms; security; digital strategy
+hours: 60
+* Management Information Systems | Kenneth C. Laudon, Jane P. Laudon |  | main | LSE MG213 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG213.htm
+* Information Rules | Carl Shapiro, Hal R. Varian | 1999 | next | LSE MG209 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG209.htm
+
+@ strategy | Strategic management | Choose where to compete and how to win.
+needs: economics, marketing, finance
+topics: industry analysis; resources; positioning; corporate strategy; innovation; execution
+hours: 100
+* Contemporary Strategy Analysis | Robert M. Grant |  | main | LSE MG4A9 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG4A9.htm
+* Competitive Strategy | Michael E. Porter | 1980 | classic | MIT 15.968 | https://ocw.mit.edu/courses/15-968-the-sociology-of-strategy-spring-2005/pages/readings/
+* Good Strategy Bad Strategy | Richard Rumelt | 2011 | easier | LSE IR443E | https://www.lse.ac.uk/resources/calendar/courseGuides/IR/2026_IR443E.htm
+
+## Advanced | electives
+@ leadership | Leadership | Lead people through change.
+needs: organisational-behaviour
+topics: traits and styles; situational leadership; ethics; change; self-knowledge
+hours: 60
+* Leadership in Organizations | Gary Yukl |  | main | LSE MG105 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG105.htm
+* Leading Change | John P. Kotter | 1996 | next | MIT 15.320 | https://ocw.mit.edu/courses/15-320-strategic-organizational-design-spring-2011/pages/readings/
+* Leadership Without Easy Answers | Ronald A. Heifetz | 1994 | next |  | 
+
+@ negotiation | Negotiation | Reach agreements that create value.
+needs: intro
+topics: alternatives; interests; value claiming; value creation; many parties
+hours: 40
+* Negotiation Genius | Deepak Malhotra, Max H. Bazerman | 2007 | main |  | 
+* Getting to Yes | Roger Fisher, William Ury, Bruce Patton |  | easier | LSE MG473 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG473.htm
+
+@ decision | Decision analysis | Structure choices under uncertainty.
+needs: quant
+topics: decision trees; utility; simulation; optimisation; biases
+hours: 80
+* Making Hard Decisions | Robert T. Clemen, Terence Reilly |  | main |  | 
+* Judgment in Managerial Decision Making | Max H. Bazerman, Don A. Moore |  | next | LSE MG406E | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG406E.htm
+
+@ supply-chain | Supply chain management | Coordinate flows from supplier to customer.
+needs: operations
+topics: network design; inventory; sourcing; transport; coordination; risk
+hours: 70
+* Supply Chain Management | Sunil Chopra |  | main | MIT 15.772J | https://ocw.mit.edu/courses/15-772j-d-lab-supply-chains-fall-2014/pages/syllabus/
+* Designing and Managing the Supply Chain | David Simchi-Levi, Philip Kaminsky, Edith Simchi-Levi |  | next | MIT 15.772J | https://ocw.mit.edu/courses/15-772j-d-lab-supply-chains-fall-2014/pages/syllabus/
+
+@ international-business | International business | Manage across borders.
+needs: strategy
+topics: trade and investment; culture; entry modes; global organisation; risk
+hours: 60
+* International Business | Charles W. L. Hill |  | main |  | 
+* Managing Across Borders | Christopher A. Bartlett, Sumantra Ghoshal |  | classic | MIT 15.220 | https://ocw.mit.edu/courses/15-220-global-strategy-and-organization-spring-2012/pages/readings/
+
+@ governance | Governance and ethics | Hold firms to account.
+needs: finance
+topics: boards; shareholders; stakeholders; pay; responsibility; scandals
+hours: 50
+* Corporate Governance Matters | David Larcker, Brian Tayan |  | main |  | 
+* Business Ethics | Andrew Crane, Dirk Matten, Sarah Glozer, Laura J. Spence |  | next |  | 
+
+@ projects | Project management | Deliver work on time and budget.
+needs: operations
+topics: scope; schedules; critical path; risk; teams; agile
+hours: 60
+* Project Management: The Managerial Process | Erik W. Larson, Clifford F. Gray |  | main |  | 
+* Project Management: A Systems Approach to Planning, Scheduling, and Controlling | Harold Kerzner |  | next |  | 
+
+## Research | management scholarship
+@ methods | Management research methods | Design studies of organisations.
+needs: quant, organisational-behaviour
+topics: theory building; surveys; experiments; case studies; archival data
+hours: 120
+* Business Research Methods | Emma Bell, Alan Bryman, Bill Harley |  | main |  | 
+* Case Study Research and Applications | Robert K. Yin |  | next | LSE MG406 | https://www.lse.ac.uk/resources/calendar/courseGuides/MG/2026_MG406.htm
+
+@ organisation-theory | Organisation theory | Compare theories of why firms behave as they do.
+needs: methods, strategy
+topics: transaction costs; agency; resource dependence; institutions; ecology; learning
+hours: 130
+* Organizations and Organizing | W. Richard Scott, Gerald F. Davis |  | main |  | 
+* A Behavioral Theory of the Firm | Richard M. Cyert, James G. March | 1963 | classic | MIT 14.282 | https://ocw.mit.edu/courses/14-282-organizational-economics-spring-2009/pages/readings/
+* Organizations | James G. March, Herbert A. Simon | 1958 | classic |  | 

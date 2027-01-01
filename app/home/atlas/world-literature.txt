@@ -1,0 +1,130 @@
+field: world-literature
+name: World literature
+group: Humanities
+about: Read great works across languages and ask how they travel.
+near: english-literature, classics, linguistics, south-asian-studies, cultural-studies
+
+## First steps | what a school leaver needs
+@ reading-across | Reading across cultures | Read a translated work and say what you might be missing.
+needs: english-literature/reading-poetry
+topics: translation; context; genre; form; comparison
+hours: 60
+* What Is World Literature? | David Damrosch | 2003 | main | |
+* The Norton Anthology of World Literature | Martin Puchner (general ed.) | | next | |
+
+@ epic | Ancient epic | Compare epics from several early societies.
+topics: oral composition; hero; gods; journey; war
+hours: 100
+* The Epic of Gilgamesh | trans. Andrew George | 1999 | main | |
+* The Iliad | Homer, trans. Robert Fagles | 1990 | classic | MIT 21H.301 | https://ocw.mit.edu/courses/21h-301-the-ancient-world-greece-fall-2004/pages/readings/
+* The Ramayana | R. K. Narayan | 2006 | classic | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+
+## Traditions | first year
+@ european-foundations | Homer to Dante | Trace the stories and ideas behind European writing.
+needs: reading-across
+topics: Greek epic; tragedy; Virgil; Bible; Augustine; Dante
+hours: 120
+* The Divine Comedy | Dante Alighieri | | main | |
+* La Vita Nuova | Dante Alighieri, trans. Mark Musa | 1999 | classic | MIT 21L.460 | https://ocw.mit.edu/courses/21l-460-medieval-literature-dante-boccaccio-chaucer-spring-2005/pages/readings/
+* The Decameron | Giovanni Boccaccio, trans. G. H. McWilliam | 2nd ed. | classic | MIT 21L.460 | https://ocw.mit.edu/courses/21l-460-medieval-literature-dante-boccaccio-chaucer-spring-2005/pages/readings/
+
+@ early-modern | Renaissance to Enlightenment | Read Cervantes, Molière and their age.
+needs: european-foundations
+topics: humanism; romance and parody; comedy; reason; satire
+hours: 110
+* Don Quixote | Miguel de Cervantes, trans. John Rutherford | | main | Yale SPAN 300 | https://oyc.yale.edu/spanish-and-portuguese/span-300
+* The Misanthrope and Tartuffe | Molière | | classic | MIT 21L.002 | https://ocw.mit.edu/courses/21l-002-foundations-of-western-culture-the-making-of-the-modern-world-spring-2010/pages/readings/
+* Candide | Voltaire | | classic | |
+
+@ chinese | Chinese literature | Read classical poetry and the great novels.
+needs: reading-across
+topics: Book of Songs; Tang poetry; prose; drama; novel; modern fiction
+hours: 110
+* An Anthology of Chinese Literature | Stephen Owen (ed. and trans.) | 1996 | main | |
+* How to Read Chinese Poetry in Context | Zong-qi Cai (ed.) | 2018 | next | MIT 21H.151 | https://ocw.mit.edu/courses/21h-151-dynastic-china-fall-2024/pages/readings/
+
+@ japanese | Japanese literature | Follow court, warrior and modern writing.
+needs: reading-across
+topics: Manyoshu; Genji; war tales; haiku; noh; modern novel
+hours: 100
+* Traditional Japanese Literature | Haruo Shirane (ed.) | 2007 | main | |
+* The Tale of Genji | Murasaki Shikibu, trans. Royall Tyler | 2001 | classic | |
+
+@ indic | Indian literatures | Meet Sanskrit, Tamil and later vernacular writing.
+needs: reading-across
+topics: Vedic hymns; epics; Kalidasa; Sangam poetry; bhakti; modern novel
+hours: 100
+* Literary Cultures in History: Reconstructions from South Asia | Sheldon Pollock (ed.) | 2003 | main | |
+* Poems of Love and War | A. K. Ramanujan (trans.) | 1985 | classic | |
+* The Rig Veda | trans. Wendy Doniger | | classic | MIT 21H.571 | https://ocw.mit.edu/courses/21h-571-the-making-of-modern-south-asia-fall-2006/pages/readings/
+
+@ arabic-persian | Arabic and Persian literature | Read poetry and story from the Islamic world.
+needs: reading-across
+topics: pre-Islamic ode; Quran as text; adab; Nights; Persian epic; Sufi lyric
+hours: 100
+* Night and Horses and the Desert | Robert Irwin (ed.) | 1999 | main | |
+* Shahnameh | Abolqasem Ferdowsi, trans. Dick Davis | | classic | |
+
+@ african | African literature | Read oral and written works from the continent.
+needs: reading-across
+topics: oral forms; colonial encounter; languages; independence; diaspora
+hours: 90
+* Things Fall Apart | Chinua Achebe | 1958 | main | |
+* Sundiata: An Epic of Old Mali | D. T. Niane | | classic | |
+* Decolonising the Mind | Ngugi wa Thiong'o | 1986 | next | |
+
+## Modern forms | second year
+@ european-novel | The great European novels | Compare realism in France and Russia.
+needs: early-modern
+topics: Stendhal; Balzac; Flaubert; Dostoevsky; Tolstoy
+hours: 150
+* Père Goriot | Honoré de Balzac | | main | MIT 21L.472 | https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/readings/
+* The Red and the Black | Stendhal | | classic | MIT 21L.472 | https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/readings/
+* Madame Bovary | Gustave Flaubert | | classic | MIT 21L.472 | https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/readings/
+* Anna Karenina | Leo Tolstoy | | classic | MIT 21L.472 | https://ocw.mit.edu/courses/21l-472-major-european-novels-fall-2008/pages/readings/
+
+@ latin-american | Latin American literature | Read the region's fiction with its history.
+needs: reading-across
+topics: colonial writing; revolution; boom; magical realism; testimony
+hours: 90
+* The Underdogs | Mariano Azuela | | main | MIT 21H.802 | https://ocw.mit.edu/courses/21h-802-modern-latin-america-1808-present-revolution-dictatorship-democracy-spring-2005/pages/readings/
+* One Hundred Years of Solitude | Gabriel García Márquez | | classic | |
+* Ficciones | Jorge Luis Borges | | classic | |
+
+@ modernism | World modernisms | Compare experiments in form across languages.
+needs: european-novel
+topics: Kafka; Proust; Lu Xun; Tagore; city writing
+hours: 100
+* The Trial | Franz Kafka | | main | MIT 21L.002 | https://ocw.mit.edu/courses/21l-002-foundations-of-western-culture-the-making-of-the-modern-world-spring-2010/pages/readings/
+* Swann's Way | Marcel Proust | | classic | |
+* The Real Story of Ah-Q and Other Tales of China | Lu Xun, trans. Julia Lovell | 2009 | classic | |
+
+@ travel | Travel and encounter | Analyse how travellers describe other people.
+needs: reading-across
+topics: voyage accounts; empire; slave narrative; the self abroad
+hours: 70
+* The Interesting Narrative of the Life of Olaudah Equiano | Olaudah Equiano | | main | MIT 21L.007 | https://ocw.mit.edu/courses/21l-007-world-literatures-travel-writing-fall-2008/pages/readings/
+* Imperial Eyes | Mary Louise Pratt | 1992 | next | |
+
+## Theory and method | third year and masters
+@ translation | Translation studies | Judge a translation by clear standards and make your own.
+needs: reading-across, linguistics/introduction
+topics: equivalence; fidelity; domestication; power; practice
+hours: 90
+* Introducing Translation Studies | Jeremy Munday | | main | |
+* The Translation Studies Reader | Lawrence Venuti (ed.) | | next | |
+
+@ comparative | Comparative method | Compare works without flattening their differences.
+needs: translation
+topics: genre; influence; world systems; Eurocentrism; close and distant reading
+hours: 90
+* Mimesis | Erich Auerbach, trans. Willard R. Trask | 1953 | main | |
+* Death of a Discipline | Gayatri Chakravorty Spivak | 2003 | next | |
+
+## Research | doctoral start
+@ research | Comparative research | Build a project across two languages or more.
+needs: comparative
+topics: languages; corpus; theory; archive; argument
+hours: 300
+* Futures of Comparative Literature | Ursula K. Heise (ed.) | 2017 | main | |
+* The World Republic of Letters | Pascale Casanova | 2004 | next | |

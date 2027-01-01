@@ -1,0 +1,60 @@
+# simultaneity
+simultaneity 0.4
+# turbulence
+turbulence
+# capillary action
+capillary action
+# mapcolour
+mapcolour 20
+# four colour theorem
+four colour theorem
+# lebesgue
+lebesgue integral
+# fft
+fft
+# fftnet 16
+fftnet 16
+# connectedness
+connectedness
+# kfold
+cross validation
+# cartesian product
+cartesian product
+# bipartite graph
+bipartite graph
+# matching
+matching Ann - maths; Ben - maths; Cy - art, music; Dee - art, music, maths
+# geodesic
+geodesic
+# greatcircle
+greatcircle Tokyo; San Francisco
+# pushdown automaton
+pushdown automaton
+# pushdown
+pushdown (()())(
+# osculate
+curvature
+# osculate sine
+osculate sin(x); at 1.57
+# sequences
+sequences
+# bolzano
+bolzano weierstrass
+# sequence
+sequence 1/n
+# divergence test
+divergence test
+# maximum likelihood
+maximum likelihood
+# extreme value theorem
+extreme value theorem
+# orthogonal matrix
+orthogonal matrix
+# injective
+injective function
+# irrational numbers
+irrational numbers
+# jordan form
+jordan form
+# registers
+registers

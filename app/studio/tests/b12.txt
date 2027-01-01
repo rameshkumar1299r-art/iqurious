@@ -1,0 +1,24 @@
+# T slidingladder 5
+slidingladder 5
+
+# T powers 2^8
+powers 2^8
+
+# T powers 3^4
+powers 3^4
+
+# T workdone 20 N; 5 m; 30°
+workdone 20 N; 5 m; 30°
+
+# T workdone 20 N; 5 m
+workdone 20 N; 5 m
+
+# T standardmodel
+standardmodel
+
+# T expansion
+expansion
+
+# T freefall 4
+freefall 4
+

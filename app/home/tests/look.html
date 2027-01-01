@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><title>wait</title><style>body{margin:4px;display:flex;flex-wrap:wrap;gap:5px;font:12px sans-serif}div{border:1px solid #ccc;width:300px}canvas{display:block}</style><script type="module">
+/* look.html?b=calc&at=s,93,347,547;y,408,338,641   printed places, close up, with a mark at the spot */
+import * as L from '/home/vendor/pdfjs/pdf.min.mjs'; L.GlobalWorkerOptions.workerSrc = '/home/vendor/pdfjs/pdf.worker.min.mjs'; const q = new URLSearchParams(location.search), doc = await L.getDocument({ url: '/tmpbook/' + q.get('b'), disableAutoFetch: true, disableStream: true, cMapUrl: '/home/vendor/pdfjs/cmaps/', cMapPacked: true }).promise, k = 2.6;
+for (const e of q.get('at').split('/')) { const [nm, p0, x, y] = e.split('~'), box = document.createElement('div'); box.textContent = nm + '  ' + p0; document.body.append(box); const p = await doc.getPage(+p0 + 1), vp = p.getViewport({ scale: k, offsetX: -(x - 45) * k, offsetY: -(y - 24) * k }), c = document.createElement('canvas'); c.width = 300; c.height = 104; const g = c.getContext('2d'); await p.render({ canvasContext: g, viewport: vp }).promise; g.fillStyle = 'rgba(255,0,0,.4)'; g.fillRect(45 * k, 0, 6, 6); g.fillRect(45 * k, 98, 6, 6); box.append(c); }
+document.title = 'done';
+</script>

@@ -1,0 +1,23 @@
+# Clear the fractions
+solve x/2 + x/3 = 5
+
+# Swap the sides
+solve 5 = 2x + 3x
+
+# Decimals stay decimals
+solve 3.7x + 1.2 = 9
+
+# Exact, then the number
+solve 2x^2 - 4x - 5 = 0
+
+# Tidy the root
+solve x^2 = 12
+
+# Common factor
+solve x^2 = 2x
+
+# Pi stays exact
+solve 2x = pi
+
+# A negative added
+solve x + (-3) = 4
