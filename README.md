@@ -2,6 +2,8 @@
 
 Name a book or a topic, and make your own lectures on it: drawn by code, spoken by a computer voice, explained from the beginning.
 
+IQurious is a free, open-source (MIT) **AI lecture maker**: it turns a textbook, a chapter or a topic into a narrated, animated video lecture. An AI coding agent such as Claude Code writes the boards, code draws the animations, the Kokoro text-to-speech model speaks them on your own computer, and FFmpeg joins the film. It suits mathematics, science, economics and other subjects taught from a book.
+
 There are two ways to do it here:
 
 | | How it works | Good for |
@@ -12,8 +14,8 @@ There are two ways to do it here:
 ## Start
 
 ```
-git clone <this repository>
-cd <its folder>/lectures
+git clone https://github.com/rameshkumar1299r-art/iqurious
+cd iqurious/lectures
 npm install
 node tools/new.mjs --book "Linear Algebra" --chapter 1 --title "Vectors" --sections "Adding vectors; Length and angle"
 ```

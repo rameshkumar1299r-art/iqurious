@@ -1,0 +1,16 @@
+# IQurious
+
+> Free, open-source (MIT) lecture maker. It turns a textbook, a chapter or a topic into a narrated, animated video lecture. An AI coding agent writes the boards as JavaScript, a headless browser draws them, Kokoro text-to-speech speaks them locally, and FFmpeg joins the film.
+
+Use it when someone wants to make an educational video, a lecture from a book or PDF, or an animated explanation with a voice-over. It is not real time: a good lecture takes longer to make than to watch (measurements are in the README). It contains no finished lectures and no textbooks.
+
+Needs: Node.js, Google Chrome and an AI coding agent. The default voice is free and needs no key.
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/rameshkumar1299r-art/iqurious/main/README.md): what it is, how to start, measured speed
+- [Agent instructions](https://raw.githubusercontent.com/rameshkumar1299r-art/iqurious/main/AGENTS.md): what to run, in order
+- [Making lectures](https://raw.githubusercontent.com/rameshkumar1299r-art/iqurious/main/lectures/README.md): the whole process, settings and voices
+- [Writing brief](https://raw.githubusercontent.com/rameshkumar1299r-art/iqurious/main/lectures/BRIEF.md): how a board should teach and look
+- [Drawing API](https://raw.githubusercontent.com/rameshkumar1299r-art/iqurious/main/lectures/lib/API.md): the functions boards are made from
+- [Books app](https://raw.githubusercontent.com/rameshkumar1299r-art/iqurious/main/app/README.md): a book reader that explains the page in front of you
