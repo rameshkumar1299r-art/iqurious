@@ -52,3 +52,7 @@ All optional. Put them in `lectures/.env`, which git ignores.
 - `lib/`: the drawing engine; `lib/API.md` explains it
 - `tools/`: the commands
 - `demo-ch1/`: a finished two-board example
+
+## Faster voice
+
+Kokoro lines are shared between two small workers on your computer (set `IQ_VOICE_WORKERS` and `IQ_VOICE_THREADS` to change that). Other Windows computers with Node can help: see the top of `tools/voicehub.mjs`. Only let computers you trust reach that address.

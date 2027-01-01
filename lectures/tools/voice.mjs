@@ -196,6 +196,11 @@ async function viaKokoro(text) {
   return { mp3, words };
 }
 
+// Kokoro gives no word times: a word's time comes from its place in the line
+function evenWords(text, dur) {
+  const toks = text.split(/\s+/).filter(Boolean), tot = toks.reduce((s, w) => s + w.length + 1, 0);
+  let at = 0; return toks.map(w => { const t0 = dur * at / tot; at += w.length + 1; return { text: w, t0, t1: dur * at / tot }; });
+}
 async function voiceLine(text, prev, next) {
   const key = sha(voiceKey(cfg) + '|' + text);
   const mp3 = path.join(LINES, key + '.mp3'), js = path.join(LINES, key + '.json');
@@ -246,6 +251,28 @@ const timeline = fs.existsSync(TL) ? JSON.parse(fs.readFileSync(TL, 'utf8')) : {
 timeline.fps = cfg.fps;
 const save = () => fs.writeFileSync(TL, JSON.stringify(timeline));
 let changed = false;
+// Kokoro: the missing lines first, shared between small workers here and on any other computer that is set up
+if (engine === 'kokoro' && !dry) {
+  const todo = new Map(), K = cfg.kokoro || {};
+  for (const [bi, id] of cfg.blocks.entries()) {
+    if (only && !only.some(p => String(bi).padStart(2, '0') === p || String(bi) === p || id.startsWith(p))) continue;
+    const mod = await loadBlock(id);
+    if (mod && !mod.placeholder) for (const l of mod.lines || []) {
+      const text = spoken(typeof l === 'string' ? l : l.say), key = sha(voiceKey(cfg) + '|' + text);
+      if (text && !(fs.existsSync(path.join(LINES, key + '.mp3')) && fs.existsSync(path.join(LINES, key + '.json')))) todo.set(key, { id: key, text, voice: K.voice || 'af_heart', speed: K.speed || 1 });
+    }
+  }
+  if (todo.size) try {
+    const { share } = await import('./voicehub.mjs');
+    console.log(`  ${todo.size} line(s) to voice`);
+    await share([...todo.values()], (o, pcm, rate) => {
+      const mp3 = execFileSync(FFMPEG, ['-v', 'error', '-f', 's16le', '-ar', String(rate), '-ac', '1', '-i', '-', '-b:a', '128k', '-f', 'mp3', '-'], { input: pcm, maxBuffer: 1 << 28 });
+      fs.writeFileSync(path.join(LINES, o.id + '.mp3'), mp3);
+      fs.writeFileSync(path.join(LINES, o.id + '.json'), JSON.stringify({ words: evenWords(o.text, pcm.length / 2 / rate), dur: decode(path.join(LINES, o.id + '.mp3')).length / SR }));
+      sent += o.text.length;
+    }, path.resolve(path.dirname(req.resolve('kokoro-js')), '../../..'));
+  } catch (e) { console.warn('  sharing failed (' + e.message + '); voicing one by one'); }
+}
 // OpenRouter: every line of the chapter first, many blocks per request (about 30 requests for all four chapters)
 if (engine === 'openrouter' && !dry) {
   const all = [], ids = [];
