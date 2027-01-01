@@ -8,10 +8,13 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
-import { spawn } from 'node:child_process';
+import { spawn, execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { FFMPEG } from './paths.mjs';
 
-const DIR = path.dirname(fileURLToPath(import.meta.url)), LEASE = 150000;
+// One line at a time is given back after LEASE. A bundle may be worked on without a connection, so it gets BUNDLE;
+// when nothing else is left, a line out for longer than LEASE is also given to someone else, and the first answer counts.
+const DIR = path.dirname(fileURLToPath(import.meta.url)), LEASE = 150000, BUNDLE = 45 * 60000;
 const setup = base => `$ErrorActionPreference='Stop'
 if (-not (Get-Command node -ErrorAction SilentlyContinue)) { Write-Host 'Install Node from https://nodejs.org first, then run this again.'; return }
 $d = Join-Path $env:USERPROFILE 'iqurious-voice'; New-Item -ItemType Directory -Force $d | Out-Null; Set-Location $d
@@ -27,7 +30,7 @@ Write-Host "Ready: $n worker(s) are waiting for lines. After a restart, run this
 
 // items: [{ id, text, voice, speed }];  store(item, pcm, rate) saves one line
 export async function share(items, store, modules, keep = false) {
-  const port = +process.env.IQ_VOICE_PORT || 4711, left = new Map(items.map(o => [o.id, { ...o, at: 0 }])), made = {};
+  const port = +process.env.IQ_VOICE_PORT || 4711, left = new Map(items.map(o => [o.id, { ...o, at: 0, until: 0 }])), made = {};
   const total = left.size, t0 = Date.now(); let finish, secs = 0;
   const done = new Promise(r => finish = r);
   const srv = http.createServer((q, s) => {
@@ -38,21 +41,31 @@ export async function share(items, store, modules, keep = false) {
     if (u.pathname === '/job') {
       if (!left.size) return json(keep ? {} : { stop: true });
       // a line not back in time (computer switched off, network gone) goes to someone else
-      const j = [...left.values()].find(o => Date.now() - o.at > LEASE);
+      const now = Date.now(), all = [...left.values()], j = all.find(o => now > o.until) || all.filter(o => now - o.at > LEASE).sort((a, b) => a.at - b.at)[0];
       if (!j) return json({});
-      j.at = Date.now(); return json({ id: j.id, text: j.text, voice: j.voice, speed: j.speed });
+      j.at = now; j.until = Math.max(j.until, now + LEASE); return json({ id: j.id, text: j.text, voice: j.voice, speed: j.speed });
+    }
+    // many lines at once, to be voiced with or without a connection; taken from the end, so others work from the start
+    if (u.pathname === '/bundle') {
+      const now = Date.now(), jobs = [...left.values()].filter(o => now > o.until).slice(-Math.max(1, Math.min(200, +u.searchParams.get('n') || 40)));
+      for (const j of jobs) { j.at = now; j.until = now + BUNDLE; }
+      return json({ jobs: jobs.map(({ id, text, voice, speed }) => ({ id, text, voice, speed })) });
     }
     if (u.pathname === '/done' && q.method === 'POST') {
       const parts = []; q.on('data', d => parts.push(d)); q.on('end', () => {
-        const j = left.get(u.searchParams.get('id')), pcm = Buffer.concat(parts), rate = +u.searchParams.get('rate');
+        const j = left.get(u.searchParams.get('id')), rate = +u.searchParams.get('rate');
+        let pcm = Buffer.concat(parts);
+        // FLAC loses nothing and is about half the size, for slow connections
+        if (j && u.searchParams.get('fmt') === 'flac') try { pcm = execFileSync(FFMPEG, ['-v', 'error', '-f', 'flac', '-i', '-', '-f', 's16le', '-ac', '1', '-ar', String(rate), '-'], { input: pcm, maxBuffer: 1 << 28 }); } catch (e) { s.statusCode = 400; return json({ ok: false }); }
         if (j && rate && pcm.length > rate / 5) {
-          try { store(j, pcm, rate); } catch (e) { console.warn('  could not save a line: ' + e.message); j.at = 0; return json({}); }
+          try { store(j, pcm, rate); } catch (e) { console.warn('  could not save a line: ' + e.message); j.until = 0; s.statusCode = 500; return json({ ok: false }); }
           left.delete(j.id); made[who] = (made[who] || 0) + 1; secs += pcm.length / 2 / rate;
           const n = total - left.size;
           if (n % 20 === 0 || !left.size) console.log(`  voiced ${n}/${total}, ${(secs / ((Date.now() - t0) / 1000)).toFixed(2)}x real time: ${Object.entries(made).map(([k, v]) => `${k} ${v}`).join(', ')}`);
           if (!left.size && !keep) finish();
         }
-        json({});
+        // ok: saved, or no longer needed; the sender may delete its copy
+        json({ ok: !j || !left.has(j.id) });
       }); return;
     }
     s.statusCode = 404; s.end();
