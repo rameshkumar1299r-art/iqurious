@@ -9,7 +9,8 @@ import os from 'node:os';
 import path from 'node:path';
 import http from 'node:http';
 import { spawn, execFileSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { FFMPEG } from './paths.mjs';
 
 // One line at a time is given back after LEASE. A bundle may be worked on without a connection, so it gets BUNDLE;
@@ -27,6 +28,19 @@ $n = [int][Math]::Max(1, [Math]::Min([Math]::Floor($cores / 2), [Math]::Floor($f
 Start-Process node -ArgumentList 'voiceworker.mjs','${base}',$n,2 -WorkingDirectory $d -WindowStyle Hidden
 Write-Host "Ready: $n worker(s) are waiting for lines. After a restart, run this again."
 `;
+
+// The exact sound codes kokoro-js makes for a text (only its small text part is loaded, not the voice model).
+// Sent with each line, so a worker with another speech library says every word the same way.
+let coder = null;
+async function codes(text, voice, modules) {
+  coder ||= (async () => {
+    const js = path.join(path.dirname(createRequire(path.join(modules || DIR, 'package.json')).resolve('kokoro-js')), 'kokoro.js');
+    const { KokoroTTS } = await import(pathToFileURL(js).href), lib = createRequire(js).resolve('@huggingface/transformers');
+    const { AutoTokenizer } = createRequire(js)(lib), m = await AutoTokenizer.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX');
+    const k = new KokoroTTS(null, m); k.generate_from_ids = async ids => Array.from(ids.data, Number); return k;
+  })();
+  return (await coder).generate(text, { voice });
+}
 
 // items: [{ id, text, voice, speed }];  store(item, pcm, rate) saves one line
 export async function share(items, store, modules, keep = false) {
@@ -49,7 +63,11 @@ export async function share(items, store, modules, keep = false) {
     if (u.pathname === '/bundle') {
       const now = Date.now(), jobs = [...left.values()].filter(o => now > o.until).slice(-Math.max(1, Math.min(200, +u.searchParams.get('n') || 40)));
       for (const j of jobs) { j.at = now; j.until = now + BUNDLE; }
-      return json({ jobs: jobs.map(({ id, text, voice, speed }) => ({ id, text, voice, speed })) });
+      (async () => {
+        const out = [];
+        for (const { id, text, voice, speed } of jobs) out.push({ id, text, voice, speed, tokens: await codes(text, voice, modules).catch(e => { if (!codes.told) { codes.told = 1; console.warn('  lines go out without sound codes: ' + e.message); } }) });
+        json({ jobs: out });
+      })(); return;
     }
     if (u.pathname === '/done' && q.method === 'POST') {
       const parts = []; q.on('data', d => parts.push(d)); q.on('end', () => {
